@@ -1,0 +1,1316 @@
+can't handle noise
+can't keep my head up
+can't remember
+cognitive impairment
+comprehension impairment
+confusion
+decline in memory or other thinking skills
+deformed or misshapen head
+delusions
+dizziness
+dull headache
+face and head feel sensitive in places
+fatigue
+feel pressure in head
+feeling of pressure in head
+fever
+fits of rage
+flattened area along the back of skull
+frightening thoughts
+half of face doesn't sweat
+head bouncing
+head congestion
+head growing slowly
+head injury
+head is too narrow
+head jerking
+head shaking
+head size is getting bigger
+head swelling
+head tilts to side
+headache
+headache behind ears
+headache in back of head
+headache on one side of head
+headache on temples
+headache that just started
+headache with sex
+impulsive behavior
+insomnia
+macrocephaly
+memory loss
+migraine headache
+nasal sinus pain
+open sore(s) on head
+pea-sized lump(s) on head
+really sleepy during day
+repeated headaches
+sense of impending doom
+sensorineural hearing loss
+severe headache
+small head
+some face and head muscles are paralyzed or unable to move
+sudden severe headache
+temples are sunken in
+temporal artery nodularity
+temporal artery pulse absence
+temporal artery tenderness
+temporal artery thickening
+temporal artery vasodilation
+tension headache
+throbbing headache
+tingling or prickling feeling around face and head
+trouble concentrating
+trouble with short term memory
+vertigo
+waking up with headache
+weak muscles in face
+Choking
+Choking sensation
+Cough
+Epiglottis swelling
+Episodes of not breathing during sleep
+Food comes back up
+Food or liquid goes down wrong pipe
+High pitched breathing
+Itchy throat
+Jugular vein a wave increased
+Laryngeal pain
+
+Laryngitis
+
+Lump on neck
+
+Lump on one side of neck
+
+Neck bones fused together
+
+Neck bones sticking out
+
+Neck hurts
+
+Neck is swollen
+
+Neck tender to touch
+
+Pain on one side of throat
+
+Pain when i swallow
+
+Painful swollen gland in front part of neck
+
+Rash limited to neck
+
+Sore throat
+
+Stiff neck
+
+Tender neck lymph node
+
+Throat burning sensation
+
+Throat clearing
+
+Throat dryness
+
+Thyroid enlargement
+
+Thyroid nodule
+
+Tightness in throat
+
+Trouble swallowing
+
+Voice is hoarse
+
+White stuff on throat
+
+Abnormal growth of male breasts
+
+Barky cough
+
+Blood clot traveled to lung
+
+Bloody nipple discharge
+
+Breast getting bigger
+
+Breast hurts
+
+Breast redness
+
+Breast skin feels like an orange peel
+
+Breastbone tender to touch
+
+Breasts not developing
+
+Breathing too fast
+
+Buildup of fluid in lungs
+
+Can't cough up mucus or phlegm
+
+Chest bones cave in
+
+Chest bones stick out
+
+Chest hair loss
+
+Chest infection
+
+Chest pain
+
+Chest pain made worse by breathing
+
+Chest pain made worse by exertion/exercise
+
+Chest tightness
+
+Chronic cough (more than 8 weeks) with normal chest X-ray
+
+Congestive heart failure
+
+Cough
+
+Cough out mucus
+
+Cough up thick gunk
+
+Cough up yellow gunk
+
+Cough with mucus long time
+
+Coughing at night
+
+Coughing attacks
+
+Coughing up bad smelling mucus
+
+Coughing up blood
+
+Crushing chest pain
+
+Dry cough
+
+Emphysema
+
+Fatty area above collar bone
+
+Feeling of pressure in food pipe
+
+Fluid leaking from nipple
+
+Food gets stuck
+
+Forceful cough
+
+Growth on nipple
+
+Hacking cough
+
+Hard for food to go down
+
+Hard lump in breast
+
+Heartburn
+
+Hiccups
+
+Infected lump or sore on breast
+
+Inflammation of esophagus
+
+Lump in breast
+
+Lung disease
+
+Lung infection
+
+Making a whooping noise when inhaling
+
+Muscle cramp on trunk
+
+Nipple pulling to one side
+
+Nipple redness
+
+Nipple tender to touch
+
+Obese upper body
+
+Pain in upper body
+
+Palpitations
+
+Part of breast skin appears pulled inward
+
+Pneumonia
+
+Pressure on heart due to fluid buildup
+
+Rapid breathing
+
+Rash limited to chest
+
+Rash limited to under the breast
+
+Red, irritated nipple
+
+Severe chest pain/pressure
+
+Sharp chest pain
+
+Shortness of breath leaning forward
+
+Shortness of breath
+
+Shortness of breath when lying flat
+
+Shortness of breath with activity
+
+Sternal lift
+
+Sternal pulsation visible
+
+Supraclavicular fossa bruit
+
+Supraclavicular lymph node enlargement
+
+Swollen breast
+
+Tightening of esophagus
+
+Tingling or prickling in upper body
+
+Upper body muscles shrinking
+
+Vomiting after cough
+
+Wet cough
+
+Arm edema (swelling), unilateral
+
+Arm is numb
+
+Arm jerking
+
+Arm or leg is numb
+
+Arm pain
+
+Arm pain when moving arms
+
+Arm swelling
+
+Arm tremor
+
+Arms are weak
+
+Arms turning blue
+
+Asterixis
+
+Axillary lymph node enlargement
+
+Axillary lymph node tenderness
+
+Bicep shaking
+
+Burning feeling in arm or leg
+
+Can't move arm or leg
+
+Can't straighten bent finger(s)
+
+Cold hand
+
+Compressed nerve in wrist/hand
+
+Crackling sound when moving wrist
+
+Cramp in my palm
+
+Darkened skin on elbow
+
+Darkened skin on knuckle(s)
+
+Darkening skin on armpit
+
+Elbow bones out of place
+
+Elbow pain
+
+Finger shaking
+
+Finger(s) are swollen
+
+Finger(s) hurts
+
+Finger(s) locks in place
+
+Finger(s) turn red
+
+Finger(s) turns blue
+
+Firm lump in arm pit
+
+Forearm feels more sensitive
+
+Forearm hurts
+
+Forearm itches
+
+Hand cramping at night
+
+Hand hurts
+
+Hand is numb
+
+Hand muscle weakness
+
+Hand shaking
+
+Hand swelling
+
+Knuckle joint on hand hurts
+
+Left arm hurts
+
+Left arm is numb
+
+Left shoulder hurts
+
+Losing armpit hair
+
+Lump in armpit that doesn't move
+
+Lump in shoulder
+
+Lump on forearm
+
+One arm weak
+
+Pain in arm or leg
+
+Painful nodules in armpits
+
+Paralyzed arm
+
+Rash limited to armpit
+
+Rash limited to hand
+
+Rash limited to legs or arms
+
+Rash limited to palm
+
+Rash on hand
+
+Red bump(s) on elbow
+
+Red flaky rash limited to palms or soles
+
+Right shoulder hurts
+
+Shoulder girdle muscle weakness
+
+Shoulder muscle pain
+
+Shoulder muscle twitching
+
+Shoulder pain
+
+Shoulder stiffness
+
+Shoulder tender to touch
+
+Stiff arm or leg
+
+Stiff elbow
+
+Stiff hands
+
+Subacromial bursal tenderness
+
+Subdeltoid bursal tenderness
+
+Swollen knuckles
+
+Tenderness lateral epicondyle
+
+Thumb hurts
+
+Tingling and prickling in finger(s)
+
+Tingling or pricking of arm
+
+Tingling or prickling in forearm
+
+Tingling or prickling in hand
+
+Trouble moving hands
+
+Upper arm pain
+
+Very little armpit hair
+
+Weak hand grip
+
+Wrist hurts when moved
+
+Wrist pain
+
+Wrist stiffness
+
+Wrist swelling
+
+Bloated belly
+
+Burping
+
+Can't digest fatty foods
+
+Can't digest some foods
+
+Can't eat gluten
+
+Diarrhea
+
+Diarrhea after meals
+
+Epigastric abdominal tenderness
+
+Feels like need to pee all the time
+
+Gallbladder inflammation
+
+Gallstones
+
+Indigestion
+
+Inflammation of stomach and intestines
+
+Liver disease
+
+Lower belly bloating
+
+Lower stomach pain
+
+Nausea
+
+Pain around belly button
+
+Pain in middle of belly
+
+Pain near belly button spreading to lower right side of stomach
+
+Pancreas inflammation
+
+Rash limited to abdomen
+
+Reflux
+
+Scarring of the liver
+
+Sores, inflammation in colon
+
+Stomach cramps
+
+Stomach inflammation
+
+Stomach pain lower left side
+
+Stomach pain lower right side
+
+Stomach pain upper left side
+
+Stomach pain upper right side
+
+Stomach pushes through diaphragm
+
+Sudden onset of diarrhea
+
+Ulcer in muscle connecting stomach to duodenum
+
+Upper belly bloating
+
+Upper stomach pain
+
+Vomiting blood
+
+Watery diarrhea
+
+A lot of blood in urine
+
+Balls turning blue
+
+Bend at hip
+
+Bladder distention
+
+Bladder feels full
+
+Bladder infection
+
+Blood in urine
+
+Bloody pee
+
+Bloody sperm
+
+Can't have orgasm
+
+Can't pee
+
+Cloudy pee
+
+Decreased sex drive
+
+Delayed or late period
+
+Discharge from penis
+
+Enlarged prostate
+
+Epididymal mass
+
+Epididymal tenderness
+
+Erection that won't go down or soften
+
+Firm pus filled rash around head of penis
+
+Foreskin stuck over head of penis
+
+Genital pain
+
+Genitals itching
+
+Genitals swollen
+
+Greater tuberosity tenderness
+
+Groin pain
+
+Groin tenderness
+
+Hard bump(s) around head of penis
+
+Hard bump(s) on head of penis
+
+Head of penis curves downward
+
+Head of penis hurts
+
+Head of penis is irritated
+
+Head of penis is red and swollen
+
+Hip deformity
+
+Hip feels like it pops out of socket
+
+Hip feels stiff
+
+Hip hurts
+
+Hip is swollen
+
+Hip muscle is weak
+
+Hip tenderness
+
+Hurts to ejaculate or cum
+
+Immediate urge to pee
+
+Impotence
+
+Incontinence
+
+Inflamed scrotum
+
+Inguinal hernia
+
+Inguinal lymph node abscess
+
+Inguinal lymph node enlargement
+
+Inguinal lymph node tenderness
+
+Irritation between butt and genitals
+
+Itching in pubic hair area
+
+Itching on urethra
+
+Large blister(s) on penis
+
+Lump in genital area
+
+Lump in groin
+
+Lump on penis
+
+Lump on scrotum
+
+Lump on testicle
+
+Man ejaculates sooner during sexual intercourse than he or his partner would like
+
+Need to pee often
+
+Open sore(s) around head of penis
+
+Open sore(s) on head of penis
+
+Open sore(s) on penis
+
+Open sore(s) on urethra
+
+Pain in testicle
+
+Pain in testicle or ovary
+
+Pain in tube behind testicle
+
+Pain while peeing
+
+Painful erection
+
+Painful gland in groin
+
+Painless ulcer on the genitals
+
+Passing small kidney stones
+
+Pee more than usual
+
+Pelvic inflammatory disease
+
+Penis hurts
+
+Penis is red
+
+Penis is red and irritated
+
+Prostate pain
+
+Prostate tenderness
+
+Prostatitis
+
+Pubic area swollen
+
+Pubic hair early onset
+
+Pubic hair lice
+
+Rash limited to genitals
+
+Rash limited to groin
+
+Red bump(s) around head of penis
+
+Red bump(s) on head of penis
+
+Redness of groin
+
+Redness of testicle sac
+
+Scrotal mass
+
+Scrotal mass, firm
+
+Scrotal ulceration
+
+Scrotum hurts
+
+Small penis
+
+Swollen scrotum
+
+Swollen testicle
+
+Testicles hurt to touch
+
+Thinning pubic hair
+
+Trouble starting to pee
+
+Uncircumcised penis
+
+Undescended testicles
+
+Urethral pain
+
+Urinary incontinence
+
+Urinary tract infection
+
+Urinating less
+
+Weak pee stream
+
+Wet dream
+
+Back muscle spasm
+
+Back pain
+
+Can't bend backwards
+
+Extreme curve in low back
+
+Flank tenderness
+
+Hunched or stooped posture
+
+Kidney disease
+
+Kidney stone
+
+Kidney, polycystic
+
+Kyphoscoliosis
+
+Low back pain
+
+Low back tenderness
+
+Lower back muscle spasm
+
+One side of low back hurts
+
+One side of low back is red
+
+Opisthotonos
+
+Pain in tailbone
+
+Pain when sitting
+
+Rash limited to back
+
+Sacroiliac pain
+
+Severe back pain
+
+Shoulder blade is higher on one side
+
+Solitary patch, rough, raised, lumbosacral
+
+Spine curvature in side-to-side direction
+
+Stiff back
+
+Tingling feeling in back
+
+Upper back pain
+
+Anal bleeding
+
+Anal bulla, hemorrhagic
+
+Anal fistula
+
+Anal inflammation
+
+Anal sphincter spasm
+
+Anal ulceration
+
+Blood in poop
+
+Butt hurts
+
+Butt pain
+
+Can't poop completely
+
+Clay colored poop
+
+Constipation
+
+Diarrhea
+
+Diarrhea after meals
+
+Diarrhea at night
+
+Feels like need to poop all the time
+
+Gassy
+
+Hard stool
+
+Hemorrhoid
+
+Infected lump or sore on tailbone
+
+Infrequent bowel movements
+
+Itchy anus
+
+Itchy buttocks
+
+Large crack between or under butt cheeks
+
+Levator ani spasm
+
+Mucous leaking from butt
+
+Oily greasy looking poop
+
+Pain during pooping
+
+Poop leaking
+
+Poop smells bad
+
+Pus-filled bump(s) in buttocks hair follicle(s)
+
+Rash limited to anus
+
+Rash limited to buttocks
+
+Rectal fissure
+
+Rectal pain
+
+Rectal tenderness
+
+Rectum protrudes out anus
+
+Red bumps around hair follicles on buttocks
+
+Sciatic nerve pain
+
+Sciatic nerve tenderness
+
+Severe constipation
+
+Stool backed up or blocked
+
+Straining during bowel movement
+
+Tarry stool
+
+Wart on butt
+
+Yellow colored poop
+
+Ankle pain
+
+Ankle redness
+
+Ankle swollen
+
+Arthritis in big toe
+
+Back of knee hurts
+
+Back of knee is swollen
+
+Back of upper leg is weak
+
+Ball of foot joint hurts when move
+
+Big toe hurts
+
+Big toe hurts when moving
+
+Big toe is under the second toe
+
+Big toe joint is swollen
+
+Big toe joint is tender to touch
+
+Bruise on ankle
+
+Burning feeling in arm or leg
+
+Burning feeling on thigh
+
+Calf muscle cramp
+
+Calf pain
+
+Calf swelling
+
+Can't move arm or leg
+
+Cramp in thigh muscle
+
+Darkened skin on knee
+
+Dislocated knee
+
+Foot feels weak
+
+Foot hurts
+
+Foot is numb
+
+Foot turning blue
+
+Great toe metatarsophalangeal prominence
+
+Heel hurts
+
+Heel is swollen
+
+Heel spur
+
+Heel tenderness
+
+Hurts to walk
+
+Inflamed fluid sac in knee
+
+Itching thigh
+
+Itchy foot
+
+Joint fluid swelling of back off knee joint
+
+Knee cracking when moving
+
+Knee gets stuck when moving
+
+Knee hurts
+
+Knee instability
+
+Knee joint inflammation
+
+Lachman test positive
+
+Leg cramp
+
+Leg hurts
+
+Leg is swollen
+
+Leg muscles are weak
+
+Leg pain with walking
+
+Legs are numb
+
+Limping
+
+Loss of coordination
+
+Lump on ankle
+
+Need to move legs
+
+Numb thigh muscle
+
+One leg has weak muscles
+
+One leg is red
+
+One leg swollen
+
+Outer side of knee hurts
+
+Pain in arm or leg
+
+Pain in the arch of foot
+
+Pain in thigh
+
+Paralyzed legs
+
+Rash limited to between toes
+
+Rash limited to feet
+
+Rash limited to legs or arms
+
+Rash limited to soles of feet
+
+Ridges on shin bone
+
+Sharp forward bowing of shin
+
+Shin hurts
+
+Stiff arm or leg
+
+Stiff knee
+
+Swollen foot
+
+Swollen knee
+
+Tender calf muscle
+
+Tibial bone mass
+
+Tibial deformity
+
+Tibial pulse absence
+
+Tingling or pricking of leg
+
+Tingling or prickling in foot
+
+Toe pain
+
+Trouble moving foot
+
+Trouble moving knee
+
+Varicose vein
+
+Weakness in lower legs
+
+    bloody nipple discharge
+    breast cancer
+    breast feels harder
+    breast feels heavy
+    breast getting bigger
+    breast getting smaller
+    breast hurts
+    breast mass roundness
+    breast mass smoothness
+    breast mass, unilateral
+    breast redness
+    breast skin feels like an orange peel
+    breastfeeding mom
+    breasts not developing
+    darkened skin on nipple
+    enlarged vein on breast
+    fluid leaking from nipple
+    growth on nipple
+    hard lump in breast
+    infected lump or sore on breast
+    loss of skin color on nipple
+    lump in breast
+    lump in breast that can be moved
+    lump in breast that doesn't move
+    milk coming from breast
+    nipple doesn't move
+    nipple pulling to one side
+    nipple redness
+    nipple stays hard all the time
+    nipple tender to touch
+    painful tube like lump in breast
+    part of breast skin appears pulled inward
+    rash limited to under the breast
+    red, irritated nipple
+    squishy lump in breast
+    swollen breast
+    swollen nipples
+    wide set nipples
+pubic area swollen
+pubic hair early onset
+pubic hair lice
+thinning pubic hair
+
+back of knee hurts
+can feel small lump in knee
+clutton joints
+darkened skin on knee
+dislocated knee
+flaky bump(s) limited to elbows or knees
+front of knee hurts
+front of knee is swollen
+genu valgum
+genu varum
+hurts to kneel
+hurts to walk
+inflamed fluid sac in knee
+inside edge of knee is swollen
+knee cracking when moving
+knee feels like it is slipping
+knee gets stuck when moving
+knee hurts
+knee instability
+knee is able to bend
+knee joint inflammation
+knee joint makes popping sounds
+knee tender to touch
+lump on knee
+mcmurray test positive
+outer side of knee hurts
+pain on inside edge of knee
+patellar tendon reflex absent
+patellar tendon reflex decreased
+patellar tendon reflex increased
+pulsating lump around knee
+single flaky raised skin patch on elbows or knees
+stiff knee
+swollen knee
+tibial tuberosity tenderness
+trouble moving knee
+weak knee muscle
+ridges on shin bone
+sharp forward bowing of shin
+tibial bone mass
+tibial deformity
+tibial pulse absence
+
+ankle is overly flexible
+arthritis in big toe joint
+arthritis in the arch of foot
+ball of foot joint hurts when move
+big toe joint is stiff
+big toe joint is swollen
+big toe joint is tender to touch
+bottom of foot pain
+bottom of foot peeling
+bottom of foot red
+bottom of foot sweats more
+bottom of foot swelling
+bottom of foot yellow
+can't hold foot up
+charcot joint
+clubfoot
+enlarged rounded toe
+extreme arch in foot
+feels like toe is burning
+flat feet
+foot changing color
+foot deformity
+foot feels cold
+
+arthritis in big toe
+big toe hurts
+big toe hurts when moving
+big toe is under the second toe
+big toe joint is swollen
+big toe joint is tender to touch
+great toe metatarsophalangeal prominence
+nail loss
+nail not growing the way it should
+nail pulling away from cuticle
+rash limited to between toes
+stiff knuckles in hands or toes
+toe pain
+burning feeling on thigh
+cramp in thigh muscle
+itching thigh
+numb thigh muscle
+pain in thig
+
+burping
+can't digest fatty foods
+diarrhea after meals
+gallbladder inflammation
+gallstones
+inflammation of stomach and intestines
+liver disease
+nausea
+pancreas inflammation
+reflux
+scarring of the liver
+stomach pain upper left side
+stomach pain upper right side
+ulcer in muscle connecting stomach to duodenum
+upper belly bloating
+upper stomach pai
+    abnormal creases in palm
+    arm/hand pain due to median nerve problem
+    asterixis
+    brachymesophalangia, fifth finger
+    brown nails
+    burning feeling in hand
+    camptodactyly
+    can't write
+    cold hand
+    compressed nerve in wrist/hand
+    cramp in my palm
+    curved fingers
+    darkened skin on knuckle(s)
+    double jointed hand
+    durkan's compression test positive
+    fatty yellowish skin rash on palms
+    fist clenching
+    flaky tough or thick skin on palms of hand
+    hand asterixis
+    hand changing colors
+    hand cramping at night
+    hand hurts
+    hand hurts when moving
+    hand is numb
+    hand is red
+    hand is turned towards little finger
+    hand muscle weakness
+    hand or arm shaking when performing task
+    hand shaking
+    hand shortness
+    hand smallness
+    hand swelling
+    hand wringing
+    hands move too slowly
+    hives on hand
+    infected lump or sore on hand
+    itchy palms
+    knuckle deformity
+    knuckle joint on hand hurts
+    large hands
+    milkmaid's grip
+    muscles on outside of palm are shrinking or thinning
+    open sore(s) on hand
+    open sore(s) on palm
+    pain in palm of hand
+    palm area under thumb is flat
+    palm is swollen
+    palms sweating more
+    pea-sized lump(s) on palm of hand
+    peeling hands
+    rash limited to hand
+    rash limited to palm
+    rash on hand
+    red flaky rash limited to palms or soles
+    red palms
+    shrinking or thinning muscles in hand
+    single line that runs across the palm of hand
+    skin on palm peeling off
+    smooth, soft palms
+    stiff hands
+    stiff knuckles in hands or toes
+    swollen knuckles
+    tingling or prickling in hand
+    tough or thick skin on palms of hand
+    trouble moving hands
+    trouble speaking or talking
+    weak hand grip
+    wide flat hand
+    yellow palms
+
+bicep shaking
+biceps and triceps hyperreflexia
+biceps hyporeflexia
+humeral swelling, lower
+triceps hyporeflexia
+upper arm pain
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

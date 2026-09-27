@@ -10,6 +10,8 @@ Use these entries as general educational guidance. **Possible causes include** d
 - Each entry uses one common patient complaint in quotation marks.
 - Combined complaints are split when they can have different causes or urgency.
 - Patient wording is used for the symptom description; medical terminology is preferred in the cause lists. Common-language equivalents may be added in parentheses when useful.
+- Every cause node must be a medically recognized diagnosis, disease, syndrome, disorder, physiologic condition, or treatment-related adverse effect. Replace vague labels such as “poor circulation,” “chronic illness,” “stress,” or “medications” with the specific recognized term when the source supports one.
+- For each complaint, include medically supported less-common or rare disease links when they are relevant to the symptom; do not omit a plausible disease solely because it is uncommon. Keep those links in **Less Common Causes** or **Rare Causes** so they remain distinct from common explanations.
 - Causes are differential possibilities, not diagnoses, and are not required to have equal list lengths.
 - Validate every cause with the reverse question: **“Can this cause produce this symptom?”** Include the cause only when the answer is clearly **Yes**. If the answer is **No** or **Unknown**, exclude it from the cause list.
 - A cause must be both medically plausible for the specific symptom and supported by a reliable clinical source; a mere association is not sufficient.
@@ -22,18 +24,18 @@ Use these entries as general educational guidance. **Possible causes include** d
 
 **Common Causes**
 
-- cause 1
-- cause 2
+- tension-type headache
+- migraine
 
 **Less Common Causes**
 
-- cause 3
-- cause 4
+- sinusitis
+- medication-overuse headache
 
 **Rare Causes**
 
-- cause 5
-- cause 6
+- meningitis
+- brain tumor
 
 Within each symptom entry, the order is therefore **most likely → least likely** inside Common Causes, then inside Less Common Causes, and then inside Rare Causes.
 
@@ -130,13 +132,14 @@ These entries use the way a patient might describe a symptom. Many of these symp
 - tension-type headache
 - migraine
 - cluster headache
-- viral illness
+- viral infection
 - dehydration
 - missed meals or lack of sleep
-- stress
+- psychological stress
 - anxiety or muscle tension in the neck and scalp
-- sinus or nasal inflammation
-- medication overuse or a medicine side effect
+- rhinosinusitis
+- medication-overuse headache
+- adverse drug effect
 - caffeine withdrawal
 - eye strain or an uncorrected vision problem
 
@@ -147,7 +150,7 @@ These entries use the way a patient might describe a symptom. Many of these symp
 - stroke
 - severe blood-pressure disturbance
 - cerebral venous thrombosis
-- raised pressure inside the skull
+- intracranial hypertension
 - brain tumor
 
 
@@ -170,6 +173,23 @@ A sudden, explosive, or “worst-ever” headache requires emergency assessment,
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I have a stiff neck with a headache.”**
+
+**Common Causes**
+
+- muscle strain or tension-type headache
+- migraine
+- viral meningitis
+
+**Less Common Causes**
+
+- meningitis
+- bleeding around the brain
+- cervical spondylosis
+
+Headache with fever and marked neck stiffness, confusion, vomiting, or a new rash requires emergency assessment.
+
+**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
 **“I feel pressure inside my head.”**
 
 **Common Causes**
@@ -177,15 +197,15 @@ A sudden, explosive, or “worst-ever” headache requires emergency assessment,
 - tension-type headache
 - migraine
 - sinus or nasal inflammation
-- congestion
+- nasal congestion
 - eye strain
 - muscle tension in the scalp or neck
 
 **Less Common Causes**
 
-- raised pressure inside the skull
-- bleeding
-- infection
+- intracranial hypertension
+- intracranial hemorrhage
+- infectious disease
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -195,13 +215,19 @@ A sudden, explosive, or “worst-ever” headache requires emergency assessment,
 
 - dehydration
 - a sudden drop in blood pressure
-- medication effects
+- adverse drug effect
 - low blood glucose
 - anemia
 - migraine
 - anxiety
-- heart-rhythm problems
+- cardiac arrhythmia
 - inner-ear disorders such as BPPV or Ménière disease
+
+**Less Common Causes**
+
+- posterior circulation stroke
+- transient ischemic attack
+- brain tumor
 
 Sudden dizziness with weakness, speech trouble, vision changes, or severe imbalance may indicate stroke.
 
@@ -216,8 +242,8 @@ Sudden dizziness with weakness, speech trouble, vision changes, or severe imbala
 - labyrinthitis
 - Ménière disease
 - vestibular migraine
-- medication effects
-- head injury
+- adverse drug effect
+- traumatic brain injury
 
 **Less Common Causes**
 
@@ -236,11 +262,11 @@ Vertigo with weakness, speech trouble, severe imbalance, or a new severe headach
 - standing up quickly
 - low blood glucose
 - anemia
-- medication effects
+- adverse drug effect
 - anxiety
 - abnormal heart rhythm
 - blood loss
-- heart disease
+- coronary artery disease or heart failure
 
 Chest pain, fainting, breathlessness, or palpitations requires prompt assessment.
 
@@ -250,14 +276,14 @@ Chest pain, fainting, breathlessness, or palpitations requires prompt assessment
 
 **Common Causes**
 
-- inner-ear disease
-- vision problems
-- medication effects
+- vestibular disorder
+- visual impairment
+- adverse drug effect
 - peripheral neuropathy
-- muscle weakness
-- joint disease
-- spinal disease
-- cerebellar disease
+- myopathy or neuromuscular disorder
+- osteoarthritis
+- cervical myelopathy
+- cerebellar ataxia
 - multiple sclerosis
 
 Sudden loss of balance with weakness, speech trouble, double vision, or severe headache may indicate stroke.
@@ -268,13 +294,13 @@ Sudden loss of balance with weakness, speech trouble, double vision, or severe h
 
 **Common Causes**
 
-- inner-ear or balance disorders
-- medication or alcohol effects
+- vestibular disorder
+- intoxication or adverse drug effect
 - peripheral neuropathy
-- spinal disease
+- cervical myelopathy
 - Parkinsonism
-- cerebellar disease
-- muscle weakness
+- cerebellar ataxia
+- myopathy or neuromuscular disorder
 - stroke
 
 
@@ -284,15 +310,20 @@ Sudden loss of balance with weakness, speech trouble, double vision, or severe h
 **Common Causes**
 
 - balance disorders
-- muscle weakness
+- myopathy or neuromuscular disorder
 - peripheral neuropathy
-- vision problems
+- visual impairment
 - arthritis
 - Parkinsonism
-- cerebellar disease
+- cerebellar disorder
 - stroke
-- medication effects
+- adverse drug effect
 - environmental hazards
+
+**Less Common Causes**
+
+- normal-pressure hydrocephalus
+- multiple-system atrophy
 
 Recurrent unexplained falls require medical assessment.
 
@@ -303,7 +334,7 @@ Recurrent unexplained falls require medical assessment.
 **Common Causes**
 
 - vasovagal syncope triggered by emotion
-- pain
+- vasovagal syncope triggered by pain
 - heat
 - prolonged standing
 - coughing
@@ -312,8 +343,14 @@ Recurrent unexplained falls require medical assessment.
 - low blood pressure
 - low blood glucose
 - blood loss
-- medication effects
+- adverse drug effect
 - heart-rhythm or structural heart disease
+
+**Less Common Causes**
+
+- pulmonary embolism
+- hypertrophic cardiomyopathy
+- aortic stenosis
 
 A seizure or another neurological event can sometimes be mistaken for fainting.
 
@@ -323,14 +360,14 @@ A seizure or another neurological event can sometimes be mistaken for fainting.
 
 **Common Causes**
 
-- fainting from a temporary fall in blood flow to the brain
+- syncope from transient cerebral hypoperfusion
 - seizure
 - abnormal heart rhythm
 - low blood glucose
 - low blood pressure
 - dehydration
-- medication or substance effects
-- head injury
+- adverse drug effect or substance intoxication
+- traumatic brain injury
 
 
 **Source:** [MedlinePlus: Fainting](https://medlineplus.gov/ency/article/003092.htm)
@@ -341,10 +378,10 @@ A seizure or another neurological event can sometimes be mistaken for fainting.
 - fainting
 - seizure
 - abnormal heart rhythm
-- cardiac disease
+- structural heart disease
 - low blood glucose
 - severe low blood pressure
-- head injury
+- traumatic brain injury
 - stroke or brain hemorrhage
 - intoxication
 
@@ -357,28 +394,48 @@ Unexplained loss of consciousness requires medical assessment.
 **Common Causes**
 
 - epilepsy
-- a fever-related seizure
+- febrile seizure
 - low blood glucose
-- abnormal sodium
-- stroke or brain bleeding
-- head injury
-- brain infection
+- hyponatremia
+- stroke or intracranial hemorrhage
+- traumatic brain injury
+- encephalitis or meningitis
 - alcohol or drug withdrawal
-- medication effects
+- adverse drug effect
 - a brain tumor
+
+**Less Common Causes**
+
+- psychogenic nonepileptic seizure
+- cerebral venous thrombosis
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
+**“I suddenly shook and lost control of my movements for the first time.”**
+
+**Common Causes**
+
+- epilepsy
+- febrile seizure
+- hypoglycemia or electrolyte disorder
+- traumatic brain injury
+- encephalitis or meningitis
+- stroke or intracranial hemorrhage
+- adverse drug effect or substance withdrawal
+
+The first seizure requires prompt medical assessment. A seizure lasting more than five minutes, repeated seizures without waking, or breathing difficulty is an emergency.
+
+**Source:** [MedlinePlus: Seizures](https://medlineplus.gov/seizures.html)
 **“My body started shaking.”**
 
 **Common Causes**
 
-- a seizure
-- a tremor disorder
-- chills from infection
+- epileptic seizure
+- essential tremor
+- infection-associated chills
 - low blood glucose
 - anxiety or panic
-- medication effects
+- adverse drug effect
 - alcohol or drug withdrawal
 - excessive caffeine
 
@@ -388,11 +445,11 @@ Unexplained loss of consciousness requires medical assessment.
 
 **Common Causes**
 
-- a focal impaired-awareness seizure
-- an absence seizure
+- focal impaired-awareness seizure
+- absence seizure
 - fainting
 - low blood glucose
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - a dissociative episode
 
 
@@ -402,11 +459,11 @@ Unexplained loss of consciousness requires medical assessment.
 **Common Causes**
 
 - fainting
-- a brief seizure
+- focal impaired-awareness seizure
 - an abnormal heart rhythm
 - low blood glucose
 - low blood pressure
-- medication or substance effects
+- adverse drug effect or substance intoxication
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -414,13 +471,13 @@ Unexplained loss of consciousness requires medical assessment.
 
 **Common Causes**
 
-- seizure
+- epileptic seizure
 - concussion
 - fainting
 - intoxication
-- medication effects
+- adverse drug effect
 - transient global amnesia
-- low oxygen or blood glucose
+- hypoxemia or hypoglycemia
 - stroke
 
 
@@ -429,13 +486,13 @@ Unexplained loss of consciousness requires medical assessment.
 
 **Common Causes**
 
-- poor sleep
-- stress
+- sleep disorder
+- psychological stress
 - depression
-- medication effects
-- alcohol or substance use
+- adverse drug effect
+- alcohol-use disorder or substance-use disorder
 - vitamin B12 deficiency
-- thyroid disease
+- thyroid disorder
 - mild cognitive impairment
 - dementia
 
@@ -445,16 +502,22 @@ Unexplained loss of consciousness requires medical assessment.
 
 **Common Causes**
 
-- normal aging
+- physiologic aging
 - sleep disorders
 - depression
-- medication effects
+- adverse drug effect
 - alcohol or substance use
-- vitamin deficiency
-- thyroid disease
+- vitamin B12 deficiency
+- thyroid disorder
 - mild cognitive impairment
 - dementia
 - stroke
+
+**Less Common Causes**
+
+- Alzheimer disease
+- Lewy body dementia
+- frontotemporal dementia
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -462,17 +525,23 @@ Unexplained loss of consciousness requires medical assessment.
 
 **Common Causes**
 
-- infection
+- infectious disease
 - delirium
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - low blood glucose
 - abnormal sodium
 - dehydration
 - organ failure
 - seizure
-- head injury
+- traumatic brain injury
 - dementia
 - stroke
+
+**Less Common Causes**
+
+- hepatic encephalopathy
+- Wernicke encephalopathy
+- carbon monoxide poisoning
 
 Sudden confusion is an emergency symptom.
 
@@ -487,7 +556,7 @@ Sudden confusion is an emergency symptom.
 - intoxication
 - dementia
 - stroke
-- head injury
+- traumatic brain injury
 - encephalitis
 
 
@@ -499,13 +568,13 @@ Sudden confusion is an emergency symptom.
 - poor sleep
 - anxiety
 - depression
-- stress
-- medication effects
+- psychological stress
+- adverse drug effect
 - anemia
-- thyroid
+- hypothyroidism
 - concussion
 - ADHD
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -514,12 +583,12 @@ Sudden confusion is an emergency symptom.
 **Common Causes**
 
 - poor sleep
-- medication effects
+- adverse drug effect
 - depression
 - hypothyroidism
 - anemia
 - abnormal electrolytes
-- infection
+- infectious disease
 - concussion
 - dementia
 
@@ -529,15 +598,15 @@ Sudden confusion is an emergency symptom.
 
 **Common Causes**
 
-- fatigue
-- stress
+- fatigue syndrome
+- psychological stress
 - migraine aura
-- medication effects
+- adverse drug effect
 - seizures
 - aphasia from stroke or TIA
-- head injury
+- traumatic brain injury
 - brain tumor
-- neurodegenerative disease
+- neurodegenerative disorder
 
 Sudden onset requires emergency assessment.
 
@@ -549,11 +618,11 @@ Sudden onset requires emergency assessment.
 
 - stroke or TIA
 - intoxication
-- medication effects
-- facial or tongue weakness
-- cerebellar disease
+- adverse drug effect
+- facial-nerve palsy or bulbar weakness
+- cerebellar disorder
 - Parkinson disease
-- neuromuscular disease
+- myasthenia gravis or motor-neuron disease
 
 Sudden onset is an emergency.
 
@@ -564,11 +633,11 @@ Sudden onset is an emergency.
 **Common Causes**
 
 - aphasia from stroke or TIA
-- head injury
+- traumatic brain injury
 - seizure
 - migraine aura
 - brain tumor
-- neurodegenerative disease
+- neurodegenerative disorder
 
 Sudden onset requires emergency assessment.
 
@@ -582,7 +651,7 @@ Sudden onset requires emergency assessment.
 - delirium
 - receptive aphasia from stroke or TIA
 - seizure
-- head injury
+- traumatic brain injury
 - brain infection
 - brain tumor
 
@@ -594,7 +663,7 @@ Sudden onset requires emergency assessment.
 
 - migraine aura
 - dental or facial-nerve irritation
-- trigeminal nerve disease
+- trigeminal neuropathy
 - multiple sclerosis
 - TIA or stroke
 
@@ -610,7 +679,7 @@ Sudden onset requires emergency assessment.
 - stroke or TIA
 - facial-nerve injury
 - shingles affecting the facial nerve
-- a brain lesion
+- brainstem lesion
 
 Sudden facial weakness requires emergency assessment.
 
@@ -620,11 +689,11 @@ Sudden facial weakness requires emergency assessment.
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve compression
 - peripheral neuropathy
 - migraine aura
 - multiple sclerosis
-- spinal disease
+- cervical myelopathy or spinal-cord compression
 - TIA or stroke
 
 Sudden one-sided numbness requires emergency assessment.
@@ -638,8 +707,8 @@ Sudden one-sided numbness requires emergency assessment.
 - TIA or stroke
 - migraine aura
 - multiple sclerosis
-- brain or spinal disease
-- nerve disorders
+- brain lesion or spinal-cord lesion
+- peripheral neuropathy
 
 Sudden onset requires emergency assessment.
 
@@ -649,8 +718,8 @@ Sudden onset requires emergency assessment.
 
 **Common Causes**
 
-- nerve or spinal disease
-- electrolyte disturbance
+- peripheral neuropathy or spinal-cord compression
+- electrolyte disorder
 - peripheral nerve injury
 - TIA or stroke
 - multiple sclerosis
@@ -669,7 +738,7 @@ Sudden weakness requires emergency assessment.
 - seizure-related weakness
 - multiple sclerosis
 - brain tumor
-- spinal or nerve disease
+- spinal-cord disease or peripheral neuropathy
 
 Sudden onset is an emergency.
 
@@ -679,11 +748,11 @@ Sudden onset is an emergency.
 
 **Common Causes**
 
-- enhanced physiologic tremor from anxiety
+- enhanced physiologic tremor
 - caffeine
-- fatigue or low blood glucose
+- fatigue or hypoglycemia
 - essential tremor
-- medication effects
+- adverse drug effect
 - hyperthyroidism
 - alcohol withdrawal
 - Parkinsonism
@@ -695,10 +764,10 @@ Sudden onset is an emergency.
 **Common Causes**
 
 - Parkinsonism
-- medication effects
+- adverse drug effect
 - depression
 - hypothyroidism
-- muscle or joint disease
+- myopathy or osteoarthritis
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -709,11 +778,11 @@ Sudden onset is an emergency.
 - benign sleep-related jerks
 - myoclonus
 - epilepsy
-- medication effects
+- adverse drug effect
 - alcohol or drug withdrawal
 - abnormal glucose or electrolytes
 - kidney or liver failure
-- neurodegenerative disease
+- neurodegenerative disorder
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -738,10 +807,10 @@ Sudden onset is an emergency.
 
 - Parkinsonism
 - dystonia
-- spasticity from brain or spinal disease
-- muscle or joint disease
+- spasticity from a brain lesion or spinal-cord lesion
+- myopathy or osteoarthritis
 - meningitis when accompanied by severe headache or fever
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -749,11 +818,11 @@ Sudden onset is an emergency.
 
 **Common Causes**
 
-- cerebellar disease
+- cerebellar disorder
 - stroke
 - multiple sclerosis
 - intoxication
-- medication effects
+- adverse drug effect
 - vitamin deficiency
 - peripheral neuropathy
 - inner-ear balance disorders
@@ -766,27 +835,28 @@ Sudden onset is an emergency.
 
 - migraine aura
 - dry eye
-- retinal disease
+- retinal vascular disease
 - low blood glucose
-- severe blood-pressure disturbance
-- optic-nerve disease
+- hypertensive crisis
+- optic neuritis or ischemic optic neuropathy
 - TIA or stroke
 
 Sudden persistent or one-sided visual loss requires urgent assessment.
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
+
 **“I see double.”**
 
 **Common Causes**
 
-- an eye-muscle problem
+- strabismus or ocular motor disorder
 - cranial-nerve palsy
 - myasthenia gravis
 - thyroid eye disease
 - multiple sclerosis
-- medication or alcohol effects
-- brainstem disease
+- adverse drug effect or alcohol intoxication
+- brainstem lesion
 - stroke
 
 
@@ -795,9 +865,9 @@ Sudden persistent or one-sided visual loss requires urgent assessment.
 
 **Common Causes**
 
-- retinal disease
+- retinal vascular disease
 - retinal detachment
-- optic-nerve disease
+- optic neuritis or ischemic optic neuropathy
 - acute glaucoma
 - migraine aura
 - TIA
@@ -812,7 +882,7 @@ Sudden major vision loss requires emergency assessment.
 **Common Causes**
 
 - migraine aura
-- vitreous or retinal disease
+- posterior vitreous detachment or retinal disease
 - retinal tear or detachment
 - occipital seizure
 
@@ -826,13 +896,13 @@ New flashes with many floaters or a curtain-like shadow require urgent eye asses
 
 - delirium
 - dementia
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - severe sleep loss
-- visual impairment
+- Charles Bonnet syndrome from visual impairment
 - seizures
 - Parkinson disease
-- psychiatric illness
-- severe liver or kidney disease
+- psychotic disorder
+- hepatic encephalopathy or uremic encephalopathy
 
 New hallucinations require prompt medical assessment.
 
@@ -842,8 +912,8 @@ New hallucinations require prompt medical assessment.
 
 **Common Causes**
 
-- psychiatric illness
-- medication or substance effects
+- psychotic disorder
+- adverse drug effect or substance intoxication
 - delirium
 - severe sleep loss
 - hearing impairment
@@ -856,7 +926,7 @@ New hallucinations require prompt medical assessment.
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve compression
 - hyperventilation
 - migraine aura
 - focal seizure
@@ -871,11 +941,11 @@ Sudden one-sided tingling with weakness, speech trouble, or facial drooping requ
 
 **Common Causes**
 
-- nasal or sinus disease
+- chronic rhinosinusitis
 - migraine
 - temporal-lobe seizure
-- head injury
-- medication effects
+- traumatic brain injury
+- adverse drug effect
 - Parkinson disease
 
 New or recurrent phantom smells should be medically assessed.
@@ -886,14 +956,14 @@ New or recurrent phantom smells should be medically assessed.
 
 **Common Causes**
 
-- a recent viral illness
+- recent viral infection
 - reduced sense of smell
-- nasal or sinus disease
+- chronic rhinosinusitis
 - oral or dental disease
-- medication effects
+- adverse drug effect
 - dry mouth
 - nutritional deficiency
-- cranial-nerve or neurological disease
+- cranial-nerve neuropathy or neurologic disorder
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -901,13 +971,13 @@ New or recurrent phantom smells should be medically assessed.
 
 **Common Causes**
 
-- a cold
-- nasal congestion
-- allergies
-- sinus disease
+- viral upper-respiratory infection
+- nonallergic rhinitis
+- allergic rhinitis
+- chronic rhinosinusitis
 - nasal polyps
-- head injury
-- medication effects
+- traumatic brain injury
+- adverse drug effect
 - smoking
 - Parkinson disease
 
@@ -931,18 +1001,31 @@ New or recurrent phantom smells should be medically assessed.
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
+**“I am difficult to wake up.”**
+
+**Common Causes**
+
+- severe sleep deprivation
+- sedating medicines or substances
+- obstructive sleep apnea
+- infectious disease or metabolic disorder
+- seizure or a post-seizure state
+
+New difficulty waking, especially with confusion, weakness, abnormal breathing, or a head injury, requires emergency assessment.
+
+**Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
 **“My personality has changed.”**
 
 **Common Causes**
 
 - depression
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - dementia
-- frontal-lobe disease
-- brain injury
+- frontotemporal dementia
+- traumatic brain injury
 - seizures
 - brain tumor
-- thyroid disease
+- thyroid disorder
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -950,14 +1033,14 @@ New or recurrent phantom smells should be medically assessed.
 
 **Common Causes**
 
-- delirium from infection or metabolic illness
-- psychiatric disorders
+- delirium from infectious disease or metabolic disorder
+- psychiatric disorder
 - substance use or withdrawal
-- medication effects
+- adverse drug effect
 - dementia
-- frontal-lobe disease
+- frontotemporal dementia
 - seizures
-- brain injury
+- traumatic brain injury
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -968,8 +1051,8 @@ New or recurrent phantom smells should be medically assessed.
 - seizure
 - low blood glucose
 - TIA
-- medication or substance effects
-- transient metabolic disturbance
+- adverse drug effect or substance intoxication
+- transient metabolic disorder
 
 **Less Common Causes**
 
@@ -986,11 +1069,11 @@ Repeated or sudden episodes require prompt assessment.
 - depression
 - anxiety
 - bipolar disorder
-- stress
-- medication or substance effects
+- psychological stress
+- adverse drug effect or substance intoxication
 - dementia
-- stroke or brain injury
-- frontal-lobe disease
+- stroke or traumatic brain injury
+- frontotemporal dementia
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -998,15 +1081,15 @@ Repeated or sudden episodes require prompt assessment.
 
 **Common Causes**
 
-- reflux or esophageal narrowing
-- throat or esophageal disease
+- gastroesophageal reflux disease or esophageal stricture
+- oropharyngeal dysphagia or esophageal motility disorder
 - stroke
 - Parkinson disease
 - multiple sclerosis
 - motor-neuron disease
 - myasthenia gravis
 - head or neck cancer
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -1019,8 +1102,8 @@ Repeated or sudden episodes require prompt assessment.
 - dementia
 - motor-neuron disease
 - myasthenia gravis
-- reflux or structural throat disease
-- poor coordination of swallowing
+- gastroesophageal reflux disease or structural oropharyngeal disorder
+- oropharyngeal dysphagia
 
 Recurrent choking requires medical assessment.
 
@@ -1030,15 +1113,15 @@ Recurrent choking requires medical assessment.
 
 **Common Causes**
 
-- pain or arthritis
-- muscle weakness
+- osteoarthritis or chronic pain syndrome
+- myopathy or neuromuscular disorder
 - peripheral neuropathy
-- spinal disease
+- cervical myelopathy or spinal-cord disease
 - Parkinsonism
-- cerebellar or inner-ear balance disease
+- cerebellar ataxia or vestibular disorder
 - multiple sclerosis
 - stroke
-- medication effects
+- adverse drug effect
 - deconditioning
 
 
@@ -1047,13 +1130,13 @@ Recurrent choking requires medical assessment.
 
 **Common Causes**
 
-- muscle weakness
+- myopathy or neuromuscular disorder
 - peripheral neuropathy
-- spinal-cord disease
+- spinal-cord compression or myelopathy
 - Parkinsonism
 - stroke
 - multiple sclerosis
-- medication effects
+- adverse drug effect
 - functional neurological disorder
 
 
@@ -1078,12 +1161,17 @@ Sudden loss of movement is an emergency.
 
 - peripheral neuropathy
 - nerve compression
-- spinal-cord disease
+- spinal-cord compression or myelopathy
 - multiple sclerosis
 - stroke
-- brain lesion
+- cerebral lesion
 - vitamin deficiency
-- reduced circulation
+- peripheral arterial disease
+
+**Less Common Causes**
+
+- Guillain-Barré syndrome
+- spinal-cord compression
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -1091,8 +1179,8 @@ Sudden loss of movement is an emergency.
 
 **Common Causes**
 
-- temporary nerve pressure
-- carpal tunnel
+- nerve compression
+- carpal tunnel syndrome
 - peripheral neuropathy
 - diabetes
 - vitamin deficiency
@@ -1109,11 +1197,11 @@ Sudden loss of movement is an emergency.
 - peripheral neuropathy
 - nerve compression
 - neuralgia
-- spinal disease
+- spinal-cord disease or radiculopathy
 - shingles
 - diabetes
 - multiple sclerosis
-- medication or toxin effects
+- toxic neuropathy or adverse drug effect
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -1122,9 +1210,9 @@ Sudden loss of movement is an emergency.
 **Common Causes**
 
 - trigeminal neuralgia
-- dental disease
-- sinus or facial inflammation
-- nerve compression
+- odontogenic disease
+- chronic rhinosinusitis
+- trigeminal-nerve compression
 
 **Less Common Causes**
 
@@ -1139,26 +1227,43 @@ Sudden loss of movement is an emergency.
 - migraine
 - corneal or eye inflammation
 - uveitis
-- medication effects
+- adverse drug effect
 - meningitis
 
 Severe headache with fever or neck stiffness requires emergency assessment.
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
+**“Sound hurts my head or ears.”**
+
+**Common Causes**
+
+- migraine
+- post-traumatic hyperacusis
+- hyperacusis or inner-ear disorder
+- anxiety disorder or sensory-processing disorder
+
+**Less Common Causes**
+
+- meningitis or another brain infection
+- adverse drug effect or substance intoxication
+
+Sound sensitivity with a sudden severe headache, fever, neck stiffness, confusion, or new neurological symptoms requires urgent assessment.
+
+**Source:** [MedlinePlus: Migraine](https://medlineplus.gov/migraine.html)
 **“I wake up with headaches.”**
 
 **Common Causes**
 
-- sleep apnea
-- teeth grinding
+- obstructive sleep apnea
+- sleep bruxism
 - poor sleep
 - dehydration
 - migraine
 - medication overuse
-- sinus or nasal disease
+- chronic rhinosinusitis
 - carbon-monoxide exposure
-- raised pressure inside the skull
+- intracranial hypertension
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -1169,10 +1274,10 @@ Severe headache with fever or neck stiffness requires emergency assessment.
 - migraine
 - tension-type headache
 - medication overuse
-- persistent infection
-- uncontrolled blood pressure
-- raised pressure inside the skull
-- intracranial mass
+- chronic meningitis or other persistent infection
+- hypertensive crisis
+- intracranial hypertension
+- intracranial mass lesion
 
 A new progressive headache requires medical assessment.
 
@@ -1183,11 +1288,11 @@ A new progressive headache requires medical assessment.
 **Common Causes**
 
 - migraine
-- viral illness
+- viral infection
 - meningitis
-- raised pressure inside the skull
+- intracranial hypertension
 - intracranial bleeding
-- medication effects
+- adverse drug effect
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 **“I get headaches after coughing or straining.”**
@@ -1196,10 +1301,10 @@ A new progressive headache requires medical assessment.
 
 - primary cough headache
 - migraine
-- sinus or pressure-related headache
-- raised pressure inside the skull
+- rhinosinusitis-associated headache
+- intracranial hypertension
 - Chiari malformation
-- cerebral venous disease
+- cerebral venous sinus thrombosis
 
 A first or severe exertional headache requires assessment.
 
@@ -1212,19 +1317,21 @@ A first or severe exertional headache requires assessment.
 
 
 
-- aging
+- physiologic aging
 - sleep deprivation
 - depression
-- medications
+- adverse drug effect
 - vitamin B12 deficiency
-- thyroid disease
+- thyroid disorder
 - dementia
 - stroke
 
+**Less Common Causes**
+
 - alcohol or substance use
-- head injury
-- sleep apnea
-- medication effects
+- traumatic brain injury
+- obstructive sleep apnea
+- adverse drug effect
 
 
 
@@ -1235,20 +1342,22 @@ A first or severe exertional headache requires assessment.
 
 
 
-- nerve compression
+- peripheral nerve compression
 - peripheral neuropathy
 - diabetes
-- vitamin deficiency
+- vitamin B12 deficiency
 - multiple sclerosis
 - stroke
 
-- nerve injury
-- spinal disease
+- peripheral nerve injury
+- cervical or lumbar radiculopathy
 - alcohol or toxin exposure
-- reduced circulation
-- medication effects
+- peripheral arterial disease
+- adverse drug effect
 
 Sudden one-sided numbness requires emergency assessment.
+
+**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 
 
 ## Sleep Symptoms
@@ -1256,22 +1365,26 @@ Sudden one-sided numbness requires emergency assessment.
 
 Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal movements, breathing problems, unusual behaviors, and poor-quality sleep. Fatigue means lack of energy; sleepiness means an increased tendency to fall asleep.
 
-
-**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“I can’t sleep.”**
 
 **Common Causes**
 
 - short-term or chronic insomnia
-- stress
+- psychological stress
 - anxiety
 - depression
-- pain
+- chronic pain syndrome
 - reflux
 - menopause
 - caffeine
-- medication effects
+- adverse drug effect
 - alcohol or drug use
+
+**Less Common Causes**
+
+- bipolar disorder with decreased need for sleep
+- post-traumatic stress disorder
+- restless legs syndrome
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1281,14 +1394,14 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 - insomnia
 - anxiety
-- stress
-- an irregular sleep schedule
+- psychological stress
+- circadian rhythm sleep-wake disorder
 - delayed sleep-wake phase disorder
 - evening light exposure
 - caffeine or stimulants
-- medication effects
+- adverse drug effect
 - restless legs syndrome
-- pain
+- chronic pain syndrome
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1300,11 +1413,11 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - anxiety
 - depression
 - delayed sleep-wake phase disorder
-- an irregular schedule
+- circadian rhythm sleep-wake disorder
 - evening screen or light exposure
 - caffeine or stimulants
-- pain
-- medication effects
+- chronic pain syndrome
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1313,7 +1426,7 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 **Common Causes**
 
 - delayed sleep-wake phase disorder
-- an irregular schedule
+- circadian rhythm sleep-wake disorder
 - evening light exposure
 - caffeine or stimulants
 - anxiety
@@ -1328,7 +1441,7 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - delayed sleep-wake phase disorder
 - insomnia
 - shift work
-- irregular schedules
+- circadian rhythm sleep-wake disorder
 - evening light exposure
 - caffeine or stimulant use
 
@@ -1339,16 +1452,16 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 **Common Causes**
 
 - insomnia
-- sleep apnea
+- obstructive sleep apnea
 - restless legs or limb movements
 - nocturia
-- pain
+- chronic pain syndrome
 - reflux
 - menopause
 - anxiety
 - depression
 - alcohol
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1356,16 +1469,16 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - insomnia
-- urinary problems
-- pain
+- nocturia
+- chronic pain syndrome
 - reflux
 - restless legs or periodic limb movements
 - menopause
 - anxiety
 - depression
-- environmental disturbance
+- environmental sleep disturbance
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1375,13 +1488,13 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 - insomnia
 - anxiety or depression
-- pain
+- chronic pain syndrome
 - reflux
 - urinary symptoms
 - menopause
-- alcohol effects
-- medication effects
-- an irregular sleep schedule
+- alcohol use or withdrawal
+- adverse drug effect
+- circadian rhythm sleep-wake disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1394,9 +1507,9 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - anxiety
 - an advanced sleep-wake phase
 - aging-related circadian change
-- pain
-- alcohol effects
-- an irregular sleep schedule
+- chronic pain syndrome
+- alcohol use or withdrawal
+- circadian rhythm sleep-wake disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1404,13 +1517,13 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- a normal circadian pattern
+- physiologic circadian rhythm
 - advanced sleep-wake phase
 - insomnia
-- stress
+- psychological stress
 - depression
-- aging
-- an early work or school schedule
+- physiologic aging
+- shift-work sleep disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1420,11 +1533,11 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 - insomnia
 - anxiety
-- environmental disturbance
-- pain
-- alcohol effects
-- medication effects
-- sleep apnea
+- environmental sleep disturbance
+- chronic pain syndrome
+- alcohol use or withdrawal
+- adverse drug effect
+- obstructive sleep apnea
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1434,11 +1547,11 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 - insomnia
 - anxiety or hyperarousal
-- environmental noise
-- pain
-- stress
-- sleep apnea
-- an irregular sleep schedule
+- environmental sleep disturbance
+- chronic pain syndrome
+- psychological stress
+- obstructive sleep apnea
+- circadian rhythm sleep-wake disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1446,14 +1559,14 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - insomnia
 - restless legs or periodic limb movements
-- pain
+- chronic pain syndrome
 - anxiety
 - alcohol
-- medication effects
-- an irregular sleep environment
+- adverse drug effect
+- environmental sleep disturbance
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1465,10 +1578,16 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - periodic limb movements
 - insomnia with poor-quality sleep
 - depression
-- medication effects
+- adverse drug effect
 - alcohol
 - anemia
-- thyroid disease
+- thyroid disorder
+
+**Less Common Causes**
+
+- periodic limb movement disorder
+- circadian rhythm sleep-wake disorder
+- narcolepsy
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1476,14 +1595,14 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - insomnia
 - poor-quality or fragmented sleep
 - restless legs
 - chronic pain
 - depression or anxiety
-- medication effects
-- an underlying medical illness
+- adverse drug effect
+- chronic systemic disease
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1491,14 +1610,14 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - insomnia
 - restless legs or periodic limb movements
 - ME/CFS
 - fibromyalgia
 - depression
 - chronic pain
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1507,7 +1626,7 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 **Common Causes**
 
 
-- too little sleep or poor-quality sleep
+- sleep deprivation or sleep disorder
 - obstructive sleep apnea
 - insomnia or repeated nighttime awakenings
 - shift work
@@ -1518,11 +1637,11 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - narcolepsy
 - idiopathic hypersomnia
 - restless legs syndrome or periodic limb movements during sleep
-- chronic pain or a chronic medical illness
+- chronic pain syndrome or chronic systemic disease
 - hypothyroidism
 - diabetes
 - anemia
-- neurological disease (including multiple sclerosis or Parkinson disease)
+- multiple sclerosis or Parkinson disease
 
 **Less Common Causes**
 
@@ -1537,8 +1656,8 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- insufficient sleep
-- sleep apnea
+- sleep deprivation
+- obstructive sleep apnea
 - narcolepsy
 - idiopathic hypersomnia
 - sedating medicines or substances
@@ -1551,9 +1670,9 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- insufficient sleep
-- sleep apnea
-- medication or substance effects
+- sleep deprivation
+- obstructive sleep apnea
+- adverse drug effect or substance intoxication
 - depression
 - narcolepsy
 - idiopathic hypersomnia
@@ -1564,8 +1683,8 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 
 **Common Causes**
 
-- insufficient sleep
-- sleep apnea
+- sleep deprivation
+- obstructive sleep apnea
 - sedating medicines
 - narcolepsy
 - idiopathic hypersomnia
@@ -1578,7 +1697,7 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 **Common Causes**
 
 - severe sleep deprivation
-- sleep apnea
+- obstructive sleep apnea
 - narcolepsy
 - idiopathic hypersomnia
 - sedating medicines or substances
@@ -1594,7 +1713,7 @@ Sleep complaints should distinguish insomnia, excessive sleepiness, abnormal mov
 - idiopathic hypersomnia
 - severe sleep deprivation
 - sedating medicines or substances
-- sleep apnea
+- obstructive sleep apnea
 
 Sudden sleep episodes create a safety risk, especially while driving.
 
@@ -1607,11 +1726,11 @@ Sudden sleep episodes create a safety risk, especially while driving.
 - recovery from sleep deprivation
 - depression
 - sedating medicines or substances
-- sleep apnea
+- obstructive sleep apnea
 - idiopathic hypersomnia
 - narcolepsy
-- irregular sleep schedules
-- neurological or systemic disease
+- circadian rhythm sleep-wake disorder
+- neurologic disorder or systemic disease
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1620,12 +1739,12 @@ Sudden sleep episodes create a safety risk, especially while driving.
 **Common Causes**
 
 - idiopathic hypersomnia
-- sleep apnea
+- obstructive sleep apnea
 - depression
 - sedating medicines or substances
-- poor-quality sleep
+- fragmented sleep
 - circadian disruption
-- systemic illness such as hypothyroidism or anemia
+- hypothyroidism or iron-deficiency anemia
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1633,15 +1752,15 @@ Sudden sleep episodes create a safety risk, especially while driving.
 
 **Common Causes**
 
-- insufficient or poor-quality nighttime sleep
-- sleep apnea
+- sleep deprivation
+- obstructive sleep apnea
 - narcolepsy
 - idiopathic hypersomnia
 - shift work
 - circadian disruption
 - sedating medicines
 - depression
-- systemic illness
+- chronic systemic disease
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1650,13 +1769,13 @@ Sudden sleep episodes create a safety risk, especially while driving.
 **Common Causes**
 
 - severe sleep deprivation
-- sleep apnea
+- obstructive sleep apnea
 - narcolepsy
 - idiopathic hypersomnia
 - sedating medicines or substances
 - low blood glucose
-- metabolic illness
-- neurological disease
+- metabolic disorder
+- neurologic disorder
 
 Inability to stay awake with confusion or difficulty waking is an emergency.
 
@@ -1693,10 +1812,10 @@ Inability to stay awake with confusion or difficulty waking is an emergency.
 **Common Causes**
 
 - obstructive sleep apnea
+- central sleep apnea
+- obesity hypoventilation syndrome
 
 **Less Common Causes**
-
-- central sleep apnea
 
 Witnessed pauses followed by gasping should be medically assessed.
 
@@ -1734,7 +1853,7 @@ Witnessed pauses followed by gasping should be medically assessed.
 - asthma
 - heart failure
 - reflux-related laryngospasm
-- obesity-related breathing problems
+- obesity hypoventilation syndrome
 - nocturnal panic
 
 
@@ -1744,9 +1863,9 @@ Witnessed pauses followed by gasping should be medically assessed.
 **Common Causes**
 
 - heart failure
-- severe lung disease
-- obesity-related breathing problems
-- sleep apnea
+- chronic obstructive pulmonary disease
+- obesity hypoventilation syndrome
+- obstructive sleep apnea
 - reflux
 
 New or worsening breathlessness when lying flat requires prompt assessment.
@@ -1760,9 +1879,9 @@ New or worsening breathlessness when lying flat requires prompt assessment.
 - mouth breathing
 - nasal obstruction
 - snoring
-- sleep apnea
+- obstructive sleep apnea
 - dehydration
-- medications
+- adverse drug effect
 - smoking
 - dry-mouth disorders
 
@@ -1772,13 +1891,13 @@ New or worsening breathlessness when lying flat requires prompt assessment.
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - teeth grinding
-- poor-quality sleep
+- fragmented sleep
 - dehydration
 - migraine
 - medication overuse
-- nasal or sinus disease
+- chronic rhinosinusitis
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -1789,10 +1908,10 @@ New or worsening breathlessness when lying flat requires prompt assessment.
 - snoring
 - mouth breathing
 - dry air
-- sleep apnea
+- obstructive sleep apnea
 - acid reflux
 - postnasal drainage
-- infection
+- infectious disease
 - irritation from smoking
 
 
@@ -1801,14 +1920,14 @@ New or worsening breathlessness when lying flat requires prompt assessment.
 
 **Common Causes**
 
-- a warm sleep environment
+- environmental sleep disturbance
 - menopause
-- infection
-- medications
+- infectious disease
+- adverse drug effect
 - alcohol or drug withdrawal
 - anxiety
 - low blood glucose
-- endocrine disease
+- endocrine disorder
 
 Persistent drenching night sweats with fever or weight loss require assessment.
 
@@ -1818,13 +1937,13 @@ Persistent drenching night sweats with fever or weight loss require assessment.
 
 **Common Causes**
 
-- sleep apnea
+- obstructive sleep apnea
 - a nightmare
 - nocturnal panic
 - an abnormal heart rhythm
 - low blood glucose
 - fever
-- medication or stimulant effects
+- adverse drug effect or stimulant use
 - hyperthyroidism
 
 
@@ -1834,7 +1953,7 @@ Persistent drenching night sweats with fever or weight loss require assessment.
 **Common Causes**
 
 - sleep bruxism
-- stress
+- psychological stress
 - anxiety
 - sleep-related arousals
 - stimulant use
@@ -1866,10 +1985,10 @@ Persistent drenching night sweats with fever or weight loss require assessment.
 - restless legs syndrome
 - iron deficiency
 - pregnancy
-- kidney disease
+- chronic kidney disease
 - peripheral neuropathy
 - Parkinson disease
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1881,8 +2000,8 @@ Persistent drenching night sweats with fever or weight loss require assessment.
 - iron deficiency
 - peripheral neuropathy
 - pregnancy
-- kidney disease
-- medication effects
+- renal disease
+- adverse drug effect
 - muscle cramps
 
 
@@ -1892,6 +2011,9 @@ Persistent drenching night sweats with fever or weight loss require assessment.
 **Common Causes**
 
 - restless legs syndrome
+- iron-deficiency anemia
+- chronic kidney disease
+- pregnancy
 
 Similar symptoms can sometimes result from neuropathy, muscle cramps, medication effects, or anxiety.
 
@@ -1903,9 +2025,9 @@ Similar symptoms can sometimes result from neuropathy, muscle cramps, medication
 
 - periodic limb movements of sleep
 - restless legs syndrome
-- normal sleep-related movements
-- medication effects
-- sleep apnea
+- physiologic sleep-related movement
+- adverse drug effect
+- obstructive sleep apnea
 
 **Less Common Causes**
 
@@ -1932,7 +2054,7 @@ Frequent or injurious jerks may require assessment.
 - periodic limb movements
 - REM sleep behavior disorder
 - sleepwalking
-- medication effects
+- adverse drug effect
 - nocturnal seizures
 
 
@@ -1941,9 +2063,9 @@ Frequent or injurious jerks may require assessment.
 
 **Common Causes**
 
-- sleep talking
+- somniloquy
 - sleep deprivation
-- stress
+- psychological stress
 - fever
 - nightmares
 
@@ -1957,10 +2079,10 @@ It is often harmless unless it is new, frequent, or associated with injury.
 
 - sleepwalking
 - sleep deprivation
-- stress
+- psychological stress
 - fever
 - alcohol
-- medications
+- adverse drug effect
 - obstructive sleep apnea
 
 
@@ -1974,9 +2096,9 @@ It is often harmless unless it is new, frequent, or associated with injury.
 - confusional arousals
 - sleep deprivation
 - fever
-- stress
-- medications
-- sleep apnea
+- psychological stress
+- adverse drug effect
+- obstructive sleep apnea
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -1999,9 +2121,9 @@ It is often harmless unless it is new, frequent, or associated with injury.
 - nightmares
 - REM sleep behavior disorder
 - sleepwalking
-- trauma-related sleep disturbance
+- post-traumatic stress disorder or acute stress disorder
 - fever
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2014,8 +2136,8 @@ It is often harmless unless it is new, frequent, or associated with injury.
 - nightmares with poor recall
 - sleep deprivation
 - fever
-- stress
-- medication effects
+- psychological stress
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2024,10 +2146,10 @@ It is often harmless unless it is new, frequent, or associated with injury.
 **Common Causes**
 
 - nightmares
-- stress or anxiety
-- trauma-related disorders
+- anxiety disorder or psychological stress
+- post-traumatic stress disorder or acute stress disorder
 - depression
-- medications
+- adverse drug effect
 - alcohol withdrawal
 - fever
 - sleep deprivation
@@ -2039,11 +2161,11 @@ It is often harmless unless it is new, frequent, or associated with injury.
 **Common Causes**
 
 - post-traumatic stress disorder
-- stress
+- psychological stress
 - anxiety
 - depression
 - nightmare disorder
-- medications
+- adverse drug effect
 - alcohol or drug withdrawal
 
 
@@ -2053,9 +2175,9 @@ It is often harmless unless it is new, frequent, or associated with injury.
 **Common Causes**
 
 - REM sleep behavior disorder
-- medication effects
+- adverse drug effect
 - alcohol withdrawal
-- sleep apnea
+- obstructive sleep apnea
 
 In adults, persistent REM sleep behavior disorder can be associated with neurological disease.
 
@@ -2067,7 +2189,7 @@ In adults, persistent REM sleep behavior disorder can be associated with neurolo
 
 - REM sleep behavior disorder
 - vigorous nightmares
-- medication effects
+- adverse drug effect
 
 Recurrent injury during sleep requires assessment.
 
@@ -2080,7 +2202,7 @@ Recurrent injury during sleep requires assessment.
 - REM sleep behavior disorder
 - vigorous nightmares
 - sleepwalking
-- medication effects
+- adverse drug effect
 - nocturnal seizures
 
 
@@ -2092,9 +2214,9 @@ Recurrent injury during sleep requires assessment.
 - confusional arousal
 - sleep inertia
 - sleep deprivation
-- medications
-- alcohol or substance effects
-- sleep apnea
+- adverse drug effect
+- alcohol or substance intoxication or withdrawal
+- obstructive sleep apnea
 - nocturnal seizures
 
 
@@ -2106,8 +2228,8 @@ Recurrent injury during sleep requires assessment.
 - confusional arousal
 - sleep inertia
 - severe sleep deprivation
-- medication or substance effects
-- sleep apnea
+- adverse drug effect or substance intoxication
+- obstructive sleep apnea
 - neurological or metabolic disorders
 
 
@@ -2117,9 +2239,9 @@ Recurrent injury during sleep requires assessment.
 **Common Causes**
 
 - isolated sleep paralysis
-- irregular sleep schedules
+- circadian rhythm sleep-wake disorder
 - sleep deprivation
-- stress
+- psychological stress
 - narcolepsy
 
 
@@ -2130,6 +2252,7 @@ Recurrent injury during sleep requires assessment.
 
 - sleep paralysis (especially during the transition between sleep and waking)
 - narcolepsy
+- irregular sleep-wake rhythm
 
 Sleep deprivation, stress, and irregular schedules can increase episodes.
 
@@ -2142,8 +2265,8 @@ Sleep deprivation, stress, and irregular schedules can increase episodes.
 - hypnagogic hallucinations
 - sleep deprivation
 - narcolepsy
-- irregular sleep schedules
-- medication or substance effects
+- circadian rhythm sleep-wake disorder
+- adverse drug effect or substance intoxication
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2154,8 +2277,8 @@ Sleep deprivation, stress, and irregular schedules can increase episodes.
 - hypnopompic hallucinations
 - sleep deprivation
 - narcolepsy
-- irregular sleep schedules
-- medication or substance effects
+- circadian rhythm sleep-wake disorder
+- adverse drug effect or substance intoxication
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2165,6 +2288,7 @@ Sleep deprivation, stress, and irregular schedules can increase episodes.
 
 - cataplexy
 - narcolepsy type 1
+- sleep deprivation
 
 Similar episodes can occasionally be mistaken for fainting or seizures.
 
@@ -2177,7 +2301,7 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 - narcolepsy
 - sleep deprivation
 - REM rebound after disrupted sleep
-- irregular sleep schedules
+- circadian rhythm sleep-wake disorder
 - some medicines or substances
 
 
@@ -2189,7 +2313,7 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 - snoring
 - obstructive sleep apnea
 - catathrenia
-- sleep talking
+- somniloquy
 - parasomnia
 - reflux-related sounds
 
@@ -2201,13 +2325,14 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 
 - catathrenia
 - obstructive sleep apnea
+- sleep-related laryngospasm
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
 **“I drool while sleeping.”**
 
 **Common Causes**
 
-- sleeping position
+- positional sleep apnea
 - mouth breathing
 - nasal obstruction
 - reflux
@@ -2225,10 +2350,10 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 - urinary infection
 - constipation
 - diabetes
-- sleep apnea
+- obstructive sleep apnea
 - seizures
-- neurological disease
-- medications
+- neurologic disorder
+- medication exposure
 - excess evening fluids
 
 
@@ -2243,10 +2368,10 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 - overactive bladder
 - urinary infection
 - diabetes
-- sleep apnea
+- obstructive sleep apnea
 - heart failure
 - leg swelling
-- kidney disease
+- renal disease
 - diuretic medicines
 
 
@@ -2274,17 +2399,17 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 - viral
 - COPD
 - heart failure
-- medication effects such as ACE inhibitors
+- adverse drug effect
 
 
-**Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
+**Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
 **“I wheeze at night.”**
 
 **Common Causes**
 
 - asthma
 - COPD
-- allergy
+- allergic disorder
 - respiratory infection
 - reflux-related airway irritation
 - heart failure
@@ -2295,7 +2420,7 @@ Similar episodes can occasionally be mistaken for fainting or seizures.
 
 **Common Causes**
 
-- musculoskeletal disease
+- osteoarthritis or musculoskeletal disorder
 - arthritis
 - neuropathic pain
 - inflammatory disorders
@@ -2311,13 +2436,13 @@ Persistent unexplained night pain requires assessment.
 **Common Causes**
 
 - nocturnal leg cramps
-- muscle fatigue
+- myopathy
 - dehydration
 - electrolyte abnormalities
 - pregnancy
-- medication effects
+- adverse drug effect
 - peripheral neuropathy
-- venous disease
+- venous disorder
 - reduced arterial circulation
 
 
@@ -2328,7 +2453,7 @@ Persistent unexplained night pain requires assessment.
 
 - carpal tunnel syndrome
 - ulnar-nerve compression
-- positional nerve pressure
+- positional neuropathy
 - cervical radiculopathy
 - peripheral neuropathy
 - diabetes
@@ -2358,7 +2483,7 @@ Persistent unexplained night pain requires assessment.
 - shift-work disorder
 - irregular sleep-wake rhythm
 - evening light exposure
-- lifestyle or schedule factors
+- circadian rhythm sleep-wake disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2382,7 +2507,7 @@ Persistent unexplained night pain requires assessment.
 - irregular sleep-wake rhythm
 - shift work
 - jet lag
-- inconsistent schedules
+- circadian rhythm sleep-wake disorder
 - evening light exposure
 - stimulant use
 - mood disorders
@@ -2395,9 +2520,9 @@ Persistent unexplained night pain requires assessment.
 
 - advanced sleep-wake phase disorder
 - aging-related circadian changes
-- insufficient sleep
+- sleep deprivation
 - sedating medicines
-- systemic illness
+- chronic systemic disease
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2410,8 +2535,7 @@ Persistent unexplained night pain requires assessment.
 - depression
 - anxiety
 - aging-related circadian change
-- pain
-- an early schedule
+- chronic pain syndrome
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2420,8 +2544,8 @@ Persistent unexplained night pain requires assessment.
 **Common Causes**
 
 - jet lag from circadian misalignment
-- insufficient sleep
-- travel stress
+- sleep deprivation
+- jet lag disorder
 - caffeine or alcohol
 - an unfamiliar sleep environment
 
@@ -2433,9 +2557,9 @@ Persistent unexplained night pain requires assessment.
 
 - shift-work sleep disorder
 - daytime light and noise
-- irregular schedules
+- circadian rhythm sleep-wake disorder
 - caffeine or stimulant use
-- insufficient opportunity for sleep
+- sleep deprivation
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2448,7 +2572,7 @@ Persistent unexplained night pain requires assessment.
 - depression
 - conditioned sleep-related worry
 - medication tolerance or dependence
-- pain
+- chronic pain syndrome
 
 Sleeping medicines should not be stopped abruptly without medical advice.
 
@@ -2460,10 +2584,10 @@ Sleeping medicines should not be stopped abruptly without medical advice.
 
 - acute insomnia
 - anxiety
-- stress-related hyperarousal
+- psychophysiologic insomnia
 - depression
-- pain
-- an irregular sleep schedule
+- chronic pain syndrome
+- circadian rhythm sleep-wake disorder
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2472,7 +2596,7 @@ Sleeping medicines should not be stopped abruptly without medical advice.
 **Common Causes**
 
 - anxiety
-- stress
+- psychological stress
 - insomnia
 - depression
 - trauma-related symptoms
@@ -2486,7 +2610,7 @@ Sleeping medicines should not be stopped abruptly without medical advice.
 **Common Causes**
 
 - anxiety
-- stress
+- psychological stress
 - insomnia
 - stimulant use
 - trauma-related symptoms
@@ -2499,8 +2623,8 @@ Sleeping medicines should not be stopped abruptly without medical advice.
 **Common Causes**
 
 - insomnia with sleep-related anxiety or hyperarousal
-- irregular sleep scheduling
-- stress
+- circadian rhythm sleep-wake disorder
+- psychological stress
 - depression
 - conditioned worry about sleep
 
@@ -2510,8 +2634,8 @@ Sleeping medicines should not be stopped abruptly without medical advice.
 
 **Common Causes**
 
-- a normal short-sleep pattern
-- temporary stress or stimulation
+- natural short sleeper phenotype
+- psychophysiologic arousal
 - stimulant use
 - decreased need for sleep during hypomania or mania
 
@@ -2526,12 +2650,12 @@ A new decreased need for sleep with unusually elevated or irritable mood require
 - insomnia
 - delayed or irregular circadian rhythm
 - shift work
-- stress
+- psychological stress
 - anxiety
 - depression
-- pain
+- chronic pain syndrome
 - stimulant use
-- environmental disturbance
+- environmental sleep disturbance
 - mood disorders
 
 
@@ -2542,11 +2666,11 @@ A new decreased need for sleep with unusually elevated or irritable mood require
 
 - nocturnal panic attacks
 - nightmares
-- sleep apnea
+- obstructive sleep apnea
 - reflux-related laryngospasm
 - abnormal heart rhythm
 - low blood glucose
-- medication or substance effects
+- adverse drug effect or substance intoxication
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -2557,13 +2681,13 @@ A new decreased need for sleep with unusually elevated or irritable mood require
 - periodic limb movements
 - benign sleep-related movements
 - parasomnia
-- medication effects
-- sleep apnea
+- adverse drug effect
+- obstructive sleep apnea
 - nocturnal seizures
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
-**“I have seizures while sleeping.”**
+**“I have shaking episodes while I sleep.”**
 
 **Common Causes**
 
@@ -2596,7 +2720,7 @@ Tongue injury with confusion, incontinence, or muscle soreness raises concern fo
 - REM sleep behavior disorder
 - sleepwalking
 - nocturnal seizure
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - an unsafe sleep environment
 
 
@@ -2608,7 +2732,7 @@ Tongue injury with confusion, incontinence, or muscle soreness raises concern fo
 - sleepwalking
 - REM sleep behavior disorder
 - periodic movements
-- medication or substance effects
+- adverse drug effect or substance intoxication
 - nocturnal seizure
 
 
@@ -2622,8 +2746,9 @@ Tongue injury with confusion, incontinence, or muscle soreness raises concern fo
 - sleepwalking
 - nocturnal seizures
 - sleep apnea-related arousals
-- medication or substance effects
+- adverse drug effect or substance intoxication
 
+**Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
 
 #### Important sleep distinctions
 
@@ -2645,109 +2770,10 @@ Tongue injury with confusion, incontinence, or muscle soreness raises concern fo
 
 
 
-**Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
-**“I had a seizure.”**
-
-**Common Causes**
-
-
-
-- epilepsy
-- fever
-- hypoglycemia
-- electrolyte disturbance
-- stroke
-- head injury
-- brain infection
-- drugs or withdrawal
-- brain tumor
-
-
-
-
-**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
-**“I have a sudden, severe headache.”**
-
-**Common Causes**
-
-- migraine
-- subarachnoid hemorrhage
-- reversible cerebral vasoconstriction syndrome
-- cerebral venous thrombosis
-- arterial dissection
-- meningitis
-- stroke
-
-A sudden or “worst-ever” headache requires emergency assessment.
-
-
-
-**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“My face or head feels tingly.”**
-
-**Common Causes**
-
-- migraine aura
-- anxiety or hyperventilation
-- nerve irritation or compression
-- shingles
-- dental disease
-- vitamin deficiency
-- focal seizure
-- stroke
-
-Sudden one-sided symptoms require emergency assessment.
-
-
-
-**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
-**“I have trouble concentrating.”**
-
-**Common Causes**
-
-- poor sleep
-- anxiety
-- depression
-- stress
-- medication effects
-- ADHD
-- anemia
-- thyroid disease
-- metabolic illness
-- chronic pain
-- neurological disease
-
-
-
-**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
-**“I wake up with a headache.”**
-
-**Common Causes**
-
-- sleep apnea
-- teeth grinding
-- poor-quality sleep
-- migraine
-- dehydration
-- nasal or sinus disease
-- medication overuse
-
-**Rare Causes**
-
-- raised pressure inside the skull or carbon-monoxide exposure
-
-
-
 ### Particularly important emergency patterns
 
 Cross-reference these combinations to urgent or emergency assessment: sudden facial droop or one-sided weakness, new speech difficulty, sudden severe or “thunderclap” headache, a first seizure, prolonged seizure, sudden loss of consciousness, sudden major vision loss, or headache with fever and marked neck stiffness.
 
-These entries are titled **Neurological Symptoms — Patient Descriptions and Possible Causes** rather than “Brain Symptoms,” because dizziness, fainting, blurred vision, weakness, tingling, and similar symptoms can originate outside the brain.
-
-
-
-
-**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 ## Head
 
 These additional entries use more specific patient wording found in the symptom source list.
@@ -2758,12 +2784,18 @@ These additional entries use more specific patient wording found in the symptom 
 
 - tension-type headache
 - migraine
-- sinus or nasal congestion
-- poor sleep
+- chronic rhinosinusitis or nasal congestion
+- sleep deprivation or sleep disorder
 - dehydration
-- stress
-- eye strain
-- medication effects
+- psychological stress
+- ocular strain or refractive error
+- adverse drug effect
+
+**Less Common Causes**
+
+- medication-overuse headache
+- intracranial hypertension
+- idiopathic intracranial hypertension
 
 Persistent or worsening head pressure can occasionally reflect raised pressure inside the skull or another secondary headache disorder.
 
@@ -2773,24 +2805,36 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 
 **Common Causes**
 
-- sinus congestion
+- chronic rhinosinusitis
 - migraine
-- tension headache
-- head injury
-- infection
-- increased pressure inside the skull
-- a mass or bleeding in the brain
+- tension-type headache
+- traumatic brain injury
+- viral infection
+- intracranial hypertension
+- intracranial mass lesion or intracranial hemorrhage
+
+**Less Common Causes**
+
+- idiopathic intracranial hypertension
+- cerebral venous thrombosis
 
 
-**Source:** [MedlinePlus: Head Injuries](https://medlineplus.gov/headinjuries.html)
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 **“I injured my head.”**
 
 **Common Causes**
 
-- a fall
-- sports injury
-- motor-vehicle collision
-- assault
+- blunt head trauma
+- traumatic brain injury
+- concussion
+- skull fracture
+- penetrating head injury
+
+**Less Common Causes**
+
+- acute subdural hematoma
+- epidural hematoma
+- traumatic subarachnoid hemorrhage
 
 
 **Source:** [MedlinePlus: Head Injuries](https://medlineplus.gov/headinjuries.html)
@@ -2798,13 +2842,20 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 
 **Common Causes**
 
-- tremor disorders
-- tics
+- essential tremor or other tremor disorder
+- tic disorder
 - seizures
-- medication effects
-- anxiety
+- adverse drug effect
+- anxiety disorder
 - substance withdrawal
-- neurological disease
+- neurologic disorder
+
+**Less Common Causes**
+
+- myoclonus
+- dystonia
+- Parkinson disease
+- functional neurological disorder
 
 
 
@@ -2815,8 +2866,8 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 
 - tension-type headache
 - migraine
-- sinus inflammation
-- eye strain
+- chronic rhinosinusitis
+- ocular strain or refractive error
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 **“The back of my head hurts.”**
@@ -2836,7 +2887,13 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 - migraine
 - cluster headache
 - tension-type headache
-- sinus or dental pain
+- chronic rhinosinusitis or odontogenic disease
+
+**Less Common Causes**
+
+- trigeminal neuralgia
+- hemicrania continua
+- giant-cell arteritis
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 **“My head hurts after a blow.”**
@@ -2844,13 +2901,15 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 **Common Causes**
 
 - concussion
-- scalp or soft-tissue injury
-- contusion
+- scalp contusion or soft-tissue injury
+- post-concussion syndrome
 
 **Less Common Causes**
 
 - intracranial bleeding
 - skull fracture
+- acute subdural hematoma
+- epidural hematoma
 
 **Source:** [MedlinePlus: Head Injuries](https://medlineplus.gov/headinjuries.html)
 **“My temples hurt.”**
@@ -2862,6 +2921,11 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 - dehydration
 - jaw-muscle tension
 
+**Less Common Causes**
+
+- giant-cell arteritis
+- temporomandibular joint disorder
+
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 **“My head hurts when I cough or strain.”**
 
@@ -2872,58 +2936,151 @@ Persistent or worsening head pressure can occasionally reflect raised pressure i
 
 **Less Common Causes**
 
-- raised pressure inside the skull
+- intracranial hypertension
 - Chiari malformation
+- cerebral venous thrombosis
+- intracranial mass lesion
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“My forehead hurts.”**
+**“I have headaches every day.”**
+
+**Common Causes**
+
+- chronic migraine
+- chronic tension-type headache
+- medication-overuse headache
+
+**Less Common Causes**
+
+- new daily persistent headache
+- obstructive sleep apnea
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“My headache is worse when I lie down.”**
+
+**Common Causes**
+
+- intracranial hypertension
+- obstructive sleep apnea
+- chronic rhinosinusitis
+
+**Less Common Causes**
+
+- intracranial mass lesion
+- cerebral venous sinus thrombosis
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“My headache improves when I sit or stand.”**
+
+**Common Causes**
+
+- spontaneous intracranial hypotension
+- cerebrospinal-fluid leak
+
+**Less Common Causes**
+
+- post-dural puncture headache
+- low cerebrospinal-fluid pressure syndrome
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I get headaches during or after exercise.”**
+
+**Common Causes**
+
+- primary exercise headache
+- migraine
+
+**Less Common Causes**
+
+- reversible cerebral vasoconstriction syndrome
+- subarachnoid hemorrhage
+
+New or explosive exertional headache requires emergency assessment.
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I get a headache during or after sex.”**
+
+**Common Causes**
+
+- primary headache associated with sexual activity
+- migraine
+
+**Less Common Causes**
+
+- reversible cerebral vasoconstriction syndrome
+- subarachnoid hemorrhage
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I developed a headache after a spinal tap.”**
+
+**Common Causes**
+
+- post-dural puncture headache
+- cerebrospinal-fluid leak
+
+**Less Common Causes**
+
+- intracranial hypotension
+- meningitis
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“My headache wakes me from sleep.”**
+
+**Common Causes**
+
+- migraine
+- obstructive sleep apnea
+- hypnic headache
+
+**Less Common Causes**
+
+- intracranial hypertension
+- intracranial mass lesion
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I have a headache with fever.”**
+
+**Common Causes**
+
+- viral infection
+- influenza
+
+**Less Common Causes**
+
+- meningitis
+- encephalitis
+- brain abscess
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“I have a headache with vision loss or weakness.”**
+
+**Common Causes**
+
+- ischemic stroke
+- transient ischemic attack
+- migraine with aura
+
+**Less Common Causes**
+
+- retinal artery occlusion
+- optic neuritis
+- giant-cell arteritis
+
+Sudden vision loss or one-sided weakness requires emergency assessment.
+
+**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
+**“My scalp or head is tender to touch.”**
 
 **Common Causes**
 
 - tension-type headache
-- migraine
-- sinus inflammation
-- eye strain
-
-**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“The back of my head hurts.”**
-
-**Common Causes**
-
-- tension-type headache
-- neck muscle strain
-- migraine
+- scalp contusion
 - occipital neuralgia
 
-**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“One side of my head hurts.”**
+**Less Common Causes**
 
-**Common Causes**
-
-- migraine
-- cluster headache
-- tension-type headache
-- sinus disease
-
-**Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“My head hurts after a blow.”**
-
-**Common Causes**
-
-- scalp contusion
-- concussion
-- post-traumatic headache
-- intracranial bleeding
-
-**Source:** [MedlinePlus: Head Injuries](https://medlineplus.gov/headinjuries.html)
-**“My temples hurt.”**
-
-**Common Causes**
-
-- tension-type headache
-- migraine
-- temporomandibular-joint disorder
-- temporal arteritis
+- giant-cell arteritis
+- scalp cellulitis
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
 ## Sternum
@@ -2934,24 +3091,13 @@ These entries describe common complaints about the breastbone or the middle of t
 
 **Common Causes**
 
-- chest-wall strain
+- chest-wall muscle strain
 - costochondritis
-- trauma
-- sternoclavicular-joint inflammation
-- reflux
-- pain referred from the heart or lungs
-
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
-**“The middle of my chest hurts when I press it.”**
-
-**Common Causes**
-
-- costochondritis
-- muscle strain
-- bruising
-- rib or sternum injury
-- inflammation of the chest wall
+- chest-wall contusion
+- sternoclavicular-joint arthritis
+- gastroesophageal reflux disease
+- myocardial ischemia
+- pleuritis
 
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
@@ -2959,14 +3105,15 @@ These entries describe common complaints about the breastbone or the middle of t
 
 **Common Causes**
 
-- chest-wall strain
+- chest-wall muscle strain
 - costochondritis
-- rib injury
-- pleurisy
+- rib contusion
+- pleuritis
 
 **Less Common Causes**
 
-- a heart or lung disorder
+- myocardial ischemia
+- pulmonary embolism
 
 
 **Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
@@ -2974,11 +3121,15 @@ These entries describe common complaints about the breastbone or the middle of t
 
 **Common Causes**
 
-- trauma
+- chest-wall contusion
 - costochondritis
-- sternoclavicular-joint inflammation
-- infection
-- a localized soft-tissue or bone lesion
+- sternoclavicular-joint arthritis
+- cellulitis
+- osteomyelitis
+- epidermoid cyst
+
+
+**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 
 ### Sternum warning patterns
 
@@ -2986,15 +3137,14 @@ Chest or breastbone pain with pressure, sweating, nausea, fainting, severe breat
 
 
 
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My breastbone feels bruised.”**
 
 **Common Causes**
 
-- chest-wall trauma
-- muscle strain
+- chest-wall contusion
+- chest-wall muscle strain
 - costochondritis
-- anticoagulant-related bruising
+- anticoagulant-associated bleeding
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My breastbone hurts when I press it.”**
@@ -3002,37 +3152,37 @@ Chest or breastbone pain with pressure, sweating, nausea, fainting, severe breat
 **Common Causes**
 
 - costochondritis
-- chest-wall strain
-- bruising
-- sternoclavicular-joint inflammation
+- chest-wall muscle strain
+- chest-wall contusion
+- sternoclavicular-joint arthritis
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My breastbone pain spreads to my back.”**
 
 **Common Causes**
 
-- chest-wall strain
+- chest-wall muscle strain
 - costochondritis
-- referred pain from the spine
+- thoracic radiculopathy
 
 **Less Common Causes**
 
-- heart disease
-- aortic disease
+- myocardial ischemia
+- aortic dissection
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“I have a lump over my breastbone.”**
 
 **Common Causes**
 
-- inflamed cartilage
-- bruising or hematoma
-- cyst
+- costochondritis
+- chest-wall hematoma
+- epidermoid cyst
 
 **Less Common Causes**
 
-- infection
-- bone or soft-tissue lesion
+- osteomyelitis
+- soft-tissue sarcoma
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My breastbone hurts after a fall.”**
@@ -3040,76 +3190,28 @@ Chest or breastbone pain with pressure, sweating, nausea, fainting, severe breat
 **Common Causes**
 
 - chest-wall contusion
-- muscle strain
-- rib or sternum injury
+- chest-wall muscle strain
+- rib contusion
+- sternal fracture
 
 **Less Common Causes**
 
-- fracture
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My breastbone hurts when I take a deep breath.”**
 
 **Common Causes**
 
-- chest-wall strain
+- chest-wall muscle strain
 - costochondritis
-- pleurisy
+- pleuritis
 
 **Less Common Causes**
 
-- a heart or lung disorder
+- myocardial ischemia
+- pulmonary embolism
 
 **Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
-**“My breastbone feels bruised.”**
-
-**Common Causes**
-
-- chest-wall contusion
-- costochondritis
-- muscle strain
-- rib injury
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
-**“My breastbone hurts when I press it.”**
-
-**Common Causes**
-
-- costochondritis
-- muscle strain
-- chest-wall trauma
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
-**“My breastbone pain spreads to my back.”**
-
-**Common Causes**
-
-- chest-wall strain
-- costochondritis
-- thoracic spine pain
-- esophageal disease
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
-**“I have a lump over my breastbone.”**
-
-**Common Causes**
-
-- inflamed cartilage
-- epidermoid cyst
-- lipoma
-- soft-tissue injury
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
-**“My breastbone hurts after a fall.”**
-
-**Common Causes**
-
-- chest-wall contusion
-- sternal fracture
-- rib fracture
-- muscle injury
-
-**Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 ## Lungs and Breathing
 
 These entries describe common patient complaints involving the chest and respiratory system.
@@ -3121,10 +3223,11 @@ These entries describe common patient complaints involving the chest and respira
 
 - obstructive sleep apnea
 - central sleep apnea
-- sedative or opioid effects
-- obesity-related airway narrowing
-- neuromuscular disease
-- severe heart or lung disease
+- opioid-induced respiratory depression
+- obesity hypoventilation syndrome
+- neuromuscular respiratory weakness
+- congestive heart failure
+- chronic lung disease
 
 Witnessed breathing pauses should be medically assessed.
 
@@ -3135,15 +3238,15 @@ Witnessed breathing pauses should be medically assessed.
 
 **Common Causes**
 
-- stridor from upper-airway narrowing
+- laryngeal stenosis
 - croup
 - laryngitis
 - epiglottitis
-- an allergic reaction
-- a foreign body
+- anaphylaxis
+- airway foreign body
 - inhalation injury
-- swollen tonsils or adenoids
-- vocal-cord disease
+- tonsillar hypertrophy
+- vocal-fold dysfunction
 
 New stridor can signal airway obstruction and requires urgent assessment.
 
@@ -3154,14 +3257,14 @@ New stridor can signal airway obstruction and requires urgent assessment.
 
 **Common Causes**
 
-- anxiety
+- panic disorder
 - fever
-- pain
+- pain-induced hyperventilation
 - asthma
 - pneumonia
 - sepsis
 - pulmonary embolism
-- low oxygen
+- hypoxemia
 - metabolic acidosis
 - heart failure
 
@@ -3175,12 +3278,12 @@ Sudden rapid breathing with chest pain, blue lips, confusion, or severe breathle
 **Common Causes**
 
 - pulmonary edema from heart failure
-- heart attack
-- severe high blood pressure
-- kidney failure
-- major infection
+- myocardial infarction
+- hypertensive emergency
+- acute kidney injury
+- sepsis
 - inhalation injury
-- high altitude
+- high-altitude pulmonary edema
 - acute respiratory distress syndrome
 
 This symptom generally requires urgent medical assessment.
@@ -3193,14 +3296,14 @@ This symptom generally requires urgent medical assessment.
 **Common Causes**
 
 - dehydration
-- thick airway secretions
-- airway obstruction
+- mucus plugging
+- bronchial obstruction
 - asthma
 - COPD
 - bronchiectasis
 - pneumonia
-- weak cough muscles
-- neuromuscular disease
+- respiratory muscle weakness
+- neuromuscular respiratory weakness
 
 Severe breathlessness or inability to clear secretions requires urgent assessment.
 
@@ -3212,14 +3315,14 @@ Severe breathlessness or inability to clear secretions requires urgent assessmen
 **Common Causes**
 
 - asthma
-- postnasal drainage
+- postnasal drainage from rhinitis
 - gastroesophageal reflux
 - heart failure
-- sleep apnea
-- viral
-- smoking
-- ACE-inhibitor medicines
-- environmental irritants
+- obstructive sleep apnea
+- viral upper-respiratory infection
+- tobacco use
+- ACE-inhibitor-induced cough
+- inhalational airway irritation
 
 
 
@@ -3230,8 +3333,8 @@ Severe breathlessness or inability to clear secretions requires urgent assessmen
 
 - viral bronchitis
 - pneumonia
-- sinus drainage
-- COPD flare
+- postnasal drainage from rhinitis
+- acute exacerbation of chronic obstructive pulmonary disease
 - bronchiectasis
 
 Mucus color alone does not prove a bacterial infection.
@@ -3246,8 +3349,8 @@ Mucus color alone does not prove a bacterial infection.
 - croup
 - pertussis
 - asthma
-- airway narrowing
-- vocal-cord disease
+- laryngeal stenosis
+- vocal-fold dysfunction
 
 Breathing difficulty, blue lips, or inability to speak normally requires emergency assessment.
 
@@ -3258,15 +3361,15 @@ Breathing difficulty, blue lips, or inability to speak normally requires emergen
 
 **Common Causes**
 
-- GERD
+- gastroesophageal reflux disease
 - chest-wall muscle strain
 - costochondritis
-- anxiety
+- anxiety disorder
 - angina
 - myocardial infarction
 - pericarditis
 - pneumonia
-- pleurisy
+- pleuritis
 - pulmonary embolism
 - pneumothorax
 
@@ -3276,13 +3379,15 @@ Breathing difficulty, blue lips, or inability to speak normally requires emergen
 
 **Common Causes**
 
-- chest-wall strain or costochondritis
-- GERD
-- anxiety
+- chest-wall muscle strain
+- costochondritis
+- gastroesophageal reflux disease
+- anxiety disorder
 - angina
 - myocardial infarction
 - pericarditis
-- pneumonia or pleurisy
+- pneumonia
+- pleuritis
 - pulmonary embolism
 - pneumothorax
 - aortic dissection
@@ -3294,8 +3399,8 @@ Breathing difficulty, blue lips, or inability to speak normally requires emergen
 **Common Causes**
 
 - asthma
-- anxiety or panic
-- respiratory infection
+- panic disorder
+- viral respiratory infection
 - COPD
 - angina
 - myocardial infarction
@@ -3308,16 +3413,16 @@ Breathing difficulty, blue lips, or inability to speak normally requires emergen
 
 **Common Causes**
 
-- a viral respiratory infection
-- postnasal drainage
+- viral respiratory infection
+- postnasal drainage from rhinitis
 - asthma
-- allergies
-- GERD
+- allergic rhinitis
+- gastroesophageal reflux disease
 - acute bronchitis
 - pneumonia
 - COPD
 - tuberculosis
-- medication effects such as ACE inhibitors
+- ACE-inhibitor-induced cough
 - lung cancer
 
 
@@ -3335,8 +3440,8 @@ Breathing difficulty, blue lips, or inability to speak normally requires emergen
 - pulmonary edema
 - vasculitis
 - lung cancer
-- blood-thinning medicines
-- bleeding from the nose or throat that is mistaken for coughing blood
+- anticoagulant-associated bleeding
+- epistaxis or oropharyngeal bleeding
 
 Any unexplained blood with a cough requires medical assessment; large amounts, chest pain, or breathing difficulty require emergency care.
 
@@ -3353,9 +3458,9 @@ Any unexplained blood with a cough requires medical assessment; large amounts, c
 - anemia
 - pulmonary embolism
 - pneumothorax
-- airway obstruction
-- severe allergic reaction
-- anxiety or panic
+- laryngeal or bronchial obstruction
+- anaphylaxis
+- panic disorder
 
 
 **Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
@@ -3363,13 +3468,13 @@ Any unexplained blood with a cough requires medical assessment; large amounts, c
 
 **Common Causes**
 
-- a viral infection
+- viral respiratory infection
 - asthma
-- allergies
-- postnasal drainage
-- GERD
-- ACE-inhibitor treatment
-- airway irritation
+- allergic rhinitis
+- postnasal drainage from rhinitis
+- gastroesophageal reflux disease
+- ACE-inhibitor-induced cough
+- inhalational airway irritation
 - interstitial lung disease
 
 
@@ -3380,14 +3485,14 @@ Any unexplained blood with a cough requires medical assessment; large amounts, c
 
 - asthma
 - COPD
-- respiratory infection
+- viral respiratory infection
 - anemia
 - heart failure
 - pulmonary embolism
 - pneumothorax
 - airway obstruction
-- deconditioning
-- anxiety or panic
+- physical deconditioning
+- panic disorder
 
 
 **Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
@@ -3399,11 +3504,11 @@ Any unexplained blood with a cough requires medical assessment; large amounts, c
 - COPD
 - viral respiratory infection
 - bronchitis
-- allergy or anaphylaxis
+- allergic asthma or anaphylaxis
 - aspiration
 - heart failure
-- reflux-related airway irritation
-- partial airway obstruction
+- laryngopharyngeal reflux
+- laryngeal obstruction
 
 Severe wheezing with marked breathlessness, blue lips, confusion, or difficulty speaking requires emergency care.
 
@@ -3414,13 +3519,13 @@ Severe wheezing with marked breathlessness, blue lips, confusion, or difficulty 
 
 **Common Causes**
 
-- a viral respiratory infection
+- viral respiratory infection
 - bronchitis
 - asthma
 - COPD
 - pneumonia
-- mucus in the airways
-- postnasal drainage
+- mucus plugging
+- postnasal drainage from rhinitis
 - heart failure
 
 
@@ -3433,14 +3538,14 @@ These are patient-style descriptions. The causes are differential possibilities,
 
 **Common Causes**
 
-- an uncorrected refractive error
+- uncorrected refractive error
 - dry eye
 - cataract
-- diabetes-related eye disease
-- corneal disease
+- diabetic retinopathy
+- keratopathy
 - glaucoma
-- retinal disease
-- medication effects
+- retinopathy
+- medication-induced visual disturbance
 - migraine
 
 Sudden blurring requires prompt assessment.
@@ -3454,11 +3559,11 @@ Sudden blurring requires prompt assessment.
 - refractive error
 - dry eye
 - cataract
-- corneal disease
+- keratopathy
 - glaucoma
-- retinal disease
-- optic-nerve disease
-- diabetes-related eye disease
+- retinopathy
+- optic neuropathy
+- diabetic retinopathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3472,8 +3577,14 @@ Sudden blurring requires prompt assessment.
 - acute glaucoma
 - optic neuritis
 - retinal vascular blockage
-- severe blood-pressure or glucose disturbance
+- hypertensive retinopathy or severe dysglycemia
 - TIA or stroke
+
+**Less Common Causes**
+
+- retinal artery occlusion
+- cerebral venous thrombosis
+- optic-nerve ischemia
 
 Sudden persistent blurring requires urgent eye assessment.
 
@@ -3486,7 +3597,7 @@ Sudden persistent blurring requires urgent eye assessment.
 - retinal artery occlusion
 - retinal detachment
 - vitreous hemorrhage
-- optic-nerve disease
+- optic neuropathy
 - acute glaucoma
 - retinal or ocular injury
 
@@ -3505,7 +3616,13 @@ Sudden loss of vision is an emergency.
 - migraine aura
 - TIA
 - stroke
-- eye injury
+- ocular trauma
+
+**Less Common Causes**
+
+- retinal artery occlusion
+- optic-nerve ischemia
+- giant-cell arteritis
 
 Sudden major vision loss requires emergency assessment.
 
@@ -3515,12 +3632,12 @@ Sudden major vision loss requires emergency assessment.
 
 **Common Causes**
 
-- changing refractive error
+- refractive error
 - cataract
 - glaucoma
 - age-related macular degeneration
 - diabetic retinopathy
-- optic-nerve disease
+- optic neuropathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3529,9 +3646,9 @@ Sudden major vision loss requires emergency assessment.
 **Common Causes**
 
 - myopia
-- changing refractive error
+- refractive error
 - cataract
-- corneal disease
+- keratopathy
 
 **Less Common Causes**
 
@@ -3545,9 +3662,9 @@ Sudden major vision loss requires emergency assessment.
 
 - presbyopia
 - hyperopia
-- changing refractive error
+- refractive error
 - cataract
-- problems with focusing or accommodation
+- accommodative dysfunction
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3556,7 +3673,7 @@ Sudden major vision loss requires emergency assessment.
 **Common Causes**
 
 - presbyopia
-- an uncorrected refractive error
+- uncorrected refractive error
 - cataract
 - reduced focusing ability with age
 
@@ -3570,9 +3687,9 @@ Sudden major vision loss requires emergency assessment.
 - macular edema
 - epiretinal membrane
 - macular hole
-- corneal disease
+- keratopathy
 - cataract
-- retinal disease
+- retinopathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3593,12 +3710,12 @@ New distortion requires an eye examination.
 
 **Common Causes**
 
-- eye-muscle imbalance
-- a cranial-nerve palsy
+- strabismus
+- ocular motor cranial neuropathy
 - myasthenia gravis
 - thyroid eye disease
-- eye injury
-- medication or alcohol effects
+- ocular trauma
+- medication-induced diplopia or alcohol intoxication
 - multiple sclerosis
 - stroke
 
@@ -3615,7 +3732,7 @@ Sudden double vision requires urgent assessment.
 - astigmatism
 - cataract
 - corneal irregularity
-- retinal or lens disease
+- retinopathy or lens pathology
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3639,9 +3756,9 @@ Halos with severe eye pain, redness, nausea, or vomiting require emergency asses
 
 - cataract
 - dry eye
-- corneal disease
+- keratopathy
 - refractive error
-- contact-lens problems
+- contact-lens complications
 - retinal disease
 
 
@@ -3652,10 +3769,15 @@ Halos with severe eye pain, redness, nausea, or vomiting require emergency asses
 
 - cataract
 - uncorrected refractive error
-- retinal degeneration
+- retinal dystrophy
 - glaucoma
 - vitamin A deficiency
-- medication effects
+- medication-induced nyctalopia
+
+**Less Common Causes**
+
+- retinitis pigmentosa
+- inherited retinal dystrophy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3668,7 +3790,7 @@ Halos with severe eye pain, redness, nausea, or vomiting require emergency asses
 - keratitis
 - uveitis
 - dry eye
-- medication effects
+- adverse drug effect
 - meningitis
 
 Severe eye pain, redness, or visual loss requires urgent assessment.
@@ -3693,6 +3815,11 @@ Severe eye pain, redness, or visual loss requires urgent assessment.
 - posterior vitreous detachment
 - retinal tear or detachment
 - migraine aura
+
+**Less Common Causes**
+
+- posterior uveitis
+- ocular toxoplasmosis
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3734,6 +3861,8 @@ Severe eye pain, redness, or visual loss requires urgent assessment.
 **Common Causes**
 
 - retinal detachment or retinal vascular disorder
+- retinal artery occlusion
+- vitreous hemorrhage
 
 This requires emergency assessment.
 
@@ -3743,9 +3872,9 @@ This requires emergency assessment.
 
 **Common Causes**
 
-- retinal disease
+- retinopathy
 - glaucoma
-- optic nerve disease
+- optic neuropathy
 - migraine
 - stroke
 
@@ -3756,9 +3885,9 @@ This requires emergency assessment.
 **Common Causes**
 
 - glaucoma
-- retinal disease
-- optic nerve disease
-- neurological disease
+- retinopathy
+- optic neuropathy
+- stroke or multiple sclerosis
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3767,8 +3896,8 @@ This requires emergency assessment.
 **Common Causes**
 
 - advanced glaucoma
-- retinal disease
-- optic nerve disease
+- retinitis pigmentosa
+- optic neuropathy
 - migraine
 
 
@@ -3778,8 +3907,8 @@ This requires emergency assessment.
 **Common Causes**
 
 - macular degeneration
-- macular disease
-- optic nerve disease
+- macular edema
+- optic neuropathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3789,7 +3918,7 @@ This requires emergency assessment.
 
 - cataract
 - optic neuritis or optic neuropathy
-- retinal disease
+- retinopathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3797,9 +3926,9 @@ This requires emergency assessment.
 
 **Common Causes**
 
-- optic nerve disease
+- optic neuropathy
 - cataract
-- retinal disease
+- retinopathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3808,12 +3937,12 @@ This requires emergency assessment.
 **Common Causes**
 
 - dry eye
-- corneal abrasion or infection
+- corneal abrasion or keratitis
 - uveitis
 - scleritis
 - acute glaucoma
 - orbital inflammation
-- trauma
+- ocular trauma
 
 Severe pain with redness or visual loss requires urgent assessment.
 
@@ -3824,11 +3953,17 @@ Severe pain with redness or visual loss requires urgent assessment.
 **Common Causes**
 
 - migraine
-- sinus disease
+- sinusitis
 - optic neuritis
-- orbital inflammation or infection
-- eye-muscle disease
-- raised pressure around the eye
+- orbital cellulitis or orbital inflammatory disease
+- extraocular muscle inflammation
+- idiopathic orbital hypertension
+
+**Less Common Causes**
+
+- orbital cellulitis
+- cavernous sinus thrombosis
+- giant-cell arteritis
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3837,10 +3972,10 @@ Severe pain with redness or visual loss requires urgent assessment.
 **Common Causes**
 
 - optic neuritis
-- orbital inflammation or infection
-- eye-muscle inflammation
-- trauma
-- severe sinus-related orbital disease
+- orbital cellulitis or orbital inflammatory disease
+- extraocular muscle inflammation
+- ocular trauma
+- orbital complication of sinusitis
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3863,9 +3998,9 @@ Severe pain with redness or visual loss requires urgent assessment.
 - eye strain
 - uncorrected refractive error
 - dry eye
-- prolonged screen or near work
-- inadequate sleep
-- focusing or binocular-vision problems
+- digital eye strain from prolonged near work
+- sleep deprivation
+- accommodative or binocular-vision dysfunction
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3873,12 +4008,11 @@ Severe pain with redness or visual loss requires urgent assessment.
 
 **Common Causes**
 
-- prolonged near work
-- screen use
+- digital eye strain from prolonged near work
 - uncorrected refractive error
 - dry eye
-- poor lighting
-- binocular-vision or focusing problems
+- inadequate illumination
+- accommodative or binocular-vision dysfunction
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3887,12 +4021,12 @@ Severe pain with redness or visual loss requires urgent assessment.
 **Common Causes**
 
 - dry-eye disease
-- aging
-- reduced blinking during screen use
-- contact lenses
-- medications
+- age-related tear-film insufficiency
+- reduced blinking from screen use
+- contact-lens-associated dry eye
+- medication-induced dry eye
 - eyelid dysfunction
-- environmental dryness
+- environmental xerosis
 - Sjögren syndrome
 
 
@@ -3901,12 +4035,12 @@ Severe pain with redness or visual loss requires urgent assessment.
 
 **Common Causes**
 
-- dry eye
+- keratoconjunctivitis sicca
 - blepharitis
 - conjunctivitis
-- contact-lens irritation
-- a corneal abrasion
-- environmental irritation
+- contact-lens-associated keratopathy
+- corneal abrasion
+- environmental ocular irritation
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -3914,11 +4048,11 @@ Severe pain with redness or visual loss requires urgent assessment.
 
 **Common Causes**
 
-- a foreign body
+- ocular foreign body
 - corneal abrasion
 - dry eye
 - conjunctivitis
-- contact-lens injury
+- contact-lens-associated corneal injury
 - keratitis
 
 A high-speed particle or chemical exposure requires urgent assessment.
@@ -3930,11 +4064,11 @@ A high-speed particle or chemical exposure requires urgent assessment.
 **Common Causes**
 
 - dry eye
-- allergy
+- allergic conjunctivitis
 - blepharitis
 - conjunctivitis
-- contact-lens irritation
-- smoke or chemical exposure
+- contact-lens-associated keratopathy
+- chemical conjunctivitis or smoke exposure
 - corneal inflammation
 
 
@@ -3951,7 +4085,7 @@ A high-speed particle or chemical exposure requires urgent assessment.
 
 **Less Common Causes**
 
-- infection
+- bacterial or viral conjunctivitis
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -3961,12 +4095,17 @@ A high-speed particle or chemical exposure requires urgent assessment.
 
 - conjunctivitis
 - dry eye
-- allergy
+- allergic conjunctivitis
 - subconjunctival hemorrhage
 - blepharitis
 - keratitis
 - uveitis
 - glaucoma
+
+**Less Common Causes**
+
+- endophthalmitis
+- orbital cellulitis
 
 Pain, light sensitivity, or vision loss makes urgent assessment important.
 
@@ -3980,7 +4119,7 @@ Pain, light sensitivity, or vision loss makes urgent assessment important.
 - uveitis
 - scleritis
 - corneal injury
-- infection
+- infectious keratitis
 - acute angle-closure glaucoma
 
 This requires urgent eye assessment.
@@ -3992,9 +4131,14 @@ This requires urgent eye assessment.
 **Common Causes**
 
 - subconjunctival hemorrhage after minor trauma or straining
-- fragile blood vessels
-- anticoagulant use
-- high blood pressure
+- conjunctival vessel fragility
+- anticoagulant-associated bleeding
+- hypertension
+
+**Less Common Causes**
+
+- bleeding disorder
+- retinal vascular disease
 
 Pain or vision loss suggests a different and more urgent problem.
 
@@ -4005,12 +4149,12 @@ Pain or vision loss suggests a different and more urgent problem.
 **Common Causes**
 
 - dry eye with reflex tearing
-- allergy
-- irritation
+- allergic conjunctivitis
+- ocular surface irritation
 - conjunctivitis
-- blocked tear drainage
+- nasolacrimal duct obstruction
 - eyelid malposition
-- corneal disease
+- keratopathy
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -4018,10 +4162,10 @@ Pain or vision loss suggests a different and more urgent problem.
 
 **Common Causes**
 
-- blocked tear drainage
+- nasolacrimal duct obstruction
 - dry eye
-- allergy
-- ocular irritation
+- allergic conjunctivitis
+- ocular surface irritation
 - conjunctivitis
 - eyelid malposition
 - wind or cold exposure
@@ -4047,10 +4191,10 @@ Pain or vision loss suggests a different and more urgent problem.
 **Common Causes**
 
 - viral conjunctivitis
-- allergy
+- allergic conjunctivitis
 - dry eye
-- irritation
-- blocked tear drainage
+- ocular surface irritation
+- nasolacrimal duct obstruction
 - early bacterial conjunctivitis
 
 
@@ -4070,13 +4214,13 @@ Pain or vision loss suggests a different and more urgent problem.
 
 **Common Causes**
 
-- allergy
+- allergic disorder
 - blepharitis
 - a stye
 - chalazion
 - conjunctivitis
 - cellulitis
-- trauma
+- penile trauma
 - fluid retention
 
 
@@ -4123,11 +4267,11 @@ Pain or vision loss suggests a different and more urgent problem.
 **Common Causes**
 
 - fatigue
-- stress
+- psychological stress
 - caffeine
 - eye strain
 - dry eye
-- medication effects
+- adverse drug effect
 
 Persistent twitching involving the face may require neurological assessment.
 
@@ -4141,7 +4285,7 @@ Persistent twitching involving the face may require neurological assessment.
 
 **Common Causes**
 
-- aging
+- physiologic aging
 - a third-nerve palsy
 - Horner syndrome
 - myasthenia gravis
@@ -4159,11 +4303,11 @@ Sudden drooping with double vision, weakness, or unequal pupils requires emergen
 
 - eyelid swelling
 - ptosis
-- pain
+- chronic pain syndrome
 - nerve dysfunction
 - myasthenia gravis
 - eye-muscle disease
-- trauma
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -4196,9 +4340,9 @@ Sudden drooping with double vision, weakness, or unequal pupils requires emergen
 **Common Causes**
 
 - nystagmus from inner-ear or vestibular disease
-- neurological disease
+- neurologic disorder
 - congenital eye conditions
-- medication effects
+- adverse drug effect
 - alcohol intoxication or withdrawal
 - visual impairment
 
@@ -4291,7 +4435,7 @@ New numerous shadows or a curtain-like shadow requires urgent eye assessment.
 - contact-lens or tear-film problems
 - refractive changes
 - corneal disorders
-- medication effects
+- adverse drug effect
 - retinal disease
 
 
@@ -4312,7 +4456,7 @@ New numerous shadows or a curtain-like shadow requires urgent eye assessment.
 
 **Common Causes**
 
-- aging
+- physiologic aging
 - cataract
 - retinal disease
 - vitamin A deficiency
@@ -4367,7 +4511,12 @@ Sudden onset with headache, eye pain, or double vision requires urgent assessmen
 - cataract
 - corneal scarring
 - retinal disease
-- infection
+- infectious disease
+
+**Less Common Causes**
+
+- acanthamoeba keratitis
+- endophthalmitis
 
 In a child, a white pupil requires prompt eye assessment because serious retinal or ocular disease is possible.
 
@@ -4395,7 +4544,7 @@ This requires emergency eye assessment.
 **Common Causes**
 
 - normal facial anatomy
-- aging
+- physiologic aging
 - lack of sleep
 - allergies
 - nasal congestion
@@ -4412,12 +4561,12 @@ This requires emergency eye assessment.
 
 - blepharitis
 - conjunctivitis
-- allergy
+- allergic disorder
 - stye
 - chalazion
 - eczema
 - irritation
-- infection
+- infectious disease
 
 ### High-priority eye warning symptoms
 
@@ -4445,12 +4594,18 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - otitis externa
-- middle-ear infection
-- earwax impaction
-- trauma
+- otitis media
+- cerumen impaction
+- traumatic injury
 - eardrum injury
-- dental or TMJ disease
-- referred throat pain
+- dental infection
+- temporomandibular-joint disorder
+- pharyngitis
+
+**Less Common Causes**
+
+- mastoiditis
+- malignant otitis externa
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4461,7 +4616,12 @@ These are patient-language descriptions. The causes are possible explanations, n
 - otitis media
 - eustachian-tube dysfunction
 - eardrum inflammation
-- referred dental or throat pain
+- dental infection or pharyngitis
+
+**Less Common Causes**
+
+- mastoiditis
+- petrous apicitis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4470,10 +4630,10 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - otitis externa
-- trauma
-- skin infection
-- cartilage inflammation
-- pressure injury
+- traumatic injury
+- cellulitis
+- perichondritis
+- ear barotrauma
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4482,8 +4642,7 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - otitis externa
-- ear-canal inflammation
-- local skin infection
+- cellulitis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4492,9 +4651,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - otitis externa
-- trauma from earbuds or cotton swabs
-- dermatitis
-- infection
+- mechanical ear-canal trauma
+- contact dermatitis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4502,10 +4660,10 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- viral respiratory infection
+- viral upper-respiratory infection
 - eustachian-tube dysfunction
-- pressure changes
-- referred throat or TMJ pain
+- ear barotrauma
+- pharyngitis or temporomandibular-joint disorder
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4513,10 +4671,10 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- earwax
+- cerumen impaction
 - eustachian-tube dysfunction
-- middle-ear fluid
-- infection
+- otitis media with effusion
+- otitis media
 - foreign body
 
 
@@ -4525,10 +4683,10 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- earwax
-- middle-ear fluid
+- cerumen impaction
+- otitis media with effusion
 - eustachian-tube dysfunction
-- pressure changes
+- ear barotrauma
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4537,8 +4695,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - eustachian-tube dysfunction
-- middle-ear fluid
-- earwax
+- otitis media with effusion
+- cerumen impaction
 - Ménière disease
 
 
@@ -4548,8 +4706,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - eustachian-tube dysfunction
-- sinus or nasal congestion
-- middle-ear infection
+- nasal congestion from allergic rhinitis
+- otitis media
 - barotrauma
 
 
@@ -4559,10 +4717,10 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - eustachian-tube dysfunction
-- a cold
-- allergy
-- sinus disease
-- pressure changes
+- viral upper-respiratory infection
+- allergic rhinitis
+- sinusitis
+- ear barotrauma
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4571,8 +4729,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - eustachian-tube dysfunction
-- altitude or pressure changes
-- swallowing or jaw movement
+- ear barotrauma
+- eustachian-tube dysfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4580,8 +4738,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- eustachian-tube opening and middle-ear pressure changes
-- it is often benign
+- eustachian-tube dysfunction
+- palatal myoclonus
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4590,8 +4748,8 @@ These are patient-language descriptions. The causes are possible explanations, n
 **Common Causes**
 
 - eustachian-tube dysfunction
-- middle-ear fluid
-- earwax
+- otitis media with effusion
+- cerumen impaction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4599,14 +4757,20 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- hearing loss
-- loud-noise exposure
-- earwax
-- ear or sinus infection
-- eustachian-tube problems
+- sensorineural hearing loss with tinnitus
+- noise-induced hearing loss
+- cerumen impaction
+- otitis media or sinusitis
+- eustachian-tube dysfunction
 - Ménière disease
-- medication effects
-- blood-vessel disorders
+- adverse drug effect
+- vascular tinnitus
+
+**Less Common Causes**
+
+- vestibular schwannoma
+- glomus tympanicum tumor
+- dural arteriovenous fistula
 
 Persistent one-sided or pulsating tinnitus requires assessment.
 
@@ -4616,13 +4780,18 @@ Persistent one-sided or pulsating tinnitus requires assessment.
 
 **Common Causes**
 
-- tinnitus from hearing loss
-- noise exposure
-- earwax
-- infection
+- sensorineural hearing loss with tinnitus
+- noise-induced hearing loss
+- cerumen impaction
+- otitis media
 - eustachian-tube dysfunction
-- medication effects
+- adverse drug effect
 - Ménière disease
+
+**Less Common Causes**
+
+- vestibular schwannoma
+- glomus tumor
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4630,12 +4799,11 @@ Persistent one-sided or pulsating tinnitus requires assessment.
 
 **Common Causes**
 
-- tinnitus
-- hearing loss
-- middle-ear fluid or infection
+- tinnitus due to sensorineural hearing loss
+- otitis media with effusion or otitis media
 - eustachian-tube dysfunction
-- medication effects
-- vascular noise
+- adverse drug effect
+- dural arteriovenous fistula
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4643,12 +4811,12 @@ Persistent one-sided or pulsating tinnitus requires assessment.
 
 **Common Causes**
 
-- tinnitus from hearing loss
-- noise exposure
-- earwax
-- ear infection
-- medication effects
-- inner-ear disease
+- sensorineural hearing loss with tinnitus
+- acoustic trauma
+- cerumen impaction
+- otitis media
+- adverse drug effect
+- labyrinthitis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4656,11 +4824,11 @@ Persistent one-sided or pulsating tinnitus requires assessment.
 
 **Common Causes**
 
-- tinnitus
+- tinnitus due to sensorineural hearing loss
 - Ménière disease
-- hearing loss
-- middle-ear disease
-- vascular causes
+- sensorineural hearing loss
+- otitis media
+- dural arteriovenous fistula
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4668,12 +4836,18 @@ Persistent one-sided or pulsating tinnitus requires assessment.
 
 **Common Causes**
 
-- pulsatile tinnitus from normal or increased blood flow
+- physiologic pulsatile tinnitus
 - anemia
-- high blood pressure
-- thyroid disease
-- raised pressure inside the skull
-- vascular narrowing or malformation
+- hypertension
+- hyperthyroidism
+- idiopathic intracranial hypertension
+- carotid artery stenosis or arteriovenous malformation
+
+**Less Common Causes**
+
+- dural arteriovenous fistula
+- carotid artery stenosis
+- glomus jugulare tumor
 
 Persistent one-sided pulsatile tinnitus requires assessment.
 
@@ -4683,11 +4857,14 @@ Persistent one-sided pulsatile tinnitus requires assessment.
 
 **Common Causes**
 
-- pulsatile tinnitus from anemia
-- high blood pressure
-- vascular disease
-- raised pressure inside the skull
-- venous abnormalities
+- anemia-associated pulsatile tinnitus
+- hypertension
+- idiopathic intracranial hypertension
+
+**Less Common Causes**
+
+- dural arteriovenous fistula
+- cerebral venous sinus thrombosis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4695,14 +4872,14 @@ Persistent one-sided pulsatile tinnitus requires assessment.
 
 **Common Causes**
 
-- earwax
-- ear infection
-- middle-ear fluid
-- a perforated eardrum
-- age-related hearing loss
+- cerumen impaction
+- otitis media
+- otitis media with effusion
+- tympanic-membrane perforation
+- presbycusis
 - noise-induced hearing loss
 - ototoxic medicines
-- inner-ear or auditory-nerve disease
+- cochlear or vestibular-nerve disease
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4710,11 +4887,11 @@ Persistent one-sided pulsatile tinnitus requires assessment.
 
 **Common Causes**
 
-- age-related hearing loss
-- long-term noise exposure
-- earwax
-- chronic middle-ear disease
-- a perforated eardrum
+- presbycusis
+- noise-induced hearing loss
+- cerumen impaction
+- chronic otitis media
+- tympanic-membrane perforation
 - otosclerosis
 - Ménière disease
 - ototoxic medications
@@ -4726,12 +4903,17 @@ Persistent one-sided pulsatile tinnitus requires assessment.
 **Common Causes**
 
 - sudden sensorineural hearing loss
-- earwax
-- middle-ear fluid
-- a perforated eardrum
+- cerumen impaction
+- otitis media with effusion
+- tympanic-membrane perforation
 - acoustic trauma
 - labyrinthitis
 - Ménière disease
+
+**Less Common Causes**
+
+- vestibular schwannoma
+- autoimmune inner-ear disease
 
 Sudden unexplained hearing loss requires urgent assessment.
 
@@ -4741,14 +4923,19 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- aging
+- presbycusis
 - chronic noise exposure
-- recurrent ear disease
-- earwax
+- chronic otitis media
+- cerumen impaction
 - otosclerosis
 - Ménière disease
 - ototoxic medicines
 - auditory-nerve disease
+
+**Less Common Causes**
+
+- vestibular schwannoma
+- autoimmune inner-ear disease
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4756,11 +4943,11 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- earwax
-- middle-ear fluid
+- cerumen impaction
+- otitis media with effusion
 - eustachian-tube dysfunction
-- ear infection
-- a perforated eardrum
+- otitis media
+- tympanic-membrane perforation
 - conductive or sensorineural hearing loss
 
 
@@ -4769,10 +4956,10 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- earwax
-- middle-ear fluid
+- cerumen impaction
+- otitis media with effusion
 - eustachian-tube dysfunction
-- ear infection
+- otitis media
 - conductive or sensorineural hearing loss
 
 
@@ -4781,11 +4968,10 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- sensorineural or age-related hearing loss
-- difficulty hearing in background noise
-- auditory-processing problems
+- sensorineural hearing loss or presbycusis
+- auditory processing disorder
 - cognitive impairment
-- hearing-aid problems
+- hearing-aid malfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4793,12 +4979,11 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- hearing loss
-- earwax
-- middle-ear disease
-- background noise
-- auditory-processing problems
-- poor hearing-aid fit
+- sensorineural hearing loss
+- cerumen impaction
+- otitis media
+- auditory processing disorder
+- hearing-aid malfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4807,10 +4992,10 @@ Sudden unexplained hearing loss requires urgent assessment.
 **Common Causes**
 
 - sensorineural hearing loss
-- age-related hearing loss
-- noise-related hearing damage
-- auditory-processing difficulty
-- hearing-aid problems
+- presbycusis
+- noise-induced hearing loss
+- auditory processing disorder
+- hearing-aid malfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4818,9 +5003,9 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- earwax
-- unilateral middle-ear disease
-- a perforated eardrum
+- cerumen impaction
+- unilateral otitis media
+- tympanic-membrane perforation
 - asymmetric sensorineural hearing loss
 - Ménière disease
 - acoustic or vestibular schwannoma
@@ -4833,9 +5018,9 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 - hyperacusis
 - migraine
-- recent noise exposure
-- facial-nerve disorders
-- ear injury
+- acoustic trauma
+- facial-nerve palsy
+- auricular trauma
 - autism-spectrum or sensory-processing differences
 - sound sensitivity
 
@@ -4849,8 +5034,8 @@ Sudden unexplained hearing loss requires urgent assessment.
 - migraine
 - acoustic trauma
 - ear inflammation
-- facial-nerve disease
-- sound-sensitivity disorders
+- facial-nerve palsy
+- hyperacusis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4861,7 +5046,7 @@ Sudden unexplained hearing loss requires urgent assessment.
 - misophonia
 - hyperacusis
 - migraine
-- anxiety
+- anxiety disorder
 - autism-spectrum or sensory-processing differences
 - sound sensitivity after noise exposure
 
@@ -4872,12 +5057,12 @@ Sudden unexplained hearing loss requires urgent assessment.
 **Common Causes**
 
 - sensorineural hearing loss
-- cochlear disease
-- ear infection
-- noise injury
+- cochlear neuropathy
+- otitis media
+- acoustic trauma
 - Ménière disease
-- auditory-nerve disease
-- hearing-aid problems
+- vestibular schwannoma
+- hearing-aid malfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4885,10 +5070,10 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- a patulous eustachian tube
+- patulous eustachian tube
 - superior semicircular canal dehiscence
-- ear-canal blockage
-- middle-ear disease
+- cerumen impaction
+- otitis media
 - conductive hearing loss
 
 
@@ -4897,8 +5082,9 @@ Sudden unexplained hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- a patulous eustachian tube
+- patulous eustachian tube
 - superior semicircular canal dehiscence
+- conductive hearing loss from otitis media with effusion
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
 **“My ear is leaking fluid.”**
@@ -4906,9 +5092,9 @@ Sudden unexplained hearing loss requires urgent assessment.
 **Common Causes**
 
 - otitis externa
-- middle-ear infection with a perforated eardrum
-- chronic ear disease
-- trauma
+- otitis media with tympanic-membrane perforation
+- chronic suppurative otitis media
+- traumatic injury
 - eczema
 
 **Rare Causes**
@@ -4922,15 +5108,15 @@ Sudden unexplained hearing loss requires urgent assessment.
 **Common Causes**
 
 - otitis externa
-- trapped water
-- a perforated eardrum
-- chronic ear disease
+- retained water in the external auditory canal
+- tympanic-membrane perforation
+- chronic suppurative otitis media
 
-Clear persistent drainage after significant head trauma can.
+Clear persistent drainage after significant head trauma can indicate a cerebrospinal-fluid leak.
 
 **Rare Causes**
 
-- be cerebrospinal fluid
+- cerebrospinal-fluid leak
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -4939,7 +5125,7 @@ Clear persistent drainage after significant head trauma can.
 **Common Causes**
 
 - otitis externa
-- middle-ear infection with a perforated eardrum
+- otitis media with tympanic-membrane perforation
 - chronic suppurative otitis media
 - cholesteatoma
 
@@ -4951,8 +5137,8 @@ Clear persistent drainage after significant head trauma can.
 
 - ear-canal trauma
 - a foreign body
-- ruptured eardrum
-- infection
+- tympanic-membrane perforation
+- otitis media
 - recent ear surgery
 - significant head injury
 
@@ -4963,9 +5149,9 @@ Clear persistent drainage after significant head trauma can.
 **Common Causes**
 
 - otitis externa
-- chronic ear infection
-- infected discharge
-- trapped debris
+- chronic suppurative otitis media
+- otorrhea from bacterial otitis
+- cerumen impaction
 - cholesteatoma
 
 
@@ -4974,7 +5160,7 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- chronic middle-ear infection
+- chronic suppurative otitis media
 - otitis externa
 - cholesteatoma
 - infected debris in the ear canal
@@ -4989,9 +5175,9 @@ Clear persistent drainage after significant head trauma can.
 - eczema
 - psoriasis
 - fungal or bacterial otitis externa
-- allergy
-- dry skin
-- irritation from earbuds or hearing aids
+- allergic contact dermatitis
+- xerosis cutis
+- contact dermatitis from hearing devices
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -4999,12 +5185,12 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- dermatitis
+- contact dermatitis
 - fungal otitis externa
 - dry skin
-- allergy
-- earwax irritation
-- irritation from hearing devices or cotton swabs
+- allergic contact dermatitis
+- cerumen impaction
+- contact dermatitis from hearing devices
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -5012,11 +5198,10 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- ear discharge
+- otorrhea
 - otitis externa
-- trapped water
-- sweating
-- softened earwax
+- retained water in the external auditory canal
+- cerumen impaction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5025,7 +5210,7 @@ Clear persistent drainage after significant head trauma can.
 **Common Causes**
 
 - foreign body
-- impacted earwax
+- cerumen impaction
 - trapped insect
 
 
@@ -5034,7 +5219,9 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- an ear-canal foreign body or insect
+- external auditory-canal foreign body
+- otitis externa
+- tympanic-membrane injury
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5053,9 +5240,9 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- normal variation
-- dry skin
-- excessive cleaning
+- cerumen hyposecretion
+- xerosis cutis
+- mechanical ear-canal irritation from over-cleaning
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5063,14 +5250,19 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- BPPV
+- benign paroxysmal positional vertigo
 - labyrinthitis
 - vestibular neuritis
 - Ménière disease
-- middle-ear disease
-- medication effects
+- otitis media
+- adverse drug effect
 - migraine
-- neurological disease
+- vestibular migraine
+
+**Less Common Causes**
+
+- posterior-circulation stroke
+- vestibular schwannoma
 
 
 **Source:** [MedlinePlus: Dizziness and Vertigo](https://medlineplus.gov/dizzinessandvertigo.html)
@@ -5078,13 +5270,13 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- BPPV
+- benign paroxysmal positional vertigo
 - vestibular migraine
 - vestibular neuritis
 
 **Less Common Causes**
 
-- a central neurological disorder
+- cerebellar stroke
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5092,11 +5284,11 @@ Clear persistent drainage after significant head trauma can.
 
 **Common Causes**
 
-- BPPV
+- benign paroxysmal positional vertigo
 - vestibular neuritis
 - Ménière disease
 - vestibular migraine
-- medication effects
+- adverse drug effect
 - stroke
 
 New vertigo with double vision, weakness, speech trouble, severe headache, or inability to walk requires emergency assessment.
@@ -5107,14 +5299,14 @@ New vertigo with double vision, weakness, speech trouble, severe headache, or in
 
 **Common Causes**
 
-- vestibular disease
-- hearing or inner-ear disease
-- vision problems
-- medication effects
+- vestibular neuritis
+- labyrinthitis
+- visual impairment
+- adverse drug effect
 - peripheral neuropathy
-- muscle weakness
-- spinal disease
-- neurological disease
+- myopathy
+- cervical myelopathy
+- multiple sclerosis
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5122,11 +5314,11 @@ New vertigo with double vision, weakness, speech trouble, severe headache, or in
 
 **Common Causes**
 
-- vestibular dysfunction
-- inner-ear disease
-- cerebellar disease
+- vestibular neuritis
+- labyrinthitis
+- cerebellar ataxia
 - stroke
-- medication effects
+- adverse drug effect
 - peripheral neuropathy
 
 
@@ -5138,12 +5330,12 @@ New vertigo with double vision, weakness, speech trouble, severe headache, or in
 - Ménière disease
 - vestibular migraine
 - labyrinthitis
-- inner-ear hearing loss
-- medication effects
+- sensorineural hearing loss
+- adverse drug effect
 
 **Less Common Causes**
 
-- a neurological disorder
+- vestibular schwannoma
 
 
 **Source:** [MedlinePlus: Dizziness and Vertigo](https://medlineplus.gov/dizzinessandvertigo.html)
@@ -5167,13 +5359,13 @@ Sudden hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- BPPV
+- benign paroxysmal positional vertigo
 - vestibular neuritis
 - labyrinthitis
 - Ménière disease
 - vestibular migraine
-- medication effects
-- central neurological disease
+- adverse drug effect
+- cerebellar stroke
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5181,15 +5373,15 @@ Sudden hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- BPPV
+- benign paroxysmal positional vertigo
 - vestibular neuritis
 - vestibular migraine
-- inner-ear disease
-- medication effects
+- vestibular neuritis
+- adverse drug effect
 
 **Less Common Causes**
 
-- a central neurological disorder
+- cerebellar stroke
 
 
 **Source:** [MedlinePlus: Dizziness and Vertigo](https://medlineplus.gov/dizzinessandvertigo.html)
@@ -5199,8 +5391,8 @@ Sudden hearing loss requires urgent assessment.
 
 - ear barotrauma
 - eustachian-tube dysfunction
-- a cold or allergy causing congestion
-- middle-ear inflammation
+- viral upper-respiratory infection or allergic rhinitis
+- otitis media
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5210,9 +5402,9 @@ Sudden hearing loss requires urgent assessment.
 
 - ear barotrauma
 - eustachian-tube dysfunction
-- eardrum injury
-- middle-ear bleeding
-- inner-ear pressure injury
+- tympanic-membrane injury
+- hemotympanum
+- inner-ear barotrauma
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5222,12 +5414,12 @@ Sudden hearing loss requires urgent assessment.
 
 - barotrauma
 - eustachian-tube dysfunction
-- middle-ear fluid
+- otitis media with effusion
 - a perforated eardrum
 
 **Less Common Causes**
 
-- inner-ear injury
+- labyrinthine concussion
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5236,9 +5428,9 @@ Sudden hearing loss requires urgent assessment.
 **Common Causes**
 
 - acoustic trauma
-- temporary or permanent noise-induced hearing damage
-- eardrum injury
-- inner-ear injury
+- noise-induced hearing loss
+- tympanic-membrane injury
+- labyrinthine concussion
 
 Persistent tinnitus or hearing loss requires assessment.
 
@@ -5251,7 +5443,7 @@ Persistent tinnitus or hearing loss requires assessment.
 - acoustic trauma
 - eardrum rupture
 - ossicular injury
-- inner-ear damage
+- labyrinthine concussion
 - sensorineural hearing loss
 
 Sudden hearing loss requires urgent assessment.
@@ -5262,10 +5454,10 @@ Sudden hearing loss requires urgent assessment.
 
 **Common Causes**
 
-- eardrum perforation from infection
-- pressure injury
-- trauma
-- foreign-body injury or a loud explosion
+- tympanic-membrane perforation from otitis media
+- ear barotrauma
+- tympanic-membrane trauma
+- external auditory-canal foreign body
 
 Discharge, bleeding, dizziness, or hearing loss requires medical assessment.
 
@@ -5276,8 +5468,8 @@ Discharge, bleeding, dizziness, or hearing loss requires medical assessment.
 **Common Causes**
 
 - otitis externa
-- trapped water
-- ear-canal irritation
+- retained water in the external auditory canal
+- contact dermatitis
 
 **Less Common Causes**
 
@@ -5291,9 +5483,9 @@ Discharge, bleeding, dizziness, or hearing loss requires medical assessment.
 
 - otitis externa
 - cellulitis
-- trauma
-- allergic reaction
-- insect bite
+- traumatic injury
+- angioedema
+- arthropod bite
 - perichondritis
 - an infected cyst
 
@@ -5303,11 +5495,11 @@ Discharge, bleeding, dizziness, or hearing loss requires medical assessment.
 
 **Common Causes**
 
-- an enlarged lymph node from infection
-- skin infection
-- an inflamed cyst
-- parotid-gland disease
-- dental or ear infection
+- cervical lymphadenitis
+- cellulitis
+- epidermoid cyst
+- parotitis
+- dental infection or otitis media
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5316,9 +5508,9 @@ Discharge, bleeding, dizziness, or hearing loss requires medical assessment.
 **Common Causes**
 
 - an enlarged lymph node
-- skin infection
-- an inflamed cyst
-- trauma
+- cellulitis
+- epidermoid cyst
+- traumatic injury
 - mastoiditis
 
 Swelling with fever, severe ear pain, or the ear sticking outward requires urgent assessment.
@@ -5330,10 +5522,10 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 **Common Causes**
 
 - mastoiditis
-- local skin or lymph-node inflammation
-- trauma
-- referred pain from the jaw
-- throat or neck
+- cellulitis or lymphadenitis
+- traumatic injury
+- temporomandibular-joint disorder
+- pharyngitis or cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5342,9 +5534,9 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 **Common Causes**
 
 - temporomandibular-joint disorder
-- dental disease
-- parotid-gland disease
-- ear infection
+- dental infection
+- parotitis
+- otitis media
 - jaw-muscle strain
 
 
@@ -5354,12 +5546,12 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 **Common Causes**
 
 - temporomandibular-joint disorder
-- dental disease
-- throat or tonsil disease
-- reflux
-- cervical-spine disease
-- neuralgia
-- a head-and-neck tumor
+- dental infection
+- tonsillitis
+- laryngopharyngeal reflux
+- cervical spondylosis
+- glossopharyngeal neuralgia
+- head-and-neck squamous cell carcinoma
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5368,10 +5560,10 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 **Common Causes**
 
 - temporomandibular-joint disorder
-- dental disease
-- ear infection
-- parotid-gland disease
-- referred pain from the throat or neck
+- dental infection
+- otitis media
+- parotitis
+- pharyngitis or cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5383,7 +5575,7 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 - disc displacement
 - jaw-muscle strain
 - arthritis
-- dental disease
+- dental infection
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5393,9 +5585,8 @@ Swelling with fever, severe ear pain, or the ear sticking outward requires urgen
 
 - tonsillitis
 - pharyngitis
-- throat infection
 - reflux-related irritation
-- referred pain through shared sensory nerves
+- glossopharyngeal neuralgia
 
 Severe one-sided throat pain with difficulty swallowing or opening the mouth requires urgent assessment.
 
@@ -5407,9 +5598,9 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 
 - eustachian-tube dysfunction
 - nasal congestion
-- middle-ear fluid
-- earwax
-- middle-ear infection
+- otitis media with effusion
+- cerumen impaction
+- otitis media
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5418,11 +5609,11 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 **Common Causes**
 
 - eustachian-tube dysfunction
-- fluctuating middle-ear fluid
-- earwax
+- fluctuating otitis media with effusion
+- cerumen impaction
 - Ménière disease
-- intermittent obstruction
-- hearing-aid problems
+- eustachian-tube dysfunction
+- hearing-aid malfunction
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5430,11 +5621,11 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 
 **Common Causes**
 
-- earwax
-- middle-ear disease
+- cerumen impaction
+- unilateral otitis media
 - Ménière disease
 - asymmetric sensorineural hearing loss
-- noise injury
+- acoustic trauma
 - ototoxic medicines
 - vestibular schwannoma
 
@@ -5444,11 +5635,11 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 
 **Common Causes**
 
-- local nerve compression or injury
-- recent surgery or trauma
+- great auricular neuropathy
+- iatrogenic nerve injury
 - shingles
 - peripheral neuropathy
-- neurological disease
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Ear Disorders](https://medlineplus.gov/eardisorders.html)
@@ -5460,7 +5651,7 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 - herpes zoster oticus
 - contact dermatitis
 - sunburn
-- bacterial infection
+- cellulitis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -5470,7 +5661,7 @@ Severe one-sided throat pain with difficulty swallowing or opening the mouth req
 
 - herpes zoster oticus (Ramsay Hunt syndrome)
 - herpes simplex
-- bacterial infection
+- cellulitis
 - contact dermatitis
 
 Facial weakness, hearing loss, or vertigo requires urgent assessment.
@@ -5483,8 +5674,8 @@ Facial weakness, hearing loss, or vertigo requires urgent assessment.
 
 - Bell palsy
 - Ramsay Hunt syndrome
-- middle-ear complications
-- facial-nerve inflammation
+- acute otitis media with facial-nerve palsy
+- facial neuritis
 - stroke
 
 Sudden facial weakness requires emergency assessment.
@@ -5497,12 +5688,12 @@ Sudden facial weakness requires emergency assessment.
 **Common Causes**
 
 
-- aging
-- repeated loud-noise exposure
-- genetic disorders
-- viral infection
+- presbycusis
+- noise-induced hearing loss
+- hereditary hearing loss
+- viral labyrinthitis
 - Ménière disease
-- autoimmune disease
+- autoimmune inner-ear disease
 - ototoxic medications
 
 
@@ -5552,6 +5743,12 @@ These are patient-language descriptions. The causes are probable or possible exp
 - foreign body
 - nasal mass
 
+**Less Common Causes**
+
+- inverted papilloma
+- nasopharyngeal carcinoma
+- granulomatosis with polyangiitis
+
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“Both sides of my nose are blocked.”**
@@ -5577,7 +5774,7 @@ These are patient-language descriptions. The causes are probable or possible exp
 - irritants
 - cold air
 - pregnancy
-- medication effects
+- adverse drug effect
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -5591,11 +5788,11 @@ These are patient-language descriptions. The causes are probable or possible exp
 - irritant exposure
 - cold air
 
-Persistent one-sided watery drainage after head trauma or sinus surgery can.
+Persistent one-sided watery drainage after head trauma or sinus surgery can indicate a cerebrospinal-fluid leak.
 
 **Rare Causes**
 
-- be a cerebrospinal-fluid leak
+- cerebrospinal-fluid leak
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -5650,6 +5847,11 @@ Mucus color alone does not establish a bacterial infection.
 
 - a nasal mass
 
+**Less Common Causes**
+
+- atrophic rhinitis
+- sinonasal malignancy
+
 This is particularly important in children.
 
 
@@ -5662,12 +5864,18 @@ This is particularly important in children.
 - colds or allergies
 - nose picking
 - forceful blowing
-- trauma
+- traumatic injury
 - nasal sprays
 - anticoagulants
 - high blood pressure
 - bleeding disorders
 - nasal or sinus lesions
+
+**Less Common Causes**
+
+- von Willebrand disease
+- hereditary hemorrhagic telangiectasia
+- leukemia
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -5679,7 +5887,7 @@ This is particularly important in children.
 - a cold or allergy
 - forceful blowing
 - nose picking
-- infection
+- infectious disease
 - minor trauma
 
 
@@ -5691,8 +5899,8 @@ This is particularly important in children.
 - dry climate
 - indoor heating or air conditioning
 - dehydration
-- aging
-- medications
+- physiologic aging
+- medication exposure
 - oxygen use
 - overuse of nasal sprays
 
@@ -5705,7 +5913,7 @@ This is particularly important in children.
 - nasal dryness
 - irritation
 - nose picking
-- infection
+- infectious disease
 - chronic rhinitis
 - a deviated septum
 - previous nasal surgery
@@ -5729,9 +5937,9 @@ This is particularly important in children.
 
 **Common Causes**
 
-- trauma
+- traumatic injury
 - nasal fracture
-- infection
+- infectious disease
 - nasal vestibulitis
 - a furuncle
 - sinusitis
@@ -5746,7 +5954,7 @@ This is particularly important in children.
 - dryness
 - frequent blowing or picking
 - nasal vestibulitis
-- infection
+- infectious disease
 - crusting
 - irritation from nasal sprays
 
@@ -5768,13 +5976,13 @@ Spreading facial redness or fever requires prompt assessment.
 
 **Common Causes**
 
-- trauma
+- traumatic injury
 - nasal fracture
-- infection
-- allergy
+- infectious disease
+- allergic disorder
 - insect bite
 - cellulitis
-- inflammatory disease
+- inflammatory disorder
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -5824,10 +6032,17 @@ Spreading facial redness or fever requires prompt assessment.
 - chronic sinusitis
 - nasal polyps
 - a deviated septum
-- medications
+- medication exposure
 - head injury
 - smoking
-- neurological disease
+- neurologic disorder
+
+**Less Common Causes**
+
+- COVID-19-related olfactory dysfunction
+- Parkinson disease
+- Alzheimer disease
+- olfactory-groove meningioma
 
 
 **Source:** [MedlinePlus: Smell - impaired](https://medlineplus.gov/ency/article/003052.htm)
@@ -5835,15 +6050,21 @@ Spreading facial redness or fever requires prompt assessment.
 
 **Common Causes**
 
-- aging
+- physiologic aging
 - smoking
 - a viral infection
 - allergic or non-allergic rhinitis
 - sinusitis
 - nasal polyps
-- medications
+- medication exposure
 - nutritional deficiency
-- neurological disease
+- neurologic disorder
+
+**Less Common Causes**
+
+- COVID-19-related olfactory dysfunction
+- Parkinson disease
+- Alzheimer disease
 
 
 **Source:** [MedlinePlus: Smell - impaired](https://medlineplus.gov/ency/article/003052.htm)
@@ -5854,9 +6075,9 @@ Spreading facial redness or fever requires prompt assessment.
 - post-viral olfactory dysfunction
 - nasal or sinus disease
 - head injury
-- medications
+- medication exposure
 - smoking
-- aging
+- physiologic aging
 - neurological disorders
 
 
@@ -5868,10 +6089,10 @@ Spreading facial redness or fever requires prompt assessment.
 - parosmia after a viral infection
 - head injury
 - chronic sinus or nasal disease
-- medications
+- medication exposure
 - smoking
 - migraine
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Smell - impaired](https://medlineplus.gov/ency/article/003052.htm)
@@ -5883,7 +6104,7 @@ Spreading facial redness or fever requires prompt assessment.
 - migraine
 - temporal-lobe seizure
 - head injury
-- medications
+- medication exposure
 - Parkinson disease
 
 
@@ -5897,7 +6118,7 @@ Spreading facial redness or fever requires prompt assessment.
 - viral infection
 - sinus disease
 - oral or dental disease
-- medications
+- medication exposure
 - dry mouth
 
 **Less Common Causes**
@@ -6074,7 +6295,7 @@ This symptom alone does not establish sinusitis.
 
 - nasal fracture
 - septal injury or displacement
-- swelling
+- edema
 - cartilage injury
 
 
@@ -6083,7 +6304,7 @@ This symptom alone does not establish sinusitis.
 
 **Common Causes**
 
-- swelling
+- edema
 - nasal fracture
 - septal deviation
 - septal hematoma
@@ -6100,7 +6321,7 @@ A septal hematoma requires urgent assessment.
 - a nasal polyp
 - swollen turbinate
 - cyst
-- infection
+- infectious disease
 - benign lesion
 - foreign body
 
@@ -6117,7 +6338,7 @@ A septal hematoma requires urgent assessment.
 - foreign body
 - crusting
 - polyp
-- swelling
+- edema
 - dried mucus
 
 
@@ -6148,6 +6369,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - gustatory rhinitis (particularly after hot or spicy foods)
+- nonallergic rhinitis
+- allergic rhinitis
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -6156,6 +6379,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - non-allergic or vasomotor rhinitis
+- cold-induced nonallergic rhinitis
+- allergic rhinitis
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -6175,6 +6400,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - allergic rhinitis (particularly from indoor allergens)
+- dust-mite allergy
+- perennial allergic rhinitis
 
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
@@ -6183,6 +6410,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - allergic rhinoconjunctivitis
+- seasonal allergic rhinitis
+- perennial allergic rhinitis
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -6202,6 +6431,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - post-viral olfactory dysfunction and persistent nasal inflammation
+- COVID-19 olfactory dysfunction
+- chronic rhinosinusitis
 
 
 **Source:** [MedlinePlus: Smell - impaired](https://medlineplus.gov/ency/article/003052.htm)
@@ -6210,6 +6441,8 @@ A septal hematoma requires urgent assessment.
 **Common Causes**
 
 - nasal secretions
+- cerebrospinal-fluid leak
+- skull-base fracture
 
 **Rare Causes**
 
@@ -6229,13 +6462,13 @@ A septal hematoma requires urgent assessment.
 - sinusitis
 - nasal polyps
 - head injury
-- neurological disease
+- neurologic disorder
 
 - allergies
 - a deviated septum
-- medications
+- medication exposure
 - smoking
-- aging
+- physiologic aging
 - nutritional deficiency
 
 
@@ -6248,9 +6481,9 @@ A septal hematoma requires urgent assessment.
 
 
 - dry nasal mucosa
-- trauma
+- traumatic injury
 - nose picking
-- infection
+- infectious disease
 - anticoagulants
 - bleeding disorders
 
@@ -6359,7 +6592,7 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 
 **Common Causes**
 
-- medications
+- medication exposure
 - dehydration
 - Sjögren syndrome
 - salivary-gland dysfunction
@@ -6377,7 +6610,7 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 
 - dehydration
 - dry mouth
-- medications
+- medication exposure
 - mouth breathing
 - tobacco use
 - fever or illness
@@ -6393,7 +6626,7 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 - nausea
 - reflux
 - pregnancy
-- medications
+- medication exposure
 - dental disease
 - difficulty swallowing
 - Parkinson disease
@@ -6434,13 +6667,13 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 
 - mouth ulcers
 - oral infection
-- trauma
+- traumatic injury
 - burns
 - dry mouth
 - dental disease
 - nutritional deficiency
-- medication effects
-- inflammatory disease
+- adverse drug effect
+- inflammatory disorder
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
@@ -6451,10 +6684,10 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 - ulcers
 - trauma or cheek biting
 - dental disease
-- infection
+- infectious disease
 - burns from hot food
 - dry mouth
-- medication effects
+- adverse drug effect
 - inflammatory disorders
 
 
@@ -6464,12 +6697,12 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 **Common Causes**
 
 - canker sores
-- trauma
+- traumatic injury
 - viral infection such as herpes
 - oral thrush
 - nutritional deficiency
 - autoimmune or inflammatory disease
-- medication effects
+- adverse drug effect
 
 **Rare Causes**
 
@@ -6497,7 +6730,7 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 
 **Common Causes**
 
-- trauma
+- traumatic injury
 - a thermal burn
 - herpes infection
 - a mucocele
@@ -6548,7 +6781,7 @@ These patient-language descriptions include the lips, gums, tongue, oral mucosa,
 **Common Causes**
 
 - irritation
-- infection
+- infectious disease
 - inflammation
 - nutritional deficiency
 - erythroplakia
@@ -6590,7 +6823,7 @@ A persistent patch requires dental or medical assessment.
 **Common Causes**
 
 - gum disease
-- trauma
+- traumatic injury
 - ulcers
 - dental infection
 - anticoagulants
@@ -6615,6 +6848,7 @@ A persistent patch requires dental or medical assessment.
 - tonsil disease or stones
 - postnasal drainage
 - reflux
+
 - smoking
 
 
@@ -6625,10 +6859,10 @@ A persistent patch requires dental or medical assessment.
 
 - dental or gum disease
 - dry mouth
-- medications
+- medication exposure
 - postnasal drainage
 - reflux
-- infection
+- infectious disease
 - oral thrush
 - altered smell
 
@@ -6638,11 +6872,11 @@ A persistent patch requires dental or medical assessment.
 
 **Common Causes**
 
-- medications
+- medication exposure
 - reflux
 - dry mouth
 - oral or dental disease
-- infection
+- infectious disease
 - altered smell
 - pregnancy
 - a taste disorder
@@ -6653,10 +6887,10 @@ A persistent patch requires dental or medical assessment.
 
 **Common Causes**
 
-- medications
+- medication exposure
 - oral or dental disease
 - pregnancy
-- infection
+- infectious disease
 - dry mouth
 - bleeding in the mouth
 - taste disturbance
@@ -6669,7 +6903,7 @@ A persistent patch requires dental or medical assessment.
 
 - a viral illness
 - reduced smell
-- medications
+- medication exposure
 - dry mouth
 - oral or dental disease
 - zinc deficiency
@@ -6684,7 +6918,7 @@ A persistent patch requires dental or medical assessment.
 
 - loss of smell
 - viral illness
-- medication effects
+- adverse drug effect
 - dry mouth
 - oral disease
 - zinc deficiency
@@ -6696,18 +6930,22 @@ A persistent patch requires dental or medical assessment.
 
 **Common Causes**
 
-- aging
+- physiologic aging
 - smoking
 - dry mouth
-- medications
+- medication exposure
 - nutritional deficiency
 - viral illness
 - reduced smell
 - oral disease
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
+### Important mouth warning patterns
+
+Seek medical or dental assessment for a mouth ulcer or lump that does not heal, a persistent red or white patch, unexplained bleeding, severe mouth pain, or swelling that makes breathing or swallowing difficult.
+
 ## Tongue
 
 These entries describe patient complaints involving the tongue.
@@ -6716,9 +6954,9 @@ These entries describe patient complaints involving the tongue.
 
 **Common Causes**
 
-- trauma
+- traumatic injury
 - ulcers
-- infection
+- infectious disease
 - nutritional deficiency
 - burning-mouth syndrome
 - geographic tongue
@@ -6743,8 +6981,8 @@ These entries describe patient complaints involving the tongue.
 **Common Causes**
 
 - allergy or angioedema
-- infection
-- trauma
+- infectious disease
+- traumatic injury
 - nutritional disorders
 - hypothyroidism
 
@@ -6787,6 +7025,9 @@ These entries describe patient complaints involving the tongue.
 **Common Causes**
 
 - geographic tongue
+- atrophic glossitis
+- iron-deficiency anemia
+- oral candidiasis
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
@@ -6799,7 +7040,7 @@ These entries describe patient complaints involving the tongue.
 - nutritional deficiency
 - medication or allergic effects
 - migraine
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
@@ -6808,7 +7049,7 @@ These entries describe patient complaints involving the tongue.
 **Common Causes**
 
 - irritation
-- allergy
+- allergic disorder
 - nutritional deficiency
 - anxiety or hyperventilation
 - dental nerve irritation
@@ -6835,12 +7076,12 @@ These entries describe patient complaints involving the tongue.
 **Common Causes**
 
 - allergy or angioedema
-- infection
+- infectious disease
 - inflammation
 - hypothyroidism
 - amyloidosis
 - acromegaly
-- trauma
+- traumatic injury
 - a perceived oral sensation
 
 Rapid swelling with breathing difficulty is an emergency.
@@ -6875,7 +7116,7 @@ These entries describe patient complaints involving the lips and mouth corners.
 - lip licking
 - irritant or contact cheilitis
 - mouth breathing
-- medications
+- medication exposure
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
@@ -6888,7 +7129,7 @@ These entries describe patient complaints involving the lips and mouth corners.
 - weather exposure
 - cheilitis
 - dehydration
-- infection
+- infectious disease
 - nutritional deficiency
 
 
@@ -6911,12 +7152,12 @@ These entries describe patient complaints involving the lips and mouth corners.
 **Common Causes**
 
 - allergy or angioedema
-- trauma
-- infection
+- traumatic injury
+- infectious disease
 - herpes
 - contact reaction
 - dental disease
-- inflammatory disease
+- inflammatory disorder
 
 Rapid swelling with breathing or swallowing difficulty is an emergency.
 
@@ -6926,7 +7167,7 @@ Rapid swelling with breathing or swallowing difficulty is an emergency.
 
 **Common Causes**
 
-- allergy
+- allergic disorder
 - anxiety or hyperventilation
 - nerve irritation
 - migraine aura
@@ -6942,7 +7183,7 @@ Rapid swelling with breathing or swallowing difficulty is an emergency.
 - dental anesthesia or procedures
 - nerve injury
 - migraine aura
-- allergy
+- allergic disorder
 - hyperventilation
 - neurological disorders
 
@@ -6987,39 +7228,9 @@ Rapid swelling with breathing or swallowing difficulty is an emergency.
 - irritation or inflammation
 - pigmentation changes
 - bruising
-- medication effects
+- adverse drug effect
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My lips look pale.”**
-
-**Common Causes**
-
-- anemia
-- reduced circulation
-- dehydration
-- normal variation
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My lips have changed color.”**
-
-**Common Causes**
-
-- irritation
-- sun exposure
-- smoking
-- post-inflammatory pigmentation
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My lips feel numb.”**
-
-**Common Causes**
-
-- local nerve irritation
-- dental procedure
-- migraine
-- allergic reaction
-
-**Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“My lips are sore in the cold.”**
 
 **Common Causes**
@@ -7050,7 +7261,7 @@ These entries describe patient complaints involving the jaw, chewing, and tempor
 
 - temporomandibular-joint disorder
 - dental infection
-- trauma
+- traumatic injury
 - oral inflammation
 - jaw-muscle spasm
 - an erupting wisdom tooth
@@ -7063,7 +7274,7 @@ These entries describe patient complaints involving the jaw, chewing, and tempor
 
 - trismus from dental or deep-neck infection
 - temporomandibular-joint disorder
-- trauma
+- traumatic injury
 - an erupting wisdom tooth
 - oral or submandibular infection
 - muscle spasm
@@ -7133,334 +7344,13 @@ Fever or rapidly increasing swelling requires urgent assessment.
 - dental problems
 - poorly fitting dentures
 - jaw disorders
-- pain
+- chronic pain syndrome
 - muscle weakness
 - dry mouth
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“Food gets stuck in my mouth.”**
-
-**Common Causes**
-
-- dry mouth
-- poor dentition
-- dentures
-- oral-motor weakness
-- stroke
-- Parkinson disease
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“Food collects in my cheek.”**
-
-**Common Causes**
-
-- facial or oral weakness
-- stroke
-- dental problems
-- poor dentition
-- dentures
-
-
-**Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
-**“I keep biting the inside of my cheek.”**
-
-**Common Causes**
-
-- malocclusion
-- dentures
-- habitual biting
-- bruxism
-- cheek swelling
-- dental changes
-- accidental trauma
-
-
-**Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
-**“My cheek is swollen inside my mouth.”**
-
-**Common Causes**
-
-- dental abscess
-- salivary-gland disease
-- trauma
-- infection
-- a mucocele
-- cyst
-- soft-tissue inflammation
-
-
-**Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
-**“There is a bump under my tongue.”**
-
-**Common Causes**
-
-- a ranula
-- salivary-duct stone
-- blocked or infected salivary gland
-- cyst
-- benign lesion
-
-**Rare Causes**
-
-- a tumor
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“It hurts under my tongue.”**
-
-**Common Causes**
-
-- a salivary-duct stone or infection
-- ulcer
-- trauma
-- dental disease
-- inflammation of the floor of the mouth
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth hurts when I eat spicy food.”**
-
-**Common Causes**
-
-- mouth ulcers
-- mucositis
-- geographic tongue
-- candidiasis
-- dry mouth
-- contact irritation
-- burning-mouth syndrome
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth hurts when I eat sour food.”**
-
-**Common Causes**
-
-- oral ulcers
-- mucosal irritation
-- enamel or dental disease
-- dry mouth
-- salivary-gland or duct disease
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth feels raw.”**
-
-**Common Causes**
-
-- irritation
-- mucositis
-- candidiasis
-- dry mouth
-- allergy
-- medication effects
-- chemical or thermal injury
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth feels sticky.”**
-
-**Common Causes**
-
-- dry mouth
-- dehydration
-- medications
-- mouth breathing
-- fever or illness
-- tobacco or alcohol use
-- salivary-gland dysfunction
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth feels numb.”**
-
-**Common Causes**
-
-- dental anesthesia or procedure
-- nerve injury
-- allergy
-- migraine aura
-- hyperventilation
-- neurological disease
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth is tingling.”**
-
-**Common Causes**
-
-- allergy
-- anxiety or hyperventilation
-- nutritional deficiency
-- dental nerve irritation
-- migraine aura
-- nerve dysfunction
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“The roof of my mouth hurts.”**
-
-**Common Causes**
-
-- a thermal burn
-- trauma
-- ulcer
-- infection
-- oral thrush
-- dental disease
-- irritation from food or appliances
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“There is a lump on the roof of my mouth.”**
-
-**Common Causes**
-
-- torus palatinus
-- dental infection
-- cyst
-- salivary-gland lesion
-- benign growth
-
-**Rare Causes**
-
-- a tumor
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My dentures make my mouth sore.”**
-
-**Common Causes**
-
-- poorly fitting dentures
-- friction
-- pressure injury
-- denture stomatitis
-- candidiasis
-- trapped food or plaque
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth bleeds without any reason.”**
-
-**Common Causes**
-
-- gum disease
-- a mucosal lesion
-- trauma
-- anticoagulants
-- platelet or clotting disorders
-- vitamin deficiency
-- hematologic disease
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“A mouth sore won’t heal.”**
-
-**Common Causes**
-
-- persistent trauma
-- infection
-- inflammatory disease
-- medication effects
-- a precancerous lesion
-- oral cancer
-
-A sore lasting more than about 2–3 weeks requires dental or medical assessment.
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“There is a hard lump in my mouth.”**
-
-**Common Causes**
-
-- a bony prominence
-- dental lesion
-- salivary-gland lesion
-- scar tissue
-- benign tumor
-- oral cancer
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth has changed color.”**
-
-**Common Causes**
-
-- normal pigmentation
-- smoking
-- medications
-- bruising
-- vascular lesions
-- oral infection
-- systemic disease
-- mucosal disease
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“My mouth feels tight.”**
-
-**Common Causes**
-
-- dryness
-- anxiety
-- scarring or fibrosis
-- inflammation
-- temporomandibular-joint or jaw-muscle problems
-- allergic reaction
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“I have trouble speaking because my mouth or tongue won’t move properly.”**
-
-**Common Causes**
-
-- stroke
-- cranial-nerve disorder
-- neuromuscular disease
-- oral lesion
-- tongue or jaw dysfunction
-
-
-**Source:** [MedlinePlus: Dry Mouth](https://medlineplus.gov/ency/article/007760.htm)
-**“I keep gagging or clearing my throat.”**
-
-**Common Causes**
-
-- postnasal drainage
-- reflux
-- throat irritation
-- allergies
-- asthma
-- swallowing difficulty
-- anxiety
-
-**Less Common Causes**
-
-- a throat or esophageal disorder
-
-### Important mouth and oral warning patterns
-
-A mouth ulcer lasting more than about two to three weeks, a persistent red or white patch, unexplained oral bleeding, a persistent lump, increasing difficulty opening the mouth, unexplained numbness, difficulty swallowing, or persistent hoarseness deserves medical or dental evaluation. Rapid swelling of the tongue or lips with breathing or swallowing difficulty is an emergency because it can indicate angioedema or another severe allergic reaction.
-
-### Mouth and oral cross-references
-
-- Dry mouth → Xerostomia
-- Bad breath → Halitosis
-- Excessive salivation → Sialorrhea
-- Tongue inflammation → Glossitis
-- Mouth inflammation → Stomatitis
-- Mouth sore → Oral ulcer
-- Cracked mouth corners → Angular cheilitis
-- Taste loss → Ageusia
-
-
-
-
-**Source:** [MedlinePlus: Oral Health](https://medlineplus.gov/dentalhealth.html)
 ## Gums
 
 These entries describe common symptoms involving the gums and tissues supporting the teeth.
@@ -7473,7 +7363,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 - gingivitis
 - periodontitis
 - a dental or gum abscess
-- trauma
+- traumatic injury
 - mouth ulcers
 - irritation from dentures or appliances
 - infection around a wisdom tooth
@@ -7504,7 +7394,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 - minor trauma
 - anticoagulants or antiplatelet medicines
 - platelet or clotting disorders
-- liver disease
+- hepatic disease
 - vitamin C deficiency
 
 
@@ -7519,7 +7409,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 - a dental abscess
 - trapped food
 - infection around a wisdom tooth
-- hormonal changes
+- endocrine disorder
 - medication-related gum overgrowth
 
 
@@ -7533,9 +7423,9 @@ These entries describe common symptoms involving the gums and tissues supporting
 - periodontitis
 - local infection
 - irritation from brushing or dental appliances
-- trauma
+- traumatic injury
 - mouth ulcers
-- inflammatory disease
+- inflammatory disorder
 
 
 **Source:** [MedlinePlus: Oral Health](https://medlineplus.gov/dentalhealth.html)
@@ -7548,7 +7438,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 - periodontitis
 - aggressive brushing
 - smoking or tobacco use
-- trauma
+- traumatic injury
 - naturally thin gum tissue
 
 
@@ -7561,7 +7451,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 - gum recession from periodontitis
 - aggressive brushing
 - tobacco use
-- trauma
+- traumatic injury
 - age-related tissue changes
 
 
@@ -7619,12 +7509,12 @@ These entries describe common symptoms involving the gums and tissues supporting
 - normal pigmentation
 - racial or familial variation
 - smoking
-- medication effects
+- adverse drug effect
 - post-inflammatory pigmentation
 
 **Rare Causes**
 
-- systemic disease
+- chronic systemic disease
 
 
 **Source:** [MedlinePlus: Oral Health](https://medlineplus.gov/dentalhealth.html)
@@ -7652,7 +7542,7 @@ These entries describe common symptoms involving the gums and tissues supporting
 
 - persistent trauma
 - a dental or gum infection
-- inflammatory disease
+- inflammatory disorder
 - tobacco
 - a precancerous lesion
 - oral cancer
@@ -7676,7 +7566,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - inflammation of the dental pulp
 - a dental abscess
 - gum disease
-- trauma
+- traumatic injury
 - exposed tooth roots
 
 
@@ -7763,7 +7653,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - a dental abscess
 - advanced gum disease
 - a cracked tooth
-- trauma
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Oral Health](https://medlineplus.gov/dentalhealth.html)
@@ -7798,7 +7688,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 **Common Causes**
 
 - periodontitis with bone loss
-- injury
+- traumatic injury
 - a dental abscess
 - teeth grinding
 - an erupting or displaced tooth
@@ -7811,7 +7701,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 **Common Causes**
 
 - tooth decay
-- trauma
+- traumatic injury
 - a pre-existing crack
 - large fillings
 - enamel defects
@@ -7824,7 +7714,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 
 **Common Causes**
 
-- trauma
+- traumatic injury
 - tooth decay
 - enamel wear
 - teeth grinding
@@ -7837,7 +7727,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 **Common Causes**
 
 - biting hard objects
-- trauma
+- traumatic injury
 - teeth grinding
 - large fillings
 - weakened tooth structure
@@ -7861,7 +7751,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 
 - cement failure
 - decay under the crown
-- trauma
+- traumatic injury
 - damage to the supporting tooth
 
 
@@ -7873,7 +7763,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - dental abscess
 - trapped food
 - gum disease
-- injury
+- traumatic injury
 - an erupting tooth
 
 
@@ -7945,7 +7835,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - surface staining
 - tartar
 - an old filling
-- trauma
+- traumatic injury
 - enamel defects
 
 
@@ -7957,7 +7847,7 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - normal dentin showing through translucent enamel
 - tobacco or food staining
 - plaque or tartar
-- aging
+- physiologic aging
 - enamel erosion
 - some medicines
 
@@ -8009,8 +7899,8 @@ These entries describe common symptoms involving the teeth and the tissues immed
 - tooth loss
 - a new filling or crown
 - jaw-joint problems
-- swelling
-- trauma
+- edema
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Oral Health](https://medlineplus.gov/dentalhealth.html)
@@ -8040,12 +7930,18 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- muscle strain
-- poor posture
+- cervical muscle strain
+- postural strain
 - cervical spondylosis
-- disc disease
-- injury
-- arthritis
+- cervical intervertebral disc degeneration
+- traumatic injury
+- cervical osteoarthritis
+
+**Less Common Causes**
+
+- spinal epidural abscess
+- vertebral osteomyelitis
+- cervical spine malignancy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8053,9 +7949,9 @@ These are patient-language descriptions. The causes are possible explanations, n
 
 **Common Causes**
 
-- muscle strain
-- poor posture
-- prolonged positioning
+- cervical muscle strain
+- postural strain
+- sustained static posture
 - cervical spondylosis
 
 Meningitis is a concern if fever or severe headache is also present.
@@ -8078,11 +7974,11 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
-- cervical facet irritation
-- spondylosis
-- disc disease
-- injury
+- cervical muscle strain
+- cervical facet arthropathy
+- cervical spondylosis
+- cervical intervertebral disc degeneration
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8101,9 +7997,9 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
-- prolonged device or computer use
-- disc disease
+- cervical muscle strain
+- sustained neck flexion
+- cervical intervertebral disc degeneration
 - cervical spondylosis
 
 
@@ -8112,11 +8008,11 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle tension
-- stress
-- poor posture
-- overuse
-- cervical strain
+- myofascial pain syndrome
+- anxiety disorder
+- postural strain
+- repetitive strain injury
+- cervical muscle strain
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8124,10 +8020,10 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
-- exercise
-- prolonged posture
-- viral illness
+- cervical muscle strain
+- exercise-induced muscle strain
+- sustained static posture
+- viral infection
 - myofascial pain
 
 
@@ -8136,10 +8032,10 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- acute muscle strain
+- acute cervical muscle strain
 - torticollis
-- awkward sleeping position
-- sudden movement
+- postural strain from awkward sleeping position
+- acute cervical muscle strain from sudden movement
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8157,10 +8053,10 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
+- cervical muscle strain
 - cervical spondylosis
 - tension headache
-- disc or facet disease
+- cervical disc degeneration or facet arthropathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8168,9 +8064,9 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
+- cervical muscle strain
 - torticollis
-- facet-joint pain
+- cervical facet arthropathy
 - cervical radiculopathy
 
 
@@ -8179,10 +8075,10 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle strain
+- cervical muscle strain
 - cervical spondylosis
-- cervical disc disease
-- nerve-root irritation
+- cervical intervertebral disc degeneration
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8191,7 +8087,7 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - cervical radiculopathy from disc herniation
-- foraminal stenosis or cervical spondylosis
+- cervical foraminal stenosis or cervical spondylosis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8200,6 +8096,8 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - cervical nerve-root compression or radiculopathy
+- cervical disc herniation
+- brachial plexopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8208,8 +8106,8 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - cervical radiculopathy
-- nerve compression
-- spinal-cord disease
+- cervical radiculopathy
+- cervical myelopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8217,7 +8115,9 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- cervical radiculopathy and peripheral nerve disorder
+- cervical radiculopathy or brachial plexopathy
+- cervical disc herniation
+- cervical myelopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8226,7 +8126,7 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - cervical radiculopathy
-- disc disease
+- cervical intervertebral disc degeneration
 - foraminal stenosis
 
 
@@ -8236,8 +8136,8 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - cervical radiculopathy
-- cervical spinal disease
-- peripheral nerve compression
+- cervical spondylotic myelopathy
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8255,7 +8155,9 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- cervical myelopathy or spinal-cord compression and peripheral neuropathy
+- cervical myelopathy
+- spinal-cord compression
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8273,7 +8175,9 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- cervical spinal-cord compression or myelopathy and inflammatory
+- cervical spinal-cord compression
+- cervical myelopathy
+- inflammatory myelopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8283,7 +8187,7 @@ Meningitis is a concern if fever or severe headache is also present.
 
 - cervical myelopathy
 - spinal-cord compression
-- neurological disease
+- cervical myelopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8323,7 +8227,7 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - postural strain
-- muscle tension
+- cervical myofascial pain syndrome
 - cervical spondylosis
 
 
@@ -8332,8 +8236,8 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- muscle or ligament strain
-- disc injury
+- cervical muscle or ligament strain
+- cervical disc herniation
 - cervical radiculopathy
 
 
@@ -8344,8 +8248,8 @@ Meningitis is a concern if fever or severe headache is also present.
 
 - muscle strain
 - ligament sprain
-- overuse
-- improper technique
+- repetitive strain injury
+- exercise-related cervical muscle strain
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8354,9 +8258,9 @@ Meningitis is a concern if fever or severe headache is also present.
 **Common Causes**
 
 - whiplash
-- muscle or ligament injury
+- cervical muscle or ligament injury
 - cervical fracture
-- disc injury
+- cervical disc herniation
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8364,10 +8268,10 @@ Meningitis is a concern if fever or severe headache is also present.
 
 **Common Causes**
 
-- soft-tissue injury
-- fracture
-- disc injury
-- ligament injury
+- cervical soft-tissue injury
+- cervical fracture
+- cervical disc herniation
+- cervical ligament injury
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8377,8 +8281,8 @@ Meningitis is a concern if fever or severe headache is also present.
 
 - whiplash
 - muscle strain
-- ligament injury
-- disc injury
+- cervical ligament injury
+- cervical disc herniation
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8398,9 +8302,9 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- joint or tendon movement
-- degenerative cervical changes
-- normal joint cavitation
+- cervical joint or tendon movement
+- cervical spondylosis
+- joint cavitation
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8409,6 +8313,8 @@ It is often benign without other symptoms.
 **Common Causes**
 
 - cervical spondylosis and degenerative facet or disc disease
+- cervical facet arthropathy
+- cervical osteoarthritis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8416,10 +8322,10 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- muscle trigger point
-- strain
-- lymph-node inflammation
-- local infection
+- myofascial trigger point
+- cervical muscle strain
+- cervical lymphadenitis
+- cellulitis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8427,11 +8333,11 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- enlarged lymph node
-- infection
-- inflamed cyst
-- thyroid inflammation
-- salivary-gland disease
+- cervical lymphadenitis
+- bacterial lymphadenitis
+- epidermoid cyst
+- thyroiditis
+- sialadenitis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8439,8 +8345,8 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- viral infection
-- throat infection
+- viral upper-respiratory infection
+- pharyngitis
 - dental infection
 - bacterial lymphadenitis
 
@@ -8452,8 +8358,8 @@ It is often benign without other symptoms.
 
 - muscle strain
 - thyroiditis
-- throat or laryngeal disease
-- lymph-node or salivary-gland inflammation
+- pharyngitis or laryngitis
+- cervical lymphadenitis or sialadenitis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8462,9 +8368,9 @@ It is often benign without other symptoms.
 **Common Causes**
 
 - thyroiditis
-- local muscle pain
-- lymph-node disease
-- throat inflammation
+- cervical myofascial pain syndrome
+- cervical lymphadenitis
+- pharyngitis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8472,10 +8378,10 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- TMJ disorder
-- dental disease
-- muscle tension
-- referred cardiac pain
+- temporomandibular-joint disorder
+- dental infection
+- myofascial pain syndrome
+- myocardial ischemia
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -8483,8 +8389,8 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- muscle tension
-- poor posture
+- myofascial pain syndrome
+- postural strain
 - cervical spondylosis
 - myofascial pain
 
@@ -8496,8 +8402,8 @@ It is often benign without other symptoms.
 
 - cervicogenic headache
 - tension headache
-- muscle strain
-- cervical joint disease
+- cervical muscle strain
+- cervical facet arthropathy
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -8507,7 +8413,7 @@ It is often benign without other symptoms.
 
 - cervicogenic headache
 - occipital neuralgia
-- upper-cervical joint or muscle disease
+- upper-cervical facet arthropathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8535,13 +8441,14 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- vestibular disorders
-- positional vertigo
-- medication effects
+- vestibular neuritis
+- benign paroxysmal positional vertigo
+- medication-induced dizziness
 
 **Less Common Causes**
 
-- vascular or cervical neurological disorders
+- vertebrobasilar insufficiency
+- cervical myelopathy
 
 
 **Source:** [MedlinePlus: Dizziness and Vertigo](https://medlineplus.gov/dizzinessandvertigo.html)
@@ -8549,9 +8456,9 @@ It is often benign without other symptoms.
 
 **Common Causes**
 
-- position-related musculoskeletal pain
-- arthritis
-- disc disease
+- postural strain
+- cervical osteoarthritis
+- cervical intervertebral disc degeneration
 
 Persistent unexplained night pain can occasionally indicate infection or malignancy.
 
@@ -8561,13 +8468,14 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 
 **Common Causes**
 
-- muscle or inflammatory pain
-- severe degenerative disease
+- myofascial pain
+- inflammatory arthritis
+- cervical spondylosis
 
 **Less Common Causes**
 
-- infection
-- inflammatory disease or malignancy
+- spinal epidural abscess
+- rheumatoid arthritis or cervical spine malignancy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8575,11 +8483,11 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 
 **Common Causes**
 
-- chronic muscle or postural pain
+- myofascial pain syndrome
 - cervical spondylosis
-- disc disease
-- facet disease
-- inflammatory disorders
+- cervical intervertebral disc degeneration
+- cervical facet arthropathy
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8587,8 +8495,8 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 
 **Common Causes**
 
-- recurrent muscle strain
-- poor ergonomics
+- recurrent cervical muscle strain
+- postural strain
 - cervical spondylosis
 - myofascial pain
 
@@ -8598,18 +8506,25 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 
 **Common Causes**
 
-- viral illness
-- a severe throat or deep-neck infection
+- viral meningitis
+- retropharyngeal abscess
 - meningitis
+
+**Less Common Causes**
+
+- meningococcal meningitis
+- spinal epidural abscess
+- retropharyngeal abscess
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
 **“My neck is stiff and I have a severe headache.”**
 
 **Common Causes**
 
-- muscle or tension headache and migraine
-- importantly
-- meningitis or subarachnoid hemorrhage must also be considered
+- tension-type headache
+- migraine
+- meningitis
+- subarachnoid hemorrhage
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -8618,10 +8533,10 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 **Common Causes**
 
 - tonsillitis
-- a deep-neck infection
-- thyroid inflammation or enlargement
-- reflux-related irritation
-- a structural neck lesion
+- retropharyngeal abscess
+- thyroiditis or goiter
+- laryngopharyngeal reflux
+- laryngeal neoplasm
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8629,12 +8544,12 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 
 **Common Causes**
 
-- swollen lymph nodes from infection
+- cervical lymphadenitis
 - thyroiditis
-- salivary-gland infection
+- sialadenitis
 - cellulitis
-- an inflamed cyst
-- deep-neck infection
+- epidermoid cyst
+- retropharyngeal abscess
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8645,7 +8560,7 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 - pharyngitis
 - tonsillitis
 - cervical lymphadenitis
-- deep-neck infection
+- retropharyngeal abscess
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8654,9 +8569,14 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 **Common Causes**
 
 - cervical fracture
-- ligament injury
-- disc injury
+- cervical ligament injury
+- cervical disc herniation
 - severe muscle spasm
+
+**Less Common Causes**
+
+- cervical spinal-cord injury
+- atlantoaxial fracture or dislocation
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -8665,43 +8585,8 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 **Common Causes**
 
 - severe spinal-cord compression
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My voice is hoarse.”**
-
-**Common Causes**
-
-
-- laryngitis
-- voice overuse
-- reflux
-- smoking
-- vocal-cord nodules or polyps
-- vocal-cord paralysis
-- neurological disease
-- laryngeal cancer
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My throat hurts.”**
-
-**Common Causes**
-
-
-- viral infection
-- streptococcal infection
-- tonsillitis
-- postnasal drip
-- reflux
-- allergies
-- dry-air or smoke irritation
-
-**Less Common Causes**
-
-- a deep-neck infection
+- cervical myelopathy
+- transverse myelitis
 
 
 
@@ -8711,67 +8596,14 @@ Persistent unexplained night pain can occasionally indicate infection or maligna
 **Common Causes**
 
 
-- viral infection
-- bacterial throat or dental infection
-- skin infection
-- inflammatory disease
+- viral upper-respiratory infection
+- bacterial pharyngitis or dental infection
+- cellulitis
+- autoimmune lymphadenitis
 
 **Less Common Causes**
 
 - lymphoma
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“I feel like I am choking.”**
-
-**Common Causes**
-
-
-- food obstruction
-- swallowing dysfunction
-- reflux
-- anxiety or panic
-- throat swelling
-- allergic reaction
-- airway disease
-
-Sudden throat or tongue swelling with breathing difficulty is an emergency.
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My throat itches.”**
-
-**Common Causes**
-
-
-- allergies
-- postnasal drip
-- viral infection
-- dry air
-- smoke
-- reflux
-- medication reaction
-
-
-
-**Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
-**“My voice box or throat hurts.”**
-
-**Common Causes**
-
-
-- laryngitis
-- voice overuse
-- reflux
-- infection
-- trauma
-- vocal-cord lesions
-
-**Less Common Causes**
-
-- laryngeal cancer
 
 
 
@@ -8781,43 +8613,12 @@ Sudden throat or tongue swelling with breathing difficulty is an emergency.
 **Common Causes**
 
 
-- an enlarged lymph node
+- cervical lymphadenopathy
 - thyroid nodule
-- cyst
-- infection
-- salivary-gland disease
-- cancer
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My throat burns.”**
-
-**Common Causes**
-
-
-- reflux
-- infection
-- allergies
-- dry tissues
-- smoking
-- medication effects
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My throat feels dry.”**
-
-**Common Causes**
-
-
-- dehydration
-- mouth breathing
-- medications
-- dry air
-- smoking
-- anxiety
-- Sjögren syndrome
+- epidermoid cyst
+- cervical lymphadenitis
+- sialadenitis
+- head-and-neck squamous cell carcinoma
 
 
 
@@ -8830,9 +8631,15 @@ Sudden throat or tongue swelling with breathing difficulty is an emergency.
 - goiter
 - thyroiditis
 - Graves disease
-- iodine imbalance
-- thyroid nodules
-- thyroid cancer
+- iodine-deficiency or iodine-induced goiter
+- thyroid nodule
+- thyroid carcinoma
+
+**Less Common Causes**
+
+- Hashimoto thyroiditis
+- toxic multinodular goiter
+- thyroid lymphoma
 
 
 
@@ -8842,44 +8649,15 @@ Sudden throat or tongue swelling with breathing difficulty is an emergency.
 **Common Causes**
 
 
-- a benign cyst
+- thyroid cyst
 - colloid nodule
-- thyroid inflammation
-- adenoma
-- thyroid cancer
+- thyroiditis
+- follicular thyroid adenoma
+- thyroid carcinoma
 
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“My throat feels tight.”**
-
-**Common Causes**
-
-
-- reflux
-- anxiety
-- allergic swelling
-- infection
-- vocal-cord dysfunction
-- thyroid enlargement
-- an obstruction
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
-**“I have white patches in my throat.”**
-
-**Common Causes**
-
-
-- tonsillitis
-- streptococcal infection
-- oral candidiasis
-- tonsil stones
-- infectious mononucleosis
-- dehydration
-
-
 ### Important neck warning patterns
 
 Neck pain after significant trauma, neck pain with new arm or leg weakness, difficulty walking, loss of bladder or bowel control, or severe neck stiffness with fever, confusion, rash, or severe headache requires urgent medical assessment. A persistent unexplained neck mass or progressively worsening pain also deserves evaluation.
@@ -8893,11 +8671,6 @@ Neck pain after significant trauma, neck pain with new arm or leg weakness, diff
 - Spinal-cord dysfunction from cervical disease → Cervical myelopathy
 - Wry neck → Torticollis
 - Neck-origin headache → Cervicogenic headache
-
-
-
-
-**Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
 ## Heart and Blood Circulation
 
 
@@ -8906,14 +8679,15 @@ Neck pain after significant trauma, neck pain with new arm or leg weakness, diff
 **Common Causes**
 
 
-- anxiety or panic
-- caffeine
+- panic disorder
+- stimulant-induced palpitations
 - fever
 - anemia
 - dehydration
 - hyperthyroidism
-- medication effects
-- cardiac arrhythmias such as atrial fibrillation or supraventricular tachycardia
+- medication-induced tachycardia
+- atrial fibrillation
+- supraventricular tachycardia
 
 
 
@@ -8923,14 +8697,14 @@ Neck pain after significant trauma, neck pain with new arm or leg weakness, diff
 **Common Causes**
 
 
-- awareness of a normal heartbeat during stress or exercise
-- anxiety
-- caffeine
+- physiologic awareness of cardiac activity
+- panic disorder
+- stimulant-induced palpitations
 - fever
 - anemia
-- thyroid disease
-- medication effects
-- an abnormal heart rhythm
+- hyperthyroidism
+- medication-induced tachycardia
+- cardiac arrhythmia
 
 
 
@@ -8941,13 +8715,13 @@ Neck pain after significant trauma, neck pain with new arm or leg weakness, diff
 
 
 - venous insufficiency
-- prolonged standing or sitting
-- medication effects
+- dependent edema from prolonged standing or sitting
+- medication-induced edema
 - heart failure
-- kidney disease
-- liver disease
-- lymphatic obstruction
-- a blood clot when swelling is sudden and one-sided
+- chronic kidney disease
+- cirrhosis
+- lymphedema
+- deep-vein thrombosis when swelling is sudden and one-sided
 
 
 
@@ -8957,12 +8731,12 @@ Neck pain after significant trauma, neck pain with new arm or leg weakness, diff
 **Common Causes**
 
 
-- heart failure
-- lung disease
-- obesity-related breathing problems
-- sleep apnea
-- reflux
-- anxiety
+- congestive heart failure
+- chronic lung disease
+- obesity hypoventilation syndrome
+- obstructive sleep apnea
+- gastroesophageal reflux disease
+- panic disorder
 
 New or severe breathlessness while lying flat needs prompt assessment.
 
@@ -8974,13 +8748,13 @@ New or severe breathlessness while lying flat needs prompt assessment.
 **Common Causes**
 
 
-- cold exposure
+- environmental cold exposure
 - Raynaud phenomenon
-- reduced arterial blood flow
-- venous or circulatory disease
+- peripheral arterial disease
+- chronic venous insufficiency
 - anemia
 - hypothyroidism
-- nerve dysfunction
+- peripheral neuropathy
 
 
 
@@ -8990,7 +8764,9 @@ New or severe breathlessness while lying flat needs prompt assessment.
 **Common Causes**
 
 
-- acute blockage of arterial blood flow or severe vascular spasm
+- acute limb ischemia
+- arterial vasospasm
+- arterial embolism
 
 This is an emergency symptom.
 
@@ -9004,7 +8780,7 @@ This is an emergency symptom.
 
 - orthostatic hypotension
 - dehydration
-- medication effects
+- medication-induced orthostatic hypotension
 - anemia
 
 **Source:** [MedlinePlus: Fainting](https://medlineplus.gov/ency/article/003092.htm)
@@ -9012,10 +8788,10 @@ This is an emergency symptom.
 
 **Common Causes**
 
-- premature beats
-- anxiety
-- caffeine
-- an abnormal heart rhythm
+- premature atrial contractions or premature ventricular contractions
+- panic disorder
+- stimulant-induced palpitations
+- cardiac arrhythmia
 
 **Source:** [MedlinePlus: Heart Palpitations](https://www.medlineplus.gov/ency/article/003081.htm)
 **“My legs swell after I stand for a long time.”**
@@ -9024,23 +8800,27 @@ This is an emergency symptom.
 
 - dependent edema
 - venous insufficiency
-- medication effects
-- prolonged standing
+- medication-induced edema
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My feet look blue.”**
 
 **Common Causes**
 
-- cold exposure
-- venous circulation problems
+- environmental cold exposure
+- chronic venous insufficiency
 - peripheral arterial disease
 
 **Less Common Causes**
 
-- cardiopulmonary disease
+- pulmonary hypertension
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://www.medlineplus.gov/peripheralarterialdisease.html)
+
+### Important heart and circulation warning patterns
+
+Chest pressure or pain, severe breathlessness, fainting, new one-sided weakness, sudden cold or blue extremity, or palpitations with dizziness requires urgent or emergency assessment.
+
 ## Upper Abdomen
 
 These entries describe symptoms a patient may feel in the upper part of the abdomen, including the area beneath the ribs and around the stomach.
@@ -9049,13 +8829,13 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- indigestion
+- functional dyspepsia
 - gastritis
 - peptic ulcer disease
-- reflux
-- gallbladder disease
+- gastroesophageal reflux disease
+- cholelithiasis or cholecystitis
 - pancreatitis
-- muscle strain
+- abdominal-wall muscle strain
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9063,11 +8843,11 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- muscle strain
-- gallbladder or liver disease
-- stomach or bowel problems
-- kidney disease
-- pleurisy
+- abdominal-wall muscle strain
+- cholecystitis or hepatitis
+- gastritis or enteritis
+- nephrolithiasis or pyelonephritis
+- pleuritis
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9077,10 +8857,10 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 - gallstones
 - cholecystitis
-- liver disease
-- peptic or bowel disease
-- muscle strain
-- right-lower-lung disease
+- hepatitis
+- peptic ulcer disease or colitis
+- abdominal-wall muscle strain
+- right-lower-lobe pneumonia
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9088,11 +8868,11 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- stomach or bowel disease
-- spleen enlargement or injury
-- left kidney disease
-- muscle strain
-- lower-lung or chest-wall conditions
+- gastritis or colitis
+- splenomegaly or splenic injury
+- nephrolithiasis
+- abdominal-wall muscle strain
+- left-lower-lobe pneumonia or chest-wall strain
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9100,11 +8880,11 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- GERD
+- gastroesophageal reflux disease
 - gastritis
 - peptic ulcer disease
 - functional dyspepsia
-- medication-related stomach irritation
+- nonsteroidal-anti-inflammatory-drug-induced gastritis
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9112,13 +8892,13 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- indigestion
-- gas
-- reflux
-- stomach distension
-- gallbladder disease
+- functional dyspepsia
+- intestinal gas
+- gastroesophageal reflux disease
+- gastric distension
+- cholelithiasis
 - constipation
-- abdominal-wall muscle tension
+- abdominal-wall myofascial pain syndrome
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9126,11 +8906,11 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- swallowed air
-- indigestion
+- aerophagia
+- functional dyspepsia
 - food intolerance
-- delayed stomach emptying
-- reflux
+- gastroparesis
+- gastroesophageal reflux disease
 - constipation
 
 
@@ -9141,14 +8921,14 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 - functional dyspepsia
 - gastritis
-- delayed stomach emptying
-- reflux
+- gastroparesis
+- gastroesophageal reflux disease
 - peptic ulcer disease
 - pregnancy
 
 **Less Common Causes**
 
-- obstruction
+- gastric outlet obstruction
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9158,9 +8938,9 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 - pancreatitis
 - peptic ulcer disease
-- gallbladder disease
-- aortic disease
-- referred spinal or muscle pain
+- cholecystitis
+- abdominal aortic aneurysm
+- thoracic radiculopathy or abdominal-wall muscle strain
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9170,12 +8950,12 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 - gastritis
 - peptic ulcer disease
-- gallbladder disease
+- cholecystitis
 - pancreatitis
 - gastroenteritis
 - bowel obstruction
-- pregnancy
-- medication effects
+- hyperemesis gravidarum
+- medication-induced nausea and vomiting
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9186,8 +8966,8 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 - cholecystitis
 - cholangitis
 - pancreatitis
-- liver infection
-- gastrointestinal infection
+- hepatic abscess
+- gastroenteritis
 - pneumonia
 
 
@@ -9196,14 +8976,14 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- gallbladder disease
+- cholelithiasis
 - peptic ulcer disease
 - pancreatitis
 - functional dyspepsia
 
 **Less Common Causes**
 
-- reduced intestinal blood flow
+- mesenteric ischemia
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9213,9 +8993,9 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 - gastritis
 - peptic ulcer disease
-- gallbladder disease
+- cholecystitis
 - pancreatitis
-- muscle strain
+- abdominal-wall muscle strain
 
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -9223,10 +9003,10 @@ These entries describe symptoms a patient may feel in the upper part of the abdo
 
 **Common Causes**
 
-- heart disease
-- reflux
-- gallbladder disease
-- lung disease
+- myocardial ischemia
+- gastroesophageal reflux disease
+- cholecystitis
+- pulmonary embolism
 
 Emergency assessment may be needed.
 
@@ -9244,10 +9024,10 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- excess intestinal gas
+- intestinal gas
 - constipation
 - food intolerance
-- IBS
+- irritable bowel syndrome
 - celiac disease
 - ascites
 - bowel obstruction
@@ -9263,9 +9043,9 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 - gastroenteritis
 - food poisoning
-- IBS
+- irritable bowel syndrome
 - constipation
-- menstruation
+- dysmenorrhea
 - inflammatory bowel disease
 - bowel obstruction
 
@@ -9278,15 +9058,15 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- indigestion
+- functional dyspepsia
 - gastroenteritis
 - gastritis
-- peptic ulcer
-- gallstones
+- peptic ulcer disease
+- cholelithiasis
 - appendicitis
 - pancreatitis
-- kidney stones
-- UTI
+- nephrolithiasis
+- urinary-tract infection
 - bowel obstruction
 
 
@@ -9298,9 +9078,9 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- swallowed air
-- carbonated drinks
-- GERD
+- aerophagia
+- carbonated-beverage-induced gastric distension
+- gastroesophageal reflux disease
 - gastritis
 - functional dyspepsia
 
@@ -9313,12 +9093,12 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- low fiber or fluid intake
-- inactivity
-- medications
-- IBS
+- low-fiber diet or dehydration
+- physical inactivity
+- medication-induced constipation
+- irritable bowel syndrome
 - hypothyroidism
-- neurological disease
+- autonomic neuropathy
 - bowel obstruction
 
 
@@ -9332,9 +9112,9 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 - gastroenteritis
 - food poisoning
-- medications
+- medication-induced diarrhea
 - food intolerance
-- IBS
+- irritable bowel syndrome
 - inflammatory bowel disease
 - malabsorption
 
@@ -9347,11 +9127,11 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- diet
-- swallowed air
+- high-FODMAP diet
+- aerophagia
 - constipation
 - lactose intolerance
-- IBS
+- irritable bowel syndrome
 - malabsorption
 
 
@@ -9363,12 +9143,12 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- overeating
-- GERD
+- gastric overdistension
+- gastroesophageal reflux disease
 - gastritis
 - peptic ulcer
-- medications
-- gallbladder disease
+- medication-induced dyspepsia
+- cholelithiasis
 
 
 
@@ -9383,9 +9163,9 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 - food poisoning
 - pregnancy
 - migraine
-- medications
+- medication-induced nausea
 - motion sickness
-- gastrointestinal disease
+- gastritis or gastroesophageal reflux disease
 
 
 
@@ -9400,9 +9180,9 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 - food poisoning
 - pregnancy
 - migraine
-- medications
+- medication-induced vomiting
 - bowel obstruction
-- intracranial disease
+- increased intracranial pressure
 
 
 
@@ -9413,11 +9193,11 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 
 
 
-- peptic ulcer
+- peptic ulcer disease
 - gastritis
 - esophageal varices
-- esophageal tear
-- upper-GI malignancy
+- Mallory-Weiss tear
+- gastric or esophageal carcinoma
 
 
 
@@ -9429,14 +9209,14 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 **Common Causes**
 
 
-- eating quickly
-- stomach expansion
-- carbonated drinks
-- alcohol
-- reflux
-- nerve irritation
-- medications
-- brain or metabolic disease
+- aerophagia
+- gastric distension
+- carbonated-beverage-induced gastric distension
+- alcohol intoxication
+- gastroesophageal reflux disease
+- phrenic neuropathy
+- medication-induced hiccups
+- increased intracranial pressure or metabolic acidosis
 
 
 
@@ -9446,12 +9226,12 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 **Common Causes**
 
 
-- GERD
-- a hiatal hernia
+- gastroesophageal reflux disease
+- hiatal hernia
 - obesity
 - pregnancy
-- delayed stomach emptying
-- certain foods or medicines
+- gastroparesis
+- medication-induced reflux
 
 
 
@@ -9461,13 +9241,13 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 **Common Causes**
 
 
-- infection
-- gastrointestinal disease
+- gastroenteritis
+- gastritis or peptic ulcer disease
 - depression
-- medications
-- cancer
-- liver or kidney disease
-- altered taste or smell
+- medication-induced anorexia
+- advanced malignancy
+- cirrhosis or chronic kidney disease
+- dysgeusia or anosmia
 
 
 
@@ -9477,10 +9257,10 @@ Sudden severe upper-abdominal pain, pain spreading to the back or chest, vomitin
 **Common Causes**
 
 
-- bleeding in the upper digestive tract
-- iron supplements
-- bismuth medicines
-- certain foods
+- upper gastrointestinal hemorrhage
+- iron-induced stool discoloration
+- bismuth-induced stool discoloration
+- dietary stool discoloration
 
 Black tarry stool with weakness, dizziness, or vomiting blood requires urgent assessment.
 
@@ -9492,12 +9272,12 @@ Black tarry stool with weakness, dizziness, or vomiting blood requires urgent as
 **Common Causes**
 
 
-- infection
-- inflammation
-- muscle strain
-- injury
+- gastroenteritis or peritonitis
+- visceral inflammation
+- abdominal-wall muscle strain
+- abdominal contusion
 - appendicitis
-- gallbladder disease
+- cholecystitis
 
 
 
@@ -9509,10 +9289,10 @@ Black tarry stool with weakness, dizziness, or vomiting blood requires urgent as
 
 - constipation
 - dehydration
-- medications
+- medication-induced constipation
 - pelvic-floor dysfunction
 - bowel obstruction
-- neurological disease
+- pelvic-floor neuropathy
 
 
 
@@ -9524,10 +9304,10 @@ Black tarry stool with weakness, dizziness, or vomiting blood requires urgent as
 
 - food intolerance
 - food allergy
-- IBS
+- irritable bowel syndrome
 - celiac disease
-- reflux
-- gallbladder disease
+- gastroesophageal reflux disease
+- cholelithiasis
 
 
 
@@ -9537,7 +9317,7 @@ Black tarry stool with weakness, dizziness, or vomiting blood requires urgent as
 
 **Common Causes**
 
-- excess intestinal gas
+- intestinal gas
 - constipation
 - food intolerance
 - pregnancy
@@ -9546,9 +9326,14 @@ Black tarry stool with weakness, dizziness, or vomiting blood requires urgent as
 
 - ascites
 - bowel obstruction
-- abdominal mass
+- intra-abdominal neoplasm
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
+
+### Important abdominal warning patterns
+
+Sudden severe or worsening abdominal pain, a rigid abdomen, persistent vomiting, vomiting blood, black or bloody stool, fainting, severe dehydration, jaundice, or inability to pass stool or gas requires urgent medical assessment.
+
 ## Face
 
 These entries describe common symptoms a patient may notice in the face, cheeks, jaw area, or facial skin.
@@ -9557,12 +9342,18 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- sinus disease
-- dental disease
+- sinusitis
+- dental infection
 - migraine
 - temporomandibular-joint disorder
-- nerve pain
-- skin or soft-tissue infection
+- trigeminal neuralgia
+- cellulitis
+
+**Less Common Causes**
+
+- giant-cell arteritis
+- osteomyelitis
+- cutaneous squamous cell carcinoma
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9570,7 +9361,7 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- dental disease
+- dental infection
 - sinusitis
 - migraine
 - trigeminal neuralgia
@@ -9586,9 +9377,14 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 - dental infection
 - sinusitis
 - facial injury
-- salivary-gland disease
+- sialadenitis
 - temporomandibular-joint disorder
-- muscle strain
+- masticatory muscle strain
+
+**Less Common Causes**
+
+- sialolithiasis
+- osteomyelitis of the maxilla or mandible
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9597,11 +9393,11 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 **Common Causes**
 
 - temporomandibular-joint disorder
-- dental disease
-- muscle strain
+- dental infection
+- masticatory muscle strain
 - arthritis
-- infection
-- referred pain
+- osteomyelitis
+- myocardial ischemia
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9610,12 +9406,17 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 **Common Causes**
 
 - dental abscess
-- sinus infection
-- salivary-gland disease
-- allergy
-- infection
-- trauma
-- kidney disease
+- sinusitis
+- sialadenitis
+- allergic reaction
+- cellulitis
+- traumatic injury
+
+**Less Common Causes**
+
+- angioedema
+- nephrotic syndrome
+- salivary-gland neoplasm
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9624,9 +9425,13 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 **Common Causes**
 
 - dental infection
-- allergic swelling
-- salivary-gland obstruction or infection
-- facial infection
+- angioedema
+- sialolithiasis or sialadenitis
+- cellulitis
+
+**Less Common Causes**
+
+- cavernous sinus thrombosis
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9634,9 +9439,9 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- nerve compression or injury
-- migraine aura
-- dental procedures
+- facial-nerve injury
+- migraine with aura
+- iatrogenic nerve injury
 - shingles
 - multiple sclerosis
 - stroke
@@ -9647,11 +9452,15 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- nerve irritation
-- migraine aura
-- anxiety or hyperventilation
-- dental nerve irritation
-- neurological disease
+- trigeminal neuropathy
+- migraine with aura
+- hyperventilation syndrome
+- iatrogenic nerve injury
+- multiple sclerosis
+
+**Less Common Causes**
+
+- brainstem lesion
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9662,7 +9471,6 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 - Bell palsy
 - stroke
 - facial-nerve injury
-- brain disease
 - shingles affecting the facial nerve
 
 
@@ -9673,9 +9481,11 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 - stroke
 - Bell palsy
-- facial-nerve disease
-- brain disease
-- muscle or nerve disorders
+- myasthenia gravis
+
+**Less Common Causes**
+
+- brainstem tumor
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9683,7 +9493,7 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- facial-nerve palsy
+- Bell palsy
 - stroke
 - facial injury
 
@@ -9693,11 +9503,13 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- facial-nerve irritation
 - hemifacial spasm
-- stress
-- medication effects
-- neurological disease
+- medication-induced movement disorder
+
+**Less Common Causes**
+
+- multiple sclerosis
+- brainstem lesion
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9705,14 +9517,19 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- heat
-- emotion
-- alcohol
+- heat-induced vasodilation
+- alcohol-induced flushing
 - rosacea
 - menopause
-- medications
-- allergy
-- endocrine disorders
+- medication-induced flushing
+- urticaria
+- hyperthyroidism
+
+**Less Common Causes**
+
+- carcinoid syndrome
+- pheochromocytoma
+- systemic mastocytosis
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9724,9 +9541,14 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 - eczema
 - contact dermatitis
 - rosacea
-- allergy
-- infection
-- lupus
+- urticaria
+- viral exanthem
+- systemic lupus erythematosus
+
+**Less Common Causes**
+
+- dermatomyositis
+- cutaneous lupus erythematosus
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -9738,8 +9560,8 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 - erysipelas
 - shingles
 - rosacea
-- allergic inflammation
-- trauma
+- contact dermatitis
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9747,11 +9569,16 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 **Common Causes**
 
-- a cyst
+- epidermoid cyst
 - lipoma
-- swollen gland
-- abscess
-- benign growth or skin tumor
+- lymphadenopathy
+- cutaneous abscess
+- benign neoplasm
+
+**Less Common Causes**
+
+- salivary-gland neoplasm
+- lymphoma
 
 
 **Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
@@ -9760,9 +9587,9 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 **Common Causes**
 
 - migraine
-- sinus disease
+- sinusitis
 - trigeminal neuralgia
-- infection
+- meningitis
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -9772,15 +9599,20 @@ These entries describe common symptoms a patient may notice in the face, cheeks,
 
 - dental infection
 - sinusitis
-- skin or soft-tissue infection
-- salivary-gland infection
+- cellulitis
+- sialadenitis
+
+**Less Common Causes**
+
+- cavernous sinus thrombosis
+- osteomyelitis
+
+
+**Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
 
 ### Important face warning patterns
 
 Sudden facial drooping, facial weakness with arm weakness or speech difficulty, rapidly spreading facial swelling, facial swelling with breathing difficulty, severe facial pain with fever, or facial injury with vision changes requires urgent medical assessment.
-
-
-**Source:** [MedlinePlus: Face Pain](https://medlineplus.gov/ency/article/003027.htm)
 ## Rectum and Anorectal Region
 
 These entries cover symptoms around the rectum, anus, and perianal skin.
@@ -9794,12 +9626,19 @@ These entries cover symptoms around the rectum, anus, and perianal skin.
 - hemorrhoids
 - anal fissure
 - diverticular disease
-- infection
+- infectious disease
 - inflammatory bowel disease
 - polyps
 - proctitis
-- infection or trauma
+- perianal infection
+- anorectal trauma
 - colorectal cancer
+
+**Less Common Causes**
+
+- angiodysplasia
+- ischemic colitis
+- colorectal polyposis syndrome
 
 Bright-red blood often comes from the anus or lower bowel, while black tarry stool can indicate upper-digestive bleeding. The amount, color, and associated symptoms matter.
 
@@ -9817,7 +9656,8 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 - inflammatory bowel disease
 - polyps
 - proctitis
-- infection or trauma
+- anorectal infection
+- anorectal trauma
 - colorectal cancer
 
 
@@ -9828,12 +9668,13 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 
 - a perianal abscess
 - thrombosed external hemorrhoid
-- infected cyst
-- inflamed anal gland
+- infected epidermoid cyst
+- anal gland abscess
 
 **Less Common Causes**
 
-- a tumor
+- hidradenitis suppurativa
+- anal carcinoma
 
 
 **Source:** [MedlinePlus: Anorectal Abscess](https://medlineplus.gov/ency/article/001519.htm)
@@ -9843,8 +9684,13 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 
 - an anal fistula
 - a ruptured perianal abscess
-- infected skin disease
+- perianal cellulitis
 - Crohn disease involving the perianal region
+
+**Less Common Causes**
+
+- hidradenitis suppurativa
+- anorectal carcinoma
 
 
 **Source:** [MedlinePlus: Anorectal Abscess](https://medlineplus.gov/ency/article/001519.htm)
@@ -9852,11 +9698,11 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 
 **Common Causes**
 
-- moisture or friction
-- fungal infection
-- dermatitis
+- frictional dermatitis or intertrigo
+- cutaneous candidiasis
+- contact dermatitis
 - psoriasis
-- hemorrhoidal irritation
+- hemorrhoids
 - pinworms when the itching is mainly perianal
 
 
@@ -9871,9 +9717,9 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 - perianal abscess
 - proctitis
 - inflammatory bowel disease
-- infection
-- trauma
-- muscle spasm
+- sexually transmitted proctitis
+- anorectal trauma
+- levator ani syndrome
 
 
 **Source:** [MedlinePlus: Rectal Bleeding](https://medlineplus.gov/ency/article/007741.htm)
@@ -9883,11 +9729,11 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 
 - an anal fissure
 - hemorrhoids
-- hard stool
+- fecal impaction
 - constipation
 - proctitis
 - inflammatory bowel disease
-- infection
+- sexually transmitted proctitis
 - pelvic-floor spasm
 
 
@@ -9897,11 +9743,11 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 **Common Causes**
 
 - hemorrhoids
-- moisture or friction
-- eczema or contact dermatitis
-- fungal infection
+- frictional dermatitis or intertrigo
+- eczematous contact dermatitis
+- cutaneous candidiasis
 - pinworms
-- poor hygiene
+- irritant dermatitis from fecal soiling
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -9909,17 +9755,17 @@ Bright-red blood often comes from the anus or lower bowel, while black tarry sto
 
 **Common Causes**
 
-- an external hemorrhoid
+- external hemorrhoid
 - thrombosed hemorrhoid
-- skin tag
-- abscess
+- fibroepithelial anal polyp
+- perianal abscess
 - anal wart
 - rectal prolapse
-- cyst
+- epidermoid cyst
 
 **Less Common Causes**
 
-- a tumor
+- anal carcinoma or rectal carcinoma
 
 
 **Source:** [MedlinePlus: Rectal Bleeding](https://medlineplus.gov/ency/article/007741.htm)
@@ -9935,6 +9781,11 @@ New or persistent protrusion should be medically assessed.
 
 
 **Source:** [MedlinePlus: Rectal Prolapse](https://www.medlineplus.gov/ency/article/001132.htm)
+
+### Important anorectal warning patterns
+
+Heavy or persistent rectal bleeding, black stool, severe anal pain with fever, rapidly enlarging painful swelling, inability to pass stool, or tissue that remains prolapsed requires urgent assessment.
+
 ## Kidneys, Bladder and Urinary Tract
 
 **“There is blood in my urine.”**
@@ -9943,13 +9794,19 @@ New or persistent protrusion should be medically assessed.
 
 
 
-- UTI
-- kidney stones
-- kidney disease
+- urinary-tract infection
+- nephrolithiasis
+- chronic kidney disease
 - glomerulonephritis
-- trauma
-- prostate disease
-- bladder or kidney cancer
+- urinary-tract trauma
+- benign prostatic hyperplasia or prostatitis
+- urothelial carcinoma or renal cell carcinoma
+
+**Less Common Causes**
+
+- IgA nephropathy
+- renal papillary necrosis
+- polycystic kidney disease
 
 Visible blood in the urine should be medically assessed, even if it is painless or occurs only once.
 
@@ -9962,12 +9819,18 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 
 
 
-- UTI
+- urinary-tract infection
 - urethritis
 - sexually transmitted infection
 - prostatitis
 - vaginal irritation
-- urinary stones
+- nephrolithiasis
+
+**Less Common Causes**
+
+- interstitial cystitis
+- chemical urethritis
+- vulvovaginal candidiasis
 
 
 
@@ -9978,12 +9841,18 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 
 
 
-- high fluid intake
-- diabetes
-- UTI
+- physiologic polyuria from high fluid intake
+- diabetes mellitus
+- urinary-tract infection
 - overactive bladder
-- diuretics
-- prostate enlargement
+- diuretic-induced polyuria
+- benign prostatic hyperplasia
+
+**Less Common Causes**
+
+- diabetes insipidus
+- hypercalcemia
+- pregnancy
 
 
 
@@ -9995,11 +9864,11 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 
 
 
-- UTI
+- urinary-tract infection
 - overactive bladder
-- bladder irritation
-- stones
-- prostate disease
+- cystitis
+- urolithiasis
+- benign prostatic hyperplasia
 
 
 
@@ -10008,12 +9877,12 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 
 **Common Causes**
 
-- an enlarged prostate
+- benign prostatic hyperplasia
 - urethral narrowing
-- medicines
-- constipation
-- nerve-related bladder dysfunction
-- anxiety or pelvic-floor spasm
+- medication-induced urinary retention
+- fecal impaction
+- neurogenic bladder
+- pelvic-floor dysfunction
 
 
 
@@ -10022,12 +9891,12 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 
 **Common Causes**
 
-- an enlarged prostate
+- benign prostatic hyperplasia
 - urethral stricture
-- bladder-muscle weakness
-- neurological disease
-- medicines
-- urinary obstruction
+- detrusor underactivity
+- neurogenic bladder
+- medication-induced urinary retention
+- bladder outlet obstruction
 
 
 
@@ -10037,12 +9906,18 @@ Visible blood in the urine should be medically assessed, even if it is painless 
 **Common Causes**
 
 - acute urinary retention from an enlarged prostate
-- urethral blockage
-- stones
-- medicines
-- severe constipation
-- nerve-related bladder dysfunction
-- postoperative swelling
+- urethral stricture
+- urolithiasis
+- medication-induced urinary retention
+- fecal impaction
+- neurogenic bladder
+- postoperative urinary retention
+
+**Less Common Causes**
+
+- neurogenic bladder
+- cauda equina syndrome
+- urethral malignancy
 
 Inability to urinate with lower-abdominal pain requires urgent assessment.
 
@@ -10053,10 +9928,10 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 
 **Common Causes**
 
-- an enlarged prostate
-- urethral narrowing
-- bladder-muscle weakness
-- neurological disease
+- benign prostatic hyperplasia
+- urethral stricture
+- detrusor underactivity
+- neurogenic bladder
 - pelvic-organ prolapse
 - urinary retention
 
@@ -10072,9 +9947,15 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 - overflow from urinary retention
 - pelvic-floor weakness
 - pregnancy or childbirth-related changes
-- urinary infection
-- prostate disease
-- neurological disease
+- urinary-tract infection
+- benign prostatic hyperplasia
+- neurogenic bladder
+
+**Less Common Causes**
+
+- multiple sclerosis
+- spinal-cord injury
+- cauda equina syndrome
 
 
 
@@ -10084,13 +9965,13 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 **Common Causes**
 
 - urge incontinence
-- urinary infection
+- urinary-tract infection
 - overactive bladder
-- mobility or cognitive problems
+- functional incontinence from dementia or impaired mobility
 - pelvic-floor weakness
-- prostate disease
+- benign prostatic hyperplasia
 - diabetes
-- neurological disease
+- neurogenic bladder
 
 
 
@@ -10099,16 +9980,16 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 
 **Common Causes**
 
-- urinary infection
-- dehydration
+- urinary-tract infection
+- dehydration-related concentrated urine
 - concentrated urine
-- medicines
-- kidney stones
-- vaginal discharge mixing with urine
+- medication effect
+- nephrolithiasis
+- vulvovaginitis with discharge contamination
 
 **Less Common Causes**
 
-- kidney disease
+- renal disease
 
 
 
@@ -10119,10 +10000,10 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 
 - cystitis
 - bladder pain syndrome
-- urinary infection
-- urinary stones
+- cystitis
+- urolithiasis
 - urinary retention
-- pelvic-organ disease
+- pelvic-organ prolapse
 
 
 
@@ -10131,11 +10012,11 @@ Inability to urinate with lower-abdominal pain requires urgent assessment.
 
 **Common Causes**
 
-- kidney stones
-- kidney infection
-- urinary obstruction
-- kidney inflammation
-- muscle strain
+- nephrolithiasis
+- pyelonephritis
+- hydronephrosis from urinary obstruction
+- glomerulonephritis
+- lumbar muscle strain
 
 
 Fever, vomiting, or severe pain requires prompt assessment.
@@ -10155,11 +10036,11 @@ Inability to urinate, visible blood in the urine, fever with side or back pain, 
 
 **Common Causes**
 
-- viral infection
-- bacterial infection
-- throat or dental infection
-- skin infection
-- inflammatory disease
+- viral upper-respiratory infection
+- bacterial lymphadenitis
+- pharyngitis or dental infection
+- cellulitis
+- sarcoidosis
 
 **Less Common Causes**
 
@@ -10171,11 +10052,11 @@ Inability to urinate, visible blood in the urine, fever with side or back pain, 
 
 **Common Causes**
 
-- a recent viral illness
+- viral upper-respiratory infection
 - tonsillitis
 - pharyngitis
 - dental infection
-- ear infection or bacterial lymphadenitis
+- otitis media or bacterial lymphadenitis
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -10183,11 +10064,11 @@ Inability to urinate, visible blood in the urine, fever with side or back pain, 
 
 **Common Causes**
 
-- a reactive lymph node
-- skin infection
-- hidradenitis
-- cyst
-- breast disease
+- reactive axillary lymphadenopathy
+- cellulitis
+- hidradenitis suppurativa
+- epidermoid cyst
+- mastitis or breast carcinoma
 - lymphoma
 
 Persistent, hard, fixed, enlarging, or unexplained lymph-node swelling—especially with fever, night sweats, or weight loss—should be medically assessed.
@@ -10198,77 +10079,77 @@ Persistent, hard, fixed, enlarging, or unexplained lymph-node swelling—especia
 
 **Common Causes**
 
-- reactive lymph-node enlargement
-- viral or bacterial infection
-- thyroid or salivary-gland disease
+- reactive cervical lymphadenopathy
+- viral upper-respiratory infection or bacterial lymphadenitis
+- thyroiditis or sialadenitis
 
 **Less Common Causes**
 
 - lymphoma
-- metastatic cancer
+- metastatic carcinoma
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“The glands under my jaw are swollen.”**
 
 **Common Causes**
 
-- viral infection
+- viral upper-respiratory infection
 - dental infection
-- throat infection
-- salivary-gland inflammation
+- pharyngitis
+- sialadenitis
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“The glands behind my ears are swollen.”**
 
 **Common Causes**
 
-- viral infection
-- ear infection
-- scalp infection
+- viral upper-respiratory infection
+- otitis media
+- tinea capitis or bacterial folliculitis
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“My groin glands are swollen.”**
 
 **Common Causes**
 
-- skin infection
+- cellulitis
 - sexually transmitted infection
-- lower-limb infection
+- lower-limb cellulitis
 
 **Less Common Causes**
 
 - lymphoma
-- metastatic cancer
+- metastatic carcinoma
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“My glands are painful when I touch them.”**
 
 **Common Causes**
 
-- acute viral infection
-- bacterial infection
-- local inflammation
+- acute viral upper-respiratory infection
+- bacterial lymphadenitis
+- reactive lymphadenitis
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“My glands have been swollen for several weeks.”**
 
 **Common Causes**
 
-- persistent infection
-- inflammatory disease
+- chronic infection
+- sarcoidosis
 
 **Less Common Causes**
 
 - lymphoma
-- other malignancy
+- metastatic carcinoma
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“I have swollen glands and night sweats.”**
 
 **Common Causes**
 
-- infection
-- inflammatory disease
+- tuberculosis or Epstein-Barr virus infection
+- sarcoidosis
 
 **Less Common Causes**
 
@@ -10290,39 +10171,19 @@ Persistent, hard, fixed, enlarging, or unexplained lymph-node swelling—especia
 **Common Causes**
 
 - dental infection
-- throat infection
-- viral infection
-- salivary-gland inflammation
-
-**Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
-**“The glands behind my ears are swollen.”**
-
-**Common Causes**
-
-- scalp infection
-- ear infection
-- viral infection
-- skin inflammation
+- pharyngitis
+- viral upper-respiratory infection
+- sialadenitis
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“My groin glands are painful.”**
 
 **Common Causes**
 
-- leg or skin infection
+- lower-limb cellulitis
 - sexually transmitted infection
-- genital infection
+- genital tract infection
 - bacterial lymphadenitis
-
-**Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
-**“My glands have been swollen for weeks.”**
-
-**Common Causes**
-
-- persistent infection
-- autoimmune disease
-- medication reaction
-- lymphoma
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 ## Breast
@@ -10333,16 +10194,16 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- hormonal or cyclical breast pain
-- cysts
+- cyclical mastalgia
+- breast cyst
 - fibrocystic change
-- muscle or chest-wall pain
-- trauma
-- infection
+- chest-wall muscle strain
+- breast contusion
+- mastitis
 
 **Less Common Causes**
 
-- cancer
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10350,12 +10211,12 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- menstrual hormonal changes
+- cyclical mastalgia
 - pregnancy
 - fibrocystic change
-- medications
-- a poorly fitting bra
-- chest-wall pain
+- medication-induced mastalgia
+- mechanical breast pain from an ill-fitting bra
+- chest-wall muscle strain
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10363,12 +10224,12 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- cyst
-- infection
-- trauma
+- breast cyst
+- mastitis
+- breast contusion
 - localized fibrocystic change
-- chest-wall pain
-- malignancy
+- chest-wall muscle strain
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10376,12 +10237,12 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- menstrual hormonal changes
+- cyclical mastalgia
 - pregnancy
 - lactation
-- cyst
+- breast cyst
 - fibrocystic change
-- infection
+- mastitis
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10389,10 +10250,10 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- hormonal changes
+- hormonal breast hypertrophy
 - pregnancy
-- breast enlargement
-- fluid retention
+- macromastia
+- breast edema
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10400,11 +10261,11 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- hormonal changes
-- pregnancy or lactation
-- infection
-- cyst
-- trauma
+- hormonal breast hypertrophy
+- pregnancy-associated breast changes or lactation
+- mastitis
+- breast cyst
+- breast contusion
 - inflammatory breast cancer
 
 
@@ -10413,12 +10274,12 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- infection
+- mastitis
 - abscess
-- cyst
-- hematoma
-- edema
-- a tumor or inflammatory breast cancer
+- breast cyst
+- breast hematoma
+- breast edema
+- inflammatory breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10426,10 +10287,10 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- weight gain
+- adiposity-related breast enlargement
 - pregnancy
-- hormonal changes
-- medications
+- hormonal breast hypertrophy
+- medication-induced breast enlargement
 - puberty
 
 
@@ -10438,10 +10299,10 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- weight loss
-- hormonal changes
-- aging
-- postpartum changes
+- weight-loss-associated breast atrophy
+- hormonal breast atrophy
+- age-related breast involution
+- postpartum breast involution
 
 
 **Source:** [MedlinePlus: Breast Diseases](https://medlineplus.gov/breastdiseases.html)
@@ -10449,12 +10310,12 @@ These patient-language descriptions may apply to women or men. Causes can differ
 
 **Common Causes**
 
-- cyst
+- breast cyst
 - fibroadenoma
-- fibrocystic change
+- fibrocystic breast change
 - fat necrosis
-- infection or abscess
-- breast cancer
+- mastitis or breast abscess
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10463,8 +10324,8 @@ These patient-language descriptions may apply to women or men. Causes can differ
 **Common Causes**
 
 - fibrocystic breast changes
-- multiple cysts
-- normal nodular breast tissue
+- multiple breast cysts
+- benign nodular breast tissue
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10473,7 +10334,7 @@ These patient-language descriptions may apply to women or men. Causes can differ
 **Common Causes**
 
 - fibroadenoma
-- cyst
+- breast cyst
 
 Mobility alone cannot exclude malignancy.
 
@@ -10486,8 +10347,8 @@ Mobility alone cannot exclude malignancy.
 - fibrosis
 - fibroadenoma
 - fat necrosis
-- calcified lesion
-- breast cancer
+- breast calcification
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10495,12 +10356,12 @@ Mobility alone cannot exclude malignancy.
 
 **Common Causes**
 
-- cyst
-- hormonal breast change
-- infection
-- abscess
-- trauma
-- malignancy
+- breast cyst
+- cyclical mastalgia
+- mastitis
+- breast abscess
+- breast contusion
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10509,7 +10370,7 @@ Mobility alone cannot exclude malignancy.
 **Common Causes**
 
 - fibroadenoma
-- cyst
+- breast cyst
 
 Breast cancer can also be painless.
 
@@ -10519,12 +10380,12 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- enlarged lymph node
+- axillary lymphadenopathy
 - accessory breast tissue
-- breast-tail lesion
-- cyst
-- infection
-- malignancy
+- axillary tail breast lesion
+- epidermoid cyst
+- lymphadenitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10532,12 +10393,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- reactive lymph node
-- skin infection
-- hidradenitis
-- cyst
+- reactive axillary lymphadenopathy
+- hidradenitis suppurativa
+- epidermoid cyst
 - lymphoma
-- breast cancer
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Lump](https://medlineplus.gov/ency/article/003155.htm)
@@ -10545,11 +10405,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- friction
-- dermatitis
-- infection
-- breastfeeding trauma
-- hormonal changes
+- mechanical nipple irritation
+- contact dermatitis
+- mastitis
+- breastfeeding-related nipple trauma
+- hormonal mastalgia
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10557,11 +10417,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- breastfeeding
-- friction
-- eczema or dermatitis
-- infection
-- hormonal sensitivity
+- breastfeeding-related nipple trauma
+- mechanical nipple irritation
+- eczematous dermatitis
+- mastitis
+- hormonal mastalgia
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10569,11 +10429,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- breastfeeding trauma
-- dryness
-- eczema
-- friction
-- infection
+- breastfeeding-related nipple trauma
+- xerosis cutis
+- eczematous dermatitis
+- mechanical nipple irritation
+- mastitis
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10583,8 +10443,8 @@ Breast cancer can also be painless.
 
 - eczema
 - contact dermatitis
-- irritation
-- infection
+- mechanical nipple irritation
+- mastitis
 
 **Rare Causes**
 
@@ -10596,11 +10456,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- irritation
-- dermatitis
-- breastfeeding trauma
-- infection
-- neuropathic pain
+- mechanical nipple irritation
+- contact dermatitis
+- breastfeeding-related nipple trauma
+- mastitis
+- intercostal neuralgia
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -10608,11 +10468,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- normal or congenital inversion
-- aging
-- duct changes
-- inflammation
-- breast cancer
+- congenital nipple inversion
+- age-related breast involution
+- mammary duct ectasia
+- mastitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10620,10 +10480,10 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- duct scarring
-- inflammation
+- mammary duct fibrosis
+- mastitis
 - breast mass
-- breast cancer
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10631,10 +10491,10 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- normal asymmetry
-- hormonal or structural changes
-- inflammation
-- an underlying breast lesion
+- developmental breast asymmetry
+- hormonal breast change
+- mastitis
+- breast mass
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10642,13 +10502,13 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- pregnancy or lactation
-- medications
-- hormonal disorders
+- pregnancy-associated lactation
+- medication-induced galactorrhea
+- hyperprolactinemia
 - duct ectasia
 - intraductal papilloma
-- infection
-- breast cancer
+- mastitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10657,10 +10517,10 @@ Breast cancer can also be painless.
 **Common Causes**
 
 - hyperprolactinemia
-- medications
-- pituitary disease
+- medication-induced hyperprolactinemia
+- pituitary prolactinoma
 - hypothyroidism
-- nipple stimulation
+- nipple-stimulation-induced galactorrhea
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10668,10 +10528,10 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- duct changes
+- mammary duct ectasia
 - intraductal papilloma
-- hormonal causes
-- breast cancer
+- hyperprolactinemia
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10681,8 +10541,8 @@ Breast cancer can also be painless.
 
 - intraductal papilloma
 - duct ectasia
-- trauma or inflammation
-- breast cancer
+- breast trauma or mastitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10690,9 +10550,9 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- breast infection
-- abscess
-- infected duct
+- mastitis
+- breast abscess
+- infected mammary duct
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10702,8 +10562,8 @@ Breast cancer can also be painless.
 
 - intraductal papilloma
 - duct ectasia
-- infection
-- an underlying breast lesion including malignancy
+- mastitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10712,9 +10572,9 @@ Breast cancer can also be painless.
 **Common Causes**
 
 - intraductal papilloma
-- duct disease
-- hormonal causes
-- breast cancer
+- mammary duct ectasia
+- hyperprolactinemia
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Nipple Discharge](https://www.medlineplus.gov/ency/article/001515.htm)
@@ -10724,8 +10584,8 @@ Breast cancer can also be painless.
 
 - mastitis
 - abscess
-- dermatitis
-- trauma
+- contact dermatitis
+- breast contusion
 
 **Less Common Causes**
 
@@ -10748,7 +10608,9 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- infection or inflammation and increased blood flow during lactation
+- lactational breast hyperemia
+- lactational mastitis
+- inflammatory breast cancer
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10756,11 +10618,11 @@ Breast cancer can also be painless.
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
-- allergy or contact dermatitis
-- fungal infection
-- inflammatory disease or Paget disease
+- allergic contact dermatitis
+- cutaneous candidiasis
+- inflammatory breast carcinoma or mammary Paget disease
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -10770,10 +10632,10 @@ Breast cancer can also be painless.
 
 - contact dermatitis
 - eczema
-- fungal infection
-- heat rash
+- cutaneous candidiasis
+- miliaria
 - shingles
-- inflammatory breast disease
+- inflammatory breast carcinoma
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -10783,7 +10645,7 @@ Breast cancer can also be painless.
 
 - eczema
 - contact dermatitis
-- infection
+- mastitis
 
 Persistent unilateral nipple eczema can indicate Paget disease.
 
@@ -10793,7 +10655,9 @@ Persistent unilateral nipple eczema can indicate Paget disease.
 
 **Common Causes**
 
-- eczema or dermatitis
+- eczematous dermatitis
+- mammary Paget disease
+- allergic contact dermatitis
 
 Persistent unilateral disease should be assessed to exclude Paget disease.
 
@@ -10803,10 +10667,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- edema
-- scarring
-- inflammation
-- breast cancer causing skin tethering
+- breast edema
+- breast scar tissue
+- mastitis
+- breast carcinoma with skin tethering
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10814,7 +10678,8 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- breast edema or inflammation (especially inflammatory breast cancer)
+- inflammatory breast cancer
+- breast lymphedema
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10824,7 +10689,7 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 - scar tissue
 - fat necrosis
-- an underlying breast tumor
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10832,10 +10697,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- normal contour variation
-- previous surgery or trauma
+- developmental breast contour variation
+- postoperative scar or breast trauma
 - fat necrosis
-- an underlying mass causing skin retraction
+- breast mass causing skin retraction
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10843,12 +10708,12 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- weight or hormonal changes
+- weight-related or hormonal breast change
 - pregnancy
-- aging
-- benign mass
-- previous surgery
-- breast cancer
+- physiologic aging
+- benign breast mass
+- postoperative breast change
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10856,12 +10721,12 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- normal asymmetry
+- developmental breast asymmetry
 - developmental differences
-- hormonal change
-- benign mass
-- infection
-- malignancy
+- hormonal breast change
+- benign breast mass
+- mastitis
+- breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10870,11 +10735,11 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - pregnancy
-- breast enlargement
-- thin skin
-- increased blood flow
-- inflammation
-- an underlying mass
+- breast hypertrophy
+- dermal atrophy
+- breast hyperemia
+- mastitis
+- breast mass
 
 
 **Source:** [MedlinePlus: Breast Diseases](https://medlineplus.gov/breastdiseases.html)
@@ -10882,9 +10747,9 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- trauma
-- anticoagulants
-- bleeding disorder
+- breast contusion
+- anticoagulant-associated bleeding
+- coagulopathy
 - fat necrosis
 
 **Rare Causes**
@@ -10897,9 +10762,9 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- trauma or hematoma
-- anticoagulants
-- bleeding disorder
+- breast trauma or hematoma
+- anticoagulant-associated bleeding
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Breast Diseases](https://medlineplus.gov/breastdiseases.html)
@@ -10907,11 +10772,11 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- trauma
-- infection
-- skin disease
-- pressure injury
-- advanced breast malignancy
+- breast trauma
+- mastitis
+- cutaneous ulceration
+- pressure ulcer
+- advanced breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -10919,8 +10784,8 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- infected hair follicle
-- skin abscess
+- bacterial folliculitis
+- cutaneous abscess
 - hidradenitis
 
 
@@ -10929,7 +10794,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- breast abscess and infected cyst
+- breast abscess
+- infected breast cyst
+- hidradenitis suppurativa
+- infected galactocele
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10937,10 +10805,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- poor latch
-- nipple trauma
-- engorgement
-- blocked milk duct
+- ineffective latch
+- breastfeeding-related nipple trauma
+- breast engorgement
+- mammary duct obstruction
 - mastitis
 - abscess
 
@@ -10950,7 +10818,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- breast engorgement and blocked milk duct
+- breast engorgement
+- mammary duct obstruction
+- galactocele
+- lactational mastitis
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10958,7 +10829,7 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- blocked duct
+- mammary duct obstruction
 - mastitis
 - galactocele
 - breast abscess
@@ -10969,7 +10840,9 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- mastitis and breast abscess
+- mastitis
+- breast abscess
+- inflammatory breast cancer
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10977,11 +10850,11 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- poor latch
-- infrequent feeding
-- duct obstruction
-- low milk supply
-- hormonal factors
+- ineffective latch
+- infrequent breastfeeding
+- mammary duct obstruction
+- insufficient lactation
+- endocrine dysfunction
 
 
 **Source:** [MedlinePlus: Breast Infection](https://medlineplus.gov/ency/article/001490.htm)
@@ -10989,7 +10862,7 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- lactation
+- physiologic lactation
 - pregnancy
 - nipple stimulation
 
@@ -11004,6 +10877,8 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - cyclical fibrocystic breast changes
+- breast cyst
+- fibroadenoma
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11012,8 +10887,8 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - breast cyst
-- fibrocystic change
-- hormonally responsive tissue
+- fibrocystic breast change
+- hormonally responsive breast tissue
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11021,11 +10896,11 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- hormonal tenderness
-- cyst
-- infection
-- trauma
-- chest-wall pain
+- cyclical mastalgia
+- breast cyst
+- mastitis
+- breast contusion
+- chest-wall muscle strain
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11033,10 +10908,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- musculoskeletal pain
+- chest-wall muscle strain
 - costochondritis
-- skin irritation
-- poorly fitting bra
+- contact dermatitis
+- mechanical breast pain from an ill-fitting bra
 - intertrigo
 
 
@@ -11046,9 +10921,9 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - intertrigo
-- fungal infection
-- friction
-- sweating
+- cutaneous candidiasis
+- mechanical friction
+- hyperhidrosis
 - contact dermatitis
 
 
@@ -11058,7 +10933,7 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - intertrigo
-- candidal infection
+- cutaneous candidiasis
 - contact dermatitis
 
 
@@ -11067,10 +10942,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- nerve compression or injury
-- surgery
-- trauma
-- neuropathy
+- intercostal neuropathy
+- postoperative nerve injury
+- breast trauma
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11078,10 +10953,10 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- hormonal changes
-- nerve irritation
-- pregnancy or lactation
-- chest-wall nerve pain
+- hormonal breast change
+- intercostal neuralgia
+- pregnancy-associated breast change
+- thoracic radiculopathy
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11089,14 +10964,14 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 
 **Common Causes**
 
-- hormonal mastalgia
-- cyst
-- nerve or chest-wall pain
-- trauma
+- cyclical mastalgia
+- breast cyst
+- intercostal neuralgia or chest-wall muscle strain
+- breast trauma
 
 **Less Common Causes**
 
-- infection or malignancy
+- mastitis or breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Pain](https://www.medlineplus.gov/ency/article/003152.htm)
@@ -11105,7 +10980,7 @@ Persistent unilateral disease should be assessed to exclude Paget disease.
 **Common Causes**
 
 - normal age-related involution
-- weight change
+- obesity-related breast enlargement or weight-loss-related breast atrophy
 - hormonal therapy
 
 A new lump, retraction, discharge, or skin change requires assessment.
@@ -11117,9 +10992,9 @@ A new lump, retraction, discharge, or skin change requires assessment.
 **Common Causes**
 
 - gynecomastia from hormonal changes
-- medications
-- liver or kidney disease
-- endocrine disorders
+- medication-induced gynecomastia
+- hepatic or renal disease
+- hypogonadism or hyperprolactinemia
 
 **Rare Causes**
 
@@ -11132,10 +11007,10 @@ A new lump, retraction, discharge, or skin change requires assessment.
 **Common Causes**
 
 - gynecomastia
-- cyst
+- breast cyst
 - lipoma
-- infection
-- male breast cancer (particularly with a hard unilateral mass)
+- mastitis
+- male breast carcinoma
 
 
 **Source:** [MedlinePlus: Breast Cancer](https://medlineplus.gov/breastcancer.html)
@@ -11143,10 +11018,10 @@ A new lump, retraction, discharge, or skin change requires assessment.
 
 **Common Causes**
 
-- duct disease
-- infection
-- papilloma
-- breast cancer
+- mammary duct ectasia
+- mastitis
+- intraductal papilloma
+- male breast carcinoma
 
 ### Important breast warning patterns
 
@@ -11175,13 +11050,13 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 
 **Common Causes**
 
-- injury
+- penile trauma
 - balanitis
-- urinary or sexually transmitted infection
-- ulcers or blisters
+- urethritis or sexually transmitted infection
+- genital ulcer disease or genital herpes
 - Peyronie disease
 - priapism
-- referred urinary or pelvic pain
+- referred pelvic pain
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11191,11 +11066,11 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 
 - balanitis
 - urethritis
-- urinary infection
+- urinary-tract infection
 - sexually transmitted infection
-- irritation
-- a small ulcer
-- a urinary stone
+- contact dermatitis
+- genital ulcer disease
+- urethral calculus
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11204,12 +11079,11 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 **Common Causes**
 
 - balanitis
-- infection
-- allergic reaction
-- injury
+- allergic contact dermatitis
+- penile trauma
 - paraphimosis
-- an insect bite
-- a blocked lymphatic vessel
+- arthropod bite
+- penile lymphedema
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11219,11 +11093,10 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 
 - balanitis
 - contact dermatitis
-- fungal infection
+- candidal balanitis
 - sexually transmitted infection
-- friction
-- irritant products
-- poor hygiene
+- mechanical penile irritation
+- irritant contact dermatitis
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11232,9 +11105,8 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 **Common Causes**
 
 - balanitis
-- infection
-- allergic reaction
-- injury
+- allergic contact dermatitis
+- penile trauma
 - paraphimosis
 
 
@@ -11244,10 +11116,10 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 **Common Causes**
 
 - phimosis
-- inflammation
-- scarring
-- infection
-- normal tightness in some children
+- balanitis
+- cicatricial phimosis
+- infectious balanitis
+- physiologic phimosis
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11256,6 +11128,8 @@ These entries describe symptoms a patient may notice in the penis or foreskin. P
 **Common Causes**
 
 - paraphimosis
+- penile edema
+- constricting foreskin ring
 
 This can restrict blood flow and requires urgent assessment.
 
@@ -11267,12 +11141,12 @@ This can restrict blood flow and requires urgent assessment.
 
 - urethritis from gonorrhea
 - chlamydia
-- urinary infection
+- urinary-tract infection
 - balanitis
 
 **Less Common Causes**
 
-- a foreign body or urinary-tract inflammation
+- urethral foreign body or urethritis
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11281,14 +11155,14 @@ This can restrict blood flow and requires urgent assessment.
 **Common Causes**
 
 - urethral injury
-- urinary or sexually transmitted infection
-- urinary stones
-- prostate or urinary-tract disease
-- recent instrumentation
+- urethritis or sexually transmitted infection
+- urolithiasis
+- prostatitis or urothelial disease
+- iatrogenic urethral trauma
 
 **Less Common Causes**
 
-- cancer
+- penile carcinoma
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11297,14 +11171,14 @@ This can restrict blood flow and requires urgent assessment.
 **Common Causes**
 
 - prostatitis
-- infection
-- trauma
-- prostate procedures
-- stones
+- urethritis
+- genital trauma
+- iatrogenic hematospermia after prostate procedures
+- seminal-vesicle calculi
 
 **Rare Causes**
 
-- malignancy
+- prostate carcinoma
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11312,12 +11186,12 @@ This can restrict blood flow and requires urgent assessment.
 
 **Common Causes**
 
-- urinary infection
+- urinary-tract infection
 - urethritis
 - sexually transmitted infection
 - prostatitis
-- irritation
-- urinary stones
+- contact dermatitis
+- urethral calculus
 
 
 **Source:** [MedlinePlus: Painful Urination](https://www.medlineplus.gov/ency/article/003145.htm)
@@ -11327,7 +11201,7 @@ This can restrict blood flow and requires urgent assessment.
 
 - herpes simplex
 - syphilis
-- friction or trauma
+- mechanical irritation or penile trauma
 - balanitis
 - contact dermatitis
 - fixed drug eruption
@@ -11338,13 +11212,13 @@ This can restrict blood flow and requires urgent assessment.
 
 **Common Causes**
 
-- a cyst
+- epidermoid cyst
 - genital wart
-- inflamed gland
-- scar tissue
+- paraurethral gland inflammation
+- penile fibrosis
 - Peyronie disease
-- benign growth
-- penile cancer
+- benign penile neoplasm
+- penile carcinoma
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11352,10 +11226,10 @@ This can restrict blood flow and requires urgent assessment.
 
 **Common Causes**
 
-- normal variation
+- physiologic penile curvature
 - Peyronie disease
-- injury
-- scar tissue
+- penile trauma
+- penile fibrosis
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11364,10 +11238,10 @@ This can restrict blood flow and requires urgent assessment.
 **Common Causes**
 
 - Peyronie disease
-- infection
-- injury
+- balanitis or urethritis
+- penile trauma
 - priapism
-- prolonged or abnormal erection
+- ischemic priapism
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11375,10 +11249,10 @@ This can restrict blood flow and requires urgent assessment.
 
 **Common Causes**
 
-- priapism from medications
-- blood disorders
-- drug use
-- trauma
+- medication-induced priapism
+- sickle cell disease
+- cocaine-associated priapism
+- penile trauma
 
 This requires urgent assessment.
 
@@ -11388,14 +11262,14 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- vascular disease
+- vasculogenic erectile dysfunction
 - diabetes
-- nerve disease
-- hormonal disorders
-- medications
+- neurogenic erectile dysfunction
+- hypogonadism
+- medication-induced erectile dysfunction
 - depression
 - anxiety
-- relationship or psychological factors
+- psychogenic erectile dysfunction
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11404,11 +11278,11 @@ This requires urgent assessment.
 **Common Causes**
 
 - erectile dysfunction
-- anxiety
-- medications
-- vascular disease
+- anxiety disorder
+- medication-induced erectile dysfunction
+- vasculogenic erectile dysfunction
 - diabetes
-- hormonal disorders
+- hypogonadism
 
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -11417,10 +11291,10 @@ This requires urgent assessment.
 **Common Causes**
 
 - Peyronie disease
-- scarring
+- penile fibrosis
 - erectile dysfunction
-- aging-related changes
-- previous injury
+- age-related penile atrophy
+- penile trauma
 
 ### Important penile warning patterns
 
@@ -11436,14 +11310,14 @@ These entries describe common symptoms a patient may notice in the testicles, sc
 
 **Common Causes**
 
-- injury
+- testicular trauma
 - epididymitis
 - orchitis
 - testicular torsion
-- hernia
-- kidney-stone pain
+- inguinal hernia
+- nephrolithiasis
 - varicocele
-- referred groin pain
+- referred inguinal pain
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11451,12 +11325,12 @@ These entries describe common symptoms a patient may notice in the testicles, sc
 
 **Common Causes**
 
-- infection
-- inflammation
-- injury
+- epididymo-orchitis
+- orchitis
+- bilateral testicular trauma
 - varicocele
-- medication effects
-- referred pain from the pelvis or lower back
+- medication-induced testicular pain
+- referred pain from the pelvis or lumbar spine
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11469,7 +11343,7 @@ These entries describe common symptoms a patient may notice in the testicles, sc
 - hydrocele
 - varicocele
 - hernia
-- injury or hematoma
+- scrotal trauma or hematoma
 - testicular torsion
 
 
@@ -11480,10 +11354,10 @@ These entries describe common symptoms a patient may notice in the testicles, sc
 
 - testicular torsion
 - epididymitis
-- hernia
-- injury
+- inguinal hernia
+- scrotal trauma
 - hydrocele
-- bleeding into the scrotum
+- scrotal hematoma
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11491,12 +11365,12 @@ These entries describe common symptoms a patient may notice in the testicles, sc
 
 **Common Causes**
 
-- an epididymal cyst
+- epididymal cyst
 - hydrocele
 - varicocele
-- infection
-- benign mass
-- testicular cancer
+- epididymitis or orchitis
+- adenomatoid tumor
+- testicular carcinoma
 
 A new lump within the testicle needs medical assessment.
 
@@ -11507,6 +11381,8 @@ A new lump within the testicle needs medical assessment.
 **Common Causes**
 
 - varicocele
+- nutcracker syndrome
+- testicular neoplasm
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11517,9 +11393,9 @@ A new lump within the testicle needs medical assessment.
 - varicocele
 - hydrocele
 - hernia
-- swelling
-- infection
-- a testicular mass
+- scrotal edema
+- epididymo-orchitis
+- testicular neoplasm
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11527,12 +11403,12 @@ A new lump within the testicle needs medical assessment.
 
 **Common Causes**
 
-- inflammation
-- injury
-- scar tissue
-- torsion-related damage
+- orchitis
+- testicular trauma
+- testicular fibrosis
+- ischemic testicular atrophy after torsion
 - calcification
-- testicular cancer
+- testicular carcinoma
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11540,13 +11416,13 @@ A new lump within the testicle needs medical assessment.
 
 **Common Causes**
 
-- normal asymmetry
+- physiologic testicular asymmetry
 - hydrocele
 - varicocele
-- infection
-- inflammation
-- injury
-- a testicular mass
+- epididymo-orchitis
+- orchitis
+- testicular trauma
+- testicular neoplasm
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11555,9 +11431,9 @@ A new lump within the testicle needs medical assessment.
 **Common Causes**
 
 - testicular torsion
-- protective muscle contraction
-- injury
-- normal variation
+- cremasteric retraction
+- testicular trauma
+- physiologic testicular position
 
 Sudden elevation with severe pain, nausea, or vomiting requires emergency assessment.
 
@@ -11567,11 +11443,11 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 **Common Causes**
 
-- bruising
-- hematoma
+- testicular contusion
+- scrotal hematoma
 - testicular rupture
-- epididymal injury
-- torsion
+- epididymal trauma
+- testicular torsion
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11579,11 +11455,11 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 **Common Causes**
 
-- kidney stones
-- hernia
+- nephrolithiasis
+- inguinal hernia
 - epididymitis
-- nerve irritation
-- lower-abdominal or pelvic disease
+- genitofemoral neuralgia
+- prostatitis or pelvic inflammatory disease
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11592,7 +11468,7 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 **Common Causes**
 
 - epididymitis
-- urinary infection
+- urinary-tract infection
 - urethritis
 - prostatitis
 - sexually transmitted infection
@@ -11614,11 +11490,11 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 **Common Causes**
 
-- nerve compression
-- injury
-- surgery
-- neuropathy
-- referred nerve symptoms from the back or groin
+- genitofemoral neuropathy
+- testicular trauma
+- iatrogenic nerve injury
+- peripheral neuropathy
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11626,12 +11502,12 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 **Common Causes**
 
-- aging
-- hormonal disorders
-- previous infection
+- age-related testicular atrophy
+- hypogonadism
+- prior epididymo-orchitis
 - varicocele
-- testicular injury
-- medications
+- testicular trauma
+- gonadotoxic medication effect
 - testicular atrophy
 
 
@@ -11640,13 +11516,13 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 **Common Causes**
 
-- low sperm production
+- oligospermia
 - varicocele
-- infection
-- hormonal disease
-- obstruction
-- genetic conditions
-- previous testicular injury
+- epididymo-orchitis
+- hypogonadism
+- obstructive azoospermia
+- genetic infertility
+- testicular trauma
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
@@ -11656,10 +11532,10 @@ Sudden elevation with severe pain, nausea, or vomiting requires emergency assess
 
 - intermittent torsion
 - varicocele
-- epididymal disease
+- epididymitis
 - hernia
-- kidney stones
-- nerve or referred pain
+- nephrolithiasis
+- genitofemoral neuralgia
 
 ### Important testicular warning patterns
 
@@ -11667,273 +11543,19 @@ Sudden severe testicular pain, sudden swelling, a high-riding or unusually posit
 
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
-### Additional vaginal patient complaints
-
-These entries describe symptoms a patient may notice in or around the vagina. Possible causes are differential possibilities, not diagnoses.
-
-**“My vagina is itchy.”**
-
-**Common Causes**
-
-- yeast infection
-- bacterial vaginosis
-- trichomoniasis
-- contact dermatitis
-- eczema
-- low estrogen after menopause
-- irritation from soaps or douches
-
-
-**Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
-**“My vagina is burning.”**
-
-**Common Causes**
-
-- yeast
-- irritation from soaps or products
-- contact dermatitis
-- low estrogen
-- urinary irritation
-- vulvodynia
-- pelvic-floor muscle pain
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vagina feels sore.”**
-
-**Common Causes**
-
-- infection
-- friction or trauma
-- vulvovaginal inflammation
-- low estrogen
-- genital ulcers
-- pelvic-floor muscle pain
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vagina feels dry.”**
-
-**Common Causes**
-
-- menopause or low estrogen
-- breastfeeding
-- some medicines
-- hormonal changes
-- inadequate arousal
-- anxiety
-- irritating soaps or products
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“Sex is painful.”**
-
-**Common Causes**
-
-- vaginal dryness
-- infection
-- pelvic-floor muscle spasm
-- endometriosis
-- pelvic inflammatory disease
-- ovarian disease
-- vulvodynia
-- vaginal or cervical trauma
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“It hurts when anything goes into my vagina.”**
-
-**Common Causes**
-
-- dryness
-- infection
-- pelvic-floor muscle spasm
-- vaginismus
-- vulvodynia
-- local inflammation
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I have unusual vaginal discharge.”**
-
-**Common Causes**
-
-- normal hormonal variation
-- bacterial vaginosis
-- yeast infection
-- trichomoniasis
-- cervicitis
-- low estrogen
-- a retained tampon
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vaginal discharge is thick and white.”**
-
-**Common Causes**
-
-- yeast infection
-- normal cycle-related mucus
-
-Itching and redness make yeast infection more likely but do not confirm it.
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vaginal discharge is yellow or green.”**
-
-**Common Causes**
-
-- trichomoniasis
-- gonorrhea
-- chlamydia
-- cervicitis
-- bacterial infection
-- a retained foreign body
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vaginal discharge smells bad.”**
-
-**Common Causes**
-
-- bacterial vaginosis
-- trichomoniasis
-- a retained tampon
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I am bleeding from my vagina when I am not having my period.”**
-
-**Common Causes**
-
-- hormonal contraception
-- ovulation
-- cervical or vaginal irritation
-- polyps
-- fibroids
-- infection
-- pregnancy-related bleeding
-- uterine
-- cervical or vaginal disease
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I bleed after sex.”**
-
-**Common Causes**
-
-- vaginal dryness or trauma
-- cervical ectropion
-- cervical polyp
-- vaginal or cervical infection
-- cervical precancer or cancer
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I have a sore or blister near my vagina.”**
-
-**Common Causes**
-
-- herpes simplex
-- friction
-- contact dermatitis
-- yeast infection
-- bacterial infection
-
-
-**Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
-**“There is a lump near my vaginal opening.”**
-
-**Common Causes**
-
-- a Bartholin cyst or abscess
-- an inflamed gland
-- cyst
-- skin tag
-- genital wart
-- ingrown hair
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“My vagina feels swollen.”**
-
-**Common Causes**
-
-- infection
-- allergic or irritant reaction
-- trauma
-- Bartholin cyst or abscess
-- vulvovaginal inflammation
-- pregnancy-related tissue changes
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I feel pressure or heaviness in my vagina.”**
-
-**Common Causes**
-
-- pelvic-organ prolapse
-- pregnancy
-- pelvic-floor weakness
-- pelvic mass
-- constipation
-- pelvic congestion
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“Something is bulging from my vagina.”**
-
-**Common Causes**
-
-- pelvic-organ prolapse involving the bladder
-- rectal or uterine prolapse
-- vaginal-wall prolapse
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I feel a vaginal lump.”**
-
-**Common Causes**
-
-- a cyst
-- prolapse
-- Bartholin cyst
-- benign growth
-- infection
-
-**Rare Causes**
-
-- a tumor
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
-**“I cannot keep a tampon in place.”**
-
-**Common Causes**
-
-- pelvic-organ prolapse
-- incorrect placement
-- vaginal shape variation or pelvic-floor changes
-
-### Important vaginal warning patterns
-
-Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic pain, fever with foul-smelling discharge, a painful swelling near the vaginal opening, pregnancy with bleeding or pain, or a persistent sore, lump, or unusual discharge requires medical assessment.
-
-
-**Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 ## Pelvis
 
 **“My pelvis hurts.”**
 
 **Common Causes**
 
-- muscle or ligament strain
-- sacroiliac-joint disease
-- hip disease
-- urinary disease
-- bowel disease
-- pelvic-floor problems
-- reproductive-organ disorders
+- pelvic muscle strain or sacroiliac ligament sprain
+- sacroiliitis
+- hip osteoarthritis
+- cystitis or urolithiasis
+- constipation or irritable bowel syndrome
+- pelvic-floor dysfunction
+- endometriosis or pelvic inflammatory disease
 
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
@@ -11945,8 +11567,8 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 - urinary retention
 - pelvic-organ prolapse
 - pregnancy
-- fibroids
-- ovarian or uterine disease
+- uterine leiomyomas
+- ovarian cyst or adenomyosis
 - pelvic-floor dysfunction
 
 
@@ -11955,11 +11577,17 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 
 **Common Causes**
 
-- a hernia
-- enlarged lymph node
-- cyst
-- urinary or reproductive-organ enlargement
-- abscess
+- inguinal or femoral hernia
+- pelvic lymphadenopathy
+- epidermoid cyst
+- bladder distension or uterine leiomyoma
+- pelvic abscess
+
+**Less Common Causes**
+
+- pelvic carcinoma
+- lymphocele
+- retroperitoneal tumor
 
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
@@ -11967,11 +11595,11 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 
 **Common Causes**
 
-- menstrual pain
-- urinary infection
+- dysmenorrhea
+- cystitis
 - constipation
-- pelvic-floor muscle pain
-- reproductive-organ disease
+- levator ani syndrome
+- endometriosis or pelvic inflammatory disease
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“I have pain on one side of my pelvis.”**
@@ -11979,18 +11607,26 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 **Common Causes**
 
 - ovarian cyst
-- ovulation
-- muscle strain
-- bowel or urinary disease
+- mittelschmerz
+- pelvic muscle strain
+- irritable bowel syndrome or cystitis
+- ectopic pregnancy
+- pelvic inflammatory disease
+
+**Less Common Causes**
+
+- ovarian torsion
+- ovarian carcinoma
+- ureteral obstruction
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My pelvis hurts when I walk.”**
 
 **Common Causes**
 
-- hip or sacroiliac-joint disease
-- muscle strain
-- pelvic-floor pain
+- hip osteoarthritis or sacroiliitis
+- pelvic muscle strain
+- levator ani syndrome
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My pelvis hurts during sex.”**
@@ -12000,7 +11636,13 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 - endometriosis
 - pelvic inflammatory disease
 - pelvic-floor dysfunction
-- ovarian disease
+- ovarian cyst
+
+**Less Common Causes**
+
+- pelvic adhesions
+- vulvodynia
+- ovarian carcinoma
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My pelvis feels heavy.”**
@@ -12010,7 +11652,14 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 - pelvic-organ prolapse
 - constipation
 - pregnancy
-- pelvic mass
+- pelvic neoplasm
+- uterine leiomyomas
+
+**Less Common Causes**
+
+- pelvic congestion syndrome
+- ovarian carcinoma
+- uterine carcinoma
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My pelvis hurts when I pass urine.”**
@@ -12018,8 +11667,10 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 **Common Causes**
 
 - urinary tract infection
-- bladder inflammation
-- urinary stones
+- cystitis
+- urolithiasis
+- pelvic-floor dysfunction
+- endometriosis
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My pelvis hurts when I pass stool.”**
@@ -12029,7 +11680,8 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 - constipation
 - pelvic-floor dysfunction
 - endometriosis
-- anorectal disease
+- hemorrhoids or anal fissure
+- inflammatory bowel disease
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“My lower pelvis hurts after exercise.”**
@@ -12037,51 +11689,15 @@ Heavy or unexplained vaginal bleeding, bleeding after menopause, severe pelvic p
 **Common Causes**
 
 - pelvic muscle strain
-- hip-flexor strain
+- iliopsoas strain
 - ovarian cyst
 - endometriosis
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
-**“I have pain on one side of my pelvis.”**
+### Important pelvic warning patterns
 
-**Common Causes**
+Sudden severe pelvic pain, pelvic pain with fainting or shoulder pain, fever with worsening pain, heavy bleeding, pregnancy or possible pregnancy with pain, or inability to pass urine or stool requires urgent assessment.
 
-- ovarian cyst
-- ovulation pain
-- ectopic pregnancy
-- pelvic infection
-
-**Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
-**“My pelvis feels heavy.”**
-
-**Common Causes**
-
-- pelvic-floor dysfunction
-- uterine fibroids
-- pelvic organ prolapse
-- constipation
-
-**Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
-**“My pelvis hurts when I pass urine.”**
-
-**Common Causes**
-
-- urinary tract infection
-- bladder inflammation
-- pelvic-floor dysfunction
-- endometriosis
-
-**Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
-**“My pelvis hurts when I pass stool.”**
-
-**Common Causes**
-
-- constipation
-- endometriosis
-- inflammatory bowel disease
-- pelvic-floor dysfunction
-
-**Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 ## Menstrual Symptoms
 
 These are patient-language descriptions. Causes vary with age, pregnancy status, contraception, lactation, and medical history.
@@ -12091,13 +11707,19 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 **Common Causes**
 
 - pregnancy
-- stress
-- weight change
-- excessive exercise
+- functional hypothalamic amenorrhea
+- low body weight or obesity
+- excessive exercise–associated hypothalamic amenorrhea
 - PCOS
-- thyroid disorder
+- hypothyroidism or hyperthyroidism
 - hyperprolactinemia
 - perimenopause
+
+**Less Common Causes**
+
+- premature ovarian insufficiency
+- Asherman syndrome
+- pituitary adenoma
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12107,12 +11729,12 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 - pregnancy
 - PCOS
-- stress
-- low body weight
-- excessive exercise
-- thyroid disease
+- functional hypothalamic amenorrhea
+- hypothalamic amenorrhea from low body mass index
+- exercise-induced hypothalamic amenorrhea
+- hypothyroidism or hyperthyroidism
 - hyperprolactinemia
-- ovarian dysfunction
+- ovarian insufficiency
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12122,11 +11744,11 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 - pregnancy
 - menopause
-- breastfeeding
+- lactational amenorrhea
 - hypothalamic amenorrhea
 - PCOS
-- ovarian insufficiency
-- pituitary or thyroid disorders
+- premature ovarian insufficiency
+- pituitary adenoma or thyroid disease
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12135,10 +11757,16 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 **Common Causes**
 
 - delayed puberty
-- constitutional delay
-- chromosomal or genetic conditions
-- reproductive-tract abnormalities
-- hypothalamic or pituitary disorders
+- constitutional delay of growth and puberty
+- chromosomal or genetic syndrome
+- Müllerian tract anomaly
+- hypothalamic or pituitary disorder
+
+**Less Common Causes**
+
+- Müllerian agenesis
+- androgen insensitivity syndrome
+- congenital adrenal hyperplasia
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12146,14 +11774,20 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- adolescence
+- pubertal anovulatory cycles
 - perimenopause
 - PCOS
-- stress
-- weight changes
-- thyroid disease
+- functional hypothalamic amenorrhea
+- obesity-related anovulation
+- hypothyroidism or hyperthyroidism
 - hyperprolactinemia
-- hormonal contraception
+- progestin- or estrogen-containing contraceptive use
+
+**Less Common Causes**
+
+- congenital adrenal hyperplasia
+- Cushing syndrome
+- premature ovarian insufficiency
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12161,12 +11795,12 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- ovulatory dysfunction
+- anovulatory uterine bleeding
 - fibroids
 - polyps
-- thyroid disorders
-- perimenopause
-- hormonal contraception
+- hypothyroidism or hyperthyroidism
+- perimenopausal anovulation
+- progestin- or estrogen-containing contraceptive use
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12175,10 +11809,10 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 **Common Causes**
 
 - PCOS
-- stress
-- excessive exercise
-- low body weight
-- thyroid disease
+- functional hypothalamic amenorrhea
+- excessive exercise–associated hypothalamic amenorrhea
+- hypothalamic amenorrhea from low body mass index
+- hypothyroidism or hyperthyroidism
 - hyperprolactinemia
 - perimenopause
 
@@ -12188,12 +11822,12 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- ovulatory dysfunction
-- stress
-- adolescence
+- anovulatory uterine bleeding
+- functional hypothalamic amenorrhea
+- pubertal anovulatory cycles
 - perimenopause
 - PCOS
-- thyroid disorders
+- hypothyroidism or hyperthyroidism
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12203,11 +11837,11 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 - fibroids
 - adenomyosis
-- ovulatory dysfunction
-- bleeding disorders
-- thyroid disease
-- medications
-- endometrial disease
+- anovulatory uterine bleeding
+- coagulopathy
+- hypothyroidism or hyperthyroidism
+- medication-induced uterine bleeding
+- endometrial hyperplasia
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12215,12 +11849,12 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- normal variation
-- hormonal contraception
-- low estrogen
-- stress
-- weight change
-- pregnancy-related bleeding mistaken for a period
+- physiologic menstrual variation
+- progestin- or estrogen-containing contraceptive use
+- hypoestrogenism
+- functional hypothalamic dysfunction
+- hypothalamic amenorrhea from low body mass index or obesity-related anovulation
+- pregnancy-related bleeding
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12228,12 +11862,12 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- hormonal contraception
+- progestin- or estrogen-containing contraceptive use
 - pregnancy
-- stress
-- low body weight
-- perimenopause
-- hormonal disorders
+- functional hypothalamic dysfunction
+- hypothalamic amenorrhea from low body mass index
+- perimenopausal transition
+- hypothyroidism or hyperthyroidism
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12244,10 +11878,10 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 - fibroids
 - adenomyosis
 - polyps
-- ovulatory dysfunction
+- anovulatory uterine bleeding
 - copper IUD
-- bleeding disorders
-- thyroid disease
+- coagulopathy
+- hypothyroidism or hyperthyroidism
 - pregnancy complications
 
 
@@ -12258,10 +11892,16 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 - fibroids
 - adenomyosis
-- ovulatory dysfunction
-- bleeding disorder
+- anovulatory uterine bleeding
+- coagulopathy
 - copper IUD
-- endometrial disease
+- endometrial hyperplasia
+
+**Less Common Causes**
+
+- von Willebrand disease
+- platelet disorder
+- endometrial carcinoma
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12271,8 +11911,8 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 - heavy menstrual bleeding from fibroids
 - adenomyosis
-- ovulatory dysfunction
-- bleeding disorder
+- anovulatory uterine bleeding
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12280,7 +11920,7 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- heavy menstrual bleeding
+- heavy menstrual bleeding from anovulatory uterine bleeding
 - fibroids
 - adenomyosis
 - miscarriage or pregnancy-related bleeding
@@ -12295,7 +11935,7 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Less Common Causes**
 
-- heavy menstrual bleeding
+- heavy menstrual bleeding from anovulatory uterine bleeding
 - uterine fibroids
 - adenomyosis
 
@@ -12305,8 +11945,10 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- older, oxidized menstrual blood
-- slow menstrual flow
+- retained oxidized menstrual blood
+- oligomenorrhea with slow uterine outflow
+- retained menstrual blood from cervical stenosis
+- endometriosis
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12314,7 +11956,7 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- older menstrual blood
+- retained oxidized menstrual blood
 - spotting
 
 
@@ -12323,8 +11965,8 @@ These are patient-language descriptions. Causes vary with age, pregnancy status,
 
 **Common Causes**
 
-- light menstrual flow and vaginal or cervical secretions mixed with blood
-- persistent abnormal discharge may indicate infection
+- hypomenorrhea with mixed cervical secretions
+- bacterial vaginosis or cervicitis
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12348,6 +11990,12 @@ Menstrual blood itself can have a characteristic odor.
 - adenomyosis
 - fibroids
 - pelvic inflammatory disease
+
+**Less Common Causes**
+
+- ovarian torsion
+- ectopic pregnancy
+- pelvic adhesions
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12390,8 +12038,8 @@ Menstrual blood itself can have a characteristic odor.
 - endometriosis
 - adenomyosis
 - fibroids
-- pelvic infection
-- ovarian pathology
+- pelvic inflammatory disease
+- ovarian cyst
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12405,6 +12053,12 @@ Menstrual blood itself can have a characteristic odor.
 - fibroids
 
 Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
+
+**Less Common Causes**
+
+- ovarian torsion
+- ectopic pregnancy
+- ruptured ovarian cyst
 
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
@@ -12424,9 +12078,9 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 **Common Causes**
 
 - dysmenorrhea
-- uterine contractions
+- dysmenorrhea-associated uterine contractions
 - endometriosis
-- musculoskeletal pain
+- lumbar muscle strain
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12434,9 +12088,9 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 **Common Causes**
 
-- referred pain from dysmenorrhea
+- dysmenorrhea-associated referred pain
 - endometriosis
-- pelvic-muscle pain
+- pelvic-floor myalgia
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12446,7 +12100,7 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 - endometriosis
 - pelvic-floor dysfunction
-- bowel disease
+- irritable bowel syndrome or inflammatory bowel disease
 
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
@@ -12457,7 +12111,7 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 - endometriosis
 - constipation
 - pelvic-floor dysfunction
-- anorectal disease
+- anal fissure or hemorrhoids
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12465,7 +12119,7 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 **Common Causes**
 
-- UTI
+- urinary-tract infection
 - endometriosis involving urinary structures
 - vulvar or vaginal irritation
 
@@ -12490,9 +12144,9 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 - hormonal contraception
 - polyps
 - fibroids
-- infection
+- cervicitis or endometritis
 - pregnancy-related bleeding
-- cervical or endometrial disease
+- cervical polyp or endometrial hyperplasia
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12504,9 +12158,9 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 - ovulatory dysfunction
 - polyps
 - fibroids
-- infection
+- cervicitis or endometritis
 - pregnancy
-- cervical or endometrial disease
+- cervical polyp or endometrial hyperplasia
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12515,6 +12169,8 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 **Common Causes**
 
 - ovulatory bleeding and hormonal fluctuations
+- cervical ectropion
+- endometrial polyp
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12524,8 +12180,8 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 - cervical ectropion
 - cervical polyp
-- vaginal or cervical infection
-- trauma
+- cervicitis or vaginitis
+- vaginal trauma
 - cervical precancer or cancer
 
 
@@ -12534,10 +12190,10 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 **Common Causes**
 
-- cervical or vaginal lesion
-- hormonal spotting
-- uterine pathology
-- coincidental menstrual bleeding
+- cervical polyp or vaginal lesion
+- ovulatory bleeding
+- uterine leiomyoma or adenomyosis
+- coincidental menstruation
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12546,8 +12202,8 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 **Common Causes**
 
 - coincidental menstruation
-- cervical or vaginal bleeding
-- hormonal spotting
+- cervicitis or vaginal trauma
+- ovulatory bleeding
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12555,11 +12211,11 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 **Common Causes**
 
-- vaginal or endometrial atrophy
+- vulvovaginal atrophy or endometrial atrophy
 - polyps
-- hormone therapy
+- hormone-therapy-associated bleeding
 - endometrial hyperplasia
-- endometrial or cervical cancer
+- endometrial or cervical carcinoma
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12567,11 +12223,11 @@ Acute severe pain can also indicate an ovarian or pregnancy-related emergency.
 
 **Common Causes**
 
-- atrophy
+- vulvovaginal or endometrial atrophy
 - polyps
 - hormone therapy
-- hyperplasia
-- malignancy
+- endometrial hyperplasia
+- endometrial carcinoma
 
 Any postmenopausal bleeding requires evaluation.
 
@@ -12606,6 +12262,8 @@ Any postmenopausal bleeding requires evaluation.
 **Common Causes**
 
 - ectopic pregnancy and miscarriage
+- ruptured ectopic pregnancy
+- hemorrhagic corpus-luteum cyst
 
 This requires prompt assessment.
 
@@ -12617,7 +12275,7 @@ This requires prompt assessment.
 
 - premenstrual syndrome
 - migraine
-- hormonal changes
+- hypothyroidism or hyperthyroidism
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12636,6 +12294,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - cyclical mastalgia related to hormonal changes
+- fibrocystic breast changes
+- premenstrual syndrome
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12649,11 +12309,13 @@ This requires prompt assessment.
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
-**“I get migraines with my period.”**
+**“I get severe headaches with my period.”**
 
 **Common Causes**
 
 - menstrual migraine associated with estrogen fluctuation
+- migraine without aura
+- premenstrual dysphoric disorder
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12661,7 +12323,7 @@ This requires prompt assessment.
 
 **Common Causes**
 
-- hormonal changes
+- hypothyroidism or hyperthyroidism
 - sleep disturbance
 - heavy menstrual bleeding causing iron deficiency or anemia
 
@@ -12685,7 +12347,7 @@ This requires prompt assessment.
 - heavy blood loss
 - iron deficiency or anemia
 - reduced food or fluid intake
-- pain
+- chronic pain syndrome
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12704,7 +12366,7 @@ This requires prompt assessment.
 
 **Common Causes**
 
-- hormonal changes
+- hypothyroidism
 - diet or fluid changes
 - IBS
 - endometriosis
@@ -12726,6 +12388,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - severe dysmenorrhea and menstrual migraine
+- menstrual migraine
+- endometriosis
 
 
 **Source:** [MedlinePlus: Period Pain](https://medlineplus.gov/periodpain.html)
@@ -12745,7 +12409,7 @@ This requires prompt assessment.
 
 - PMS
 - PMDD
-- hormonal changes
+- hypothyroidism or hyperthyroidism
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12775,8 +12439,8 @@ This requires prompt assessment.
 
 - PMS
 - PMDD
-- pain
-- hormonal changes
+- chronic pain syndrome
+- hypothyroidism or hyperthyroidism
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12785,6 +12449,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - PMS-associated appetite changes
+- premenstrual syndrome
+- premenstrual dysphoric disorder
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12793,6 +12459,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - premenstrual fluid retention and PMS
+- premenstrual syndrome
+- premenstrual dysphoric disorder
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12801,6 +12469,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - temporary fluid retention and appetite or diet changes associated with PMS
+- premenstrual syndrome
+- premenstrual dysphoric disorder
 
 
 **Source:** [MedlinePlus: Premenstrual Syndrome](https://medlineplus.gov/premenstrualsyndrome.html)
@@ -12834,7 +12504,7 @@ This requires prompt assessment.
 - PCOS
 - hypothyroidism
 - metabolic factors
-- medication effects
+- medication-induced menstrual irregularity
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12843,9 +12513,9 @@ This requires prompt assessment.
 **Common Causes**
 
 - low energy intake
-- excessive exercise
+- exercise-induced hypothalamic amenorrhea
 - hyperthyroidism
-- chronic illness
+- chronic disease
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12864,6 +12534,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - functional hypothalamic amenorrhea associated with low energy availability or excessive exercise
+- relative energy deficiency in sport
+- anorexia nervosa
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12894,6 +12566,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - a copper IUD effect (particularly during the first months)
+- endometrial polyp
+- uterine fibroid
 
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
@@ -12902,6 +12576,8 @@ This requires prompt assessment.
 **Common Causes**
 
 - the expected levonorgestrel-IUD effect
+- pregnancy
+- intrauterine adhesions
 - pregnancy
 
 
@@ -12923,7 +12599,7 @@ This requires prompt assessment.
 
 - perimenopause
 - pregnancy
-- thyroid disease
+- thyroid disorder
 - fibroids
 
 
@@ -12985,14 +12661,14 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
-- allergy
+- allergic dermatitis
 - contact dermatitis
-- insect bites
+- arthropod bites
 - scabies
-- fungal infection
-- liver or kidney disease
+- dermatophytosis
+- cholestatic liver disease or chronic kidney disease
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -13000,15 +12676,21 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dry skin
-- allergy
-- medications
+- xerosis cutis
+- systemic allergic dermatitis
+- medication-induced pruritus
 - scabies
-- liver or bile-duct disease
-- kidney disease
-- thyroid disease
-- iron deficiency
-- hematologic disorders
+- cholestatic liver disease
+- chronic kidney disease
+- thyroid dysfunction
+- iron-deficiency anemia
+- hematologic disease
+
+**Less Common Causes**
+
+- cholestatic pruritus
+- polycythemia vera
+- cutaneous T-cell lymphoma
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -13016,12 +12698,12 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dry climate
-- frequent washing
-- aging
+- environmental xerosis cutis
+- irritant contact dermatitis from wet work
+- age-related xerosis cutis
 - eczema
 - hypothyroidism
-- dehydration
+- volume-depletion dehydration
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13030,11 +12712,11 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - sunburn
-- irritation
+- irritant contact dermatitis
 - eczema
-- infection
+- superficial bacterial cellulitis or dermatophytosis
 - psoriasis
-- medication reaction
+- medication-induced exfoliative dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13042,11 +12724,11 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
 - seborrheic dermatitis
 - psoriasis
-- fungal infection
+- dermatophytosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13054,10 +12736,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
 - keratosis pilaris
-- sun damage
+- actinic keratosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13065,7 +12747,7 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- severe dryness
+- severe xerosis cutis
 - eczema
 - contact dermatitis
 - psoriasis
@@ -13076,11 +12758,11 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dryness
-- swelling
-- burns
+- xerosis cutis
+- cutaneous edema
+- thermal or chemical burn
 - scleroderma
-- scarring
+- cutaneous fibrosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13088,12 +12770,12 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- irritation
-- allergy
+- irritant contact dermatitis
+- allergic contact dermatitis
 - sunburn
-- neuropathy
+- peripheral neuropathy
 - shingles
-- chemical exposure
+- chemical burn
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13101,10 +12783,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- irritant or contact dermatitis
+- irritant or allergic contact dermatitis
 - sunburn
-- dry damaged skin
-- neuropathic pain
+- xerosis cutis with fissuring
+- cutaneous neuropathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13112,8 +12794,8 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- infection
-- inflammation
+- cellulitis
+- inflammatory dermatitis
 - shingles
 - sunburn
 - neuropathic pain
@@ -13124,10 +12806,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- neuropathy
+- peripheral neuropathy
 - migraine-associated allodynia
 - shingles
-- inflammation
+- inflammatory dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13136,9 +12818,9 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - peripheral neuropathy
-- nerve compression or injury
-- diabetes
-- neurological disease
+- peripheral nerve compression or injury
+- diabetic polyneuropathy
+- multiple sclerosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13146,11 +12828,11 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- nerve compression
-- neuropathy
-- diabetes
-- vitamin deficiency
-- anxiety or hyperventilation
+- peripheral nerve compression
+- peripheral neuropathy
+- diabetic polyneuropathy
+- vitamin B12 deficiency
+- hyperventilation syndrome
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13159,10 +12841,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - peripheral neuropathy
-- nerve compression
-- vitamin deficiency
-- diabetes
-- neurological disease
+- peripheral nerve compression
+- vitamin B12 deficiency
+- diabetic polyneuropathy
+- multiple sclerosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13171,10 +12853,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - formication from neuropathy
-- medications or drugs
-- menopause
-- anxiety
-- neurological disorders
+- medication-induced formication
+- menopause-associated formication
+- anxiety disorder
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13184,10 +12866,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 - eczema
 - contact dermatitis
-- viral or fungal infection
-- allergy
-- medication reaction
-- autoimmune disease
+- viral exanthem or dermatophytosis
+- allergic contact dermatitis
+- medication-induced eruption
+- cutaneous lupus erythematosus
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -13195,10 +12877,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 **Common Causes**
 
-- dermatitis
-- infection
-- allergy
-- heat rash
+- contact dermatitis
+- cellulitis or dermatophytosis
+- allergic dermatitis
+- miliaria
 - psoriasis
 - drug eruption
 
@@ -13209,10 +12891,10 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - eczema
-- allergy
+- allergic contact dermatitis
 - contact dermatitis
 - scabies
-- fungal infection
+- dermatophytosis
 - urticaria
 
 
@@ -13223,9 +12905,15 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 
 - shingles
 - cellulitis
-- severe dermatitis
+- severe contact dermatitis
 - vasculitis
-- skin infection
+- cellulitis
+
+**Less Common Causes**
+
+- Stevens-Johnson syndrome
+- toxic epidermal necrolysis
+- meningococcemia
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -13234,10 +12922,16 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - contact dermatitis
-- infection
+- cellulitis or dermatophytosis
 - drug eruption
 - viral exanthem
-- inflammatory skin disease
+- inflammatory dermatitis
+
+**Less Common Causes**
+
+- necrotizing fasciitis
+- Stevens-Johnson syndrome
+- toxic epidermal necrolysis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -13248,8 +12942,8 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 - eczema
 - urticaria
 - psoriasis
-- contact allergy
-- fungal infection
+- allergic contact dermatitis
+- recurrent dermatophytosis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -13258,24 +12952,24 @@ These patient-language descriptions cover skin color, texture, sensation, lesion
 **Common Causes**
 
 - urticaria
-- food or drug allergy
-- infection
-- insect bites
-- physical triggers such as heat or pressure
+- food allergy or medication-induced urticaria
+- viral exanthem
+- arthropod bites
+- physical urticaria triggered by heat or pressure
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
-**“I suddenly developed hives.”**
+**“I suddenly developed an itchy, raised rash.”**
 
 **Common Causes**
 
-- food or drug allergy
-- infection
-- insect sting
-- heat
-- cold
-- pressure
-- exercise
+- food allergy or medication-induced urticaria
+- viral exanthem
+- arthropod sting
+- heat-induced urticaria
+- cold urticaria
+- pressure urticaria
+- cholinergic urticaria from exercise
 
 Hives with lip, tongue, or throat swelling or breathing difficulty may indicate anaphylaxis.
 
@@ -13286,6 +12980,8 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - dermatographism and physical urticaria
+- chronic inducible urticaria
+- mastocytosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13295,10 +12991,10 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 
 - eczema
 - psoriasis
-- dermatitis
-- fungal infection
-- infection
-- autoimmune disease
+- inflammatory dermatitis
+- dermatophytosis
+- cellulitis
+- cutaneous lupus erythematosus
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13317,7 +13013,7 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 
 **Common Causes**
 
-- fungal infection
+- tinea corporis
 - granuloma annulare
 - eczema
 
@@ -13329,7 +13025,7 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 
 - psoriasis
 - eczema
-- fungal infection
+- dermatophytosis
 - seborrheic dermatitis
 
 
@@ -13372,6 +13068,8 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - keratosis pilaris and eczema
+- follicular keratosis
+- atopic dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13383,7 +13081,7 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 - insect bites
 - acne
 - dermatitis
-- infection
+- bacterial folliculitis or cellulitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13414,8 +13112,8 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - acne vulgaris
-- hormonal changes
-- medications
+- hyperandrogenism
+- medication-induced acneiform eruption
 - occlusive skin products
 
 
@@ -13425,6 +13123,8 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - comedonal acne
+- acne vulgaris
+- open comedones
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13433,6 +13133,8 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - comedonal acne
+- acne vulgaris
+- closed comedones
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13441,6 +13143,9 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 **Common Causes**
 
 - nodular or cystic acne and inflamed follicular lesions
+- nodulocystic acne
+- acne conglobata
+- hidradenitis suppurativa
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13472,7 +13177,7 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 - abscess
 - infected wound
 - folliculitis
-- bacterial infection
+- bacterial skin abscess or cellulitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13487,6 +13192,12 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 - shingles
 - an inflammatory reaction
 
+**Less Common Causes**
+
+- necrotizing fasciitis
+- erysipelas
+- Sweet syndrome
+
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“The redness is spreading.”**
@@ -13495,9 +13206,9 @@ Hives with lip, tongue, or throat swelling or breathing difficulty may indicate 
 
 - cellulitis
 - erysipelas
-- allergic or contact reaction
+- allergic contact dermatitis
 - infected wound
-- inflammatory skin disease
+- inflammatory dermatitis
 
 Rapid spread with fever needs prompt assessment.
 
@@ -13507,9 +13218,9 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- allergy
-- infection
-- trauma
+- allergic angioedema
+- cellulitis
+- skin contusion
 - edema
 - insect bite
 
@@ -13520,10 +13231,16 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - angioedema
-- allergic reaction
-- infection
-- medication reaction
-- kidney disease
+- allergic angioedema
+- facial cellulitis
+- medication-induced angioedema
+- chronic kidney disease
+
+**Less Common Causes**
+
+- hereditary angioedema
+- superior vena cava syndrome
+- nephrotic syndrome
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13541,11 +13258,17 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- friction
-- burns
+- friction blisters
+- thermal burns
 - contact dermatitis
-- viral infection
-- autoimmune blistering disease
+- herpes simplex or herpes zoster
+- bullous autoimmune dermatosis
+
+**Less Common Causes**
+
+- bullous pemphigoid
+- pemphigus vulgaris
+- dermatitis herpetiformis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -13584,7 +13307,7 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - eczema
-- infection
+- impetigo or cellulitis
 - ruptured blister
 - contact dermatitis
 
@@ -13605,7 +13328,9 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- impetigo and secondary bacterial infection
+- impetigo with secondary bacterial infection
+- ecthyma
+- staphylococcal skin infection
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13613,12 +13338,12 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- trauma
-- infection
+- skin abrasion or laceration
+- bacterial cellulitis
 - eczema
 - pressure injury
-- vascular disease
-- autoimmune disease
+- vasculitic ulcer
+- cutaneous lupus erythematosus
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13627,12 +13352,18 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - diabetes
-- poor circulation
+- peripheral arterial disease
 - pressure injury
-- infection
-- repeated trauma
-- inflammatory disease
-- skin cancer
+- chronic wound infection
+- recurrent skin trauma
+- pyoderma gangrenosum or vasculitic ulcer
+- cutaneous squamous-cell carcinoma
+
+**Less Common Causes**
+
+- pyoderma gangrenosum
+- cutaneous squamous-cell carcinoma
+- vasculitic ulcer
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13640,13 +13371,13 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- venous disease
-- arterial disease
-- diabetes or neuropathy
+- chronic venous insufficiency
+- peripheral arterial disease
+- diabetes mellitus or diabetic polyneuropathy
 - pressure injury
-- infection
-- inflammatory disease
-- malignancy
+- chronic wound infection
+- pyoderma gangrenosum
+- cutaneous squamous-cell carcinoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13654,9 +13385,9 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- diabetes
-- infection
-- poor circulation
+- diabetes mellitus
+- chronic wound infection
+- peripheral arterial disease
 - nutritional deficiency
 - corticosteroid use
 
@@ -13677,11 +13408,11 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - minor trauma
-- aging
+- physiologic aging
 - corticosteroids
 - anticoagulants
 - platelet or clotting disorders
-- liver disease
+- hepatic disease
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13689,11 +13420,11 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- unnoticed trauma
-- medications
-- platelet or clotting disorders
-- liver disease
-- hematologic disease
+- minor unrecognized contusion
+- medication-induced bruising
+- thrombocytopenia or coagulopathy
+- cirrhosis-associated coagulopathy
+- hematologic malignancy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13701,11 +13432,11 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- petechiae from trauma or pressure
-- platelet disorders
-- infection
+- traumatic petechiae
+- thrombocytopenia
+- systemic infection
 - vasculitis
-- medication effects
+- medication-induced thrombocytopenia
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13714,9 +13445,9 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - purpura or ecchymosis from trauma
-- aging
-- medications
-- vascular disorders
+- physiologic aging
+- medication-induced purpura
+- cutaneous small-vessel vasculitis
 - bleeding disorders
 
 
@@ -13725,7 +13456,7 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- trauma
+- skin laceration or contusion
 - fragile skin
 - scratching
 - vascular lesion
@@ -13737,10 +13468,10 @@ Rapid spread with fever needs prompt assessment.
 
 **Common Causes**
 
-- sun exposure
+- solar lentigines from chronic ultraviolet exposure
 - post-inflammatory hyperpigmentation
-- medications
-- hormonal or endocrine disorders
+- medication-induced hyperpigmentation
+- Addison disease or acanthosis nigricans
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13751,8 +13482,8 @@ Rapid spread with fever needs prompt assessment.
 - post-inflammatory pigmentation
 - melasma
 - acanthosis nigricans
-- fungal disease
-- medication effects
+- tinea versicolor
+- medication-induced hyperpigmentation
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13761,8 +13492,8 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - acanthosis nigricans from insulin resistance or obesity
-- medications
-- endocrine disease
+- medication-induced acanthosis nigricans
+- insulin resistance or Cushing syndrome
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13773,7 +13504,7 @@ Rapid spread with fever needs prompt assessment.
 - melasma
 - sun damage
 - post-inflammatory pigmentation
-- medications
+- medication-induced facial hyperpigmentation
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13783,7 +13514,7 @@ Rapid spread with fever needs prompt assessment.
 
 - vitiligo
 - post-inflammatory hypopigmentation
-- fungal infection
+- tinea versicolor
 - scarring
 
 
@@ -13814,6 +13545,8 @@ Rapid spread with fever needs prompt assessment.
 **Common Causes**
 
 - jaundice from liver or biliary disease or hemolysis
+- hyperbilirubinemia
+- carotenemia
 
 Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
@@ -13835,6 +13568,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - cyanosis from reduced blood oxygen or circulatory problems and cold exposure
+- methemoglobinemia
+- cyanotic congenital heart disease
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13842,10 +13577,12 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - Raynaud phenomenon
-- poor circulation
-- cardiopulmonary disease
+- systemic sclerosis
+- systemic lupus erythematosus
+- peripheral arterial disease
+- pulmonary hypertension or cyanotic congenital heart disease
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13854,6 +13591,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - Raynaud phenomenon
+- systemic sclerosis
+- systemic lupus erythematosus
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13865,8 +13604,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 - rosacea
 - heat
 - emotion
-- medications
-- hormonal changes
+- medication-induced flushing
+- carcinoid syndrome or pheochromocytoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13878,8 +13617,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 - flushing
 - heat
 - alcohol
-- medications
-- hormonal or endocrine causes
+- medication-induced flushing
+- carcinoid syndrome or pheochromocytoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13889,12 +13628,12 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 - spicy foods
 - alcohol
-- medications
+- medication-induced flushing
 - rosacea
 
 **Rare Causes**
 
-- endocrine or neuroendocrine disorders
+- carcinoid syndrome or pheochromocytoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13914,7 +13653,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - benign moles or lentigines
-- sun exposure
+- solar lentigines from ultraviolet exposure
 - seborrheic keratoses
 - skin cancer
 
@@ -13935,6 +13674,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - benign nevus growth and melanoma
+- dysplastic nevus
+- melanoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13943,8 +13684,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - an atypical nevus
-- irritation or bleeding within a mole
-- medication or pigment change
+- traumatized or ulcerated nevus
+- medication-induced hyperpigmentation
 - melanoma
 
 
@@ -13953,7 +13694,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- trauma or irritation
+- nevus trauma or ulceration
 - ulcerated nevus
 - skin cancer including melanoma
 
@@ -13963,8 +13704,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- irritation or dermatitis around a mole
-- trauma
+- perilesional contact dermatitis
+- nevus trauma
 - melanoma
 
 
@@ -13973,12 +13714,12 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- cyst
+- epidermoid cyst
 - lipoma
 - dermatofibroma
 - abscess
-- benign tumor
-- skin cancer
+- benign adnexal tumor
+- cutaneous squamous-cell carcinoma or melanoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -13987,7 +13728,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - lipoma
-- cyst
+- epidermoid cyst
 - hernia depending on location
 
 
@@ -13996,10 +13737,10 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- cyst
-- calcification
-- scar tissue
-- benign or malignant tumor
+- epidermoid cyst
+- calcinosis cutis
+- hypertrophic scar
+- benign adnexal tumor or soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14007,11 +13748,11 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- cyst
+- epidermoid cyst
 - lipoma
-- abscess
-- benign tumor
-- malignancy
+- cutaneous abscess
+- benign adnexal tumor
+- soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14030,6 +13771,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 - viral warts
 - seborrheic keratoses
+- verruca vulgaris
+- epidermal nevus
 - HPV-related genital lesions
 
 
@@ -14039,6 +13782,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - seborrheic keratoses
+- verruca vulgaris
+- epidermal nevus
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14047,6 +13792,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - basal-cell carcinoma
+- squamous-cell carcinoma
+- keratoacanthoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14057,7 +13804,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 - actinic keratosis
 - eczema
 - psoriasis
-- fungal infection
+- dermatophytosis
 - squamous-cell carcinoma
 
 
@@ -14066,9 +13813,9 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- sebaceous activity
-- hormonal factors
-- acne-prone skin
+- seborrhea
+- androgen excess
+- acne vulgaris
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14076,9 +13823,9 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- hormonal changes
-- medications
-- changes in skincare products
+- hyperandrogenism
+- medication-induced seborrhea
+- irritant or comedogenic cosmetic dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14087,12 +13834,12 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - primary hyperhidrosis
-- heat or exercise
-- anxiety
+- heat-induced sweating
+- generalized anxiety disorder
 - hyperthyroidism
 - hypoglycemia
-- medications
-- infection
+- medication-induced hyperhidrosis
+- systemic infection
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14110,12 +13857,12 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- infection
-- menopause
-- medications
-- endocrine disorders
-- sleep environment
-- malignancy
+- tuberculosis or another systemic infection
+- menopausal vasomotor symptoms
+- medication-induced sweating
+- hyperthyroidism or pheochromocytoma
+- excessive ambient heat
+- lymphoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14123,10 +13870,10 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- anhidrosis from autonomic or nerve disorders
-- skin damage
+- autonomic neuropathy causing anhidrosis
+- post-burn sweat-gland damage
 - dehydration
-- medications
+- medication-induced hypohidrosis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14134,9 +13881,9 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- bacterial breakdown of sweat
-- diet
-- hygiene factors
+- bromhidrosis from Corynebacterium overgrowth
+- trimethylaminuria
+- bromhidrosis associated with hyperhidrosis
 - hyperhidrosis
 
 
@@ -14145,7 +13892,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 **Common Causes**
 
-- heat rash
+- miliaria
 - cholinergic urticaria
 - intertrigo
 
@@ -14157,7 +13904,7 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 
 - intertrigo
 - candidiasis
-- friction
+- frictional intertrigo
 - inverse psoriasis
 
 
@@ -14167,8 +13914,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - intertrigo
-- Candida infection
-- friction
+- candidal intertrigo
+- frictional intertrigo
 - contact dermatitis
 
 
@@ -14199,8 +13946,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - tinea pedis
-- moisture or maceration
-- bacterial infection
+- interdigital maceration
+- bacterial interdigital cellulitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14262,6 +14009,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - cold urticaria and dry skin
+- cryoglobulinemia
+- cold-induced urticaria
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -14279,6 +14028,8 @@ Carotene excess can produce yellow-orange skin without yellowing of the sclerae.
 **Common Causes**
 
 - irritant or allergic contact dermatitis
+- allergic contact dermatitis
+- irritant contact dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14311,7 +14062,7 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- aging
+- physiologic aging
 - chronic corticosteroid use
 - sun damage
 - Cushing syndrome
@@ -14343,10 +14094,10 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- venous insufficiency
-- heart disease
-- kidney or liver disease
-- medications
+- chronic venous insufficiency
+- congestive heart failure
+- chronic kidney disease or cirrhosis
+- medication-induced edema
 - lymphedema
 
 
@@ -14355,10 +14106,10 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- pitting edema from venous disease
-- heart failure
-- kidney or liver disease
-- medications
+- pitting edema from chronic venous insufficiency
+- congestive heart failure
+- chronic kidney disease or cirrhosis
+- medication-induced edema
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14367,8 +14118,8 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 **Common Causes**
 
 - dehydration
-- weight loss
-- environmental dryness
+- rapid weight loss
+- xerosis cutis from low humidity
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14376,9 +14127,9 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- stretch marks
-- previous unnoticed inflammation
-- connective-tissue changes
+- striae distensae
+- post-inflammatory scarring
+- connective-tissue disorder
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14387,6 +14138,8 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 **Common Causes**
 
 - hypertrophic scar and keloid
+- keloid disorder
+- dermatofibroma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14395,8 +14148,8 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 **Common Causes**
 
 - keloid or hypertrophic scar
-- nerve irritation
-- local inflammation
+- scar-associated neuropathy
+- hypertrophic scar inflammation
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -14404,10 +14157,10 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- infection
-- excessive sweating
-- bacterial overgrowth
-- wound disease
+- cutaneous cellulitis or infected ulcer
+- hyperhidrosis
+- bromhidrosis from bacterial overgrowth
+- chronic infected ulcer
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14415,10 +14168,10 @@ Blistering, skin pain, peeling, or mouth or eye involvement is urgent.
 
 **Common Causes**
 
-- diabetes
-- eczema or skin-barrier disease
-- immune deficiency
-- poor circulation
+- diabetes mellitus
+- atopic dermatitis with skin-barrier dysfunction
+- primary or secondary immunodeficiency
+- peripheral arterial disease
 - bacterial colonization
 
 ### Important skin warning patterns
@@ -14454,14 +14207,20 @@ These entries describe common patient complaints involving scalp hair and hair g
 
 **Common Causes**
 
-- hereditary pattern hair loss
+- androgenetic alopecia
 - telogen effluvium after illness or major stress
-- thyroid disease
-- iron
+- thyroid dysfunction
+- iron-deficiency anemia
 - alopecia areata
-- scalp infection or inflammation
-- medications
-- hormonal changes
+- tinea capitis or folliculitis
+- medication-induced alopecia
+- hypothyroidism or hyperandrogenism
+
+**Less Common Causes**
+
+- systemic lupus erythematosus
+- thyroid autoimmune disease
+- cicatricial alopecia
 
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
@@ -14469,14 +14228,14 @@ These entries describe common patient complaints involving scalp hair and hair g
 
 **Common Causes**
 
-- hereditary pattern hair loss
-- aging
-- hormonal changes
-- thyroid disease
-- iron deficiency
-- chronic illness
-- medications
-- nutritional deficiency
+- androgenetic alopecia
+- physiologic aging
+- endocrine alopecia
+- thyroid dysfunction
+- iron-deficiency anemia
+- chronic systemic disease
+- medication-induced alopecia
+- protein-calorie malnutrition
 
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
@@ -14485,11 +14244,17 @@ These entries describe common patient complaints involving scalp hair and hair g
 **Common Causes**
 
 - alopecia areata
-- scalp ringworm
-- traction from hairstyles
+- tinea capitis
+- traction alopecia
 - trichotillomania
-- scarring scalp disease
-- localized hair loss after injury
+- cicatricial alopecia
+- post-traumatic alopecia
+
+**Less Common Causes**
+
+- tinea capitis
+- discoid lupus erythematosus
+- lichen planopilaris
 
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
@@ -14497,12 +14262,12 @@ These entries describe common patient complaints involving scalp hair and hair g
 
 **Common Causes**
 
-- chemical treatment
-- heat damage
-- friction
-- nutritional deficiency
-- brittle hair
-- hair-shaft disorders
+- chemical hair-shaft damage
+- thermal hair-shaft damage
+- traction alopecia from friction
+- protein-calorie malnutrition
+- trichorrhexis nodosa
+- inherited hair-shaft disorder
 
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
@@ -14510,11 +14275,11 @@ These entries describe common patient complaints involving scalp hair and hair g
 
 **Common Causes**
 
-- heat or chemical damage
-- frequent washing
-- sun exposure
-- thyroid disease
-- nutritional problems
+- thermal or chemical hair-shaft damage
+- irritant damage from frequent washing
+- ultraviolet hair-shaft damage
+- hypothyroidism
+- protein-calorie malnutrition
 
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
@@ -14523,19 +14288,19 @@ These entries describe common patient complaints involving scalp hair and hair g
 **Common Causes**
 
 - telogen effluvium
-- nutritional deficiency
-- thyroid disease
-- chronic illness
+- protein-calorie malnutrition
+- thyroid dysfunction
+- chronic systemic disease
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
 **“My hair is becoming gray.”**
 
 **Common Causes**
 
-- aging
-- genetics
-- smoking
-- nutritional deficiency
+- age-related canities
+- premature canities
+- tobacco-associated oxidative stress
+- vitamin B12 deficiency
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
 **“My hair is growing in unwanted places.”**
@@ -14543,34 +14308,176 @@ These entries describe common patient complaints involving scalp hair and hair g
 **Common Causes**
 
 - hirsutism
-- androgen excess
-- medications
-- hormonal changes
+- hyperandrogenism
+- medication-induced hypertrichosis
+- endocrine disorder causing hypertrichosis
+
+**Less Common Causes**
+
+- congenital adrenal hyperplasia
+- Cushing syndrome
+- androgen-secreting ovarian or adrenal tumor
 
 **Source:** [MedlinePlus: Hirsutism](https://www.medlineplus.gov/ency/article/007622.htm)
 **“My hair feels oily.”**
 
 **Common Causes**
 
-- sebaceous-gland activity
-- hormonal changes
-- infrequent washing
-- occlusive hair products
+- seborrhea
+- hyperandrogenism
+- seborrheic dermatitis
+- pomade acne from occlusive hair products
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
 **“My hair has changed texture.”**
 
 **Common Causes**
 
-- heat or chemical damage
-- thyroid disease
-- nutritional deficiency
-- aging
+- thermal or chemical hair-shaft damage
+- thyroid dysfunction
+- protein-calorie malnutrition
+- physiologic aging
 
 **Source:** [MedlinePlus: Hair Loss](https://medlineplus.gov/hairloss.html)
+
+### Important hair warning patterns
+
+Rapid or patchy hair loss, scarring, scalp pain or inflammation, hair loss with other systemic symptoms, or sudden excess hair growth with hormonal changes requires medical assessment.
+
 ## Scalp
 
 These entries describe patient complaints involving the scalp rather than the hair shaft.
+
+**“My scalp feels numb or tingly.”**
+
+**Common Causes**
+
+- scalp dysesthesia
+- occipital neuralgia
+- cervical radiculopathy
+- herpes zoster
+
+**Less Common Causes**
+
+- peripheral nerve compression
+- migraine with sensory aura
+
+
+**Source:** [MedlinePlus: Numbness and Tingling](https://medlineplus.gov/ency/article/003206.htm)
+**“I have a rash on my scalp.”**
+
+**Common Causes**
+
+- seborrheic dermatitis
+- psoriasis
+- allergic contact dermatitis
+- irritant contact dermatitis
+- tinea capitis
+
+**Less Common Causes**
+
+- herpes zoster
+- cutaneous lupus erythematosus
+
+
+**Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
+**“I have blisters on my scalp.”**
+
+**Common Causes**
+
+- herpes zoster
+- allergic contact dermatitis
+- irritant contact dermatitis
+- impetigo
+
+**Less Common Causes**
+
+- autoimmune blistering disease
+- bullous pemphigoid
+
+
+**Source:** [MedlinePlus: Shingles](https://medlineplus.gov/ency/article/000858.htm)
+**“My scalp is swollen.”**
+
+**Common Causes**
+
+- cellulitis
+- scalp abscess
+- allergic contact dermatitis
+- angioedema
+
+**Less Common Causes**
+
+- scalp hematoma
+- inflammatory scalp disorder
+
+
+**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
+**“My scalp is bleeding.”**
+
+**Common Causes**
+
+- traumatic scalp laceration
+- excoriation disorder
+- folliculitis
+- scalp abscess
+
+**Less Common Causes**
+
+- cutaneous squamous cell carcinoma
+- basal cell carcinoma
+
+
+**Source:** [MedlinePlus: Skin Lumps](https://medlineplus.gov/ency/article/003279.htm)
+**“I have a sore on my scalp that will not heal.”**
+
+**Common Causes**
+
+- cutaneous squamous cell carcinoma
+- basal cell carcinoma
+- chronic skin ulcer
+- infected epidermoid cyst
+
+**Less Common Causes**
+
+- pyoderma gangrenosum
+- erosive pustular dermatosis of the scalp
+
+
+**Source:** [MedlinePlus: Skin Lumps](https://medlineplus.gov/ency/article/003279.htm)
+**“A lump on my scalp is growing, bleeding, or crusting.”**
+
+**Common Causes**
+
+- pilar cyst
+- epidermoid cyst
+- cutaneous squamous cell carcinoma
+- basal cell carcinoma
+
+**Less Common Causes**
+
+- cutaneous melanoma
+- proliferating trichilemmal tumor
+
+
+**Source:** [MedlinePlus: Skin Lumps](https://medlineplus.gov/ency/article/003279.htm)
+**“My scalp is crusted or oozing.”**
+
+**Common Causes**
+
+- seborrheic dermatitis
+- impetigo
+- tinea capitis
+- infected epidermoid cyst
+- allergic contact dermatitis
+
+**Less Common Causes**
+
+- dissecting cellulitis of the scalp
+- erosive pustular dermatosis of the scalp
+
+
+**Source:** [MedlinePlus: Dandruff, Cradle Cap, and Other Scalp Conditions](https://medlineplus.gov/dandruffcradlecapandotherscalpconditions.html)
 
 **“My scalp is itchy.”**
 
@@ -14581,7 +14488,11 @@ These entries describe patient complaints involving the scalp rather than the ha
 - psoriasis
 - contact dermatitis
 - head lice
-- fungal infection
+- tinea capitis
+
+**Less Common Causes**
+
+- scabies
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -14593,7 +14504,12 @@ These entries describe patient complaints involving the scalp rather than the ha
 - seborrheic dermatitis
 - psoriasis
 - dry skin
-- fungal infection
+- tinea capitis
+
+**Less Common Causes**
+
+- atopic dermatitis
+- sebopsoriasis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14603,12 +14519,17 @@ These entries describe patient complaints involving the scalp rather than the ha
 
 - folliculitis
 - shingles
-- infection
-- inflammatory scalp disease
-- tight hairstyles
-- trauma
+- scalp infection
+- inflammatory scalp disorder
+- traction alopecia from tight hairstyles
+- traumatic injury
 - sunburn
-- nerve irritation
+- occipital neuralgia or scalp dysesthesia
+
+**Less Common Causes**
+
+- scalp dysesthesia
+- occipital neuralgia
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14617,11 +14538,16 @@ These entries describe patient complaints involving the scalp rather than the ha
 **Common Causes**
 
 - folliculitis
-- bacterial infection
-- fungal infection
-- scratching
-- cysts
-- inflammatory skin disease
+- bacterial folliculitis
+- tinea capitis
+- excoriation-related skin injury
+- pilar cyst or epidermoid cyst
+- inflammatory dermatosis
+
+**Less Common Causes**
+
+- dissecting cellulitis of the scalp
+- folliculitis decalvans
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -14630,6 +14556,7 @@ These entries describe patient complaints involving the scalp rather than the ha
 **Common Causes**
 
 - head-lice infestation
+- secondary bacterial infection
 
 **Source:** [MedlinePlus: Head Lice](https://medlineplus.gov/headlice.html)
 **“My scalp burns.”**
@@ -14649,7 +14576,12 @@ These entries describe patient complaints involving the scalp rather than the ha
 - seborrheic dermatitis
 - psoriasis
 - contact dermatitis
-- skin infection
+- cellulitis or bacterial folliculitis
+
+**Less Common Causes**
+
+- tinea capitis
+- cellulitis
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“I have bumps on my scalp.”**
@@ -14661,81 +14593,47 @@ These entries describe patient complaints involving the scalp rather than the ha
 - acneiform eruption
 - insect bites
 
+**Less Common Causes**
+
+- pilar cyst
+- acne keloidalis nuchae
+- steatocystoma
+
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“My scalp feels tight.”**
 
 **Common Causes**
 
 - dry skin
-- tight hairstyles
-- contact dermatitis
-- scalp inflammation
+- traction alopecia from tight hairstyles
+- allergic contact dermatitis
+- inflammatory scalp disorder
+
+**Less Common Causes**
+
+- scalp dysesthesia
+- psoriasis
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“My scalp hurts when I brush my hair.”**
 
 **Common Causes**
 
-- scalp inflammation
-- tight hairstyles
+- inflammatory scalp disorder
+- traction alopecia from tight hairstyles
 - folliculitis
-- nerve irritation
+- occipital neuralgia or scalp dysesthesia
+
+**Less Common Causes**
+
+- scalp dysesthesia
+- occipital neuralgia
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 
 ### Important hair and scalp warning patterns
 
 Rapid hair loss, scarring or painful scalp lesions, spreading infection, unexplained bald patches, or hair loss with other systemic symptoms requires medical assessment.
-**“My scalp burns.”**
-
-**Common Causes**
-
-- contact dermatitis
-- sunburn
-- folliculitis
-- shingles
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My scalp is red.”**
-
-**Common Causes**
-
-- seborrheic dermatitis
-- psoriasis
-- contact dermatitis
-- infection
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“I have bumps on my scalp.”**
-
-**Common Causes**
-
-- folliculitis
-- epidermoid cysts
-- acneiform eruption
-- insect bites
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My scalp feels tight.”**
-
-**Common Causes**
-
-- dry skin
-- tight hairstyles
-- contact dermatitis
-- inflammation
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
-**“My scalp hurts when I brush my hair.”**
-
-**Common Causes**
-
-- scalp inflammation
-- tight hairstyles
-- folliculitis
-- nerve irritation
-
-**Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 ## Nails
 
 These entries describe common symptoms involving fingernails or toenails.
@@ -14744,11 +14642,11 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- trauma
-- infection
-- an ingrown nail
-- pressure from footwear
-- inflammation around the nail
+- nail trauma
+- paronychia or onychomycosis
+- ingrown nail
+- repetitive pressure from footwear
+- periungual inflammation
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14756,11 +14654,17 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- fungal infection
+- onychomycosis
 - psoriasis
-- repeated trauma or pressure
-- aging
+- mechanical nail trauma from repeated pressure
+- physiologic aging
 - eczema
+
+**Less Common Causes**
+
+- lichen planus
+- onychogryphosis
+- yellow nail syndrome
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14768,10 +14672,10 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- fungal infection
-- staining
+- onychomycosis
+- exogenous nail staining
 - psoriasis
-- medication effects
+- medication-induced chromonychia
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14779,12 +14683,12 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- bruising under the nail
-- repeated pressure
-- trauma
-- a pigmented lesion
-- fungal infection
-- medication effects
+- subungual hematoma
+- repetitive nail trauma
+- nail-bed trauma
+- melanonychia
+- onychomycosis
+- medication-induced melanonychia
 
 **Rare Causes**
 
@@ -14797,13 +14701,13 @@ These entries describe common symptoms involving fingernails or toenails.
 **Common Causes**
 
 - brittle-nail syndrome
-- repeated wetting and drying
-- chemical exposure
-- trauma
-- iron deficiency
-- thyroid disease
+- repeated wetting and drying causing brittle-nail syndrome
+- irritant chemical exposure
+- nail trauma
+- iron-deficiency anemia
+- thyroid dysfunction
 - psoriasis
-- aging
+- physiologic aging
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14811,13 +14715,13 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- trauma
-- fungal infection
+- nail trauma
+- onychomycosis
 - psoriasis
 - eczema
-- thyroid disease
-- nail-chemical exposure
-- repeated pressure
+- thyroid dysfunction
+- irritant chemical exposure
+- repetitive nail pressure
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14825,12 +14729,18 @@ These entries describe common symptoms involving fingernails or toenails.
 
 **Common Causes**
 
-- aging
-- trauma
+- physiologic aging
+- nail trauma
 - eczema
 - psoriasis
-- nutritional deficiency
-- previous systemic illness
+- iron-deficiency anemia
+- prior systemic illness
+
+**Less Common Causes**
+
+- Beau lines after severe systemic illness
+- iron-deficiency anemia
+- lichen planus
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14842,16 +14752,21 @@ These entries describe common symptoms involving fingernails or toenails.
 - alopecia areata
 - eczema
 
+**Less Common Causes**
+
+- lichen planus
+- reactive arthritis
+
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
 **“There is a dark line under my nail.”**
 
 **Common Causes**
 
-- trauma
-- a benign pigmented nail lesion
-- medication or skin pigmentation
-- fungal disease
+- nail trauma
+- benign melanocytic nail lesion
+- medication-induced melanonychia or skin hyperpigmentation
+- onychomycosis
 
 **Rare Causes**
 
@@ -14866,9 +14781,9 @@ A new or changing single-nail stripe needs assessment.
 **Common Causes**
 
 - paronychia
-- an infected ingrown nail
-- trauma
-- irritation
+- infected ingrown nail
+- nail-fold trauma
+- irritant contact dermatitis
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14876,10 +14791,9 @@ A new or changing single-nail stripe needs assessment.
 
 **Common Causes**
 
-- a nail-fold infection
-- abscess
-- paronychia
-- an infected ingrown nail
+- bacterial paronychia
+- periungual abscess
+- infected ingrown nail
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -14887,10 +14801,10 @@ A new or changing single-nail stripe needs assessment.
 
 **Common Causes**
 
-- traumatic nail separation
-- crush injury
+- traumatic onycholysis
+- nail-bed crush injury
 - subungual hematoma
-- infection
+- bacterial or fungal nail infection
 
 ### Important nail warning patterns
 
@@ -14906,14 +14820,20 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 
 
-- muscle strain
-- poor posture
-- disc disease
-- arthritis
+- paraspinal muscle strain
+- postural strain
+- intervertebral disc degeneration
+- spinal osteoarthritis
 - osteoporosis
 - vertebral fracture
-- kidney disease
-- malignancy
+- chronic kidney disease
+- spinal malignancy
+
+**Less Common Causes**
+
+- spinal epidural abscess
+- vertebral osteomyelitis
+- metastatic spinal carcinoma
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14921,17 +14841,17 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- poor posture
-- disc disease
+- lumbar muscle strain
+- postural strain
+- lumbar disc degeneration
 - osteoarthritis
 - spinal stenosis
-- sacroiliac-joint pain
-- kidney disease
+- sacroiliitis
+- nephrolithiasis or pyelonephritis
 
 **Less Common Causes**
 
-- infection or malignancy
+- spinal infection or spinal malignancy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14939,15 +14859,15 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- poor posture
-- shoulder or neck problems
-- rib or chest-wall pain
-- arthritis
+- thoracic muscle strain
+- postural strain
+- cervical spondylosis or shoulder tendinopathy
+- rib contusion or chest-wall strain
+- thoracic osteoarthritis
 
 **Less Common Causes**
 
-- lung disease
+- pneumonia or pleuritis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14955,14 +14875,14 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- spinal arthritis
-- disc disease
+- thoracic muscle strain
+- thoracic spondylosis
+- thoracic disc degeneration
 - osteoporosis-related fracture
 
 **Less Common Causes**
 
-- infection or malignancy
+- vertebral osteomyelitis or spinal malignancy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14970,11 +14890,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- rib or spinal-joint pain
-- kidney disease
+- paraspinal muscle strain
+- rib contusion or facet arthropathy
+- nephrolithiasis or pyelonephritis
 - shingles
-- nerve irritation
+- thoracic radiculopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14982,12 +14902,12 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle tension
-- prolonged sitting
-- poor posture
-- spinal arthritis
-- inflammatory back disease
-- previous injury
+- paraspinal myofascial pain syndrome
+- sustained static posture
+- postural strain
+- spinal osteoarthritis
+- axial spondyloarthritis
+- prior spinal trauma
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -14996,10 +14916,10 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 **Common Causes**
 
 - muscle spasm
-- acute strain
-- disc disease
-- spinal arthritis
-- severe pain-related guarding
+- acute paraspinal muscle strain
+- intervertebral disc degeneration
+- spinal osteoarthritis
+- antalgic muscle guarding
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15007,11 +14927,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- awkward movement
-- disc irritation
-- facet-joint irritation
-- protective muscle guarding
+- paraspinal muscle strain
+- acute mechanical back strain
+- intervertebral disc irritation
+- facet arthropathy
+- antalgic muscle guarding
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15019,10 +14939,10 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle or ligament strain
-- disc injury
-- facet-joint irritation
-- spinal fracture in vulnerable bones
+- paraspinal muscle or spinal-ligament strain
+- lumbar disc herniation
+- facet arthropathy
+- vertebral compression fracture
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15030,11 +14950,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle or ligament injury
-- disc injury
+- paraspinal muscle or spinal-ligament injury
+- intervertebral disc injury
 - vertebral fracture
-- rib injury
-- spinal-cord or nerve injury
+- rib fracture or contusion
+- spinal-cord injury or radiculopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15042,11 +14962,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- lumbar disc disease
+- lumbar disc degeneration
 - sciatica
-- sacroiliac-joint pain
-- facet-joint pain
-- muscle strain
+- sacroiliitis
+- facet arthropathy
+- lumbar muscle strain
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15055,7 +14975,7 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 **Common Causes**
 
 - sciatica from lumbar disc herniation
-- spinal stenosis or nerve-root compression
+- lumbar spinal stenosis or lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15063,10 +14983,10 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- lumbar disc or joint disease
-- sacroiliac-joint pain
-- hip disease
-- muscle or tendon problems
+- lumbar disc degeneration or facet arthropathy
+- sacroiliitis
+- hip osteoarthritis
+- iliopsoas tendinopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15074,10 +14994,10 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- nerve-root compression
-- peripheral nerve irritation
-- diabetes-related neuropathy
-- spinal-cord disease
+- lumbar radiculopathy
+- peripheral neuropathy
+- diabetic polyneuropathy
+- myelopathy
 - shingles
 
 
@@ -15089,11 +15009,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 - lumbar radiculopathy
 - spinal stenosis
 - disc herniation
-- nerve injury
+- lumbar nerve injury
 
 **Less Common Causes**
 
-- spinal-cord disease
+- myelopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15102,9 +15022,9 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 **Common Causes**
 
 - disc herniation
-- nerve-root irritation
-- muscle strain
-- increased pressure around an irritated spinal nerve
+- lumbar radiculopathy
+- lumbar muscle strain
+- spinal nerve-root compression
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15112,11 +15032,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- muscle strain
-- disc disease
-- facet-joint pain
-- sacroiliac-joint dysfunction
-- spinal arthritis
+- lumbar muscle strain
+- lumbar disc degeneration
+- lumbar facet arthropathy
+- sacroiliitis
+- lumbar spinal osteoarthritis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15125,10 +15045,10 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 **Common Causes**
 
 - spinal stenosis
-- arthritis
-- disc disease
+- spinal osteoarthritis
+- lumbar disc degeneration
 - muscle fatigue
-- hip or sacroiliac-joint disease
+- hip osteoarthritis or sacroiliitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15136,12 +15056,12 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- position-related pain
-- arthritis
-- disc disease
-- inflammatory disease
-- infection
-- malignancy
+- postural strain
+- spinal osteoarthritis
+- intervertebral disc degeneration
+- axial spondyloarthritis
+- vertebral osteomyelitis
+- spinal malignancy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15149,12 +15069,12 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- chronic muscle or postural pain
+- chronic myofascial pain syndrome
 - osteoarthritis
-- disc disease
+- intervertebral disc degeneration
 - spinal stenosis
-- inflammatory disease
-- persistent nerve irritation
+- axial spondyloarthritis
+- chronic lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15162,12 +15082,12 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- recurrent strain
-- poor posture
-- weak core muscles
-- disc disease
-- spinal arthritis
-- sacroiliac-joint dysfunction
+- recurrent lumbar strain
+- postural strain
+- trunk muscle weakness
+- intervertebral disc degeneration
+- spinal osteoarthritis
+- sacroiliitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15175,9 +15095,15 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- infection of the spine or nearby tissues
-- kidney infection
+- vertebral osteomyelitis or spinal epidural abscess
+- pyelonephritis
 - pneumonia
+
+**Less Common Causes**
+
+- spinal epidural abscess
+- vertebral osteomyelitis
+- infective endocarditis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15185,11 +15111,11 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- urinary or kidney disease
-- medication effects
-- prostate or bladder problems
-- nerve dysfunction
-- serious spinal-nerve compression
+- nephrolithiasis or pyelonephritis
+- medication-induced urinary retention
+- benign prostatic hyperplasia or cystitis
+- neurogenic bladder
+- cauda equina syndrome
 
 
 **Source:** [MedlinePlus: Urine and Urination](https://www.medlineplus.gov/urineandurination.html)
@@ -15197,7 +15123,7 @@ Rapidly spreading redness, severe throbbing pain, pus, loss of sensation, a seve
 
 **Common Causes**
 
-- severe spinal-nerve compression (including cauda equina syndrome)
+- cauda equina syndrome
 - spinal cord injury
 
 This requires emergency assessment.
@@ -15208,7 +15134,9 @@ This requires emergency assessment.
 
 **Common Causes**
 
-- serious compression of the lower spinal nerves (including cauda equina syndrome)
+- cauda equina syndrome
+- conus medullaris syndrome
+- spinal-cord compression
 
 This requires emergency assessment.
 
@@ -15229,11 +15157,17 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - gluteal muscle strain
-- prolonged sitting
-- trauma
-- sacroiliac-joint dysfunction
-- lumbar spine disease
+- ischial bursitis
+- gluteal contusion
+- sacroiliitis
+- lumbar spondylosis
 - sciatica
+
+**Less Common Causes**
+
+- gluteal abscess
+- pyomyositis
+- sacral insufficiency fracture
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15241,11 +15175,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- muscle overuse
-- prolonged sitting
-- lumbar spine disease
-- sacroiliac dysfunction
-- inflammatory disorders
+- gluteal tendinopathy
+- ischial bursitis
+- lumbar spondylosis
+- bilateral sacroiliitis
+- axial spondyloarthritis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15253,11 +15187,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- muscle strain
+- gluteal muscle strain
 - sciatica
 - piriformis or deep-gluteal syndrome
-- sacroiliac dysfunction
-- trauma
+- sacroiliitis
+- gluteal contusion
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15265,11 +15199,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- prolonged pressure
 - ischial bursitis
 - hamstring-origin tendinopathy
-- coccyx pain
-- skin lesion
+- coccydynia
+- pressure ulcer
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15277,10 +15210,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- pressure-related pain
-- gluteal muscle tension
 - ischial bursitis
-- lumbar or sciatic nerve irritation
+- gluteal myofascial pain syndrome
+- lumbar radiculopathy or sciatic neuropathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15288,9 +15220,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- gluteal muscle or tendon disorder
-- hip disease
-- sacroiliac dysfunction
+- gluteal tendinopathy
+- hip osteoarthritis
+- sacroiliitis
 - lumbar radiculopathy
 
 
@@ -15300,8 +15232,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - gluteal tendinopathy
-- muscle strain
-- hip disease
+- adductor muscle strain
+- hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15309,9 +15241,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- gluteal strain or tendinopathy
-- proximal hamstring injury
-- hip or sacroiliac disease
+- gluteal muscle strain or tendinopathy
+- proximal hamstring tendinopathy
+- hip osteoarthritis or sacroiliitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15319,9 +15251,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- lumbar disc disease
-- muscle strain
-- sacroiliac dysfunction
+- lumbar disc degeneration
+- gluteal muscle strain
+- sacroiliitis
 - sciatica
 
 
@@ -15332,7 +15264,6 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - gluteal tendinopathy
 - greater trochanteric pain syndrome
-- pressure-related pain
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15342,7 +15273,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - gluteal muscle strain
 - delayed-onset muscle soreness
-- tendon injury
+- gluteal tendinopathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15352,8 +15283,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - contusion
 - hematoma
-- muscle injury
-- coccyx injury
+- gluteal muscle contusion
+- coccyx fracture or contusion
 - pelvic or hip fracture
 
 
@@ -15362,10 +15293,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- gluteal muscle pain
+- gluteal myofascial pain syndrome
 - deep-gluteal or piriformis syndrome
-- sacroiliac dysfunction
-- referred lumbar or hip pain
+- sacroiliitis
+- lumbar radiculopathy or hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15373,9 +15304,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- sciatic nerve irritation
-- muscle injury
-- sacroiliac pain
+- sciatic neuropathy
+- gluteal muscle strain
+- sacroiliitis
 - lumbar radiculopathy
 
 
@@ -15384,8 +15315,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- sciatica or radiculopathy
-- peripheral nerve irritation
+- lumbar radiculopathy or sciatica
+- peripheral neuropathy
 - shingles
 
 
@@ -15405,11 +15336,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- lumbar strain
-- disc disease
+- lumbar muscle strain
+- lumbar disc degeneration
 - lumbar radiculopathy
-- facet pain
-- sacroiliac pain
+- lumbar facet arthropathy
+- sacroiliitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15418,6 +15349,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - lumbar radiculopathy and sciatica
+- lumbar disc herniation
+- lumbar spinal stenosis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15425,10 +15358,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- sciatic nerve compression
+- sciatic neuropathy
 - lumbar radiculopathy
 - peripheral neuropathy
-- prolonged pressure
+- ischial bursitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15436,7 +15369,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- nerve compression
+- peripheral neuropathy
 - sciatica
 - lumbar radiculopathy
 - peripheral neuropathy
@@ -15447,9 +15380,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- sciatic
+- sciatic neuropathy
 - lumbar radiculopathy
-- prolonged compression
+- sciatic nerve entrapment
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15457,9 +15390,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- gluteal muscle injury
+- gluteal muscle weakness due to disuse atrophy
 - lumbar radiculopathy
-- superior or inferior gluteal nerve dysfunction
+- superior or inferior gluteal neuropathy
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15468,9 +15401,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - muscle atrophy
-- nerve injury
-- previous surgery or injury
-- normal asymmetry
+- gluteal neuropathy
+- postoperative gluteal muscle atrophy
+- congenital gluteal asymmetry
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15480,13 +15413,13 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - lipoma
 - epidermoid cyst
-- abscess
+- gluteal abscess
 - hematoma
-- injection-site reaction
+- injection-site inflammatory reaction
 
 **Rare Causes**
 
-- soft-tissue tumor
+- soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15494,11 +15427,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- boil or furuncle
-- abscess
-- infected cyst
+- furuncle
+- gluteal abscess
+- infected epidermoid cyst
 - hematoma
-- injection-site inflammation
+- injection-site inflammatory reaction
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15506,11 +15439,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- cyst
+- epidermoid cyst
 - old hematoma
 - injection-site fibrosis
 - calcification
-- tumor
+- soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15519,7 +15452,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - lipoma
-- cyst
+- epidermoid cyst
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15527,11 +15460,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- cyst
-- abscess
+- epidermoid cyst
+- gluteal abscess
 - lipoma
 - hematoma
-- benign or malignant soft-tissue tumor
+- lipoma or soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15540,8 +15473,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - furuncle
-- bacterial follicular infection
-- abscess
+- bacterial folliculitis
+- gluteal abscess
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15550,9 +15483,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - recurrent folliculitis or furunculosis
-- bacterial colonization
+- Staphylococcus aureus nasal colonization
 - hidradenitis suppurativa
-- diabetes
+- diabetes mellitus
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15561,10 +15494,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - folliculitis
-- boils
+- furunculosis
 - acneiform eruption
-- hidradenitis
-- irritated cysts
+- hidradenitis suppurativa
+- inflamed epidermoid cysts
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15574,7 +15507,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - folliculitis
 - keratosis pilaris
-- friction or occlusion-related eruption
+- acne mechanica
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15583,8 +15516,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - keratosis pilaris
-- follicular plugging
-- dry skin
+- keratinization disorder
+- xerosis cutis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15592,10 +15525,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
 - contact dermatitis
-- fungal infection
+- dermatophytosis
 - folliculitis
 - scabies
 
@@ -15608,9 +15541,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 - contact dermatitis
 - eczema
 - folliculitis
-- fungal infection
+- dermatophytosis
 - psoriasis
-- heat or friction rash
+- miliaria or irritant contact dermatitis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -15619,9 +15552,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - cellulitis
-- abscess
-- inflamed cyst
-- pressure injury
+- gluteal abscess
+- inflamed epidermoid cyst
+- pressure ulcer
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15631,7 +15564,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - shingles
 - herpes simplex
-- friction or contact dermatitis
+- friction blister or allergic contact dermatitis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -15641,7 +15574,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - herpes zoster
 - herpes simplex
-- secondary infection
+- bacterial superinfection
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -15649,11 +15582,11 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- pressure injury
-- infection
-- trauma or friction
-- herpes
-- inflammatory skin disease
+- pressure ulcer
+- bacterial skin infection
+- traumatic abrasion
+- herpes simplex infection
+- inflammatory dermatitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15662,10 +15595,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - pressure ulcer
-- diabetes
-- poor circulation
-- chronic infection
-- skin malignancy
+- diabetes mellitus
+- peripheral arterial disease
+- chronic bacterial ulcer infection
+- cutaneous squamous cell carcinoma
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15673,10 +15606,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- friction
+- frictional melanosis
 - post-inflammatory hyperpigmentation
-- previous folliculitis
-- pressure-related pigmentation
+- post-inflammatory hyperpigmentation after folliculitis
+- post-inflammatory hyperpigmentation from pressure injury
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15695,7 +15628,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- chronic friction
+- frictional lichenification
 - eczema
 - lichenification
 - keratosis pilaris
@@ -15706,7 +15639,7 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- weight change
+- obesity-related striae distensae
 - puberty
 - pregnancy
 - corticosteroid exposure
@@ -15719,6 +15652,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - pilonidal cyst and pilonidal abscess
+- hidradenitis suppurativa
+- infected epidermoid cyst
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15727,6 +15662,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - infected pilonidal sinus or cyst
+- pilonidal abscess
+- staphylococcal skin infection
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15735,6 +15672,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - pilonidal sinus
+- fistulizing pilonidal disease
+- anorectal fistula
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15742,10 +15681,10 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- injection-site reaction
+- injection-site inflammatory reaction
 - hematoma
-- inflammation
-- abscess
+- injection-site inflammatory reaction
+- injection-site abscess
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15755,8 +15694,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 - injection-site fibrosis
 - hematoma
-- inflammatory nodule
-- abscess
+- injection-site inflammatory nodule
+- injection-site abscess
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15764,8 +15703,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- trauma
-- injection
+- gluteal contusion
+- injection-site hematoma
 - anticoagulant use
 - bleeding tendency
 
@@ -15776,8 +15715,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - hematoma
-- muscle injury
-- soft-tissue edema
+- gluteal muscle contusion
+- post-traumatic soft-tissue edema
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -15786,8 +15725,8 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 **Common Causes**
 
 - coccydynia from trauma
-- prolonged sitting
-- childbirth or idiopathic inflammation
+- ischial bursitis
+- postpartum coccydynia or idiopathic coccydynia
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -15795,9 +15734,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- coccyx pain
-- sacral pain
-- pilonidal disease depending on the exact location
+- coccydynia
+- sacral insufficiency fracture
+- pilonidal disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -15805,7 +15744,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- lumbar disc herniation or radiculopathy causing sciatic pain
+- lumbar disc herniation with lumbar radiculopathy
+- lumbar spinal stenosis
+- sacroiliitis
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15813,7 +15754,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- lumbar radiculopathy and sciatic nerve injury or compression
+- lumbar radiculopathy with sciatic neuropathy
+- lumbosacral plexopathy
+- cauda equina syndrome
 
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
@@ -15821,7 +15764,9 @@ These symptoms may arise from the skin, subcutaneous tissue, muscles, hip, sacro
 
 **Common Causes**
 
-- cauda equina or spinal-nerve compression
+- cauda equina syndrome
+- conus medullaris syndrome
+- spinal-cord compression
 
 This is a medical emergency.
 
@@ -15861,14 +15806,20 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- osteoarthritis
-- bursitis
-- tendon disease
-- muscle strain
-- fracture
+- hip osteoarthritis
+- trochanteric bursitis
+- gluteal tendinopathy
+- hip flexor strain
+- proximal femoral fracture
 - osteonecrosis
-- referred pain from the back
-- inflammatory arthritis
+- lumbar radiculopathy
+- rheumatoid arthritis
+
+**Less Common Causes**
+
+- septic arthritis
+- metastatic bone disease
+- referred pain from nephrolithiasis or appendicitis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15876,11 +15827,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- osteoarthritis
-- inflammatory arthritis
-- overuse
-- muscle weakness
-- referred pain from the lower back
+- bilateral hip osteoarthritis
+- rheumatoid arthritis
+- gluteal tendinopathy
+- hip abductor weakness
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15888,12 +15839,12 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- arthritis
-- bursitis
-- tendon injury
-- muscle strain
-- fracture
-- nerve or back-related pain
+- hip osteoarthritis
+- trochanteric bursitis
+- gluteal tendinopathy
+- hip flexor strain
+- proximal femoral fracture
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15902,10 +15853,10 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 **Common Causes**
 
 - greater trochanteric pain syndrome
-- bursitis
+- trochanteric bursitis
 - gluteal tendinopathy
-- muscle strain
-- arthritis
+- gluteus medius strain
+- hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15913,11 +15864,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- hip-joint disease or osteoarthritis
-- labral injury
-- muscle or tendon strain
+- hip osteoarthritis
+- acetabular labral tear
+- adductor muscle strain or tendinopathy
 - hernia
-- referred pain from the pelvis or lower back
+- pelvic inflammatory disease or lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15925,9 +15876,9 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- hip arthritis
+- hip osteoarthritis
 - gluteal tendinopathy
-- sacroiliac-joint pain
+- sacroiliitis
 - piriformis syndrome
 - lumbar radiculopathy
 
@@ -15937,12 +15888,12 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- osteoarthritis
-- tendon disease
-- bursitis
-- stress fracture
-- muscle weakness
-- referred spinal pain
+- hip osteoarthritis
+- gluteal tendinopathy
+- trochanteric bursitis
+- femoral stress fracture
+- hip abductor weakness
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15950,11 +15901,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- hip arthritis
+- hip osteoarthritis
 - gluteal tendinopathy
-- muscle strain
-- bursitis
-- reduced hip strength
+- hip flexor strain
+- trochanteric bursitis
+- hip abductor weakness
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15963,9 +15914,9 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 **Common Causes**
 
 - greater trochanteric pain syndrome
-- bursitis
+- trochanteric bursitis
 - gluteal tendinopathy
-- pressure-related irritation
+- trochanteric bursitis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15973,11 +15924,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- osteoarthritis
-- inflammatory arthritis
-- previous injury
-- muscle tightness
-- prolonged inactivity
+- hip osteoarthritis
+- rheumatoid arthritis
+- post-traumatic hip arthrofibrosis
+- hip flexor contracture
+- hip disuse stiffness
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15985,12 +15936,12 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- arthritis
-- fracture
+- hip osteoarthritis
+- proximal femoral fracture
 - dislocation
-- severe pain
-- muscle or tendon injury
-- joint inflammation
+- acute hip pain syndrome
+- gluteal muscle strain or tendinopathy
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -15998,12 +15949,12 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- muscle weakness
-- nerve disease
-- hip arthritis
-- tendon injury
-- pain-related inhibition
-- neurological disease
+- hip abductor weakness
+- lumbar radiculopathy
+- hip osteoarthritis
+- gluteal tendinopathy
+- arthrogenic muscle inhibition
+- femoral neuropathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16011,11 +15962,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- snapping hip from tendon movement
-- labral injury
-- cartilage disease
+- internal or external snapping hip syndrome
+- acetabular labral tear
+- hip chondral lesion
 - loose body
-- arthritis
+- hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16025,9 +15976,9 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 - labral tear
 - loose body
-- cartilage injury
-- advanced arthritis
-- severe inflammation
+- hip chondral lesion
+- advanced hip osteoarthritis
+- synovitis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16035,16 +15986,22 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- injury
-- bursitis
-- infection
-- inflammatory arthritis
-- bleeding into the joint
-- soft-tissue swelling
+- hip contusion
+- trochanteric bursitis
+- septic arthritis
+- rheumatoid arthritis
+- hemarthrosis
+- post-traumatic soft-tissue edema
 
 **Less Common Causes**
 
-- a mass
+- soft-tissue sarcoma
+
+**Less Common Causes**
+
+- septic arthritis
+- synovial sarcoma
+- pigmented villonodular synovitis
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16052,12 +16009,12 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- bruise
-- muscle injury
-- fracture
+- hip contusion
+- hip muscle contusion
+- proximal femoral fracture
 - dislocation
-- tendon injury
-- bleeding into the tissues
+- gluteal tendinopathy
+- traumatic hematoma
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16065,11 +16022,11 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- fracture
+- proximal femoral fracture
 - dislocation
-- severe arthritis
-- infection
-- major muscle or tendon injury
+- severe hip osteoarthritis
+- septic arthritis
+- proximal femoral fracture or gluteal tendon rupture
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16079,9 +16036,8 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 - lumbar radiculopathy
 - sciatica
-- hip disease
-- nerve irritation
-- muscle or tendon pain
+- hip osteoarthritis
+- gluteal tendinopathy
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16089,16 +16045,16 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 
 **Common Causes**
 
-- arthritis
-- bursitis
-- tendon disease
-- inflammatory conditions
-- fracture
-- infection
+- hip osteoarthritis
+- trochanteric bursitis
+- gluteal tendinopathy
+- rheumatoid arthritis
+- proximal femoral fracture
+- septic arthritis
 
 **Less Common Causes**
 
-- malignancy
+- metastatic bone disease
 
 
 **Source:** [MedlinePlus: Hip Pain](https://medlineplus.gov/ency/article/003179.htm)
@@ -16107,7 +16063,7 @@ These entries describe common symptoms involving the hip joint, surrounding musc
 **Common Causes**
 
 - septic arthritis
-- bone or soft-tissue infection
+- osteomyelitis
 
 ### Important hip warning patterns
 
@@ -16123,12 +16079,12 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- muscle strain
-- overuse
-- nerve irritation
-- hip or knee disease
-- injury
-- blood-vessel problems
+- quadriceps or hamstring strain
+- delayed-onset muscle soreness
+- lumbar radiculopathy
+- hip or knee osteoarthritis
+- thigh contusion
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16136,12 +16092,12 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- overuse
-- muscle fatigue
-- inflammatory disease
-- nerve problems
-- medication effects
-- referred pain from the back or hips
+- bilateral delayed-onset muscle soreness
+- exertional muscle fatigue
+- polymyalgia rheumatica
+- lumbar spinal stenosis
+- statin-associated myopathy
+- lumbar radiculopathy or hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16149,12 +16105,12 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- muscle strain
-- nerve irritation
-- hip disease
-- injury
-- infection
-- a blood clot in the leg
+- thigh muscle strain
+- lumbar radiculopathy
+- hip osteoarthritis
+- thigh contusion
+- cellulitis or pyomyositis
+- deep-vein thrombosis
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16163,10 +16119,10 @@ These entries describe common symptoms involving the front, back, inner, or oute
 **Common Causes**
 
 - quadriceps strain
-- hip disease
-- nerve-root irritation
-- muscle overuse
-- injury
+- hip osteoarthritis
+- femoral radiculopathy
+- quadriceps overuse injury
+- quadriceps contusion
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16177,8 +16133,8 @@ These entries describe common symptoms involving the front, back, inner, or oute
 - hamstring strain
 - sciatica
 - lumbar radiculopathy
-- muscle overuse
-- injury
+- hamstring overuse injury
+- hamstring contusion
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16186,11 +16142,11 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- groin or adductor strain
-- hip disease
-- nerve irritation
-- hernia-related pain
-- injury
+- adductor muscle strain
+- hip osteoarthritis
+- obturator neuropathy
+- inguinal hernia
+- adductor contusion
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16198,11 +16154,11 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- iliotibial-band irritation
+- iliotibial band syndrome
 - greater trochanteric pain syndrome
-- nerve irritation
-- muscle strain
-- hip disease
+- lateral femoral cutaneous neuropathy
+- tensor fasciae latae strain
+- hip osteoarthritis
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16210,11 +16166,11 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- muscle strain
+- thigh muscle strain
 - delayed-onset muscle soreness
-- tendon injury
+- quadriceps tendinopathy
 - stress fracture
-- overuse
+- exertional myalgia
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16222,11 +16178,11 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- muscle injury
-- hip or knee disease
-- nerve-root irritation
+- thigh muscle strain
+- hip or knee osteoarthritis
+- lumbar radiculopathy
 - peripheral arterial disease
-- a stress injury
+- femoral stress fracture
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16234,10 +16190,10 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- muscle weakness or strain
-- hip disease
-- knee disease
-- nerve problems
+- quadriceps weakness or strain
+- hip osteoarthritis
+- knee osteoarthritis
+- femoral neuropathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16245,12 +16201,15 @@ These entries describe common symptoms involving the front, back, inner, or oute
 
 **Common Causes**
 
-- injury
-- muscle tear
-- infection
+- thigh contusion
+- quadriceps or hamstring tear
+- cellulitis or pyomyositis
 - lymphedema
-- venous disease
+- chronic venous insufficiency
 - deep-vein thrombosis
+- iliopsoas abscess
+- acute compartment syndrome
+- soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
@@ -16259,10 +16218,10 @@ These entries describe common symptoms involving the front, back, inner, or oute
 **Common Causes**
 
 - deep-vein thrombosis
-- injury
-- bleeding into the tissues
-- infection
-- blockage of venous drainage
+- thigh contusion
+- traumatic hematoma
+- cellulitis or pyomyositis
+- iliac vein obstruction
 
 Sudden swelling with chest pain or breathlessness may indicate pulmonary embolism.
 
@@ -16273,11 +16232,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 **Common Causes**
 
 - cellulitis
-- abscess
-- infection
+- thigh abscess
+- cellulitis or pyomyositis
 - deep-vein thrombosis
-- inflammatory disease
-- injury
+- superficial thrombophlebitis
+- thigh contusion
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -16285,11 +16244,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- trauma
+- thigh contusion
 - muscle tear
-- injection
+- injection-site hematoma
 - anticoagulant use
-- bleeding disorders
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -16298,10 +16257,10 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 **Common Causes**
 
 - lumbar radiculopathy
-- peripheral nerve compression
+- femoral or lateral femoral cutaneous neuropathy
 - meralgia paresthetica
-- diabetes-related neuropathy
-- injury
+- diabetic polyneuropathy
+- peripheral nerve injury
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -16310,11 +16269,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 **Common Causes**
 
 - meralgia paresthetica
-- tight clothing or belts
+- external compression of the lateral femoral cutaneous nerve
 - obesity
 - pregnancy
-- diabetes
-- nerve irritation
+- diabetes mellitus
+- lateral femoral cutaneous neuropathy
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -16322,11 +16281,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- muscle injury
-- nerve-root compression
-- hip or knee disease
-- neurological disease
-- muscle disorders
+- quadriceps muscle strain
+- lumbar radiculopathy
+- hip or knee osteoarthritis
+- femoral neuropathy
+- inflammatory myopathy
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -16334,12 +16293,12 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- muscle fatigue
+- exertional muscle fatigue
 - dehydration
-- electrolyte disturbance
-- medication effects
-- nerve disease
-- reduced circulation
+- hypokalemia or hypomagnesemia
+- medication-induced muscle cramp
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16347,10 +16306,10 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- a lipoma
-- cyst
-- hematoma
-- abscess
+- lipoma
+- epidermoid cyst
+- traumatic hematoma
+- thigh abscess
 - muscle hernia
 
 
@@ -16359,11 +16318,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- a contusion
+- thigh contusion
 - hematoma
 - muscle tear
-- fracture
-- nerve injury
+- femoral fracture
+- femoral nerve injury
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16373,11 +16332,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 - sciatica
 - lumbar radiculopathy
-- peripheral nerve irritation
+- peripheral neuropathy
 
 **Less Common Causes**
 
-- vascular disease
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16385,10 +16344,10 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- reduced arterial blood flow
-- cold exposure
-- nerve dysfunction
-- vascular disease
+- acute limb ischemia
+- cold-induced vasoconstriction
+- peripheral neuropathy
+- peripheral arterial disease
 
 Sudden severe pain with a cold or pale leg is an emergency.
 
@@ -16399,6 +16358,8 @@ Sudden severe pain with a cold or pale leg is an emergency.
 **Common Causes**
 
 - deep-vein thrombosis with possible pulmonary embolism
+- proximal deep-vein thrombosis
+- pulmonary embolism
 
 This requires emergency assessment.
 
@@ -16418,7 +16379,7 @@ Sudden one-sided thigh swelling, redness, warmth, and pain may indicate deep-vei
 - cramp
 - tendon injury
 - sciatica
-- venous disease
+- venous disorder
 - deep-vein thrombosis
 
 
@@ -16430,7 +16391,7 @@ Sudden one-sided thigh swelling, redness, warmth, and pain may indicate deep-vei
 - muscle injury
 - venous insufficiency
 - a ruptured Baker cyst
-- infection
+- infectious disease
 - lymphedema
 - deep-vein thrombosis
 
@@ -16444,6 +16405,9 @@ Sudden one-sided thigh swelling, redness, warmth, and pain may indicate deep-vei
 - muscle tear
 - ruptured Baker cyst
 - infection or bleeding into the tissues
+- acute compartment syndrome
+- ruptured plantaris tendon
+- necrotizing fasciitis
 
 Sudden one-sided swelling requires prompt assessment.
 
@@ -16456,8 +16420,8 @@ Sudden one-sided swelling requires prompt assessment.
 - nerve compression
 - lumbar radiculopathy
 - diabetes
-- circulation problems
-- injury
+- circulatory disorder
+- traumatic injury
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -16467,7 +16431,7 @@ Sudden one-sided swelling requires prompt assessment.
 
 - muscle strain
 - overuse injury
-- venous disease
+- venous disorder
 - peripheral arterial disease
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16478,7 +16442,7 @@ Sudden one-sided swelling requires prompt assessment.
 - muscle fatigue
 - dehydration
 - electrolyte disturbance
-- medication effects
+- medication-induced diarrhea
 
 **Source:** [MedlinePlus: Muscle Cramps](https://medlineplus.gov/musclecramps.html)
 **“My calf feels tight.”**
@@ -16489,6 +16453,9 @@ Sudden one-sided swelling requires prompt assessment.
 - overuse
 - edema
 - deep-vein thrombosis
+- osteomyelitis
+- necrotizing fasciitis
+- acute limb ischemia
 
 **Source:** [MedlinePlus: Deep Vein Thrombosis](https://medlineplus.gov/deepveinthrombosis.html)
 **“My lower leg is bruised.”**
@@ -16529,13 +16496,13 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- muscle strain
-- overuse
+- tibialis anterior strain
+- exertional myalgia
 - shin splints
 - stress fracture
-- injury
-- nerve irritation
-- reduced circulation
+- tibial contusion
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16543,11 +16510,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- overuse
+- exertional myalgia
 - running-related shin splints
-- footwear or biomechanical problems
-- stress injuries
-- muscle fatigue
+- pes planus with abnormal lower-limb biomechanics
+- bilateral tibial stress fractures
+- tibialis anterior fatigue
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16555,12 +16522,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- injury
+- tibial contusion
 - stress fracture
 - shin splints
-- infection
-- nerve irritation
-- a blood-vessel problem
+- osteomyelitis
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16570,9 +16537,9 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 - medial tibial stress syndrome
 - stress fracture
-- muscle overuse
-- poor footwear
-- altered leg biomechanics
+- tibialis anterior overuse injury
+- pes planus or cavus foot with abnormal biomechanics
+- excessive foot pronation
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16580,12 +16547,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- injury
+- tibial contusion
 - shin splints
 - stress fracture
-- arthritis near the ankle or knee
-- nerve irritation
-- reduced arterial circulation
+- ankle or knee osteoarthritis
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16593,12 +16560,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- a bruise
+- tibial contusion
 - shin splints
 - stress fracture
-- infection
-- inflammation
-- soft-tissue injury
+- osteomyelitis
+- periostitis
+- tibial soft-tissue contusion
 
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://www.medlineplus.gov/peripheralarterialdisease.html)
@@ -16606,10 +16573,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- injury
-- muscle or bone inflammation
-- infection
-- venous disease
+- tibial contusion
+- periostitis or osteomyelitis
+- cellulitis
+- chronic venous insufficiency
 - lymphedema
 - deep-vein thrombosis
 
@@ -16619,10 +16586,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- injury
-- infection
-- bleeding into the tissues
-- venous obstruction
+- tibial contusion
+- cellulitis
+- traumatic hematoma
+- iliac or femoral vein obstruction
 - deep-vein thrombosis
 
 
@@ -16632,10 +16599,13 @@ These entries describe symptoms involving the front or inner part of the lower l
 **Common Causes**
 
 - cellulitis
-- bone or soft-tissue infection
-- inflammatory disease
-- injury
+- osteomyelitis or pyomyositis
+- periostitis
+- tibial contusion
 - deep-vein thrombosis
+- osteomyelitis
+- necrotizing fasciitis
+- acute limb ischemia
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -16643,11 +16613,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- trauma
-- muscle injury
-- fracture
+- tibial contusion
+- tibialis anterior contusion
+- tibial fracture
 - anticoagulant use
-- bleeding disorders
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -16655,10 +16625,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- a bruise or hematoma
-- cyst
-- inflamed tissue
-- bony prominence
+- traumatic hematoma
+- epidermoid cyst
+- inflammatory nodule
+- osteochondroma
 - lipoma
 
 
@@ -16667,11 +16637,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- a normal bony prominence
-- previous fracture
+- tibial tuberosity prominence
+- fracture callus
 - bone spur
-- stress injury
-- infection or a bone lesion
+- tibial stress fracture
+- osteomyelitis or osteochondroma
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16679,11 +16649,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- nerve compression
+- peroneal neuropathy
 - lumbar radiculopathy
 - peripheral neuropathy
-- injury
-- reduced circulation
+- peripheral nerve injury
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Peripheral Neuropathy](https://www.medlineplus.gov/ency/article/000593.htm)
@@ -16691,10 +16661,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- nerve irritation
+- peripheral neuropathy
 - peripheral neuropathy
 - shingles
-- inflammation
+- periostitis
 - complex regional pain syndrome
 
 
@@ -16703,10 +16673,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - reduced arterial blood flow
-- nerve dysfunction
-- vascular disease
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://www.medlineplus.gov/peripheralarterialdisease.html)
@@ -16714,11 +16684,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- muscle injury
-- nerve disease
-- pain-related weakness
-- compartment problems
-- neurological disease
+- tibialis anterior strain
+- peroneal neuropathy
+- arthrogenic muscle inhibition
+- chronic exertional compartment syndrome
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Peripheral Neuropathy](https://www.medlineplus.gov/ency/article/000593.htm)
@@ -16726,12 +16696,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- muscle fatigue
+- exertional muscle fatigue
 - dehydration
-- electrolyte disturbance
-- medication effects
-- nerve disease
-- reduced circulation
+- hypokalemia or hypomagnesemia
+- medication-induced muscle cramp
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16739,11 +16709,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
 - venous stasis dermatitis
 - contact dermatitis
-- fungal infection
+- dermatophytosis
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -16751,12 +16721,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- venous ulcer
-- arterial disease
-- diabetes
+- chronic venous leg ulcer
+- peripheral arterial disease
+- diabetes mellitus
 - neuropathy
-- infection
-- pressure or trauma
+- chronic wound infection
+- pressure ulcer or tibial contusion
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -16764,11 +16734,11 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- contusion
+- tibial contusion
 - hematoma
-- fracture
-- muscle injury
-- periosteal irritation
+- tibial fracture
+- tibialis anterior contusion
+- tibial periostitis
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -16776,12 +16746,12 @@ These entries describe symptoms involving the front or inner part of the lower l
 
 **Common Causes**
 
-- nerve pain
-- stress injury
-- arthritis
-- inflammation
-- reduced circulation
-- persistent infection or bone disease
+- peripheral neuropathy
+- tibial stress fracture
+- ankle or knee osteoarthritis
+- tibial periostitis
+- peripheral arterial disease
+- chronic osteomyelitis or bone tumor
 
 
 **Source:** [MedlinePlus: Deep Vein Thrombosis](https://medlineplus.gov/deepveinthrombosis.html)
@@ -16790,10 +16760,10 @@ These entries describe symptoms involving the front or inner part of the lower l
 **Common Causes**
 
 - deep-vein thrombosis
-- muscle injury
+- calf muscle strain
 - ruptured Baker cyst
-- infection
-- venous disease
+- cellulitis
+- chronic venous insufficiency
 
 ### Important shin warning patterns
 
@@ -16810,12 +16780,12 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis
-- overuse
-- sprain
-- meniscus injury
-- tendinopathy
-- bursitis
-- inflammatory arthritis
+- repetitive-use knee strain
+- knee ligament sprain
+- meniscal tear
+- patellar tendinopathy
+- prepatellar bursitis
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16824,9 +16794,9 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis
-- inflammatory arthritis
-- overuse
-- biomechanical problems
+- rheumatoid arthritis
+- repetitive-use knee strain
+- patellofemoral maltracking
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16834,7 +16804,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- injury
+- knee contusion or ligament sprain
 - meniscus tear
 - ligament injury
 - osteoarthritis
@@ -16847,12 +16817,15 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- injury
+- acute knee contusion or sprain
 - meniscus tear
-- ligament injury
+- knee ligament sprain
 - gout
-- infection
+- septic arthritis
 - loose body
+- septic arthritis
+- osteonecrosis
+- hemarthrosis due to a bleeding disorder
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16861,8 +16834,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis
-- chronic meniscal disease
-- tendinopathy
+- degenerative meniscal tear
+- patellar tendinopathy
 - patellofemoral pain
 - inflammatory arthritis
 
@@ -16905,9 +16878,9 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - Baker cyst
-- hamstring or gastrocnemius injury
-- arthritis
-- vascular disease
+- hamstring or gastrocnemius strain
+- knee osteoarthritis
+- popliteal artery aneurysm
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16927,7 +16900,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - patellofemoral pain
 - patellar tendinopathy
-- trauma
+- patellar contusion or fracture
 - bursitis
 
 
@@ -16937,9 +16910,9 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis
-- meniscal disease
-- tendon injury
-- ligament injury
+- meniscal tear
+- patellar tendinopathy
+- knee ligament sprain
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16949,8 +16922,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - osteoarthritis
 - patellofemoral pain
-- overuse
-- tendinopathy
+- repetitive-use knee strain
+- patellar tendinopathy
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16971,7 +16944,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - patellofemoral pain syndrome
 - osteoarthritis
-- quadriceps or patellar tendon disorders
+- quadriceps tendinopathy or patellar tendinopathy
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16981,7 +16954,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - patellofemoral pain
 - osteoarthritis
-- meniscal or cartilage disease
+- meniscal tear or chondral lesion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -16992,7 +16965,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 - patellofemoral pain
 - meniscus injury
 - osteoarthritis
-- tendon overload
+- patellar tendinopathy
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17001,9 +16974,9 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - prepatellar bursitis
-- patellofemoral disease
-- arthritis
-- local skin or soft-tissue injury
+- patellofemoral pain syndrome
+- knee osteoarthritis
+- prepatellar soft-tissue contusion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17022,6 +16995,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - patellofemoral pain syndrome and osteoarthritis
+- prepatellar bursitis
+- meniscal degeneration
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17031,8 +17006,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - meniscus injury
 - osteoarthritis
-- swelling
-- patellofemoral disease
+- knee effusion
+- patellofemoral pain syndrome
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17040,10 +17015,10 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- meniscal or cartilage injury
-- arthritis
-- tendon injury
-- joint swelling
+- meniscal tear or chondral lesion
+- knee osteoarthritis
+- patellar tendinopathy
+- knee effusion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17052,9 +17027,9 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - joint effusion
-- arthritis
+- knee osteoarthritis
 - meniscus injury
-- mechanical obstruction
+- intra-articular loose body
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17063,10 +17038,10 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - meniscus tear
-- joint swelling
-- loose body
-- arthritis
-- tendon injury
+- knee effusion
+- intra-articular loose body
+- knee osteoarthritis
+- quadriceps tendon rupture
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17076,7 +17051,7 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 - osteoarthritis
 - inflammatory arthritis
-- previous injury
+- post-traumatic knee arthrofibrosis
 - joint effusion
 
 
@@ -17086,6 +17061,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis and rheumatoid
+- rheumatoid arthritis
+- psoriatic arthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17094,8 +17071,8 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 **Common Causes**
 
 - osteoarthritis
-- patellofemoral disease
-- inflammatory arthritis
+- patellofemoral pain syndrome
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17103,12 +17080,15 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- injury
+- knee contusion or ligament sprain
 - joint effusion
 - osteoarthritis
-- inflammatory arthritis
+- rheumatoid arthritis
 - gout
-- infection
+- septic arthritis
+- septic arthritis
+- osteonecrosis
+- occult fracture
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17116,13 +17096,13 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- inflammatory arthritis
+- rheumatoid arthritis
 - osteoarthritis
-- systemic fluid retention
+- congestive heart failure or nephrotic syndrome
 
 **Less Common Causes**
 
-- bilateral injury
+- bilateral knee osteoarthritis with effusions
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17130,12 +17110,12 @@ These patient-language descriptions cover knee pain, swelling, stiffness, instab
 
 **Common Causes**
 
-- ligament injury
-- meniscus injury
-- fracture
-- bleeding into the joint
+- knee ligament sprain
+- meniscal tear
+- tibial plateau fracture
+- hemarthrosis
 - gout
-- infection
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17178,10 +17158,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- arthritis
-- inflammation
-- infection
-- recent injury
+- knee osteoarthritis
+- synovitis
+- septic arthritis
+- knee contusion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17189,10 +17169,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- joint effusion from arthritis
-- injury
+- knee effusion from osteoarthritis
+- knee ligament sprain
 - gout
-- infection
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17202,7 +17182,7 @@ Fever or severe pain requires urgent assessment.
 
 - joint effusion
 - bursitis
-- soft-tissue swelling
+- periarticular soft-tissue edema
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17211,8 +17191,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - Baker or popliteal cyst
-- vascular lesion
-- soft-tissue mass
+- popliteal artery aneurysm
+- popliteal soft-tissue sarcoma
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17221,8 +17201,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - prepatellar bursitis
-- trauma
-- infection
+- prepatellar contusion
+- septic prepatellar bursitis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17240,10 +17220,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- normal joint movement
-- meniscus or cartilage abnormality
+- benign joint cavitation
+- meniscal tear or chondral lesion
 - osteoarthritis
-- patellofemoral disorder
+- patellofemoral pain syndrome
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17261,6 +17241,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - osteoarthritis and patellofemoral cartilage degeneration
+- chondromalacia patellae
+- meniscal degeneration
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17268,9 +17250,9 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- ligament or meniscus injury
-- tendon movement
-- joint cavitation
+- knee ligament sprain or meniscal tear
+- snapping tendon syndrome
+- benign joint cavitation
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17289,7 +17271,7 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - meniscus tear
-- cartilage injury
+- chondral lesion
 - loose body
 
 
@@ -17300,7 +17282,7 @@ Fever or severe pain requires urgent assessment.
 
 - meniscus tear
 - loose body
-- cartilage injury
+- chondral lesion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17328,10 +17310,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- ligament instability
+- knee ligament instability
 - quadriceps weakness
 - meniscus injury
-- pain inhibition
+- arthrogenic muscle inhibition
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17339,10 +17321,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- ACL
-- PCL or collateral-ligament injury
+- anterior cruciate ligament insufficiency
+- posterior cruciate or collateral-ligament injury
 - patellar instability
-- muscle weakness
+- quadriceps weakness
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17351,6 +17333,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - patellar instability and patellar subluxation or dislocation
+- medial patellofemoral-ligament injury
+- trochlear dysplasia
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17359,6 +17343,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - patellar dislocation
+- osteochondral fracture
+- medial patellofemoral-ligament rupture
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17367,9 +17353,9 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - quadriceps weakness
-- pain-related inhibition
-- ligament injury
-- nerve disorder
+- arthrogenic muscle inhibition
+- knee ligament sprain
+- femoral neuropathy
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17378,9 +17364,9 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - joint effusion
-- arthritis
-- muscle fatigue
-- venous swelling
+- knee osteoarthritis
+- quadriceps fatigue
+- chronic venous insufficiency
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17388,9 +17374,9 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- joint swelling
-- arthritis
-- muscle or tendon tightness
+- knee effusion
+- knee osteoarthritis
+- quadriceps or hamstring contracture
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17398,10 +17384,10 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- inflammation
+- synovitis
 - bursitis
-- neuropathic pain
-- arthritis
+- peripheral neuropathy
+- knee osteoarthritis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17410,8 +17396,8 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - meniscus tear
-- cartilage lesion
-- ligament injury
+- chondral lesion
+- knee ligament sprain
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17420,7 +17406,7 @@ Fever or severe pain requires urgent assessment.
 **Common Causes**
 
 - osteoarthritis
-- overuse
+- repetitive-use knee strain
 - patellofemoral pain
 
 
@@ -17429,7 +17415,9 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- lumbar radiculopathy and referred spinal pain
+- lumbar radiculopathy
+- lumbar disc herniation
+- lumbar spinal stenosis
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17437,7 +17425,7 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- local nerve injury or compression
+- infrapatellar or saphenous neuropathy
 - peripheral neuropathy
 - lumbar radiculopathy
 
@@ -17447,8 +17435,8 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- peripheral nerve irritation
-- neuropathy
+- saphenous neuropathy
+- peripheral neuropathy
 - lumbar radiculopathy
 
 
@@ -17457,9 +17445,9 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- local nerve injury
-- previous surgery
-- trauma
+- infrapatellar branch of saphenous nerve injury
+- postoperative cutaneous neuropathy
+- knee contusion
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17487,7 +17475,7 @@ Fever or severe pain requires urgent assessment.
 
 **Common Causes**
 
-- overuse
+- repetitive-use knee strain
 - tendinopathy
 - patellofemoral pain
 - muscle strain
@@ -17523,7 +17511,7 @@ Persistent unexplained night pain can occasionally indicate infection or tumor.
 
 - active arthritis
 - gout
-- infection
+- septic arthritis
 - advanced osteoarthritis
 
 **Less Common Causes**
@@ -17546,6 +17534,8 @@ Persistent unexplained night pain can occasionally indicate infection or tumor.
 **Common Causes**
 
 - inflammatory arthritis and osteoarthritis
+- rheumatoid arthritis
+- gout
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17563,7 +17553,7 @@ Persistent unexplained night pain can occasionally indicate infection or tumor.
 **Common Causes**
 
 - osteoarthritis
-- overuse
+- repetitive-use knee strain
 - biomechanical strain
 
 
@@ -17595,6 +17585,8 @@ Persistent unexplained night pain can occasionally indicate infection or tumor.
 **Common Causes**
 
 - pes anserine bursitis and tendinopathy
+- medial collateral-ligament injury
+- tibial stress syndrome
 
 
 **Source:** [MedlinePlus: Knee Pain](https://medlineplus.gov/ency/article/003187.htm)
@@ -17603,10 +17595,12 @@ Persistent unexplained night pain can occasionally indicate infection or tumor.
 **Common Causes**
 
 - ruptured Baker cyst
+- gastrocnemius muscle tear
+- popliteal artery aneurysm
 - DVT
-- muscle injury
-- infection
-- venous disease
+- gastrocnemius muscle strain or tear
+- cellulitis
+- chronic venous insufficiency
 
 Chest pain or breathlessness may indicate pulmonary embolism.
 
@@ -17617,6 +17611,8 @@ Chest pain or breathlessness may indicate pulmonary embolism.
 **Common Causes**
 
 - ruptured Baker cyst
+- gastrocnemius muscle tear
+- popliteal artery aneurysm
 
 DVT can produce similar symptoms.
 
@@ -17722,13 +17718,13 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- sprain
-- overuse
-- tendinopathy
-- arthritis
+- ankle ligament sprain
+- repetitive-use ankle strain
+- ankle tendinopathy
+- ankle osteoarthritis
 - gout
 - fracture
-- bursitis
+- retrocalcaneal bursitis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17736,10 +17732,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- overuse
-- arthritis
+- bilateral repetitive-use ankle strain
+- bilateral ankle osteoarthritis
 - inflammatory arthritis
-- biomechanical problems
+- abnormal foot biomechanics
 - neuropathy
 
 
@@ -17749,11 +17745,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - sprain
-- tendon injury
+- ankle tendinopathy
 - fracture
 - gout
-- local arthritis
-- infection
+- ankle osteoarthritis
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17763,9 +17759,12 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - sprain
 - gout
-- tendon injury
+- acute ankle tendinopathy
 - fracture
-- infection
+- septic arthritis
+- septic arthritis
+- osteonecrosis
+- occult fracture
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17773,9 +17772,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- chronic ligament injury
+- chronic lateral ankle ligament insufficiency
 - osteoarthritis
-- tendinopathy
+- peroneal or Achilles tendinopathy
 - impingement
 - inflammatory arthritis
 
@@ -17786,10 +17785,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - tendinopathy
-- arthritis
-- ligament injury
-- overuse
-- poor foot biomechanics
+- ankle osteoarthritis
+- chronic ankle ligament sprain
+- repetitive-use ankle strain
+- abnormal foot biomechanics
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17797,8 +17796,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- overuse injury
-- tendinopathy
+- repetitive-use ankle strain
+- ankle tendinopathy
 - stress fracture
 - ankle instability
 
@@ -17808,10 +17807,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- arthritis
-- tendon disorder
-- previous injury
-- fracture or stress injury
+- ankle osteoarthritis
+- ankle tendinopathy
+- post-traumatic ankle arthropathy
+- ankle fracture or stress fracture
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17821,8 +17820,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - sprain
 - fracture
-- arthritis
-- tendon injury
+- ankle osteoarthritis
+- ankle tendinopathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17830,11 +17829,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- severe sprain
+- severe ankle ligament sprain
 - fracture
 - tendon rupture
-- acute arthritis
-- infection
+- acute gouty arthritis
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17842,10 +17841,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- tendon injury
-- arthritis
+- ankle tendinopathy
+- ankle osteoarthritis
 - impingement
-- previous sprain
+- chronic ankle ligament insufficiency
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17854,8 +17853,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - ankle impingement
-- arthritis
-- tendon or ligament injury
+- ankle osteoarthritis
+- ankle tendinopathy or ligament sprain
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17864,8 +17863,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - sprain
-- arthritis
-- joint inflammation
+- ankle osteoarthritis
+- synovitis
 - impingement
 
 
@@ -17875,8 +17874,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - ligament sprain
-- tendon injury
-- joint injury
+- ankle tendinopathy
+- talocrural joint sprain
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17884,9 +17883,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- sprain
-- cartilage or joint injury
-- arthritis
+- ankle ligament sprain
+- osteochondral lesion of the talus
+- ankle osteoarthritis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17904,7 +17903,7 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- deltoid-ligament injury
+- deltoid ligament sprain
 - posterior tibial tendinopathy
 - fracture
 - tarsal tunnel syndrome
@@ -17917,8 +17916,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - anterior ankle impingement
 - extensor tendinopathy
-- arthritis
-- injury
+- ankle osteoarthritis
+- anterior ankle contusion
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17927,8 +17926,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - Achilles tendinopathy
-- Achilles injury
-- bursitis
+- Achilles tendon strain or tear
+- retrocalcaneal bursitis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17946,10 +17945,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- ankle sprain
-- ligament tear
+- lateral ankle ligament sprain
+- lateral ankle ligament tear
 - fracture
-- cartilage injury
+- osteochondral lesion of the talus
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17958,7 +17957,7 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - ligament tear
-- tendon injury
+- peroneal tendon tear
 - fracture
 
 
@@ -17967,10 +17966,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- sprain
-- ligament injury
-- fracture
-- bleeding into tissues
+- ankle ligament sprain
+- lateral ankle ligament tear
+- ankle fracture
+- traumatic hemarthrosis or hematoma
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17978,14 +17977,14 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- injury
-- arthritis
+- ankle contusion or sprain
+- ankle osteoarthritis
 - gout
-- infection
-- venous disease
+- septic arthritis or cellulitis
+- chronic venous insufficiency
 - lymphedema
 - dependent edema
-- medication effects
+- medication-induced edema
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -17995,9 +17994,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - venous insufficiency
 - heart failure
-- kidney or liver disease
-- medications
-- prolonged standing
+- chronic kidney disease or cirrhosis
+- medication-induced edema
+- dependent edema from prolonged standing
 - lymphedema
 
 
@@ -18007,9 +18006,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - venous insufficiency
-- prolonged standing or sitting
-- fluid retention
-- medication effects
+- dependent edema from prolonged standing or sitting
+- congestive heart failure
+- medication-induced edema
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18018,6 +18017,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - dependent edema (particularly from venous insufficiency)
+- chronic venous insufficiency
+- congestive heart failure
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18026,9 +18027,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - pitting edema from venous insufficiency
-- heart disease
-- kidney or liver disease
-- medications
+- congestive heart failure
+- chronic kidney disease or cirrhosis
+- medication-induced edema
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18036,11 +18037,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- injury
+- ankle contusion or sprain
 - gout
-- infection
+- septic arthritis or cellulitis
 - inflammatory arthritis
-- venous obstruction
+- deep venous obstruction
 - DVT when swelling extends into the calf or leg
 
 
@@ -18060,11 +18061,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- sprain
-- trauma
-- fracture
-- tendon injury
-- bleeding tendency
+- ankle ligament sprain
+- ankle contusion
+- ankle fracture
+- ankle tendinous injury
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18074,8 +18075,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - fracture
 - dislocation
-- severe ligament injury
-- chronic joint deformity
+- severe ankle ligament tear
+- post-traumatic ankle deformity
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18083,11 +18084,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- arthritis
-- previous injury
-- swelling
-- immobilization
-- tendon disorders
+- ankle osteoarthritis
+- post-traumatic ankle arthrofibrosis
+- ankle edema
+- post-immobilization stiffness
+- ankle tendinopathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18097,7 +18098,7 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - inflammatory arthritis
 - osteoarthritis
-- previous injury
+- post-traumatic ankle arthrofibrosis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18105,9 +18106,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- swelling
-- muscle or tendon tightness
-- joint inflammation
+- ankle edema
+- calf muscle or Achilles contracture
+- ankle synovitis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18115,9 +18116,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- swelling
-- arthritis
-- previous injury
+- ankle edema
+- ankle osteoarthritis
+- post-traumatic ankle arthrofibrosis
 - contracture
 - impingement
 
@@ -18127,10 +18128,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- arthritis
-- swelling
-- fracture or injury
-- scar tissue
+- ankle osteoarthritis
+- ankle edema
+- ankle fracture or sprain
+- post-traumatic arthrofibrosis
 - joint impingement
 
 
@@ -18140,9 +18141,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - chronic ankle instability
-- ligament damage
-- muscle weakness
-- neurological disorder
+- chronic ankle ligament insufficiency
+- peroneal muscle weakness
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18150,9 +18151,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- ligament injury
+- ankle ligament sprain
 - chronic ankle instability
-- tendon dysfunction
+- peroneal tendon dysfunction
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18160,9 +18161,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- chronic ligament instability
-- poor proprioception
-- foot-alignment problems
+- chronic ankle ligament instability
+- proprioceptive dysfunction after ankle sprain
+- pes planovalgus or cavovarus foot
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18170,10 +18171,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- instability
-- ligament injury
-- muscle weakness
-- nerve dysfunction
+- chronic ankle instability
+- ankle ligament sprain
+- peroneal muscle weakness
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18181,11 +18182,11 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- tendon movement
-- ligament injury
-- cartilage lesion
-- joint changes
-- normal joint movement
+- snapping peroneal tendon syndrome
+- ankle ligament sprain
+- osteochondral lesion of the talus
+- ankle osteoarthritis
+- benign joint cavitation
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18193,9 +18194,9 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- tendon snapping
-- joint cavitation
-- ligament or cartilage injury
+- snapping tendon syndrome
+- benign joint cavitation
+- ankle ligament sprain or osteochondral lesion
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18235,10 +18236,10 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- previous sprain
-- muscle weakness
-- tendon injury
-- nerve disorder
+- chronic ankle ligament insufficiency
+- peroneal muscle weakness
+- ankle tendinopathy
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18257,8 +18258,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- nerve compression
-- neuropathy
+- tarsal tunnel syndrome
+- peripheral neuropathy
 - tarsal tunnel syndrome
 
 
@@ -18279,7 +18280,7 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 - peripheral neuropathy
 - nerve entrapment
-- inflammatory disease
+- ankle synovitis
 - complex regional pain syndrome
 
 
@@ -18288,8 +18289,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 
 **Common Causes**
 
-- reduced circulation
-- environmental exposure
+- peripheral arterial disease
+- cold-induced vasoconstriction
 - peripheral arterial disease
 - nerve dysfunction
 
@@ -18300,6 +18301,8 @@ These patient-language descriptions cover ankle pain, swelling, instability, mov
 **Common Causes**
 
 - acute arterial obstruction
+- acute limb ischemia
+- arterial embolism
 
 This is a vascular emergency.
 
@@ -18309,10 +18312,10 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- bruising
+- ankle contusion
 - venous insufficiency
-- poor circulation
-- inflammation
+- peripheral arterial disease
+- ankle synovitis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18321,6 +18324,8 @@ This is a vascular emergency.
 **Common Causes**
 
 - chronic venous insufficiency with hemosiderin pigmentation
+- stasis dermatitis
+- lipodermatosclerosis
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18329,10 +18334,10 @@ This is a vascular emergency.
 **Common Causes**
 
 - cellulitis
-- dermatitis
+- contact dermatitis
 - gout
-- inflammatory arthritis
-- injury
+- rheumatoid arthritis
+- ankle contusion
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18361,10 +18366,10 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- venous ulcer
-- arterial disease
-- diabetes or neuropathy
-- infection
+- chronic venous leg ulcer
+- peripheral arterial disease
+- diabetes mellitus or diabetic polyneuropathy
+- chronic wound infection
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18373,6 +18378,8 @@ This is a vascular emergency.
 **Common Causes**
 
 - venous insufficiency and venous leg ulcer
+- peripheral arterial disease
+- vasculitic ulcer
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18382,9 +18389,9 @@ This is a vascular emergency.
 
 - ganglion cyst
 - lipoma
-- tendon swelling
+- ankle tendinopathy
 - bursitis
-- bony prominence
+- osteophyte
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18394,7 +18401,7 @@ This is a vascular emergency.
 
 - ganglion cyst
 - lipoma
-- localized swelling
+- localized ankle edema
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18402,10 +18409,10 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- bony prominence
-- previous fracture
-- arthritis
-- calcification
+- osteophyte
+- fracture callus
+- ankle osteoarthritis
+- calcific tendinopathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18413,8 +18420,8 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- overuse injury
-- tendinopathy
+- repetitive-use ankle strain
+- ankle tendinopathy
 - stress fracture
 - muscle strain
 
@@ -18424,10 +18431,10 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- arthritis
+- ankle osteoarthritis
 - gout
-- tendinopathy
-- infection
+- ankle tendinopathy
+- septic arthritis
 - stress fracture
 
 
@@ -18436,9 +18443,9 @@ This is a vascular emergency.
 
 **Common Causes**
 
-- arthritis
-- inflammatory disease
-- neuropathic pain
+- ankle osteoarthritis
+- rheumatoid arthritis
+- peripheral neuropathy
 
 Persistent unexplained night pain requires evaluation.
 
@@ -18450,8 +18457,8 @@ Persistent unexplained night pain requires evaluation.
 
 - gout
 - complex regional pain syndrome
-- severe inflammation
-- neuropathic pain
+- acute ankle synovitis
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18470,8 +18477,8 @@ Persistent unexplained night pain requires evaluation.
 **Common Causes**
 
 - deep-vein thrombosis
-- injury
-- venous obstruction
+- calf muscle contusion
+- deep venous obstruction
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18480,6 +18487,8 @@ Persistent unexplained night pain requires evaluation.
 **Common Causes**
 
 - dependent edema
+- deep-vein thrombosis
+- chronic venous insufficiency
 
 Unilateral swelling with calf pain raises concern for DVT.
 
@@ -18490,6 +18499,8 @@ Unilateral swelling with calf pain raises concern for DVT.
 **Common Causes**
 
 - Achilles tendon rupture
+- plantaris tendon rupture
+- gastrocnemius muscle tear
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18498,6 +18509,8 @@ Unilateral swelling with calf pain raises concern for DVT.
 **Common Causes**
 
 - Achilles tendon rupture
+- plantaris tendon rupture
+- gastrocnemius muscle tear
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18505,7 +18518,9 @@ Unilateral swelling with calf pain raises concern for DVT.
 
 **Common Causes**
 
-- Achilles tendon rupture and severe calf or Achilles dysfunction
+- Achilles tendon rupture
+- posterior tibial tendon rupture
+- calcaneal fracture
 
 
 **Source:** [MedlinePlus: Ankle Pain](https://medlineplus.gov/ency/article/003167.htm)
@@ -18516,7 +18531,7 @@ Unilateral swelling with calf pain raises concern for DVT.
 - severe sprain
 - fracture
 - dislocation
-- significant tendon injury
+- peroneal tendon rupture
 
 ### Important ankle warning patterns
 
@@ -18546,13 +18561,13 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- injury
+- toe contusion or fracture
 - ingrown toenail
-- arthritis
+- toe osteoarthritis
 - gout
-- infection
-- pressure from footwear
-- nerve irritation
+- cellulitis or septic arthritis
+- pressure-induced corn
+- digital neuropathy
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18562,10 +18577,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 - gout
 - bunion
-- arthritis
-- injury
+- first metatarsophalangeal osteoarthritis
+- first metatarsophalangeal joint sprain
 - ingrown toenail
-- tendon or joint inflammation
+- extensor or flexor tendinitis
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18573,12 +18588,12 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- tight footwear
+- pressure-induced corn
 - a corn or callus
-- injury
+- fifth-toe contusion
 - fracture
-- arthritis
-- nerve irritation
+- fifth-toe osteoarthritis
+- digital neuropathy
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18586,12 +18601,12 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- overuse
-- arthritis
-- poor footwear
+- repetitive-use toe strain
+- toe osteoarthritis
+- pressure-induced corns from ill-fitting footwear
 - peripheral neuropathy
-- inflammatory disease
-- circulation problems
+- rheumatoid arthritis
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18599,12 +18614,12 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- injury
+- toe contusion or fracture
 - gout
-- infection
-- arthritis
+- cellulitis or septic arthritis
+- toe osteoarthritis
 - ingrown toenail
-- inflammatory disease
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18614,11 +18629,17 @@ These entries describe common symptoms involving one or more toes, including the
 
 - gout
 - cellulitis
-- infection
-- arthritis
-- an infected ingrown toenail
-- a joint infection
-- injury
+- cellulitis
+- gouty arthritis
+- infected ingrown toenail
+- septic arthritis
+- toe contusion
+
+**Less Common Causes**
+
+- osteomyelitis
+- septic arthritis
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18626,10 +18647,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- trauma
+- toe contusion
 - fracture
-- pressure from footwear
-- bleeding disorders
+- pressure-induced subungual hematoma
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18639,10 +18660,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 - hammertoe
 - bunion
-- arthritis
-- tendon imbalance
-- previous injury
-- congenital shape variation
+- toe osteoarthritis
+- flexor-extensor tendon imbalance
+- post-traumatic deformity
+- congenital toe deformity
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18651,11 +18672,11 @@ These entries describe common symptoms involving one or more toes, including the
 **Common Causes**
 
 - peripheral neuropathy
-- nerve compression
-- diabetes
-- tight footwear
-- lumbar nerve irritation
-- reduced circulation
+- digital nerve entrapment
+- diabetes mellitus
+- pressure-induced digital neuropathy
+- lumbar radiculopathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -18664,10 +18685,10 @@ These entries describe common symptoms involving one or more toes, including the
 **Common Causes**
 
 - peripheral neuropathy
-- diabetes
-- nerve compression
+- diabetes mellitus
+- digital nerve entrapment
 - erythromelalgia
-- inflammation
+- erythromelalgia
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -18675,11 +18696,17 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - Raynaud phenomenon
-- reduced arterial circulation
-- nerve dysfunction
-- vascular disease
+- peripheral arterial disease
+- peripheral neuropathy
+- Raynaud phenomenon
+
+**Less Common Causes**
+
+- acute limb ischemia
+- thromboangiitis obliterans
+- systemic sclerosis
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -18688,8 +18715,8 @@ These entries describe common symptoms involving one or more toes, including the
 **Common Causes**
 
 - Raynaud phenomenon
-- cold exposure
-- impaired circulation
+- cold-induced vasoconstriction
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18697,11 +18724,11 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- injury
+- nail-bed contusion
 - ingrown toenail
-- fungal infection
-- infection around the nail
-- pressure from footwear
+- onychomycosis
+- paronychia
+- pressure-induced nail dystrophy
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -18709,10 +18736,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- an ingrown toenail
-- tight shoes
-- nail-trimming problems
-- abnormal nail shape
+- onychocryptosis
+- pressure from narrow footwear
+- traumatic nail trimming
+- congenital nail dystrophy
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -18721,9 +18748,9 @@ These entries describe common symptoms involving one or more toes, including the
 **Common Causes**
 
 - paronychia
-- an infected ingrown toenail
-- trauma
-- irritation
+- infected onychocryptosis
+- nail-fold contusion
+- irritant contact dermatitis
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -18731,7 +18758,7 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- bacterial infection
+- bacterial paronychia
 - paronychia
 - an infected ingrown toenail
 
@@ -18741,11 +18768,11 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- a bruise under the nail
-- repeated pressure
-- fungal disease
-- medication effects
-- a pigmented nail lesion
+- subungual hematoma
+- pressure-induced nail trauma
+- onychomycosis
+- medication-induced melanonychia
+- melanocytic nail lesion
 
 **Rare Causes**
 
@@ -18757,10 +18784,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- a corn
-- callus
-- wart
-- pressure injury or arthritis-related deformity
+- clavus
+- callosity
+- verruca vulgaris
+- pressure ulcer or toe osteoarthritis
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18768,11 +18795,11 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- friction
-- burns
+- friction blister
+- thermal burn
 - contact dermatitis
-- infection
-- inflammatory skin disease
+- bacterial skin infection
+- allergic contact dermatitis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -18782,10 +18809,10 @@ These entries describe common symptoms involving one or more toes, including the
 
 - fracture
 - dislocation
-- tendon injury
-- arthritis
-- swelling
-- nerve or muscle disease
+- flexor or extensor tendon injury
+- toe osteoarthritis
+- toe edema
+- digital neuropathy or intrinsic foot muscle weakness
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18793,11 +18820,11 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- a bruise
+- toe contusion
 - sprain
 - fracture
 - nail-bed injury
-- soft-tissue damage
+- toe soft-tissue contusion
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -18805,13 +18832,13 @@ These entries describe common symptoms involving one or more toes, including the
 
 **Common Causes**
 
-- diabetes
-- neuropathy
-- poor arterial or venous circulation
-- pressure
-- infection
-- repeated trauma
-- inadequate wound healing
+- diabetes mellitus
+- diabetic polyneuropathy
+- peripheral arterial disease or chronic venous insufficiency
+- pressure ulcer
+- chronic wound infection
+- recurrent toe trauma
+- impaired wound healing due to malnutrition
 
 ### Important toe warning patterns
 
@@ -18827,13 +18854,13 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- injury
-- overuse
-- arthritis
-- tendon problems
-- nerve pain
-- infection
-- poor footwear
+- foot contusion or fracture
+- repetitive-use foot strain
+- foot osteoarthritis
+- foot tendinopathy
+- peripheral neuropathy
+- cellulitis or osteomyelitis
+- pressure-related metatarsalgia from footwear
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18841,12 +18868,12 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- overuse
-- arthritis
+- bilateral repetitive-use foot strain
+- bilateral foot osteoarthritis
 - peripheral neuropathy
-- poor footwear
-- circulation problems
-- inflammatory disease
+- pressure-related metatarsalgia from footwear
+- peripheral arterial disease
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18855,11 +18882,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - plantar fasciitis
-- overuse
-- nerve irritation
-- a foreign body
-- calluses
-- skin infection
+- repetitive-use plantar strain
+- plantar nerve entrapment
+- retained cutaneous foreign body
+- plantar callosity
+- plantar cellulitis
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18868,11 +18895,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - plantar fasciitis
-- Achilles-tendon disease
+- Achilles tendinopathy
 - bursitis
-- heel bruise
+- calcaneal contusion
 - stress fracture
-- nerve irritation
+- medial calcaneal neuropathy
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18881,11 +18908,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - plantar fasciitis
-- flat feet
-- high arches
-- overuse
-- tendon dysfunction
-- stress injury
+- pes planus
+- pes cavus
+- repetitive-use plantar strain
+- posterior tibial tendon dysfunction
+- navicular stress fracture
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18894,11 +18921,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - metatarsalgia
-- overuse
-- ill-fitting footwear
+- repetitive-use metatarsalgia
+- pressure-related metatarsalgia from ill-fitting footwear
 - stress fracture
 - bursitis
-- nerve irritation
+- interdigital neuroma
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18906,13 +18933,13 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- injury
+- foot contusion or fracture
 - plantar fasciitis
-- arthritis
-- tendon disease
+- foot osteoarthritis
+- foot tendinopathy
 - stress fracture
 - neuropathy
-- poor foot mechanics
+- abnormal foot biomechanics
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18921,11 +18948,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - plantar fasciitis
-- arthritis
-- flat feet
-- overuse
-- nerve pain
-- footwear problems
+- foot osteoarthritis
+- pes planus
+- repetitive-use plantar strain
+- peripheral neuropathy
+- pressure-related metatarsalgia
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18934,11 +18961,17 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - fracture
-- severe sprain
-- tendon injury
-- infection
+- severe foot ligament sprain
+- foot tendon rupture
+- osteomyelitis or septic arthritis
 - gout
-- acute inflammatory disease
+- acute gouty arthritis
+
+**Less Common Causes**
+
+- Charcot neuroarthropathy
+- osteomyelitis
+- occult stress fracture
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18946,14 +18979,20 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- injury
-- infection
-- gout
-- arthritis
-- venous disease
+- foot contusion or fracture
+- cellulitis or osteomyelitis
+- gouty arthritis
+- foot osteoarthritis
+- chronic venous insufficiency
 - lymphedema
 - dependent edema
-- fluid-retaining medications
+- medication-induced edema
+
+**Less Common Causes**
+
+- Charcot neuroarthropathy
+- osteomyelitis
+- nephrotic syndrome
 
 
 **Source:** [MedlinePlus: Foot, Leg, and Ankle Swelling](https://www.medlineplus.gov/ency/article/003104.htm)
@@ -18961,12 +19000,18 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- injury
-- infection
+- foot contusion or fracture
+- cellulitis or septic arthritis
 - gout
-- venous obstruction
-- inflammation
-- a blood clot when swelling involves the leg or calf
+- deep venous obstruction
+- foot synovitis
+- deep-vein thrombosis
+
+**Less Common Causes**
+
+- distal deep-vein thrombosis
+- acute limb ischemia with reperfusion edema
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Foot, Leg, and Ankle Swelling](https://www.medlineplus.gov/ency/article/003104.htm)
@@ -18977,9 +19022,9 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 - cellulitis
 - gout
 - septic arthritis
-- inflammatory arthritis
-- infected wound
-- injury
+- rheumatoid arthritis
+- infected foot ulcer
+- foot contusion
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -18987,11 +19032,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- trauma
+- foot contusion
 - fracture
-- ligament injury
-- tendon injury
-- bleeding disorders
+- foot ligament sprain
+- foot tendon injury
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://www.medlineplus.gov/skinconditions.html)
@@ -19000,10 +19045,10 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - peripheral neuropathy
-- nerve compression
-- diabetes
+- tarsal tunnel syndrome
+- diabetes mellitus
 - lumbar radiculopathy
-- reduced circulation
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Peripheral Neuropathy](https://www.medlineplus.gov/ency/article/000593.htm)
@@ -19012,11 +19057,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - peripheral neuropathy
-- diabetes
-- nerve compression
-- vitamin deficiency
+- diabetes mellitus
+- tarsal tunnel syndrome
+- vitamin B12 deficiency
 - erythromelalgia
-- inflammation
+- erythromelalgia
 
 
 **Source:** [MedlinePlus: Peripheral Neuropathy](https://www.medlineplus.gov/ency/article/000593.htm)
@@ -19024,10 +19069,10 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- cold exposure
-- reduced arterial blood flow
-- nerve dysfunction
-- peripheral vascular disease
+- cold-induced vasoconstriction
+- peripheral arterial disease
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://medlineplus.gov/peripheralarterialdisease.html)
@@ -19036,8 +19081,8 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - Raynaud phenomenon
-- cold exposure
-- reduced circulation
+- cold-induced vasoconstriction
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Raynaud Phenomenon](https://www.medlineplus.gov/raynaudphenomenon.html)
@@ -19045,11 +19090,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- nerve disease
-- muscle weakness
-- tendon injury
-- pain-related weakness
-- neurological disease
+- peripheral neuropathy
+- intrinsic foot muscle weakness
+- foot tendon rupture
+- arthrogenic muscle inhibition
+- lumbar radiculopathy
 
 
 **Source:** [MedlinePlus: Peripheral Neuropathy](https://www.medlineplus.gov/ency/article/000593.htm)
@@ -19057,12 +19102,12 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- muscle fatigue
+- intrinsic foot muscle fatigue
 - dehydration
-- electrolyte disturbance
-- medication effects
-- nerve disease
-- reduced circulation
+- hypokalemia or hypomagnesemia
+- medication-induced muscle cramp
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19084,9 +19129,9 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - a bunion
-- arthritis
+- first metatarsophalangeal osteoarthritis
 - gout
-- bone spur or previous injury
+- osteophyte or post-traumatic deformity
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -19096,11 +19141,11 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 - bunion
 - hammertoe
-- arthritis
-- tendon imbalance
+- foot osteoarthritis
+- flexor-extensor tendon imbalance
 - flat feet
-- neurological disease
-- previous injury
+- peripheral neuropathy
+- post-traumatic foot deformity
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -19110,10 +19155,10 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 - athlete’s foot
 - eczema
-- dry skin
+- xerosis cutis
 - contact dermatitis
 - psoriasis
-- bacterial infection
+- bacterial cellulitis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -19121,12 +19166,12 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- fungal infection
+- tinea pedis
 - eczema
 - contact dermatitis
 - scabies
-- dry skin
-- allergy
+- xerosis cutis
+- allergic contact dermatitis
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -19134,12 +19179,12 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- diabetes
-- neuropathy
-- poor circulation
-- pressure
-- infection
-- venous or arterial disease
+- diabetes mellitus
+- diabetic polyneuropathy
+- peripheral arterial disease
+- pressure ulcer
+- chronic wound infection
+- chronic venous insufficiency or peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Diabetic Foot](https://medlineplus.gov/diabeticfoot.html)
@@ -19147,8 +19192,8 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- fungal infection
-- repeated trauma
+- onychomycosis
+- traumatic nail dystrophy
 - psoriasis
 
 
@@ -19157,12 +19202,12 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 
 **Common Causes**
 
-- bruise
+- foot contusion
 - fracture
 - sprain
 - dislocation
-- tendon injury
-- ligament injury
+- foot tendon injury
+- foot ligament sprain
 
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -19171,9 +19216,9 @@ These entries describe common symptoms involving the sole, heel, arch, toes, and
 **Common Causes**
 
 - deep-vein thrombosis
-- injury
-- infection
-- venous disease
+- calf contusion or muscle tear
+- cellulitis
+- chronic venous insufficiency
 - ruptured Baker cyst
 
 ### Important foot warning patterns
@@ -19191,12 +19236,18 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - rotator-cuff tendinopathy or tear
-- bursitis
-- arthritis
-- frozen shoulder
-- muscle strain
-- injury
-- referred pain from the neck or chest
+- subacromial bursitis
+- glenohumeral osteoarthritis
+- adhesive capsulitis
+- rotator-cuff muscle strain
+- shoulder contusion or fracture
+- cervical radiculopathy or referred cardiac pain
+
+**Less Common Causes**
+
+- avascular necrosis of the humeral head
+- septic arthritis
+- metastatic bone disease
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19204,11 +19255,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- overuse
+- repetitive-use shoulder strain
 - inflammatory arthritis
-- muscle tension
-- poor posture
-- referred pain from the neck or upper back
+- trapezius myofascial pain syndrome
+- postural strain
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19216,12 +19267,12 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- tendon injury
-- bursitis
-- arthritis
-- frozen shoulder
-- trauma
-- nerve irritation
+- rotator-cuff tendinopathy or tear
+- subacromial bursitis
+- glenohumeral osteoarthritis
+- adhesive capsulitis
+- shoulder contusion
+- suprascapular neuropathy
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19231,9 +19282,9 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 - rotator-cuff tendinopathy or tear
 - shoulder impingement
-- bursitis
-- arthritis
-- muscle strain
+- subacromial bursitis
+- glenohumeral osteoarthritis
+- rotator-cuff muscle strain
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19241,11 +19292,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- impingement
-- rotator-cuff disease
-- bursitis
-- tendon inflammation
-- arthritis
+- subacromial impingement syndrome
+- rotator-cuff tendinopathy
+- subacromial bursitis
+- rotator-cuff tendinitis
+- glenohumeral osteoarthritis
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19253,11 +19304,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- frozen shoulder
-- rotator-cuff disease
-- arthritis
-- tendon injury
-- joint stiffness
+- adhesive capsulitis
+- rotator-cuff tendinopathy
+- glenohumeral osteoarthritis
+- subscapularis tendinopathy
+- shoulder arthrofibrosis
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19265,11 +19316,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- rotator-cuff disease
-- bursitis
-- frozen shoulder
-- arthritis
-- pain from lying on the affected side
+- rotator-cuff tendinopathy
+- subacromial bursitis
+- adhesive capsulitis
+- glenohumeral osteoarthritis
+- pressure-related pain from lateral shoulder compression
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19278,12 +19329,12 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - frozen shoulder
-- severe pain
+- acute shoulder pain syndrome
 - fracture
 - dislocation
 - rotator-cuff tear
-- arthritis
-- nerve injury
+- glenohumeral osteoarthritis
+- axillary or suprascapular neuropathy
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19292,10 +19343,10 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - frozen shoulder
-- arthritis
-- previous injury
-- inflammation
-- prolonged immobilization
+- glenohumeral osteoarthritis
+- post-traumatic shoulder arthrofibrosis
+- glenohumeral synovitis
+- post-immobilization stiffness
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19304,11 +19355,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - rotator-cuff tear
-- tendon injury
-- nerve compression
-- muscle disease
-- pain-related weakness
-- neurological disease
+- rotator-cuff tendon tear
+- suprascapular neuropathy
+- inflammatory myopathy
+- arthrogenic muscle inhibition
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19316,11 +19367,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- tendon movement
-- arthritis
-- cartilage injury
-- instability
-- normal joint movement
+- snapping biceps tendon syndrome
+- glenohumeral osteoarthritis
+- glenoid chondral lesion
+- shoulder instability
+- benign joint cavitation
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19329,10 +19380,10 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - shoulder dislocation
-- ligament injury
-- labral injury
-- muscle weakness
-- joint hypermobility
+- glenohumeral ligament sprain
+- glenoid labral tear
+- rotator-cuff muscle weakness
+- generalized joint hypermobility
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19340,12 +19391,18 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- injury
-- bursitis
-- arthritis
-- infection
-- bleeding into the joint
-- soft-tissue disease
+- shoulder contusion or fracture
+- subacromial bursitis
+- glenohumeral osteoarthritis
+- septic arthritis
+- hemarthrosis
+- soft-tissue sarcoma
+
+**Less Common Causes**
+
+- septic arthritis
+- synovial sarcoma
+- pigmented villonodular synovitis
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19354,11 +19411,11 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - septic arthritis
-- infected bursitis
+- septic subacromial bursitis
 - cellulitis
 - gout
-- inflammatory arthritis
-- injury
+- rheumatoid arthritis
+- shoulder contusion
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19370,8 +19427,8 @@ These entries describe common patient complaints involving the shoulder joint, r
 - dislocation
 - rotator-cuff injury
 - sprain
-- bruising
-- ligament injury
+- shoulder contusion
+- glenohumeral ligament sprain
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19381,8 +19438,8 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 - dislocation
 - fracture
-- severe joint injury
-- muscle spasm
+- glenohumeral fracture-dislocation
+- deltoid muscle spasm
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19391,10 +19448,10 @@ These entries describe common patient complaints involving the shoulder joint, r
 **Common Causes**
 
 - cervical radiculopathy
-- muscle strain
-- cervical arthritis
-- disc disease
-- shoulder disease
+- cervical muscle strain
+- cervical spondylosis
+- cervical disc degeneration
+- rotator-cuff tendinopathy
 
 
 **Source:** [MedlinePlus: Neck Pain](https://medlineplus.gov/ency/article/003025.htm)
@@ -19402,7 +19459,10 @@ These entries describe common patient complaints involving the shoulder joint, r
 
 **Common Causes**
 
-- heart or lung disease as well as musculoskeletal pain
+- acute coronary syndrome, pulmonary disease, or shoulder musculoskeletal pain
+- acute coronary syndrome
+- pulmonary embolism
+- aortic dissection
 
 This requires emergency assessment when sudden, severe, or associated with other warning symptoms.
 
@@ -19421,10 +19481,16 @@ These entries describe common complaints involving the arm as a whole; more loca
 **Common Causes**
 
 - stroke or TIA
-- nerve compression
-- cervical spinal disease
-- peripheral nerve injury
-- severe muscle or tendon injury
+- cervical radiculopathy
+- cervical spondylotic myelopathy
+- brachial plexopathy
+- acute rotator-cuff tear or tendon rupture
+
+**Less Common Causes**
+
+- acute limb ischemia
+- brachial plexus injury
+- spinal-cord compression
 
 Sudden one-sided weakness requires emergency assessment.
 
@@ -19435,9 +19501,9 @@ Sudden one-sided weakness requires emergency assessment.
 
 **Common Causes**
 
-- muscle strain
-- tendon injury
-- arthritis
+- arm muscle strain
+- arm tendinopathy
+- elbow or shoulder osteoarthritis
 - cervical radiculopathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19445,89 +19511,101 @@ Sudden one-sided weakness requires emergency assessment.
 
 **Common Causes**
 
-- overuse injury
-- muscle strain
-- inflammatory arthritis
-- cervical spine disease
+- bilateral repetitive-use arm strain
+- bilateral arm muscle strain
+- rheumatoid arthritis
+- cervical spondylosis
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“One arm hurts.”**
 
 **Common Causes**
 
-- muscle strain
-- tendon injury
-- nerve compression
-- joint disease
+- arm muscle strain
+- arm tendinopathy
+- peripheral neuropathy
+- elbow or shoulder osteoarthritis
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My arm is swollen.”**
 
 **Common Causes**
 
-- injury
-- infection
-- allergic swelling
-- venous obstruction
+- arm contusion or fracture
+- cellulitis
+- angioedema
+- axillary or subclavian venous obstruction
+
+**Less Common Causes**
+
+- upper-extremity deep-vein thrombosis
+- thoracic outlet syndrome
+- lymphatic obstruction
 
 **Source:** [MedlinePlus: Edema](https://medlineplus.gov/edema.html)
 **“My arm feels numb.”**
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve entrapment
 - cervical radiculopathy
 - peripheral neuropathy
-- nerve injury
+- peripheral nerve injury
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“My arm is tingling.”**
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve entrapment
 - peripheral neuropathy
 - cervical radiculopathy
-- anxiety-related hyperventilation
+- hyperventilation syndrome
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“My arm feels heavy.”**
 
 **Common Causes**
 
-- muscle fatigue
-- nerve compression
+- arm muscle fatigue
+- peripheral nerve entrapment
 - cervical radiculopathy
-- edema
+- arm edema
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“My arm is bruised.”**
 
 **Common Causes**
 
-- contusion
+- arm contusion
 - hematoma
-- anticoagulant use
-- bleeding disorder
+- anticoagulant-associated hematoma
+- coagulopathy
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“My arm is cold.”**
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - peripheral arterial disease
 - arterial obstruction
-- nerve dysfunction
+- peripheral neuropathy
+
+**Less Common Causes**
+
+- acute limb ischemia
+- thoracic outlet syndrome
+- Raynaud phenomenon
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://medlineplus.gov/peripheralarterialdisease.html)
 **“My arm hurts when I lift it.”**
 
 **Common Causes**
 
-- muscle strain
-- rotator-cuff disease
-- tendon injury
+- deltoid muscle strain
+- rotator-cuff tendinopathy
+- rotator-cuff tendon tear
 - cervical radiculopathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19535,9 +19613,9 @@ Sudden one-sided weakness requires emergency assessment.
 
 **Common Causes**
 
-- nerve compression
-- muscle injury
-- tendon disease
+- suprascapular neuropathy
+- deltoid muscle strain
+- rotator-cuff tendinopathy
 - cervical radiculopathy
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19546,29 +19624,29 @@ Sudden one-sided weakness requires emergency assessment.
 **Common Causes**
 
 - cervical radiculopathy
-- shoulder tendon disease
-- nerve compression
-- arthritis
+- rotator-cuff tendinopathy
+- peripheral nerve entrapment
+- shoulder osteoarthritis
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My arm swells after an injury.”**
 
 **Common Causes**
 
-- soft-tissue injury
+- arm soft-tissue contusion
 - hematoma
 - fracture
-- infection
+- cellulitis
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My arm feels cold and looks pale.”**
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - peripheral arterial disease
 - arterial obstruction
-- severe nerve dysfunction
+- severe peripheral neuropathy
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://www.medlineplus.gov/peripheralarterialdisease.html)
 ## Upper Arm
@@ -19579,12 +19657,12 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- muscle strain
-- tendon injury
-- arthritis
-- nerve irritation
-- injury
-- referred pain from the neck or shoulder
+- upper-arm muscle strain
+- upper-arm tendinopathy
+- shoulder or elbow osteoarthritis
+- peripheral neuropathy
+- upper-arm contusion
+- cervical radiculopathy or rotator-cuff tendinopathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19592,11 +19670,11 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- overuse
-- muscle strain
-- inflammatory disease
-- nerve problems
-- referred pain from the neck or upper back
+- repetitive-use arm strain
+- bilateral arm muscle strain
+- rheumatoid arthritis
+- cervical radiculopathy
+- cervical spondylosis
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19604,11 +19682,11 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- injury
-- muscle or tendon strain
-- nerve compression
-- joint disease
-- referred pain from the neck or shoulder
+- upper-arm contusion
+- upper-arm muscle or tendon strain
+- peripheral neuropathy
+- shoulder or elbow osteoarthritis
+- cervical radiculopathy or rotator-cuff tendinopathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19616,11 +19694,17 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- muscle strain
-- shoulder disease
-- tendon injury
-- nerve irritation
-- bone injury
+- upper-arm muscle strain
+- shoulder osteoarthritis
+- rotator-cuff tendinopathy
+- peripheral neuropathy
+- humeral contusion or fracture
+
+**Less Common Causes**
+
+- humeral osteomyelitis
+- pathologic fracture
+- bone malignancy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19628,11 +19712,11 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- shoulder tendon disease
-- muscle strain
-- bursitis
-- arthritis
-- nerve irritation
+- rotator-cuff tendinopathy
+- deltoid muscle strain
+- subacromial bursitis
+- shoulder osteoarthritis
+- suprascapular neuropathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19640,11 +19724,11 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- overuse
-- tendinopathy
-- muscle strain
-- arthritis
-- nerve compression
+- repetitive-use arm strain
+- upper-arm tendinopathy
+- upper-arm muscle strain
+- shoulder or elbow osteoarthritis
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19652,13 +19736,13 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- injury
-- infection
-- allergic reaction
-- inflammation
+- arm contusion or fracture
+- cellulitis
+- angioedema
+- soft-tissue edema
 - lymphedema
-- medication effects
-- blockage of a vein
+- medication-induced edema
+- axillary or subclavian venous obstruction
 
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
@@ -19666,11 +19750,11 @@ These entries describe common symptoms involving the upper arm and general arm f
 
 **Common Causes**
 
-- injury
-- infection
-- allergic swelling
-- lymphedema
-- a blood-clot-related vein blockage
+- arm contusion or fracture
+- cellulitis
+- angioedema
+- secondary lymphedema
+- upper-extremity deep-vein thrombosis
 
 Sudden swelling with chest pain or breathlessness may indicate pulmonary embolism.
 
@@ -19681,9 +19765,9 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 **Common Causes**
 
 - cellulitis
-- an abscess
-- inflammation
-- injury or a joint infection
+- arm abscess
+- cellulitis
+- arm contusion or septic arthritis
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -19691,11 +19775,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- trauma
-- muscle injury
-- injections or procedures
-- anticoagulant use
-- bleeding disorders
+- arm contusion
+- upper-arm muscle contusion
+- injection-site hematoma
+- anticoagulant-associated hematoma
+- coagulopathy
 
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
@@ -19703,11 +19787,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- muscle injury
-- nerve compression
-- nerve-root disease in the neck
+- upper-arm muscle strain
+- peripheral neuropathy
+- cervical radiculopathy
 - stroke
-- muscle disease
+- inflammatory myopathy
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19715,11 +19799,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- shoulder tendon injury
-- pain-related weakness
-- nerve injury
-- muscle disease
-- neurological disease
+- rotator-cuff tendon tear
+- arthrogenic muscle inhibition
+- suprascapular neuropathy
+- inflammatory myopathy
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Shoulder Pain](https://medlineplus.gov/ency/article/003171.htm)
@@ -19727,12 +19811,12 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- muscle fatigue
-- nerve compression
-- reduced circulation
-- swelling
+- upper-arm muscle fatigue
+- peripheral neuropathy
+- peripheral arterial disease
+- arm edema
 - stroke
-- referred symptoms from the neck or shoulder
+- cervical radiculopathy or rotator-cuff tendinopathy
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19740,11 +19824,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve entrapment
 - cervical radiculopathy
 - peripheral neuropathy
 - stroke
-- injury
+- peripheral nerve injury
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19752,11 +19836,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- nerve compression
+- peripheral nerve entrapment
 - cervical radiculopathy
 - peripheral neuropathy
-- anxiety or hyperventilation
-- reduced circulation
+- hyperventilation syndrome
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19764,10 +19848,10 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- positional nerve compression
-- cervical nerve irritation
+- positional peripheral nerve compression
+- cervical radiculopathy
 - peripheral neuropathy
-- neurological disease
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19775,11 +19859,11 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- nerve irritation
+- peripheral neuropathy
 - peripheral neuropathy
 - shingles
 - complex regional pain syndrome
-- inflammation
+- complex regional pain syndrome
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19787,10 +19871,10 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 
 **Common Causes**
 
-- cold exposure
-- reduced arterial circulation
-- nerve dysfunction
-- vascular disease
+- cold-induced vasoconstriction
+- peripheral arterial disease
+- peripheral neuropathy
+- thoracic outlet syndrome
 
 
 **Source:** [MedlinePlus: Peripheral Arterial Disease](https://www.medlineplus.gov/peripheralarterialdisease.html)
@@ -19799,6 +19883,8 @@ Sudden swelling with chest pain or breathlessness may indicate pulmonary embolis
 **Common Causes**
 
 - acute blockage of arterial blood flow or severe vascular spasm
+- acute limb ischemia
+- arterial embolism
 
 This requires urgent assessment.
 
@@ -19808,12 +19894,12 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- anxiety
+- generalized anxiety disorder
 - essential tremor
-- medication effects
-- low blood glucose
-- thyroid disease
-- neurological disorders
+- medication-induced tremor
+- hypoglycemia
+- hyperthyroidism
+- essential tremor or Parkinson disease
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -19821,11 +19907,11 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- muscle overuse
+- repetitive-use muscle fatigue
 - dehydration
-- electrolyte disturbances
-- nerve irritation
-- reduced circulation
+- hypokalemia or hypomagnesemia
+- peripheral neuropathy
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -19833,8 +19919,8 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- a lipoma
-- cyst
+- lipoma
+- epidermoid cyst
 - swollen lymph node
 - hematoma
 - abscess
@@ -19845,11 +19931,11 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- a bruise
-- muscle or tendon injury
-- fracture
-- dislocation
-- ligament injury or nerve injury
+- arm contusion
+- upper-arm muscle or tendon injury
+- humeral fracture
+- shoulder or elbow dislocation
+- ligament sprain or peripheral nerve injury
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -19857,9 +19943,9 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- fracture
-- dislocation
-- severe ligament injury or tendon rupture
+- humeral fracture
+- shoulder or elbow dislocation
+- severe ligament sprain or tendon rupture
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -19867,9 +19953,9 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- fracture
-- dislocation
-- severe tendon or nerve injury or a major joint injury
+- humeral fracture
+- shoulder or elbow dislocation
+- severe tendon rupture, peripheral nerve injury, or major joint sprain
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -19877,7 +19963,10 @@ This requires urgent assessment.
 
 **Common Causes**
 
-- heart or lung disease (including a heart attack or pulmonary embolism)
+- acute coronary syndrome or pulmonary embolism
+- acute coronary syndrome
+- pulmonary embolism
+- aortic dissection
 
 This requires emergency assessment.
 
@@ -19893,12 +19982,12 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- overuse
-- tendinitis
-- bursitis
-- arthritis
-- injury
-- nerve irritation
+- repetitive-use elbow strain
+- elbow tendinopathy
+- olecranon or radiocapitellar bursitis
+- elbow osteoarthritis
+- elbow contusion or fracture
+- ulnar neuropathy
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19907,10 +19996,10 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 **Common Causes**
 
 - tennis elbow
-- overuse
-- tendon irritation
-- arthritis
-- injury
+- repetitive-use extensor strain
+- lateral epicondylitis
+- elbow osteoarthritis
+- lateral elbow contusion
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19919,10 +20008,10 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 **Common Causes**
 
 - golfer’s elbow
-- tendon irritation
-- nerve compression
-- arthritis
-- injury
+- medial epicondylitis
+- ulnar neuropathy
+- elbow osteoarthritis
+- medial elbow contusion
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19932,9 +20021,9 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 - tennis elbow
 - golfer’s elbow
-- tendon disease
-- arthritis
-- overuse
+- forearm extensor tendinopathy
+- elbow osteoarthritis
+- repetitive-use strain
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19942,11 +20031,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- arthritis
-- bursitis
-- tendon injury
-- joint inflammation
-- fracture
+- elbow osteoarthritis
+- olecranon bursitis
+- elbow tendinopathy
+- elbow synovitis
+- distal humeral fracture
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19954,12 +20043,18 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- injury
-- bursitis
-- arthritis
-- gout
-- infection
-- inflammatory disease
+- elbow contusion or fracture
+- olecranon bursitis
+- elbow osteoarthritis
+- gouty arthritis
+- septic arthritis or cellulitis
+- rheumatoid arthritis
+
+**Less Common Causes**
+
+- septic bursitis
+- synovial chondromatosis
+- pigmented villonodular synovitis
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19968,7 +20063,7 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 **Common Causes**
 
 - olecranon bursitis
-- a cyst
+- epidermoid cyst
 - gouty tophus
 - rheumatoid nodule
 
@@ -19978,11 +20073,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- arthritis
-- swelling
-- previous injury
-- prolonged immobilization
-- joint inflammation
+- elbow osteoarthritis
+- elbow edema
+- post-traumatic elbow arthrofibrosis
+- post-immobilization stiffness
+- elbow synovitis
 
 
 **Source:** [MedlinePlus: Elbow Pain](https://medlineplus.gov/ency/article/003172.htm)
@@ -19990,10 +20085,10 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- tendon movement
-- arthritis
-- cartilage injury
-- loose body or joint instability
+- snapping elbow tendon syndrome
+- elbow osteoarthritis
+- osteochondral lesion
+- intra-articular loose body or elbow instability
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20011,11 +20106,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- infected bursitis
+- septic olecranon bursitis
 - gout
 - cellulitis
 - septic arthritis
-- inflammatory arthritis
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20025,12 +20120,12 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- muscle strain
-- overuse
-- tendon injury
-- fracture
-- nerve irritation
-- inflammatory disease
+- forearm muscle strain
+- repetitive-use forearm strain
+- forearm tendinopathy
+- radius or ulna fracture
+- peripheral neuropathy
+- inflammatory myopathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20038,11 +20133,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- overuse
-- tendon irritation
-- repetitive strain
-- nerve compression
-- arthritis
+- repetitive-use forearm strain
+- forearm tendinopathy
+- occupational overuse syndrome
+- median or ulnar neuropathy
+- wrist or elbow osteoarthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20050,11 +20145,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- injury
-- muscle or tendon damage
-- infection
-- allergic swelling
-- blockage of a vein
+- forearm contusion or fracture
+- forearm muscle or tendon tear
+- cellulitis or pyomyositis
+- angioedema
+- upper-extremity deep-vein thrombosis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20062,10 +20157,10 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- nerve compression at the elbow or wrist
+- ulnar neuropathy at the elbow or median neuropathy at the wrist
 - cervical radiculopathy
 - peripheral neuropathy
-- injury
+- peripheral nerve injury
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20073,11 +20168,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- muscle injury
-- tendon damage
-- nerve compression
-- neurological disease
-- pain-related weakness
+- forearm muscle strain
+- forearm tendon tear
+- peripheral neuropathy
+- cervical radiculopathy
+- arthrogenic muscle inhibition
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20085,11 +20180,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- contusion
-- muscle injury
-- fracture
-- tendon injury
-- bleeding into the soft tissues
+- forearm contusion
+- forearm muscle contusion
+- radius or ulna fracture
+- forearm tendon injury
+- traumatic hematoma
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20097,11 +20192,11 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 **Common Causes**
 
-- fracture
-- elbow or wrist injury
-- joint stiffness
-- tendon injury
-- nerve or muscle disease
+- radius or ulna fracture
+- elbow or wrist sprain
+- radioulnar joint arthrofibrosis
+- forearm tendon injury
+- peripheral neuropathy or forearm myopathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20111,28 +20206,33 @@ Sudden arm weakness or numbness, especially with facial drooping or speech diffi
 
 - cellulitis
 - superficial thrombophlebitis
-- inflammatory reaction
-- trauma
+- cellulitis or pyomyositis
+- forearm contusion
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
 **“My forearm feels tight.”**
 
 **Common Causes**
 
-- swelling after injury
-- muscle strain
+- post-traumatic forearm edema
+- forearm muscle strain
 - compartment syndrome
-- infection
+- cellulitis or pyomyositis
+
+**Less Common Causes**
+
+- acute compartment syndrome
+- necrotizing soft-tissue infection
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
 **“My forearm cramps.”**
 
 **Common Causes**
 
-- muscle fatigue
+- forearm muscle fatigue
 - dehydration
-- electrolyte disturbance
-- overuse
+- hypokalemia or hypomagnesemia
+- repetitive-use forearm strain
 
 **Source:** [MedlinePlus: Muscle Cramps](https://medlineplus.gov/musclecramps.html)
 ## Wrist
@@ -20145,10 +20245,16 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 - sprain
 - fracture
-- tendon irritation
-- arthritis
+- wrist tendinopathy
+- wrist osteoarthritis
 - carpal tunnel syndrome
-- overuse
+- repetitive-use wrist strain
+
+**Less Common Causes**
+
+- triangular fibrocartilage complex injury
+- Kienböck disease
+- de Quervain tenosynovitis
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20157,9 +20263,9 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 **Common Causes**
 
 - sprain
-- tendon injury
-- arthritis
-- joint inflammation
+- wrist tendinopathy
+- wrist osteoarthritis
+- wrist synovitis
 - fracture
 
 
@@ -20168,11 +20274,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- tendon disease
-- arthritis
+- wrist tendinopathy
+- wrist osteoarthritis
 - sprain
 - carpal tunnel syndrome
-- overuse
+- repetitive-use wrist strain
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20180,12 +20286,18 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- injury
-- arthritis
+- wrist contusion or fracture
+- wrist osteoarthritis
 - gout
-- tendon inflammation
-- infection
-- a ganglion cyst
+- wrist tenosynovitis
+- septic arthritis or cellulitis
+- ganglion cyst
+
+**Less Common Causes**
+
+- inflammatory tenosynovitis
+- pigmented villonodular synovitis
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20193,11 +20305,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- infection
+- septic arthritis
 - gout
-- inflammatory arthritis
+- rheumatoid arthritis
 - cellulitis
-- injury
+- wrist contusion
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20205,11 +20317,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- arthritis
-- swelling
-- previous injury
-- tendon disease
-- prolonged immobilization
+- wrist osteoarthritis
+- wrist edema
+- post-traumatic wrist arthrofibrosis
+- wrist tendinopathy
+- post-immobilization stiffness
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20217,11 +20329,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- pain-related weakness
-- tendon injury
-- nerve compression
-- arthritis
-- neurological disease
+- arthrogenic muscle inhibition
+- wrist tendon tear
+- median or ulnar neuropathy
+- wrist osteoarthritis
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Wrist Pain](https://medlineplus.gov/ency/article/003175.htm)
@@ -20233,8 +20345,8 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 - ulnar-nerve compression
 - cervical radiculopathy
 - peripheral neuropathy
-- repetitive pressure
-- injury
+- pressure-induced neuropathy
+- wrist contusion with nerve injury
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -20243,7 +20355,7 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 **Common Causes**
 
 - carpal tunnel syndrome
-- positional nerve compression
+- nocturnal median nerve compression
 - cervical radiculopathy
 - peripheral neuropathy
 
@@ -20253,9 +20365,9 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- a ganglion cyst
-- tendon-sheath cyst
-- arthritis-related swelling
+- ganglion cyst
+- tendon-sheath ganglion
+- wrist osteoarthritis with synovial swelling
 - lipoma
 
 
@@ -20264,11 +20376,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- tendon movement
-- ligament injury
-- cartilage damage
-- arthritis
-- normal joint movement
+- snapping wrist tendon syndrome
+- wrist ligament sprain
+- triangular fibrocartilage complex lesion
+- wrist osteoarthritis
+- benign joint cavitation
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -20276,11 +20388,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- tendon problems
-- cartilage injury
-- arthritis
+- wrist tendinopathy
+- triangular fibrocartilage complex lesion
+- wrist osteoarthritis
 - loose body
-- joint inflammation
+- wrist synovitis
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -20288,11 +20400,11 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 **Common Causes**
 
-- sprain
-- fracture
-- ligament injury
-- tendon injury
-- bruising
+- wrist ligament sprain
+- distal radius or scaphoid fracture
+- wrist ligament tear
+- wrist tendon injury
+- wrist contusion
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -20302,8 +20414,8 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 - fracture
 - dislocation
-- severe sprain
-- ligament injury
+- severe wrist ligament sprain
+- wrist ligament tear
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -20313,9 +20425,9 @@ These entries describe common symptoms involving the wrist joint, tendons, nerve
 
 - fracture
 - dislocation
-- severe swelling
-- tendon injury
-- nerve injury
+- wrist edema
+- wrist tendon rupture
+- median or ulnar nerve injury
 
 ### Important wrist warning patterns
 
@@ -20329,12 +20441,12 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- injury
-- arthritis
-- tendon problems
-- nerve compression
-- infection
-- overuse
+- hand contusion or fracture
+- hand osteoarthritis
+- hand tendinopathy
+- median or ulnar neuropathy
+- cellulitis or septic arthritis
+- repetitive-use hand strain
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20344,9 +20456,9 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 - osteoarthritis
 - rheumatoid arthritis
-- overuse
+- bilateral repetitive-use hand strain
 - peripheral neuropathy
-- inflammatory disease
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20354,12 +20466,12 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- injury
-- arthritis
-- infection
+- hand contusion or fracture
+- hand osteoarthritis
+- cellulitis or septic arthritis
 - gout
-- allergic swelling
-- fluid retention
+- angioedema
+- peripheral edema from heart or renal disease
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20368,12 +20480,18 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 **Common Causes**
 
 - cellulitis
-- abscess
-- infected wound or bite
+- hand abscess
+- infected hand wound or bite
 - gout
 - inflammatory arthritis
 - septic arthritis
-- injury
+- hand contusion
+
+**Less Common Causes**
+
+- flexor tenosynovitis
+- necrotizing fasciitis
+- complex regional pain syndrome
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20381,11 +20499,11 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- arthritis
-- swelling
-- tendon problems
-- previous injury
-- inflammatory disease
+- hand osteoarthritis
+- hand edema
+- hand tendinopathy
+- post-traumatic hand arthrofibrosis
+- rheumatoid arthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20393,11 +20511,11 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- pain
-- swelling
-- arthritis
-- tendon injury
-- nerve disease
+- complex regional pain syndrome
+- hand edema
+- hand osteoarthritis
+- flexor or extensor tendon injury
+- median or ulnar neuropathy
 - joint contracture
 
 
@@ -20406,11 +20524,17 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- arthritis
+- hand osteoarthritis
 - carpal tunnel syndrome
 - ulnar-nerve compression
-- tendon injury
-- neurological disease
+- flexor or extensor tendon injury
+- cervical myelopathy
+
+**Less Common Causes**
+
+- motor-neuron disease
+- cervical myelopathy
+- myasthenia gravis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20422,7 +20546,7 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 - ulnar-nerve compression
 - cervical radiculopathy
 - peripheral neuropathy
-- positional pressure
+- positional median or ulnar neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20430,9 +20554,9 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- a ganglion cyst
-- tendon-sheath cyst
-- arthritis-related swelling
+- ganglion cyst
+- tendon-sheath ganglion
+- hand osteoarthritis with synovial swelling
 - gouty tophus
 
 
@@ -20441,12 +20565,12 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 **Common Causes**
 
-- wound infection
+- bacterial wound infection
 - cellulitis
 - abscess
-- tendon injury
-- nerve injury
-- joint infection
+- flexor tendon injury
+- peripheral nerve injury
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20456,9 +20580,9 @@ Severe wrist pain after a fall, obvious deformity, inability to move the wrist, 
 
 - fracture
 - dislocation
-- tendon injury
-- ligament injury
-- severe swelling
+- tendon rupture
+- hand ligament sprain
+- post-traumatic hand edema
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20470,12 +20594,12 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- injury
-- overuse
-- arthritis
-- tendinitis
-- infection
-- nerve irritation
+- finger contusion or fracture
+- repetitive-use finger strain
+- finger osteoarthritis
+- flexor or extensor tendinitis
+- cellulitis or septic arthritis
+- digital neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20484,8 +20608,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - osteoarthritis
-- rheumatoid or inflammatory arthritis
-- overuse
+- rheumatoid arthritis
+- repetitive-use hand strain
 - neuropathy
 
 
@@ -20498,7 +20622,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 - rheumatoid arthritis
 - psoriatic arthritis
 - gout
-- injury
+- finger-joint contusion or sprain
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20506,10 +20630,10 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- arthritis
-- overuse
-- trauma
-- tendon inflammation
+- metacarpophalangeal osteoarthritis
+- repetitive-use hand strain
+- metacarpophalangeal joint sprain
+- extensor tendinitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20517,11 +20641,17 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- trauma
-- infection
-- splinter or foreign body
+- fingertip contusion
+- felon or cellulitis
+- retained cutaneous foreign body
 - neuropathy
-- circulation problems
+- digital ischemia from peripheral arterial disease
+
+**Less Common Causes**
+
+- felon
+- herpetic whitlow
+- digital ischemia
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20529,9 +20659,9 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- tendon injury
+- flexor tendon injury
 - trigger finger
-- arthritis
+- finger osteoarthritis
 - sprain
 
 
@@ -20540,8 +20670,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- tendon injury
-- arthritis
+- extensor tendon injury
+- finger osteoarthritis
 - joint sprain
 - trigger finger
 
@@ -20551,10 +20681,10 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- arthritis
-- tendinopathy
-- overuse
-- nerve compression
+- hand osteoarthritis
+- hand tendinopathy
+- repetitive-use hand strain
+- median or ulnar neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20562,10 +20692,10 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- overuse
-- tendinopathy
+- repetitive-use hand strain
+- hand tendinopathy
 - osteoarthritis
-- repetitive strain
+- repetitive-use hand strain
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20573,11 +20703,11 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- injury
-- infection
-- arthritis
+- finger contusion or fracture
+- cellulitis or septic arthritis
+- finger osteoarthritis
 - gout
-- tendon inflammation
+- flexor or extensor tenosynovitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20585,10 +20715,10 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- arthritis
+- finger osteoarthritis
 - sprain
 - gout
-- infection
+- septic arthritis
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20607,8 +20737,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - dactylitis from psoriatic or reactive arthritis
-- infection
-- injury
+- cellulitis or flexor tenosynovitis
+- finger contusion or fracture
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20616,9 +20746,15 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- infection
+- cellulitis or septic arthritis
 - gout
-- inflammatory arthritis
+- rheumatoid arthritis
+
+**Less Common Causes**
+
+- felon
+- herpetic whitlow
+- osteomyelitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20627,8 +20763,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - gout
-- infection
-- acute injury
+- septic arthritis or cellulitis
+- acute finger fracture or sprain
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20638,8 +20774,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - osteoarthritis
 - rheumatoid arthritis
-- tendon disorders
-- overuse
+- finger tendinopathy
+- repetitive-use hand strain
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20648,6 +20784,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - rheumatoid or inflammatory arthritis and osteoarthritis
+- rheumatoid arthritis
+- psoriatic arthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20655,9 +20793,9 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- swelling
-- arthritis
-- tendon injury
+- finger edema
+- finger osteoarthritis
+- flexor tendon injury
 - fracture
 - trigger finger
 
@@ -20670,7 +20808,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 - trigger finger
 - tendon injury
 - Dupuytren contracture
-- arthritis
+- finger osteoarthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20688,8 +20826,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - trigger finger
-- tendon movement
-- joint disease
+- flexor tendon snapping
+- finger osteoarthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20698,6 +20836,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - trigger finger and tendon disorder
+- stenosing tenosynovitis
+- flexor tenosynovitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20706,6 +20846,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - trigger finger
+- stenosing tenosynovitis
+- tendon subluxation
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20715,7 +20857,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - osteoarthritis
 - rheumatoid arthritis
-- previous injury
+- post-traumatic finger deformity
 - tendon imbalance
 
 
@@ -20736,7 +20878,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - boutonnière deformity
 - rheumatoid arthritis
-- tendon injury
+- central slip extensor tendon injury
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20745,6 +20887,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - rheumatoid arthritis and chronic joint deformity
+- ulnar deviation from rheumatoid arthritis
+- psoriatic arthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20753,6 +20897,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - osteoarthritis with Heberden or Bouchard nodes and occasionally gouty tophi
+- erosive osteoarthritis
+- gouty tophus
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -20760,7 +20906,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- ganglion or mucous cyst
+- digital mucous cyst or ganglion cyst
 - osteoarthritis
 - gouty tophus
 
@@ -20783,8 +20929,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - peripheral neuropathy
 - carpal tunnel syndrome
-- nerve compression
-- circulation problems
+- digital nerve entrapment
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20803,7 +20949,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- nerve compression
+- digital nerve entrapment
 - peripheral neuropathy
 - cervical radiculopathy
 
@@ -20814,6 +20960,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - median-nerve compression (particularly carpal tunnel syndrome)
+- carpal tunnel syndrome
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20822,6 +20970,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - ulnar-nerve compression and cervical radiculopathy
+- cubital tunnel syndrome
+- lower-trunk brachial plexopathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20832,7 +20982,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 - peripheral neuropathy
 - nerve compression
 - erythromelalgia
-- inflammation
+- erythromelalgia
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20842,7 +20992,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - neuropathic pain
 - nerve injury
-- inflammation
+- complex regional pain syndrome
 - complex regional pain syndrome
 
 
@@ -20852,6 +21002,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - peripheral neuropathy and nerve injury
+- small-fiber neuropathy
+- spinal-cord disease
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20873,7 +21025,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 - carpal tunnel syndrome
 - ulnar neuropathy
 - cervical radiculopathy or myelopathy
-- arthritis
+- hand osteoarthritis
 - muscle weakness
 
 
@@ -20882,10 +21034,10 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- arthritis
+- hand osteoarthritis
 - nerve compression
 - tendon injury
-- neurological disease
+- neurologic disorder
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20905,7 +21057,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 - essential tremor
 - physiologic tremor
-- medication effects
+- medication-induced tremor
 - Parkinsonian tremor
 
 
@@ -20917,7 +21069,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 - muscle fatigue
 - stimulant use
 - electrolyte abnormalities
-- nerve disorders
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20937,6 +21089,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - Raynaud phenomenon and vasospasm
+- systemic sclerosis
+- thromboangiitis obliterans
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20945,8 +21099,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - Raynaud phenomenon
-- poor circulation
-- cold exposure
+- peripheral arterial disease
+- cold-induced vasoconstriction
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20955,6 +21109,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - Raynaud phenomenon
+- systemic sclerosis
+- systemic lupus erythematosus
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20962,7 +21118,7 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 
 **Common Causes**
 
-- cold exposure
+- cold-induced vasoconstriction
 - Raynaud phenomenon
 - peripheral vascular disease
 - hypothyroidism
@@ -20974,6 +21130,8 @@ These patient-language descriptions cover finger pain, joints, swelling, stiffne
 **Common Causes**
 
 - acute arterial obstruction or severe vasospasm
+- acute limb ischemia
+- arterial embolism
 
 Urgent vascular assessment is needed, especially with pain, numbness, or weakness.
 
@@ -20985,8 +21143,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 - cyanosis
 - Raynaud phenomenon
-- impaired circulation
-- cardiopulmonary disease
+- peripheral arterial disease
+- cyanotic congenital heart disease or pulmonary hypertension
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -20995,8 +21153,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - erythromelalgia
-- inflammation
-- infection
+- erythromelalgia
+- cellulitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21004,10 +21162,10 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- inflammation
-- infection
-- fluid retention
-- connective-tissue disease
+- dactylitis from inflammatory arthritis
+- cellulitis or felon
+- peripheral edema from congestive heart failure
+- systemic sclerosis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21015,9 +21173,9 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- chronic lung disease
-- heart disease
-- gastrointestinal or liver disease
+- chronic obstructive pulmonary disease or bronchiectasis
+- cyanotic congenital heart disease
+- cirrhosis or inflammatory bowel disease
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21026,6 +21184,9 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - digital clubbing
+- lung cancer
+- interstitial lung disease
+- cyanotic congenital heart disease
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -21034,6 +21195,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - felon and bacterial infection or abscess
+- paronychia
+- distal phalanx osteomyelitis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21042,6 +21205,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - subungual hematoma
+- nail-bed laceration
+- distal phalanx fracture
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -21049,8 +21214,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- trauma
-- systemic disease such as endocarditis
+- nail-bed trauma
+- infective endocarditis
 
 
 **Source:** [MedlinePlus: Nail Diseases](https://medlineplus.gov/naildiseases.html)
@@ -21060,8 +21225,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 - irritant or contact dermatitis
 - eczema
-- frequent washing
-- infection
+- irritant contact dermatitis from wet work
+- tinea manuum
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21082,6 +21247,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - dyshidrotic eczema and contact dermatitis
+- allergic contact dermatitis
+- scabies
 
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
@@ -21110,9 +21277,9 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- dry skin
+- xerosis cutis
 - eczema
-- cold exposure
+- cold-induced skin fissures
 - irritant dermatitis
 
 
@@ -21122,6 +21289,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - human papillomavirus infection
+- verruca vulgaris
+- immunodeficiency
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21129,10 +21298,10 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- warts
-- cysts
-- infection
-- inflammatory nodules
+- verruca vulgaris
+- digital mucous cysts
+- felon or cellulitis
+- rheumatoid nodules
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21151,6 +21320,8 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 **Common Causes**
 
 - herpetic whitlow
+- bacterial felon
+- contact dermatitis
 
 
 **Source:** [MedlinePlus: Rashes](https://medlineplus.gov/ency/article/003220.htm)
@@ -21168,10 +21339,10 @@ Urgent vascular assessment is needed, especially with pain, numbness, or weaknes
 
 **Common Causes**
 
-- bacterial infection
-- tendon-sheath infection
-- joint infection
-- retained tooth or foreign material
+- bacterial wound infection
+- pyogenic flexor tenosynovitis
+- septic arthritis
+- retained tooth fragment or foreign body
 
 Human and animal bites to the hand or finger need prompt medical assessment.
 
@@ -21181,9 +21352,9 @@ Human and animal bites to the hand or finger need prompt medical assessment.
 
 **Common Causes**
 
-- foreign body
-- local inflammation
-- secondary infection
+- retained cutaneous foreign body
+- foreign-body granuloma
+- secondary bacterial wound infection
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21191,10 +21362,10 @@ Human and animal bites to the hand or finger need prompt medical assessment.
 
 **Common Causes**
 
-- trauma
+- constriction injury from the ring
 - allergic contact dermatitis
-- edema
-- infection
+- finger edema
+- cellulitis
 
 A tight ring can impair circulation.
 
@@ -21204,10 +21375,10 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- joint sprain
-- fracture
+- interphalangeal joint sprain
+- phalangeal fracture
 - dislocation
-- tendon injury
+- collateral ligament or extensor tendon injury
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21215,8 +21386,8 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- fracture
-- dislocation
+- phalangeal fracture
+- interphalangeal dislocation
 - tendon rupture
 
 
@@ -21226,6 +21397,8 @@ A tight ring can impair circulation.
 **Common Causes**
 
 - mallet finger from extensor-tendon injury
+- distal phalanx fracture
+- terminal extensor tendon rupture
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21242,7 +21415,9 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- joint dislocation and fracture
+- interphalangeal dislocation or phalangeal fracture
+- collateral-ligament sprain
+- tendon rupture
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21250,9 +21425,9 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- contusion
-- fracture
-- ligament or tendon injury
+- finger contusion
+- phalangeal fracture
+- collateral-ligament or tendon injury
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21260,10 +21435,10 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- overuse
-- tendon irritation
-- arthritis
-- nerve compression
+- repetitive-use hand strain
+- hand tendinopathy
+- hand osteoarthritis
+- median or ulnar neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21272,8 +21447,10 @@ A tight ring can impair circulation.
 **Common Causes**
 
 - carpal tunnel syndrome
+- median-nerve compression
+- cervical radiculopathy
 - ulnar nerve compression
-- sleeping-position nerve compression
+- positional median or ulnar neuropathy
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21282,6 +21459,8 @@ A tight ring can impair circulation.
 **Common Causes**
 
 - carpal tunnel syndrome
+- median-nerve compression
+- cervical radiculopathy
 
 
 **Source:** [MedlinePlus: Carpal Tunnel Syndrome](https://medlineplus.gov/carpaltunnelsyndrome.html)
@@ -21290,7 +21469,7 @@ A tight ring can impair circulation.
 **Common Causes**
 
 - inflammatory arthritis
-- fluid retention
+- peripheral edema from congestive heart failure or renal disease
 - osteoarthritis
 
 
@@ -21299,9 +21478,9 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- finger edema from fluid retention
-- inflammation
-- arthritis
+- finger edema from congestive heart failure or renal disease
+- finger synovitis
+- hand osteoarthritis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21309,7 +21488,9 @@ A tight ring can impair circulation.
 
 **Common Causes**
 
-- heat-related peripheral edema and fluid retention
+- heat-related peripheral edema
+- inflammatory arthritis
+- systemic sclerosis
 
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
@@ -21350,15 +21531,22 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 **Common Causes**
 
-- stress
+- psychological stress
 - anxiety
 - depression
-- bipolar-spectrum illness
-- sleep problems
-- hormonal changes
-- medications
-- substance use
-- thyroid disease
+- bipolar disorder
+- sleep disorder
+- endocrine disorder
+- adverse drug effect
+- substance-use disorder
+- thyroid disorder
+
+**Less Common Causes**
+
+- cyclothymic disorder
+- premenstrual dysphoric disorder
+- substance-induced mood disorder
+- hyperthyroidism
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -21368,11 +21556,18 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 - depression
 - grief
-- chronic illness
-- medications
-- substance use
-- thyroid disorders
+- chronic systemic disease
+- medication exposure
+- substance-use disorder
+- hypothyroidism
 - sleep disorders
+
+**Less Common Causes**
+
+- persistent depressive disorder
+- bipolar depression
+- postpartum depression
+- systemic lupus erythematosus
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -21381,27 +21576,41 @@ These entries cover mood, emotional, and psychological complaints described by p
 **Common Causes**
 
 - anxiety disorders
-- stress
+- psychological stress
 - depression
 - sleep deprivation
 - stimulant use
-- medication effects
-- thyroid disease
+- adverse drug effect
+- thyroid disorder
+
+**Less Common Causes**
+
+- hyperthyroidism
+- pheochromocytoma
+- cardiac arrhythmia
+- substance-induced anxiety disorder
 
 
-**Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
+**Source:** [MedlinePlus: Anxiety](https://medlineplus.gov/anxiety.html)
 **“I am unusually irritable.”**
 
 **Common Causes**
 
-- stress
-- anxiety
+- psychological stress
+- anxiety disorder
 - depression
-- lack of sleep
-- pain
-- hormonal changes
-- medication or substance effects
-- thyroid disease
+- sleep deprivation
+- chronic pain syndrome
+- endocrine disorder
+- adverse drug effect or substance intoxication
+- thyroid disorder
+
+**Less Common Causes**
+
+- bipolar disorder
+- hypoglycemia
+- delirium
+- premenstrual dysphoric disorder
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -21409,15 +21618,20 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 **Common Causes**
 
-- severe stress
+- psychological stress
 - anxiety
 - depression
-- bipolar-spectrum illness
-- trauma
-- medication or substance effects
+- bipolar disorder
+- traumatic injury
+- adverse drug effect or substance intoxication
 - dementia
+
+**Less Common Causes**
+
+- mild cognitive impairment
+- delirium
 - stroke
-- brain injury
+- traumatic brain injury
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -21425,14 +21639,19 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 **Common Causes**
 
-- stress
+- psychological stress
 - anxiety
 - depression
 - sleep deprivation
-- medication effects
+- adverse drug effect
 - grief
-- cognitive impairment
+- mild cognitive impairment
 - dementia
+
+**Less Common Causes**
+
+- attention-deficit/hyperactivity disorder
+- frontotemporal dementia
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -21442,12 +21661,18 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 - developmental stuttering
 - anxiety
-- fatigue
-- stress
-- medication effects
-- neurological disease
+- fatigue syndrome
+- psychological stress
+- adverse drug effect
+- neurologic disorder
 - stroke
-- speech or language disorders
+- developmental language disorder
+
+**Less Common Causes**
+
+- Tourette syndrome
+- traumatic brain injury
+- Parkinson disease
 
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -21455,14 +21680,19 @@ These entries cover mood, emotional, and psychological complaints described by p
 
 **Common Causes**
 
-- inadequate sleep
-- attention problems
+- sleep deprivation
+- attention-deficit/hyperactivity disorder
 - anxiety
 - depression
-- medication effects
-- hearing or vision problems
-- developmental learning disorders
-- neurological disease
+- adverse drug effect
+- hearing loss or visual impairment
+- specific learning disorder
+- neurologic disorder
+
+**Less Common Causes**
+
+- mild cognitive impairment
+- autism spectrum disorder
 
 Persistent low mood, loss of interest, severe anxiety, marked behavioral change, or thoughts of self-harm require prompt professional assessment. Immediate help is needed if there is a risk of self-harm or harm to another person.
 
@@ -21474,9 +21704,14 @@ Persistent low mood, loss of interest, severe anxiety, marked behavioral change,
 
 - depression
 - grief
-- chronic illness
-- severe stress
-- trauma-related disorders
+- chronic systemic disease
+- psychological stress
+- post-traumatic stress disorder or acute stress disorder
+
+**Less Common Causes**
+
+- bipolar depression
+- substance use disorder
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
 **“I have lost interest in things.”**
@@ -21485,11 +21720,151 @@ Persistent low mood, loss of interest, severe anxiety, marked behavioral change,
 
 - depression
 - grief
-- chronic stress
+- psychological stress
 - sleep disorders
-- medication or substance effects
+- adverse drug effect or substance intoxication
+
+**Less Common Causes**
+
+- schizophrenia-spectrum disorder
+- Parkinson disease
+- hypothyroidism
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
+
+**“I have panic attacks.”**
+
+**Common Causes**
+
+- panic disorder
+- anxiety disorder
+- acute psychological stress or traumatic stress disorder
+- stimulant use
+- adverse drug effect or substance intoxication
+
+**Less Common Causes**
+
+- thyroid disorder
+- cardiac arrhythmia or acute coronary syndrome
+- asthma or chronic obstructive pulmonary disease
+
+New or severe chest pain, fainting, severe breathing difficulty, or symptoms that may indicate a medical emergency should not be assumed to be a panic attack.
+
+**Source:** [MedlinePlus: Panic Disorder](https://medlineplus.gov/panicdisorder.html)
+
+**“I have intrusive thoughts or feel compelled to repeat actions.”**
+
+**Common Causes**
+
+- obsessive-compulsive disorder
+- anxiety disorder
+- post-traumatic stress disorder or acute stress disorder
+- depression
+- psychological stress
+
+**Less Common Causes**
+
+- tic disorder
+- adverse drug effect or substance intoxication
+- neurologic disorder
+
+**Rare Causes**
+
+- pediatric autoimmune neuropsychiatric disorders associated with streptococcal infections (PANDAS)
+
+Persistent thoughts or rituals that interfere with daily life warrant assessment by a mental-health professional.
+
+**Source:** [MedlinePlus: Obsessive-Compulsive Disorder](https://medlineplus.gov/obsessivecompulsivedisorder.html)
+
+**“I see or hear things that others do not.”**
+
+**Common Causes**
+
+- sleep deprivation or hypnagogic/hypnopompic hallucinations
+- adverse drug effect or substance intoxication
+- delirium due to infection or metabolic disorder
+- major depressive disorder with psychotic features or bipolar disorder
+
+**Less Common Causes**
+
+- psychotic disorders
+- neurologic disorder
+- encephalitis or meningitis
+
+**Rare Causes**
+
+- temporal-lobe epilepsy
+- Lewy body dementia
+- HIV-associated neurocognitive disorder
+
+New hallucinations with confusion, fever, severe headache, intoxication, or voices telling someone to cause harm require urgent assessment.
+
+**Source:** [MedlinePlus: Hallucinations](https://medlineplus.gov/ency/article/003258.htm)
+
+**“I have no motivation.”**
+
+**Common Causes**
+
+- depression
+- psychological stress or occupational burnout
+- sleep disorder
+- anxiety
+- adverse drug effect or substance intoxication
+
+**Less Common Causes**
+
+- chronic systemic disease
+- thyroid disorder
+- neurologic disorder
+
+Persistent loss of motivation with low mood, loss of interest, impaired self-care, or thoughts of self-harm requires professional assessment.
+
+**Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
+
+**“I feel worthless or excessively guilty.”**
+
+**Common Causes**
+
+- depression
+- grief
+- post-traumatic stress disorder
+- severe anxiety
+- chronic systemic disease or chronic pain syndrome
+
+**Less Common Causes**
+
+- bipolar disorder
+- psychotic disorders
+- adverse drug effect or substance intoxication
+
+**Rare Causes**
+
+- psychotic depression
+- postpartum psychosis
+
+Feelings of worthlessness accompanied by thoughts of death or self-harm require immediate support and urgent professional help.
+
+**Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
+
+**“I am thinking about harming myself.”**
+
+**Common Causes**
+
+- depression
+- major depressive disorder or psychological stress
+- post-traumatic stress disorder or acute stress disorder
+- substance-use disorder
+- anxiety disorder
+
+**Less Common Causes**
+
+- bipolar disorder
+- psychotic disorders
+- chronic systemic disease or chronic pain syndrome
+
+Thoughts of self-harm are an urgent safety concern. Contact emergency services or a crisis service now, and do not remain alone if there is an immediate risk.
+
+**Source:** [MedlinePlus: Self-Harm](https://www.medlineplus.gov/selfharm.html)
 ## Whole-body and General Symptoms
 
 **“I am bleeding unexpectedly.”**
@@ -21498,12 +21873,17 @@ Persistent low mood, loss of interest, severe anxiety, marked behavioral change,
 
 
 
-- trauma
-- medications
+- traumatic injury
+- medication exposure
 - platelet disorders
 - clotting disorders
-- liver disease
+- hepatic disease
 - malignancy
+
+**Less Common Causes**
+
+- von Willebrand disease
+- disseminated intravascular coagulation
 
 Bleeding from a particular body site is classified in that organ’s section when possible; unexpected or widespread bleeding can also reflect a blood or medication problem.
 
@@ -21517,12 +21897,20 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 - anxiety
-- pain
-- medications
+- acute pain
+- medication exposure
 - substance intoxication or withdrawal
 - delirium
-- psychiatric disorders
-- metabolic disturbances
+- anxiety disorder
+- mood disorder
+- psychotic disorder
+- metabolic disorder
+
+**Less Common Causes**
+
+- hypoglycemia
+- hyperthyroidism
+- carbon monoxide poisoning
 
 
 
@@ -21533,12 +21921,18 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 
-- injury
+- traumatic injury
 - fracture
 - osteoporosis
-- infection
+- infectious disease
 - metabolic bone disease
 - primary or metastatic cancer
+
+**Less Common Causes**
+
+- osteomyelitis
+- primary hyperparathyroidism
+- leukemia
 
 
 
@@ -21550,12 +21944,12 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 
-- infection
-- fever
+- infectious disease
+- infection-associated fever
 - malaria
 - sepsis
-- medication reaction
-- exposure to cold
+- adverse drug reaction
+- cold exposure
 
 
 
@@ -21568,27 +21962,75 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 - hypothyroidism
 - anemia
-- low body weight
-- poor circulation
+- underweight
+- Raynaud phenomenon
+
+**Less Common Causes**
+
+- anorexia nervosa
+- hypothalamic disorder
+- chronic systemic disease
+
+**Source:** [MedlinePlus: Cold Intolerance](https://medlineplus.gov/ency/article/003095.htm)
+
+**“I feel generally unwell.”**
+
+**Common Causes**
+
+- acute viral infection
+- influenza or COVID-19
+- sleep deprivation
+- adverse drug effect
+- anemia
+- chronic systemic disease
+
+**Less Common Causes**
+
+- chronic infection
+- autoimmune or inflammatory disease
+- cancer
+
+Persistent or severe malaise, especially with fever, weight loss, breathlessness, confusion, or marked weakness, requires medical assessment.
+
+**Source:** [MedlinePlus: Malaise](https://medlineplus.gov/ency/article/003089.htm)
+
+**“I feel dehydrated.”**
+
+**Common Causes**
+
+- vomiting or diarrhea
+- dehydration from inadequate fluid intake
+- heat illness
+- fever
+- diuretic medicines
+
+**Less Common Causes**
+
+- diabetes mellitus
+- renal disease
+- diabetes insipidus
+
+Confusion, fainting, very little urine, rapid breathing, or inability to keep fluids down requires urgent assessment.
+
+**Source:** [MedlinePlus: Dehydration](https://medlineplus.gov/dehydration.html)
 
 
-### Energy and Activity Symptoms
-
-
-**Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
+ ### Energy and Activity Symptoms
 **“I am less active than usual.”**
 
 **Common Causes**
 
 
 
-- fatigue
-- infection
+- fatigue syndrome
+- infectious disease
 - anemia
 - depression
-- chronic disease
-- pain
-- cardiopulmonary disease
+- chronic systemic disease
+- chronic pain syndrome
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
 
 
 
@@ -21600,27 +22042,54 @@ Bleeding from a particular body site is classified in that organ’s section whe
 - anxiety
 - lack of sleep
 - stimulant use
-- medication effects
+- adverse drug effect
 - hyperthyroidism
 - mania or hypomania
 - ADHD
 
+**Source:** [MedlinePlus: Agitation](https://medlineplus.gov/ency/article/003212.htm)
+
+**“I cannot tolerate exercise as I used to.”**
+
+**Common Causes**
+
+- deconditioning
+- anemia
+- obesity
+- adverse drug effect
+- chronic pain
+
+**Less Common Causes**
+
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- asthma
+- thyroid disorder
+- neuromuscular disorder
+
+Exercise intolerance with chest pain, fainting, severe breathlessness, or a rapid or irregular heartbeat requires prompt assessment.
+
+**Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
+
 
 ### Weight and Appetite Symptoms
-
-
-**Source:** [MedlinePlus: Agitation](https://medlineplus.gov/ency/article/003212.htm)
 **“I am unusually hungry.”**
 
 **Common Causes**
 
 
 
-- diabetes
+- diabetes mellitus
 - hyperthyroidism
-- hypoglycemia
-- medications
-- increased energy requirements
+- reactive hypoglycemia
+- medication-induced hyperphagia
+- hypermetabolic syndrome
+
+**Less Common Causes**
+
+- Cushing syndrome
+- hypothalamic disorder
 
 
 
@@ -21631,12 +22100,17 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 - normal appetite variation
 - sleep deprivation
-- stress
-- premenstrual hormonal changes
-- restrictive dieting
+- anxiety disorder
+- premenstrual syndrome
+- restrictive eating disorder
 - pregnancy
-- medication effects
-- nutritional or metabolic conditions
+- medication-induced appetite change
+- nutritional deficiency
+- metabolic syndrome
+
+**Less Common Causes**
+
+- pica associated with iron-deficiency anemia
 
 
 **Source:** [MedlinePlus: Increased Appetite](https://medlineplus.gov/ency/article/003134.htm)
@@ -21645,28 +22119,101 @@ Bleeding from a particular body site is classified in that organ’s section whe
 **Common Causes**
 
 - binge-eating disorder
-- emotional distress
-- stress
-- depression
-- anxiety
-- medication effects
-- substance use
-- sleep-related eating disorders
+- adjustment disorder
+- generalized anxiety disorder
+- major depressive disorder
+- medication-induced hyperphagia
+- substance use disorder
+- sleep-related eating disorder
+
+**Less Common Causes**
+
+- Prader-Willi syndrome
 
 
 **Source:** [MedlinePlus: Eating Disorders](https://medlineplus.gov/eatingdisorders.html)
+**“I have lost my appetite.”**
+
+**Common Causes**
+
+- systemic infection
+- generalized anxiety disorder
+- major depressive disorder
+- medication-induced anorexia
+- peptic ulcer disease or inflammatory bowel disease
+- acute pain syndrome
+
+**Less Common Causes**
+
+- cirrhosis
+- chronic kidney disease
+- hypothyroidism or adrenal insufficiency
+- malignancy
+
+Persistent loss of appetite with ongoing weight loss, dehydration, vomiting, difficulty swallowing, or severe pain requires medical assessment.
+
+**Source:** [MedlinePlus: Malaise](https://medlineplus.gov/ency/article/003089.htm)
+
+**“I have night sweats.”**
+
+**Common Causes**
+
+- a warm sleeping environment
+- menopause or hot flashes
+- infectious disease
+- medication-induced erectile dysfunction
+- anxiety disorder
+
+**Less Common Causes**
+
+- tuberculosis or another chronic infection
+- HIV infection
+- infective endocarditis
+- hyperthyroidism
+- lymphoma or another hematologic malignancy
+
+Repeated drenching night sweats with fever, weight loss, swollen lymph nodes, or persistent cough requires medical assessment.
+
+**Source:** [MedlinePlus: Menopause](https://medlineplus.gov/menopause.html)
+
+**“I sweat excessively.”**
+
+**Common Causes**
+
+- heat or exercise
+- anxiety or stress
+- menopause
+- fever or infection
+- adverse drug effect
+
+**Less Common Causes**
+
+- hyperhidrosis
+- low blood glucose
+- hyperthyroidism or other thyroid disorder
+- pheochromocytoma
+- carcinoid syndrome
+
+Heavy sweating with chest pain, fainting, confusion, or severe shortness of breath requires urgent assessment.
+
+**Source:** [MedlinePlus: Hyperhidrosis](https://medlineplus.gov/ency/article/007259.htm)
 **“I am retaining water or gaining fluid weight.”**
 
 **Common Causes**
 
 - prolonged standing
-- venous disease
-- medications
+- venous disorder
+- medication exposure
 - heart failure
-- kidney disease
-- liver disease
-- hormonal changes
+- renal disease
+- hepatic disease
+- endocrine disorder
 - lymphedema
+
+**Less Common Causes**
+
+- nephrotic syndrome
+- cirrhosis with portal hypertension
 
 
 
@@ -21681,7 +22228,12 @@ Bleeding from a particular body site is classified in that organ’s section whe
 - diabetes mellitus
 - diabetes insipidus
 - hypercalcemia
-- medications
+- adverse drug effects
+
+**Less Common Causes**
+
+- psychogenic polydipsia
+- sepsis
 
 
 
@@ -21698,6 +22250,12 @@ Bleeding from a particular body site is classified in that organ’s section whe
 - diuretics
 - kidney disorders
 
+**Less Common Causes**
+
+- hypercalcemia
+- pregnancy
+- primary polydipsia
+
 
 
 **Source:** [MedlinePlus: Excessive Urination](https://medlineplus.gov/ency/article/003146.htm)
@@ -21707,17 +22265,26 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 - sleep deprivation
-- stress
+- psychological stress
 - overexertion
 - anemia
-- infection
+- infectious disease
 - hypothyroidism
 - diabetes
 - depression
-- medication effects
-- heart disease
-- kidney or liver disease
+- adverse drug effect
+- coronary artery disease
+- heart failure
+- renal disease
+- hepatic disease
 - malignancy
+
+**Less Common Causes**
+
+- Addison disease
+- systemic lupus erythematosus
+- Parkinson disease
+- myalgic encephalomyelitis/chronic fatigue syndrome
 
 
 
@@ -21729,7 +22296,7 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 - viral or bacterial infection
-- inflammatory disease
+- inflammatory disorder
 - medication reaction
 - malignancy
 
@@ -21742,11 +22309,11 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 
-- injury
+- traumatic injury
 - osteoarthritis
 - rheumatoid arthritis
 - gout
-- infection
+- infectious disease
 - autoimmune disease
 
 
@@ -21761,8 +22328,8 @@ Bleeding from a particular body site is classified in that organ’s section whe
 - exercise
 - strain
 - viral infection
-- medications
-- inflammatory disease
+- medication exposure
+- inflammatory disorder
 - fibromyalgia
 
 
@@ -21791,10 +22358,10 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 
-- excess calorie intake
-- fluid retention
+- caloric excess
+- edema from congestive heart failure or renal disease
 - hypothyroidism
-- medications
+- medication-induced weight gain
 - Cushing syndrome
 
 
@@ -21806,12 +22373,12 @@ Bleeding from a particular body site is classified in that organ’s section whe
 
 
 
-- reduced intake
+- inadequate caloric intake
 - hyperthyroidism
-- diabetes
-- gastrointestinal disease
+- diabetes mellitus
+- inflammatory bowel disease or celiac disease
 - chronic infection
-- depression
+- major depressive disorder
 - malignancy
 
 
@@ -21826,8 +22393,8 @@ Bleeding from a particular body site is classified in that organ’s section whe
 - severe mood disorders
 - dementia
 - delirium
-- neurological disease
-- medications
+- neurologic disorder
+- medication exposure
 - substance use
 
 
@@ -21847,18 +22414,28 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- poor sleep
-- stress
-- overexertion
+- sleep deprivation
+- generalized anxiety disorder
+- physical overexertion
 - anemia
-- infection
-- thyroid disease
-- diabetes
-- medications
-- depression or anxiety
-- heart disease
-- lung disease
-- kidney or liver disease
+- systemic infection
+- hypothyroidism
+- diabetes mellitus
+- medication-induced fatigue
+- major depressive disorder or generalized anxiety disorder
+- congestive heart failure
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- chronic kidney disease
+- cirrhosis
+
+**Less Common Causes**
+
+- Addison disease
+- systemic lupus erythematosus
+- Parkinson disease
+- myalgic encephalomyelitis/chronic fatigue syndrome
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21866,14 +22443,16 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- sleep disorders
+- obstructive sleep apnea or insomnia
 - iron-deficiency anemia
 - hypothyroidism
-- chronic infection or inflammation
-- diabetes
-- depression
-- medication effects
-- chronic systemic disease
+- chronic infection
+- systemic lupus erythematosus
+- diabetes mellitus
+- major depressive disorder
+- medication-induced fatigue
+- chronic obstructive pulmonary disease
+- heart failure
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21884,10 +22463,16 @@ Patients often use “tired” for several different experiences. These descript
 - sleep deprivation
 - anemia
 - hypothyroidism
-- inadequate nutrition
-- depression
-- infection
-- chronic disease
+- protein-calorie malnutrition
+- major depressive disorder
+- systemic infection
+- chronic kidney disease or heart failure
+
+**Less Common Causes**
+
+- Addison disease
+- systemic lupus erythematosus
+- myalgic encephalomyelitis/chronic fatigue syndrome
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21895,12 +22480,12 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- overexertion
+- physical overexertion
 - sleep deprivation
-- acute illness
+- acute systemic infection
 - anemia
-- stress
-- chronic medical illness
+- generalized anxiety disorder
+- chronic kidney disease or heart failure
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21908,12 +22493,12 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- physical or mental overexertion
+- physical overexertion
 - poor sleep
 - dehydration
-- infection
+- systemic infection
 - anemia
-- stress
+- generalized anxiety disorder
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21922,11 +22507,11 @@ Patients often use “tired” for several different experiences. These descript
 **Common Causes**
 
 - poor sleep
-- overwork
-- stress
-- infection
+- occupational overexertion
+- generalized anxiety disorder
+- systemic infection
 - anemia
-- chronic illness
+- chronic kidney disease or heart failure
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21935,12 +22520,13 @@ Patients often use “tired” for several different experiences. These descript
 **Common Causes**
 
 - anemia
-- infection
+- systemic infection
 - dehydration
-- electrolyte abnormalities
+- hypokalemia or hypomagnesemia
 - low blood glucose
-- muscle or neurological disease
-- medication effects
+- myopathy
+- peripheral neuropathy
+- medication-induced weakness
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21948,12 +22534,13 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- viral illness
+- systemic viral infection
 - anemia
 - dehydration
-- electrolyte disorder
-- endocrine or metabolic disease
-- systemic illness
+- hypokalemia or hypomagnesemia
+- adrenal insufficiency or hypothyroidism
+- metabolic encephalopathy or electrolyte disorder
+- systemic lupus erythematosus
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21962,11 +22549,11 @@ Patients often use “tired” for several different experiences. These descript
 **Common Causes**
 
 - deconditioning
-- electrolyte abnormalities
+- hypokalemia or hypomagnesemia
 - myopathy
-- neurological disease
-- endocrine disorders
-- medications
+- peripheral neuropathy
+- hypothyroidism or adrenal insufficiency
+- medication-induced myopathy
 
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -21974,11 +22561,11 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- fatigue
-- muscle overuse
+- chronic fatigue syndrome
+- muscle overuse syndrome
 - anemia
-- neurological disease
-- circulation problems
+- peripheral neuropathy
+- chronic venous insufficiency
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21986,12 +22573,12 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- overexertion
+- physical overexertion
 - deconditioning
 - anemia
-- venous disease
+- chronic venous insufficiency
 - peripheral arterial disease
-- neurological disorders
+- peripheral neuropathy
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -21999,12 +22586,14 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- deconditioning
+- physical deconditioning
 - anemia
-- heart or lung disease
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
 - hypothyroidism
-- infection
-- poor sleep
+- systemic infection
+- sleep deprivation
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22014,9 +22603,11 @@ Patients often use “tired” for several different experiences. These descript
 
 - anemia
 - deconditioning
-- cardiopulmonary disease
-- endocrine disease
-- chronic illness
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- hypothyroidism or adrenal insufficiency
+- chronic kidney disease or cirrhosis
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22025,10 +22616,11 @@ Patients often use “tired” for several different experiences. These descript
 **Common Causes**
 
 - anemia
-- heart or lung disease
+- heart failure
+- chronic obstructive pulmonary disease
 - deconditioning
-- chronic fatigue
-- systemic illness
+- myalgic encephalomyelitis/chronic fatigue syndrome
+- chronic kidney disease or heart failure
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22038,8 +22630,10 @@ Patients often use “tired” for several different experiences. These descript
 
 - deconditioning
 - anemia
-- heart or lung disease
-- peripheral vascular disease
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- peripheral arterial disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22049,9 +22643,11 @@ Patients often use “tired” for several different experiences. These descript
 
 - deconditioning
 - anemia
-- heart or lung disease
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
 - obesity
-- muscle disease
+- myopathy
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22061,9 +22657,11 @@ Patients often use “tired” for several different experiences. These descript
 
 - deconditioning
 - anemia
-- heart or lung disease
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
 - post-infectious illness
-- muscle disease
+- myopathy
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22075,7 +22673,8 @@ Patients often use “tired” for several different experiences. These descript
 - inadequate nutrition
 - anemia
 - sleep deprivation
-- cardiopulmonary disease
+- heart failure
+- chronic obstructive pulmonary disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22086,8 +22685,9 @@ Patients often use “tired” for several different experiences. These descript
 - poor sleep quality
 - obstructive sleep apnea
 - insomnia
+- circadian rhythm sleep-wake disorder
 - depression
-- medication effects
+- medication-induced somnolence
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -22095,13 +22695,13 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- sleep apnea
-- poor-quality sleep
+- obstructive sleep apnea
+- periodic limb movement disorder
 - anemia
 - hypothyroidism
-- depression
-- medications
-- chronic disease
+- major depressive disorder
+- medication-induced fatigue
+- chronic kidney disease or heart failure
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -22111,8 +22711,8 @@ Patients often use “tired” for several different experiences. These descript
 
 - sleep deprivation
 - obstructive sleep apnea
-- medication effects
-- depression
+- sedative medication effect
+- major depressive disorder
 - narcolepsy
 
 
@@ -22122,9 +22722,10 @@ Patients often use “tired” for several different experiences. These descript
 **Common Causes**
 
 - sleep deprivation
-- sleep apnea
+- obstructive sleep apnea
 - narcolepsy
-- sedating medications
+- sedating medication effect
+- idiopathic hypersomnia
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -22132,11 +22733,11 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- normal post-meal sleepiness
-- large meals
+- postprandial somnolence
+- postprandial hypotension
 - sleep deprivation
-- medications
-- glucose abnormalities
+- sedative medication effect
+- reactive hypoglycemia
 
 
 **Source:** [MedlinePlus: Sleep Disorders](https://medlineplus.gov/sleepdisorders.html)
@@ -22144,12 +22745,12 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- sleep or circadian factors
-- inadequate sleep
-- meals
+- circadian rhythm sleep-wake disorder
+- sleep deprivation
+- postprandial somnolence
 - dehydration
-- medications
-- fatigue disorders
+- medication-induced fatigue
+- myalgic encephalomyelitis/chronic fatigue syndrome
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22157,10 +22758,10 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- large meals
+- postprandial somnolence after a large meal
 - sleep deprivation
 - postprandial hypotension
-- glucose abnormalities
+- reactive hypoglycemia
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22168,11 +22769,12 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- chronic systemic disease
+- myalgic encephalomyelitis/chronic fatigue syndrome
+- chronic kidney disease or heart failure
 - anemia
 - hypothyroidism
-- depression
-- sleep disorder
+- major depressive disorder
+- obstructive sleep apnea
 - post-infectious fatigue
 
 
@@ -22181,10 +22783,10 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- chronic fatigue states
-- sleep disorders
-- depression
-- systemic disease
+- myalgic encephalomyelitis/chronic fatigue syndrome
+- obstructive sleep apnea or insomnia
+- major depressive disorder
+- chronic kidney disease or heart failure
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22192,7 +22794,11 @@ Patients often use “tired” for several different experiences. These descript
 
 **Common Causes**
 
-- deconditioning and systemic illness
+- physical deconditioning
+- chronic kidney disease or heart failure
+- myalgic encephalomyelitis/chronic fatigue syndrome
+- post-viral fatigue syndrome
+- post-exertional malaise after COVID-19
 
 Disproportionate delayed worsening can occur as post-exertional malaise in ME/CFS and some post-infectious syndromes.
 
@@ -22203,10 +22809,10 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - sleep deprivation
-- stress
-- depression or anxiety
-- medications
-- systemic illness
+- generalized anxiety disorder
+- major depressive disorder
+- medication-induced cognitive fatigue
+- chronic kidney disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22215,11 +22821,11 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - sleep deprivation
-- stress
-- depression or anxiety
+- generalized anxiety disorder
+- major depressive disorder
 - anemia
-- medications
-- systemic illness
+- medication-induced cognitive fatigue
+- chronic kidney disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22228,11 +22834,11 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - anemia
-- dehydration
+- volume-depletion dehydration
 - low blood pressure
 - hypoglycemia
-- infection
-- medication effects
+- systemic infection
+- medication-induced orthostatic hypotension
 
 
 **Source:** [MedlinePlus: Dizziness and Vertigo](https://medlineplus.gov/dizzinessandvertigo.html)
@@ -22241,10 +22847,12 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - anemia
-- heart disease
-- lung disease
-- deconditioning
-- infection
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- asthma
+- physical deconditioning
+- systemic infection
 
 
 **Source:** [MedlinePlus: Breathing Difficulty](https://medlineplus.gov/ency/article/003075.htm)
@@ -22276,9 +22884,11 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - hyperthyroidism
-- diabetes
+- diabetes mellitus
 - chronic infection
-- gastrointestinal disease
+- tuberculosis
+- HIV infection
+- inflammatory bowel disease or celiac disease
 - malignancy
 - depression
 
@@ -22289,10 +22899,10 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - hypothyroidism
-- reduced activity
-- sleep problems
-- medications
-- endocrine disorders
+- physical deconditioning
+- obstructive sleep apnea
+- medication-induced weight gain
+- Cushing syndrome
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22311,8 +22921,8 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - diabetes mellitus
-- dehydration
-- medication effects
+- dehydration from fluid loss
+- medication-induced xerostomia
 
 **Less Common Causes**
 
@@ -22327,7 +22937,8 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 - diabetes mellitus
 - diuretic use
 - excessive fluid intake
-- kidney or endocrine disorders
+- chronic kidney disease
+- diabetes insipidus
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22337,10 +22948,10 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 - sleep deprivation
 - anemia
-- dehydration
-- infection
+- dehydration from fluid loss
+- systemic infection
 - migraine or tension headache
-- sleep apnea
+- obstructive sleep apnea
 
 
 **Source:** [MedlinePlus: Headache](https://medlineplus.gov/headache.html)
@@ -22348,8 +22959,8 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- viral infection
-- inflammatory disease
+- systemic viral infection
+- inflammatory myopathy
 - sleep deprivation
 - fibromyalgia
 - post-infectious illness
@@ -22360,10 +22971,16 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- viral illness
+- viral infection
 - inflammatory arthritis
-- autoimmune disease
-- chronic pain disorders
+
+**Less Common Causes**
+
+- systemic lupus erythematosus
+- reactive arthritis
+- hemochromatosis arthropathy
+- rheumatoid arthritis
+- fibromyalgia
 
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -22371,9 +22988,9 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- viral or bacterial infection
-- inflammatory disease
-- malignancy
+- systemic viral or bacterial infection
+- autoimmune inflammatory disease
+- hematologic malignancy
 
 
 **Source:** [MedlinePlus: Fever](https://medlineplus.gov/fever.html)
@@ -22381,11 +22998,14 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- infection
-- menopause
-- medications
-- endocrine disorders
+- systemic infection
+- menopausal vasomotor symptoms
+- medication-induced sweating
+- hyperthyroidism or pheochromocytoma
 - hematologic malignancy
+- tuberculosis
+- HIV infection
+- lymphoma
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22393,12 +23013,14 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- viral infection
+- systemic viral infection
 - infectious mononucleosis
 
 **Less Common Causes**
 
-- autoimmune or hematologic disease
+- systemic lupus erythematosus
+- lymphoma
+- leukemia
 
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
@@ -22407,6 +23029,9 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - iron deficiency or iron-deficiency anemia secondary to menstrual blood loss
+- uterine fibroids
+- endometrial polyp
+- von Willebrand disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22415,6 +23040,8 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - acute blood loss and iron-deficiency anemia
+- acute posthemorrhagic anemia
+- hemorrhagic shock
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22422,11 +23049,12 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- infection
-- depression
-- gastrointestinal or liver disease
-- medications
-- systemic illness
+- systemic infection
+- major depressive disorder
+- inflammatory bowel disease
+- cirrhosis
+- medication-induced anorexia
+- chronic kidney disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22434,10 +23062,10 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- depression
+- major depressive disorder
 - grief
-- sleep disturbance
-- medical illness
+- insomnia disorder
+- chronic kidney disease
 
 
 **Source:** [MedlinePlus: Depression](https://medlineplus.gov/ency/article/003213.htm)
@@ -22445,11 +23073,10 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- chronic stress
-- anxiety
-- insufficient sleep
-- burnout-like occupational stress
-- coexisting medical causes
+- generalized anxiety disorder
+- sleep deprivation
+- occupational burnout syndrome
+- chronic kidney disease
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22457,9 +23084,9 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- post-viral or post-infectious fatigue
+- post-infectious fatigue syndrome
 - deconditioning
-- persistent inflammation
+- post-infectious inflammatory syndrome
 - anemia
 
 
@@ -22478,12 +23105,13 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 
 **Common Causes**
 
-- acute infection
-- dehydration
+- acute systemic infection
+- acute dehydration
 - hypoglycemia
 - blood loss
-- cardiovascular illness
-- medication effects
+- acute coronary syndrome
+- heart failure
+- medication-induced somnolence
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22492,13 +23120,15 @@ Disproportionate delayed worsening can occur as post-exertional malaise in ME/CF
 **Common Causes**
 
 - anemia
-- endocrine disease
+- hypothyroidism or adrenal insufficiency
 - chronic infection
-- heart disease
-- lung disease
-- kidney or liver disease
+- coronary artery disease
+- heart failure
+- chronic obstructive pulmonary disease
+- chronic kidney disease
+- cirrhosis
 - malignancy
-- medication effects
+- medication-induced fatigue
 
 
 **Source:** [MedlinePlus: Fatigue](https://medlineplus.gov/fatigue.html)
@@ -22538,17 +23168,17 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - blepharitis
-- allergy
-- stye
-- infection
+- allergic contact dermatitis
+- hordeolum
+- preseptal cellulitis
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“My eyelid is drooping.”**
 
 **Common Causes**
 
-- aging
-- eyelid muscle weakness
+- aponeurotic ptosis
+- levator palpebrae superioris dysfunction
 - third-nerve palsy
 - myasthenia gravis
 
@@ -22557,10 +23187,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- fatigue
-- stress
-- caffeine
-- eye strain
+- eyelid myokymia
+- benign essential blepharospasm
+- sleep deprivation
+- stimulant use
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“My eyelids are crusty.”**
@@ -22569,16 +23199,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - blepharitis
 - conjunctivitis
-- dermatitis
-- dry eye
+- seborrheic dermatitis
+- keratoconjunctivitis sicca
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“I have a painful lump on my eyelid.”**
 
 **Common Causes**
 
-- stye
-- infected eyelid gland
+- hordeolum
 - blepharitis
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -22587,7 +23216,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - chalazion
-- blocked eyelid gland
+- meibomian gland dysfunction
 - epidermoid cyst
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
@@ -22596,9 +23225,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - blepharitis
-- rubbing or trauma
+- mechanical eyelid trauma
 - alopecia areata
-- thyroid disease
+- hypothyroidism
+- trichotillomania
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“My eyelashes are growing inward.”**
@@ -22606,18 +23236,18 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - trichiasis
-- chronic blepharitis
-- eyelid scarring
+- blepharitis
+- cicatricial entropion
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“I cannot close my eyelid properly.”**
 
 **Common Causes**
 
-- facial-nerve palsy
-- eyelid injury
+- Bell palsy
+- eyelid trauma
 - thyroid eye disease
-- eyelid scarring
+- cicatricial lagophthalmos
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
 **“My eyelid is red and sore.”**
@@ -22625,11 +23255,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - blepharitis
-- stye
+- hordeolum
 - contact dermatitis
 - cellulitis
 
 **Source:** [MedlinePlus: Vision Problems](https://medlineplus.gov/ency/article/003029.htm)
+
+### Important eyelid warning patterns
+
+Sudden eyelid drooping, inability to close the eye, rapidly spreading eyelid swelling or redness, severe eye pain, vision loss, or eyelid swelling with fever requires urgent eye or emergency assessment.
 
 ## Sinuses
 
@@ -22640,6 +23274,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - acute rhinosinusitis
 - allergic rhinitis
 - nasal congestion
+
+**Less Common Causes**
+
+- chronic rhinosinusitis
+- sinonasal mucocele
+- sinonasal malignancy
 
 **Source:** [MedlinePlus: Sinusitis](https://medlineplus.gov/sinusitis.html)
 **“My sinuses hurt.”**
@@ -22658,6 +23298,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - maxillary sinusitis
 - migraine
 - dental disease
+
+**Less Common Causes**
+
+- odontogenic sinusitis
+- invasive fungal sinusitis
 
 **Source:** [MedlinePlus: Sinusitis](https://medlineplus.gov/sinusitis.html)
 **“I have pressure between my eyes.”**
@@ -22723,6 +23368,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - nasal polyps
 - deviated nasal septum
 
+**Less Common Causes**
+
+- allergic fungal rhinosinusitis
+- sinonasal polyposis
+
 **Source:** [MedlinePlus: Sinusitis](https://medlineplus.gov/sinusitis.html)
 
 ## Throat and Swallowing
@@ -22746,6 +23396,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - oral or throat ulcer
 - reflux
 
+**Less Common Causes**
+
+- peritonsillar abscess
+- epiglottitis
+- esophageal ulcer
+
 **Source:** [MedlinePlus: Sore Throat](https://medlineplus.gov/sorethroat.html)
 **“I have trouble swallowing.”**
 
@@ -22753,8 +23409,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - reflux-related inflammation
 - esophageal narrowing
-- neurological disease
+- neurologic disorder
 - stroke
+
+**Less Common Causes**
+
+- achalasia
+- myasthenia gravis
+- amyotrophic lateral sclerosis
+- esophageal malignancy
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“Food feels stuck in my throat.”**
@@ -22766,6 +23429,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - esophageal stricture
 - motility disorder
 
+**Less Common Causes**
+
+- eosinophilic esophagitis
+- Schatzki ring
+- esophageal malignancy
+
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“I keep clearing my throat.”**
 
@@ -22773,7 +23442,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - postnasal drainage
 - laryngopharyngeal reflux
-- allergy
+- allergic disorder
 - throat irritation
 
 **Source:** [MedlinePlus: Sore Throat](https://medlineplus.gov/sorethroat.html)
@@ -22786,6 +23455,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - throat inflammation
 - thyroid enlargement
 
+**Less Common Causes**
+
+- globus pharyngeus
+- thyroid malignancy
+
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“My throat feels dry.”**
 
@@ -22793,8 +23467,13 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - mouth breathing
 - dehydration
-- medications
+- medication exposure
 - viral infection
+
+**Less Common Causes**
+
+- Sjögren syndrome
+- oral candidiasis
 
 **Source:** [MedlinePlus: Sore Throat](https://medlineplus.gov/sorethroat.html)
 **“My tonsils are swollen.”**
@@ -22806,6 +23485,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - streptococcal infection
 - infectious mononucleosis
 
+**Less Common Causes**
+
+- peritonsillar abscess
+- lymphoma
+
 **Source:** [MedlinePlus: Sore Throat](https://medlineplus.gov/sorethroat.html)
 **“I have white spots on my tonsils.”**
 
@@ -22815,6 +23499,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - tonsillitis
 - infectious mononucleosis
 - tonsil stones
+
+**Less Common Causes**
+
+- oropharyngeal candidiasis
+- gonococcal pharyngitis
 
 **Source:** [MedlinePlus: Sore Throat](https://medlineplus.gov/sorethroat.html)
 **“I choke when I swallow.”**
@@ -22826,7 +23515,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - neuromuscular disease
 - impaired airway protection
 
+**Less Common Causes**
+
+- myasthenia gravis
+- amyotrophic lateral sclerosis
+
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
+
+### Important throat and swallowing warning patterns
+
+Seek urgent assessment for inability to swallow saliva, choking or breathing difficulty, rapidly increasing throat or neck swelling, drooling with severe throat pain, or food that remains stuck.
 
 ## Voice and Speech
 
@@ -22835,9 +23533,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - laryngitis
-- voice overuse
+- phonotraumatic dysphonia
 - gastroesophageal reflux
-- smoking
+- tobacco-related chronic laryngitis
+
+**Less Common Causes**
+
+- vocal-cord paralysis
+- laryngeal carcinoma
+- tuberculosis of the larynx
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
 **“I have lost my voice.”**
@@ -22845,9 +23549,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - acute laryngitis
-- voice overuse
-- vocal-cord inflammation
-- reflux
+- phonotraumatic dysphonia
+- laryngopharyngeal reflux
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
 **“My voice sounds weak.”**
@@ -22855,9 +23558,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - laryngitis
-- vocal-cord weakness
-- neuromuscular disease
-- voice overuse
+- vocal-fold paresis
+- myasthenia gravis
+- phonotraumatic dysphonia
+
+**Less Common Causes**
+
+- vocal-cord paralysis
+- Parkinson disease
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
 **“My voice keeps cracking.”**
@@ -22865,18 +23573,18 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - laryngitis
-- voice strain
-- reflux
-- vocal-cord lesion
+- phonotraumatic dysphonia
+- laryngopharyngeal reflux
+- vocal-fold nodule or polyp
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
 **“I have trouble saying words clearly.”**
 
 **Common Causes**
 
-- fatigue
-- medication effects
+- medication-induced dysarthria
 - dysarthria
+- apraxia of speech
 - stroke
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -22884,19 +23592,25 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- stroke or TIA
-- intoxication
-- medication effects
-- seizure
+- ischemic stroke or transient ischemic attack
+- alcohol intoxication
+- medication-induced dysarthria
+- focal seizure
+
+**Less Common Causes**
+
+- intracranial hemorrhage
+- brainstem stroke
+- hypoglycemia
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“I cannot get my words out.”**
 
 **Common Causes**
 
-- anxiety
-- fatigue
 - aphasia
+- apraxia of speech
+- dysarthria
 - stroke
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -22905,8 +23619,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - dysarthria
-- hearing difficulty in the listener
-- neurological disease
+- Parkinson disease
+- multiple sclerosis
 - stroke
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
@@ -22915,9 +23629,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - laryngitis
-- vocal strain
-- reflux
-- vocal-cord inflammation
+- phonotraumatic dysphonia
+- laryngopharyngeal reflux
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
 **“My voice has been hoarse for weeks.”**
@@ -22925,11 +23638,20 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - chronic laryngitis
-- reflux
-- smoking-related irritation
-- vocal-cord lesion
+- laryngopharyngeal reflux
+- tobacco-related chronic laryngitis
+- vocal-fold nodule or polyp
+
+**Less Common Causes**
+
+- laryngeal carcinoma
+- vocal-cord paralysis
+- granulomatosis with polyangiitis
 
 **Source:** [MedlinePlus: Hoarseness](https://medlineplus.gov/hoarseness.html)
+### Important voice and speech warning patterns
+
+Sudden slurred speech, inability to speak or understand speech, or speech change with facial drooping, weakness, severe headache, or confusion requires emergency assessment. Hoarseness lasting several weeks, coughing blood, or breathing difficulty requires medical assessment.
 
 ## Chest and Chest Wall
 
@@ -22939,26 +23661,31 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - chest-wall muscle strain
 - costochondritis
-- rib injury
+- rib contusion
+
+**Less Common Causes**
+
+- Tietze syndrome
+- rib fracture
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My ribs hurt.”**
 
 **Common Causes**
 
-- muscle strain
+- intercostal muscle strain
 - rib contusion
 - costochondritis
-- fracture
+- rib fracture
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My chest hurts when I move.”**
 
 **Common Causes**
 
-- muscle strain
+- chest-wall muscle strain
 - costochondritis
-- rib injury
+- rib contusion
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My chest wall feels tender.”**
@@ -22966,25 +23693,25 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - costochondritis
-- muscle strain
-- trauma
+- chest-wall muscle strain
+- chest-wall contusion
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“I have a sore spot on my chest.”**
 
 **Common Causes**
 
-- muscle strain
+- chest-wall muscle strain
 - costochondritis
-- skin inflammation
+- contact dermatitis
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My chest hurts when I take a deep breath.”**
 
 **Common Causes**
 
-- chest-wall strain
-- pleurisy
+- chest-wall muscle strain
+- pleuritis
 - pneumonia
 - pulmonary embolism
 
@@ -23002,31 +23729,45 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- muscle strain
+- chest-wall muscle strain
 - exercise-induced bronchoconstriction
 - angina
+
+**Less Common Causes**
+
+- coronary artery disease
+- hypertrophic cardiomyopathy
+- exercise-induced pulmonary hypertension
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“I have swelling on my chest wall.”**
 
 **Common Causes**
 
-- soft-tissue injury
-- infection
-- cyst
+- chest-wall contusion
+- cellulitis
+- epidermoid cyst
 - hematoma
+
+**Less Common Causes**
+
+- soft-tissue sarcoma
+- malignant neoplasm of the chest wall
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
 **“My chest wall is bruised.”**
 
 **Common Causes**
 
-- blunt trauma
-- rib injury
-- anticoagulant use
-- bleeding disorder
+- chest-wall contusion from blunt trauma
+- rib fracture or contusion
+- anticoagulant-associated bleeding
+- coagulopathy
 
 **Source:** [MedlinePlus: Chest Pain](https://medlineplus.gov/chestpain.html)
+### Important chest-wall warning patterns
+
+Chest pain with pressure, shortness of breath, sweating, fainting, nausea, pain spreading to the arm or jaw, or pain after significant trauma requires urgent assessment. Sudden pleuritic pain with breathlessness may indicate a pulmonary emergency.
 
 ## Esophagus and Swallowing-related Digestive Symptoms
 
@@ -23038,6 +23779,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - hiatal hernia
 - obesity
 - pregnancy
+
+**Less Common Causes**
+
+- eosinophilic esophagitis
+- functional heartburn
+- esophageal dysmotility
 
 **Source:** [MedlinePlus: Gastroesophageal Reflux](https://medlineplus.gov/gerd.html)
 **“Acid comes up into my throat.”**
@@ -23055,8 +23802,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - esophageal stricture
 - reflux esophagitis
-- esophageal motility disorder
+- esophageal dysmotility
 - food impaction
+
+**Less Common Causes**
+
+- eosinophilic esophagitis
+- Schatzki ring
+- esophageal malignancy
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“I have pain behind my breastbone when I swallow.”**
@@ -23066,32 +23819,43 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - reflux esophagitis
 - esophageal ulcer
 - pill esophagitis
-- infection
+- infectious esophagitis
+
+**Less Common Causes**
+
+- Candida esophagitis
+- cytomegalovirus esophagitis
+- esophageal malignancy
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“I keep bringing food back up.”**
 
 **Common Causes**
 
-- gastroesophageal reflux
-- esophageal motility disorder
+- gastroesophageal reflux disease
+- esophageal dysmotility
 - rumination syndrome
+
+**Less Common Causes**
+
+- achalasia
+- Zenker diverticulum
 
 **Source:** [MedlinePlus: Gastroesophageal Reflux](https://medlineplus.gov/gerd.html)
 **“I have a sour taste after meals.”**
 
 **Common Causes**
 
-- gastroesophageal reflux
-- regurgitation
-- dental or oral disease
+- gastroesophageal reflux disease
+- esophageal regurgitation
+- dental caries or oral infection
 
 **Source:** [MedlinePlus: Gastroesophageal Reflux](https://medlineplus.gov/gerd.html)
 **“I burp acid into my mouth.”**
 
 **Common Causes**
 
-- gastroesophageal reflux
+- gastroesophageal reflux disease
 - hiatal hernia
 - functional dyspepsia
 
@@ -23102,8 +23866,13 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - esophageal stricture
 - achalasia
-- neurological disease
-- esophageal tumor
+- stroke or Parkinson disease
+- esophageal carcinoma
+
+**Less Common Causes**
+
+- eosinophilic esophagitis
+- pseudoachalasia from malignancy
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“Liquids go down the wrong way.”**
@@ -23112,8 +23881,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - oropharyngeal dysphagia
 - stroke
-- neuromuscular disease
-- impaired airway protection
+- myasthenia gravis or amyotrophic lateral sclerosis
+- vocal-fold paralysis
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
 **“I cough after swallowing.”**
@@ -23122,10 +23891,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - aspiration
 - oropharyngeal dysphagia
-- reflux
-- throat infection
+- gastroesophageal reflux disease
+- pharyngitis
 
 **Source:** [MedlinePlus: Swallowing Disorders](https://medlineplus.gov/swallowingdisorders.html)
+
+### Important esophageal warning patterns
+
+Food completely stuck in the esophagus, inability to swallow saliva, choking or breathing difficulty, vomiting blood, black stool, or progressively worsening swallowing difficulty requires urgent assessment.
 
 ## Stomach and Upper Gastrointestinal Symptoms
 
@@ -23133,10 +23906,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- dyspepsia
+- functional dyspepsia
 - gastritis
 - gastroenteritis
 - peptic ulcer disease
+
+**Less Common Causes**
+
+- gastric carcinoma
+- chronic pancreatitis
+- mesenteric ischemia
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
 **“I feel sick to my stomach.”**
@@ -23145,7 +23924,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - gastroenteritis
 - food poisoning
-- medication effects
+- medication-induced nausea
 - migraine
 
 **Source:** [MedlinePlus: Nausea and Vomiting](https://medlineplus.gov/nauseaandvomiting.html)
@@ -23155,8 +23934,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - gastroenteritis
 - food poisoning
-- medication effects
+- medication-induced vomiting
 - bowel obstruction
+
+**Less Common Causes**
+
+- cyclic vomiting syndrome
+- cannabinoid hyperemesis syndrome
+- raised intracranial pressure
 
 **Source:** [MedlinePlus: Nausea and Vomiting](https://medlineplus.gov/nauseaandvomiting.html)
 **“I feel full after only a little food.”**
@@ -23166,7 +23951,13 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - functional dyspepsia
 - gastroparesis
 - peptic ulcer disease
-- gastric obstruction
+- gastric outlet obstruction
+
+**Less Common Causes**
+
+- gastric carcinoma
+- gastric outlet obstruction
+- ascites
 
 **Source:** [MedlinePlus: Nausea and Vomiting](https://medlineplus.gov/nauseaandvomiting.html)
 **“I have indigestion.”**
@@ -23174,7 +23965,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - functional dyspepsia
-- gastroesophageal reflux
+- gastroesophageal reflux disease
 - gastritis
 - peptic ulcer disease
 
@@ -23184,7 +23975,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - gastritis
-- gastroesophageal reflux
+- gastroesophageal reflux disease
 - peptic ulcer disease
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -23195,16 +23986,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - gastroenteritis
 - gastroparesis
 - food intolerance
-- gastric obstruction
+- gastric outlet obstruction
 
 **Source:** [MedlinePlus: Nausea and Vomiting](https://medlineplus.gov/nauseaandvomiting.html)
 **“I have no appetite because my stomach feels unsettled.”**
 
 **Common Causes**
 
-- gastrointestinal infection
+- gastroenteritis
 - gastritis
-- medication effects
+- medication-induced nausea
 - functional dyspepsia
 
 **Source:** [MedlinePlus: Nausea and Vomiting](https://medlineplus.gov/nauseaandvomiting.html)
@@ -23213,7 +24004,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - functional dyspepsia
-- gas-related distension
+- intestinal-gas distension
 - food intolerance
 - gastroparesis
 
@@ -23222,10 +24013,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- upper gastrointestinal bleeding
+- upper gastrointestinal hemorrhage
 - peptic ulcer disease
 - gastritis
-- esophageal bleeding
+- esophageal hemorrhage
+
+**Less Common Causes**
+
+- gastric carcinoma
+- Dieulafoy lesion
 
 **Source:** [MedlinePlus: Gastrointestinal Bleeding](https://medlineplus.gov/ency/article/003274.htm)
 **“I have pain after I eat.”**
@@ -23234,10 +24030,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - functional dyspepsia
 - peptic ulcer disease
-- gallbladder disease
+- cholelithiasis or cholecystitis
 - gastroparesis
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
+
+### Important stomach warning patterns
+
+Vomiting blood or coffee-ground material, black stool, severe or worsening pain, persistent vomiting, inability to keep fluids down, fainting, or marked abdominal tenderness requires urgent medical assessment.
 
 ## Bowel and Stool Symptoms
 
@@ -23247,28 +24047,40 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - viral gastroenteritis
 - food poisoning
-- medication effects
+- medication-induced diarrhea
 - food intolerance
+
+**Less Common Causes**
+
+- Clostridioides difficile infection
+- microscopic colitis
+- pancreatic exocrine insufficiency
 
 **Source:** [MedlinePlus: Diarrhea](https://medlineplus.gov/diarrhea.html)
 **“I am constipated.”**
 
 **Common Causes**
 
-- low fiber intake
-- inadequate fluid intake
-- medications
+- low-fiber diet
+- dehydration
+- medication-induced constipation
 - inactivity
+
+**Less Common Causes**
+
+- hypothyroidism
+- hypercalcemia
+- colorectal malignancy
 
 **Source:** [MedlinePlus: Constipation](https://medlineplus.gov/constipation.html)
 **“My stools are very hard.”**
 
 **Common Causes**
 
-- constipation
+- slow-transit constipation
 - dehydration
 - low dietary fiber
-- slow intestinal transit
+- slow-transit constipation
 
 **Source:** [MedlinePlus: Constipation](https://medlineplus.gov/constipation.html)
 **“I have very loose stools.”**
@@ -23277,7 +24089,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - gastroenteritis
 - food intolerance
-- medication effects
+- medication-induced diarrhea
 - irritable bowel syndrome
 
 **Source:** [MedlinePlus: Diarrhea](https://medlineplus.gov/diarrhea.html)
@@ -23289,6 +24101,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - infectious colitis
 - inflammatory bowel disease
 - proctitis
+
+**Less Common Causes**
+
+- colorectal malignancy
+- microscopic colitis
 
 **Source:** [MedlinePlus: Diarrhea](https://medlineplus.gov/diarrhea.html)
 **“There is blood in my stool.”**
@@ -23306,19 +24123,25 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- upper gastrointestinal bleeding
-- iron supplements
-- bismuth-containing medicines
+- upper gastrointestinal hemorrhage
+- iron-induced stool discoloration
+- bismuth-induced stool discoloration
 
 **Source:** [MedlinePlus: Gastrointestinal Bleeding](https://medlineplus.gov/ency/article/003274.htm)
 **“My stool is pale.”**
 
 **Common Causes**
 
-- reduced bile flow
-- gallbladder disease
-- liver disease
-- pancreatic disease
+- cholestasis
+- cholelithiasis or cholecystitis
+- hepatitis or cirrhosis
+- chronic pancreatitis
+
+**Less Common Causes**
+
+- choledocholithiasis
+- cholangiocarcinoma
+- pancreatic malignancy
 
 **Source:** [MedlinePlus: Stool Color Changes](https://medlineplus.gov/ency/article/003129.htm)
 **“I keep having bowel movements.”**
@@ -23335,12 +24158,22 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- diarrhea
+- irritable bowel syndrome with diarrhea
 - fecal impaction
 - pelvic-floor dysfunction
-- neurological disease
+- neurogenic bowel dysfunction
+
+**Less Common Causes**
+
+- spinal-cord injury
+- multiple sclerosis
+- diabetic autonomic neuropathy
 
 **Source:** [MedlinePlus: Fecal Incontinence](https://medlineplus.gov/ency/article/003135.htm)
+
+### Important bowel warning patterns
+
+Blood or black stool, severe abdominal pain, persistent vomiting, inability to pass stool or gas, severe dehydration, high fever, or sudden loss of bowel control with leg weakness requires urgent assessment.
 
 ## Groin
 
@@ -23348,10 +24181,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- muscle strain
-- hip disease
+- adductor muscle strain
+- hip osteoarthritis
 - inguinal hernia
-- swollen lymph nodes
+- inguinal lymphadenitis
+
+**Less Common Causes**
+
+- femoral artery aneurysm
+- psoas abscess
+- osteomyelitis of the hip or pelvis
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“I have a lump in my groin.”**
@@ -23359,9 +24198,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - inguinal hernia
-- enlarged lymph node
+- inguinal lymphadenopathy
 - epidermoid cyst
 - lipoma
+
+**Less Common Causes**
+
+- femoral artery aneurysm
+- metastatic lymphadenopathy
+- soft-tissue sarcoma
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“My groin swells when I stand.”**
@@ -23370,7 +24215,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - inguinal hernia
 - femoral hernia
-- lymphatic obstruction
+- lymphedema
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“The groin lump goes away when I lie down.”**
@@ -23386,28 +24231,34 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - inguinal hernia
-- abdominal-wall strain
-- hip-flexor strain
+- abdominal-wall muscle strain
+- iliopsoas strain
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“My groin is bruised.”**
 
 **Common Causes**
 
-- muscle injury
-- blunt trauma
+- adductor muscle injury
+- groin contusion from blunt trauma
 - hematoma
-- anticoagulant use
+- anticoagulant-associated bleeding
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“My groin glands are swollen.”**
 
 **Common Causes**
 
-- skin infection
+- cellulitis
 - sexually transmitted infection
-- leg infection
+- lower-limb cellulitis
 - lymphoma
+
+**Less Common Causes**
+
+- metastatic carcinoma
+- cat-scratch disease
+- tuberculosis lymphadenitis
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“My groin skin is itchy.”**
@@ -23425,21 +24276,30 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - incarcerated hernia
-- abscess
-- inflamed lymph node
+- inguinal abscess
+- inguinal lymphadenitis
 - hidradenitis suppurativa
+
+**Less Common Causes**
+
+- femoral artery aneurysm
+- necrotizing soft-tissue infection
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
 **“My groin pain goes into my thigh.”**
 
 **Common Causes**
 
-- hip disease
-- adductor strain
-- lumbar or femoral nerve irritation
+- hip osteoarthritis
+- adductor muscle strain
+- lumbar radiculopathy or femoral neuropathy
 - inguinal hernia
 
 **Source:** [MedlinePlus: Groin Pain](https://medlineplus.gov/ency/article/003151.htm)
+
+### Important groin warning patterns
+
+Sudden severe groin pain, a painful lump that cannot be pushed back, groin swelling with vomiting, fever with rapidly spreading redness, or groin pain with severe testicular or abdominal pain requires urgent assessment.
 
 ## Male Reproductive and Genital Symptoms
 
@@ -23452,6 +24312,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - inguinal hernia
 - testicular torsion
 
+**Less Common Causes**
+
+- torsion of the testicular appendage
+- orchitis
+- testicular carcinoma
+
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
 **“My penis hurts.”**
 
@@ -23460,7 +24326,13 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - balanitis
 - urethritis
 - sexually transmitted infection
-- trauma
+- penile trauma
+
+**Less Common Causes**
+
+- Peyronie disease
+- penile carcinoma
+- priapism
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
 **“I have discharge from my penis.”**
@@ -23472,6 +24344,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - chlamydia
 - balanitis
 
+**Less Common Causes**
+
+- trichomoniasis
+- genital herpes
+- Mycoplasma genitalium urethritis
+
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
 **“My scrotum is swollen.”**
 
@@ -23482,6 +24360,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - varicocele
 - inguinal hernia
 
+**Less Common Causes**
+
+- spermatocele
+- testicular carcinoma
+- scrotal lymphedema
+
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
 **“I found a lump in my testicle.”**
 
@@ -23490,7 +24374,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - epididymal cyst
 - hydrocele
 - varicocele
-- testicular tumor
+- testicular neoplasm
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
 **“My testicle suddenly became very painful.”**
@@ -23499,7 +24383,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - testicular torsion
 - epididymitis
-- trauma
+- testicular trauma
 
 **Source:** [MedlinePlus: Testicle Pain](https://medlineplus.gov/ency/article/003160.htm)
 **“My penis is swollen.”**
@@ -23507,8 +24391,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - balanitis
-- allergic reaction
-- trauma
+- allergic contact dermatitis
+- penile trauma
 - paraphimosis
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
@@ -23518,7 +24402,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - phimosis
 - balanitis
-- scarring
+- cicatricial phimosis
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
 **“I have blood in my semen.”**
@@ -23527,20 +24411,30 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - prostatitis
 - urethritis
-- trauma
+- genital trauma
 - prostate procedures
+
+**Less Common Causes**
+
+- seminal-vesicle inflammation
+- prostate cancer
+- genitourinary tuberculosis
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
 **“I cannot ejaculate normally.”**
 
 **Common Causes**
 
-- medication effects
+- medication-induced ejaculatory dysfunction
 - diabetes-related neuropathy
 - prostate surgery
-- neurological disease
+- neurogenic ejaculatory dysfunction
 
 **Source:** [MedlinePlus: Penile Disorders](https://medlineplus.gov/penisdisorders.html)
+
+### Important male reproductive warning patterns
+
+Sudden severe testicular pain, a high-riding or twisted testicle, a painful swollen scrotum, an irreducible swollen foreskin, inability to urinate, or severe genital swelling with fever requires urgent assessment.
 
 ## Female Reproductive and Genital Symptoms
 
@@ -23548,10 +24442,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- menstrual pain
+- dysmenorrhea
 - ovarian cyst
 - endometriosis
-- pelvic infection
+- pelvic inflammatory disease
+
+**Less Common Causes**
+
+- ectopic pregnancy
+- ovarian torsion
+- appendicitis
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
 **“I have unusual vaginal discharge.”**
@@ -23563,6 +24463,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - trichomoniasis
 - cervicitis
 
+**Less Common Causes**
+
+- gonococcal cervicitis
+- chlamydial cervicitis
+- retained vaginal foreign body
+
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“Sex is painful.”**
 
@@ -23572,6 +24478,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - vaginitis
 - pelvic-floor dysfunction
 - endometriosis
+
+**Less Common Causes**
+
+- vulvodynia
+- pelvic adhesions
+- pelvic inflammatory disease
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“I bleed between periods.”**
@@ -23583,6 +24495,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - cervical polyp
 - fibroids
 
+**Less Common Causes**
+
+- endometrial hyperplasia
+- endometrial carcinoma
+- bleeding disorder
+
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
 **“I bleed after sex.”**
 
@@ -23590,8 +24508,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - cervical ectropion
 - cervical polyp
-- vaginal or cervical infection
-- trauma
+- cervicitis or vaginitis
+- vaginal trauma
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
 **“My vulva is itchy.”**
@@ -23602,6 +24520,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - contact dermatitis
 - bacterial vaginosis
 - lichen sclerosus
+
+**Less Common Causes**
+
+- lichen planus
+- vulvar intraepithelial neoplasia
+- vulvar squamous-cell carcinoma
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My vulva is sore.”**
@@ -23620,7 +24544,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - menopause-related estrogen deficiency
 - breastfeeding
-- medications
+- medication-induced vaginal dryness
 - hormonal contraception
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
@@ -23629,9 +24553,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - genital herpes
-- friction injury
+- mechanical genital trauma
 - contact dermatitis
-- bacterial infection
+- bacterial vulvitis
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My pelvic pain is getting worse.”**
@@ -23644,6 +24568,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - fibroids
 
 **Source:** [MedlinePlus: Pelvic Pain](https://medlineplus.gov/pelvicpain.html)
+
+### Important female reproductive warning patterns
+
+Severe or worsening pelvic pain, heavy bleeding, bleeding during pregnancy, fever with pelvic pain or foul-smelling discharge, fainting, or sudden one-sided pain requires urgent assessment.
 
 ## Vulva
 
@@ -23672,7 +24600,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - Bartholin-gland cyst
-- abscess
+- Bartholin-gland abscess
 - epidermoid cyst
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
@@ -23691,9 +24619,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - candidiasis
-- dermatitis
+- contact dermatitis
 - lichen sclerosus
-- vaginal dryness
+- vulvovaginal atrophy
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“I have painful blisters on my vulva.”**
@@ -23701,7 +24629,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - genital herpes
-- friction injury
+- mechanical vulvar trauma
 - contact dermatitis
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
@@ -23709,10 +24637,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- irritation
+- contact dermatitis
 - post-inflammatory pigmentation
 - lichen sclerosus
-- normal pigmentation variation
+- physiologic vulvar pigmentation
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“It hurts when urine touches my vulva.”**
@@ -23731,20 +24659,29 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - vulvitis
 - Bartholin-gland abscess
-- vulvar cyst
-- pelvic-floor pain
+- vulvar epidermoid cyst
+- pelvic-floor myalgia
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“A vulvar sore will not heal.”**
 
 **Common Causes**
 
-- persistent dermatitis
-- infection
-- inflammatory disease
-- vulvar neoplasia
+- chronic contact dermatitis
+- chronic vulvitis
+- lichen planus
+- vulvar carcinoma
+
+**Less Common Causes**
+
+- vulvar squamous-cell carcinoma
+- vulvar intraepithelial neoplasia
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
+
+### Important vulvar warning patterns
+
+Rapidly increasing vulvar swelling, severe pain with fever, a painful fluctuant lump, extensive blistering, tissue discoloration, inability to urinate, or a vulvar sore that does not heal requires medical assessment.
 
 ## Vagina
 
@@ -23763,9 +24700,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - bacterial vaginosis
-- retained foreign body
+- retained vaginal foreign body
 - trichomoniasis
 - cervicitis
+
+**Less Common Causes**
+
+- cervical carcinoma
+- rectovaginal fistula
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My vaginal discharge is thick and white.”**
@@ -23774,7 +24716,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - vulvovaginal candidiasis
 - irritant vaginitis
-- normal cycle-related discharge
+- physiologic cycle-related discharge
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My vaginal discharge is yellow or green.”**
@@ -23784,7 +24726,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - trichomoniasis
 - cervicitis
 - bacterial vaginosis
-- pelvic infection
+- pelvic inflammatory disease
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My vagina itches.”**
@@ -23803,7 +24745,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - candidiasis
 - vaginitis
-- urinary irritation
+- cystitis-related irritation
 - genital herpes
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
@@ -23813,15 +24755,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - menopause-related estrogen deficiency
 - breastfeeding
-- medications
-- hormonal contraception
+- medication-induced vaginal dryness
+- contraceptive-associated hypoestrogenism
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
 **“My vagina hurts during sex.”**
 
 **Common Causes**
 
-- vaginal dryness
+- vulvovaginal atrophy
 - vaginitis
 - pelvic-floor dysfunction
 - endometriosis
@@ -23833,8 +24775,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - vaginal atrophy
 - endometrial polyp
-- hormone therapy
-- endometrial disease
+- hormone-therapy-associated bleeding
+- endometrial hyperplasia
+
+**Less Common Causes**
+
+- endometrial carcinoma
+- cervical carcinoma
+- vaginal carcinoma
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
 **“I have a tampon stuck inside.”**
@@ -23842,8 +24790,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - retained vaginal foreign body
+- retained menstrual tampon
+- toxic shock syndrome
+- vaginal foreign-body vaginitis
 
 **Source:** [MedlinePlus: Vaginitis](https://medlineplus.gov/vaginitis.html)
+
+### Important vaginal warning patterns
+
+Fever with pelvic pain or foul-smelling discharge, heavy bleeding, bleeding after menopause, severe pain, inability to remove a retained tampon, or a rapidly worsening genital infection requires medical assessment.
 
 ## Pregnancy-related Symptoms
 
@@ -23852,17 +24807,17 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - pregnancy
-- delayed menstruation
-- hormonal change
+- amenorrhea
+- pregnancy-associated hormonal change
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
 **“I have morning sickness.”**
 
 **Common Causes**
 
-- early pregnancy
+- first-trimester nausea and vomiting of pregnancy
 - gastroenteritis
-- medication effects
+- medication-induced nausea
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
 **“I am vomiting during pregnancy.”**
@@ -23878,19 +24833,19 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- early-pregnancy bleeding
+- threatened miscarriage
 - miscarriage
 - ectopic pregnancy
-- placental disorder
+- placenta previa or placental abruption
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
 **“I have cramps during pregnancy.”**
 
 **Common Causes**
 
-- uterine stretching
+- round-ligament pain
 - constipation
-- urinary infection
+- urinary-tract infection
 - miscarriage
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
@@ -23899,8 +24854,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - physiologic edema
-- prolonged standing
-- venous compression
+- dependent edema from prolonged standing
+- gravid-uterus venous compression
 - preeclampsia
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
@@ -23912,6 +24867,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - tension headache
 - dehydration
 - preeclampsia
+
+**Less Common Causes**
+
+- cerebral venous sinus thrombosis
+- reversible cerebral vasoconstriction syndrome
+- pituitary apoplexy
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
 **“I feel dizzy during pregnancy.”**
@@ -23928,9 +24889,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- normal variation in fetal activity
+- physiologic variation in fetal activity
 - fetal sleep cycle
-- fetal compromise
+- fetal hypoxia
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
 **“Fluid is leaking during pregnancy.”**
@@ -23938,10 +24899,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - rupture of membranes
-- urinary leakage
-- increased vaginal discharge
+- urinary incontinence
+- physiologic leukorrhea of pregnancy
 
 **Source:** [MedlinePlus: Pregnancy](https://medlineplus.gov/pregnancy.html)
+
+### Important pregnancy warning patterns
+
+Bleeding or severe pain during pregnancy, severe headache or vision changes, sudden swelling with high blood pressure symptoms, inability to keep fluids down, reduced fetal movement, or fluid leaking from the vagina requires prompt obstetric assessment.
 
 ## Sexual Symptoms
 
@@ -23949,10 +24914,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- vascular disease
+- vasculogenic erectile dysfunction
 - diabetes mellitus
-- medication effects
-- anxiety
+- medication-induced erectile dysfunction
+- anxiety disorder
+
+**Less Common Causes**
+
+- hypogonadism
+- pelvic arterial insufficiency
+- Peyronie disease
 
 **Source:** [MedlinePlus: Erectile Dysfunction](https://medlineplus.gov/erectiledysfunction.html)
 **“I cannot keep an erection.”**
@@ -23960,19 +24931,25 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - erectile dysfunction
-- vascular disease
+- vasculogenic erectile dysfunction
 - diabetes mellitus
-- performance anxiety
+- performance anxiety disorder
 
 **Source:** [MedlinePlus: Erectile Dysfunction](https://medlineplus.gov/erectiledysfunction.html)
 **“Sex is painful for me.”**
 
 **Common Causes**
 
-- vaginal dryness
+- vulvovaginal atrophy
 - vaginitis
 - pelvic-floor dysfunction
 - endometriosis
+
+**Less Common Causes**
+
+- vulvodynia
+- vaginismus
+- pelvic adhesions
 
 **Source:** [MedlinePlus: Painful Intercourse](https://medlineplus.gov/ency/article/003157.htm)
 **“I have little interest in sex.”**
@@ -23980,9 +24957,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - depression
-- relationship stress
-- medication effects
-- hormonal disorders
+- relationship distress
+- medication-induced sexual dysfunction
+- hypogonadism or hyperprolactinemia
+
+**Less Common Causes**
+
+- hypogonadism
+- hyperprolactinemia
+- chronic kidney disease
 
 **Source:** [MedlinePlus: Sexual Problems](https://medlineplus.gov/sexualproblems.html)
 **“I have pain during ejaculation.”**
@@ -23994,15 +24977,21 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - pelvic-floor dysfunction
 - sexually transmitted infection
 
+**Less Common Causes**
+
+- seminal vesiculitis
+- ejaculatory-duct obstruction
+- prostate carcinoma
+
 **Source:** [MedlinePlus: Sexual Problems](https://medlineplus.gov/sexualproblems.html)
 **“I cannot reach orgasm.”**
 
 **Common Causes**
 
-- medication effects
-- anxiety
+- medication-induced anorgasmia
+- anxiety disorder
 - depression
-- pelvic-floor or neurological disease
+- pelvic-floor dysfunction or multiple sclerosis
 
 **Source:** [MedlinePlus: Sexual Problems](https://medlineplus.gov/sexualproblems.html)
 **“I ejaculate sooner than I want.”**
@@ -24010,8 +24999,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - premature ejaculation
-- anxiety
-- relationship stress
+- anxiety disorder
+- relationship distress
 - erectile dysfunction
 
 **Source:** [MedlinePlus: Sexual Problems](https://medlineplus.gov/sexualproblems.html)
@@ -24019,8 +25008,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- friction injury
-- vaginal dryness
+- vaginal trauma
+- vulvovaginal atrophy
 - vaginitis
 - pelvic-floor dysfunction
 
@@ -24029,10 +25018,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- stress
+- anxiety disorder
 - depression
-- medication effects
-- thyroid or sex-hormone disorders
+- medication-induced sexual dysfunction
+- thyroid dysfunction or hypogonadism
 
 **Source:** [MedlinePlus: Sexual Problems](https://medlineplus.gov/sexualproblems.html)
 **“I have bleeding after sex.”**
@@ -24041,10 +25030,20 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - cervical ectropion
 - cervical polyp
-- vaginal or cervical infection
-- trauma
+- cervicitis or vaginitis
+- vaginal trauma
+
+**Less Common Causes**
+
+- cervical intraepithelial neoplasia
+- cervical carcinoma
+- endometrial carcinoma
 
 **Source:** [MedlinePlus: Abnormal Uterine Bleeding](https://medlineplus.gov/ency/article/000903.htm)
+
+### Important sexual-health warning patterns
+
+Severe genital pain, bleeding after sex that is persistent or unexplained, genital sores with fever, sudden testicular pain, a persistent erection, or sexual symptoms after possible exposure to a sexually transmitted infection requires medical assessment.
 
 ## Lower Back
 
@@ -24053,9 +25052,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - muscle strain
-- poor posture
+- postural lumbar strain
 - lumbar spondylosis
 - intervertebral disc disease
+
+**Less Common Causes**
+
+- vertebral osteomyelitis
+- spinal epidural abscess
+- spinal malignancy
 
 **Source:** [MedlinePlus: Low Back Pain](https://medlineplus.gov/lowbackpain.html)
 **“My lower back hurts after lifting.”**
@@ -24114,6 +25119,11 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - lumbar radiculopathy
 - muscle strain
 
+**Less Common Causes**
+
+- cauda equina syndrome
+- spinal epidural abscess
+
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
 **“My lower back feels weak.”**
 
@@ -24144,7 +25154,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - spinal stenosis
 - peripheral neuropathy
 
+**Less Common Causes**
+
+- cauda equina syndrome
+- spinal-cord compression
+
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
+
+### Important lower-back warning patterns
+
+Lower-back pain with new leg weakness, numbness around the groin, loss of bladder or bowel control, fever, major trauma, or severe progressive pain requires urgent medical assessment.
 
 ## Heel
 
@@ -24155,7 +25174,13 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - plantar fasciitis
 - heel-pad syndrome
 - Achilles tendinopathy
-- injury
+- traumatic injury
+
+**Less Common Causes**
+
+- calcaneal stress fracture
+- osteomyelitis
+- gout
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
 **“My heel hurts when I first get up.”**
@@ -24191,7 +25216,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - tendon injury
 - bursitis
-- trauma
+- traumatic injury
 - inflammatory arthritis
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -24211,7 +25236,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - fracture
 - severe plantar-fascia injury
-- infection
+- infectious colitis
 - acute arthritis
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
@@ -24232,7 +25257,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - peripheral neuropathy
 - tibial-nerve compression
 - lumbar radiculopathy
-- injury
+- traumatic injury
+
+**Less Common Causes**
+
+- tarsal-tunnel syndrome
+- diabetic foot neuropathy
 
 **Source:** [MedlinePlus: Foot Pain](https://medlineplus.gov/ency/article/003183.htm)
 **“I have a crack on my heel.”**
@@ -24245,6 +25275,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - fungal infection
 
 **Source:** [MedlinePlus: Skin Conditions](https://medlineplus.gov/skinconditions.html)
+
+### Important heel warning patterns
+
+Inability to bear weight, severe swelling after injury, a red hot heel with fever, a nonhealing crack or ulcer, or sudden numbness or color change requires medical assessment.
 
 ## Sole of Foot
 
@@ -24291,10 +25325,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- injury
-- infection
+- traumatic injury
+- infectious disease
 - inflammatory arthritis
 - dependent edema
+
+**Less Common Causes**
+
+- Charcot neuroarthropathy
+- gout
+- osteomyelitis
 
 **Source:** [MedlinePlus: Foot, Leg, and Ankle Swelling](https://medlineplus.gov/ency/article/003104.htm)
 **“I have a hard patch on the sole of my foot.”**
@@ -24343,9 +25383,19 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - diabetic neuropathy
 - pressure injury
 - peripheral arterial disease
-- infection
+- infectious disease
+
+**Less Common Causes**
+
+- Charcot neuroarthropathy
+- vasculitic ulcer
+- cutaneous squamous-cell carcinoma
 
 **Source:** [MedlinePlus: Diabetic Foot](https://medlineplus.gov/diabeticfoot.html)
+
+### Important sole-of-foot warning patterns
+
+An ulcer, spreading redness, pus, black or blue skin, severe swelling, inability to bear weight, or a wound in someone with diabetes or poor circulation requires prompt medical assessment.
 
 ## Palm
 
@@ -24353,20 +25403,26 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- overuse injury
-- tendon inflammation
-- arthritis
-- nerve compression
+- repetitive-use palmar strain
+- flexor tenosynovitis
+- hand osteoarthritis
+- median or ulnar neuropathy
+
+**Less Common Causes**
+
+- Dupuytren disease
+- complex regional pain syndrome
+- palmar fibromatosis
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
 **“My palm is swollen.”**
 
 **Common Causes**
 
-- injury
-- infection
-- tendon inflammation
-- arthritis
+- palmar contusion
+- cellulitis or hand abscess
+- flexor tenosynovitis
+- hand osteoarthritis
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
 **“My palm is numb.”**
@@ -24384,7 +25440,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - carpal tunnel syndrome
-- nerve compression
+- median or ulnar neuropathy
 - peripheral neuropathy
 - cervical radiculopathy
 
@@ -24406,7 +25462,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - contact dermatitis
 - eczema
 - scabies
-- fungal infection
+- tinea manuum
 
 **Source:** [MedlinePlus: Itching](https://medlineplus.gov/ency/article/003217.htm)
 **“The skin on my palm is peeling.”**
@@ -24443,9 +25499,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - Dupuytren contracture
-- tendon injury
-- arthritis
-- nerve or muscle disease
+- palmar flexor tendon contracture
+- finger osteoarthritis
+- intrinsic hand muscle weakness from ulnar neuropathy
 
 **Source:** [MedlinePlus: Hand Injuries and Disorders](https://medlineplus.gov/handinjuriesanddisorders.html)
 
@@ -24456,8 +25512,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - osteoarthritis
-- overuse
-- viral infection
+- repetitive-use joint strain
+- viral arthritis
 - inflammatory arthritis
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
@@ -24469,6 +25525,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - viral arthritis
 - gout
 - psoriatic arthritis
+
+**Less Common Causes**
+
+- systemic lupus erythematosus
+- reactive arthritis
+- sarcoidosis
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
 **“My joints are stiff in the morning.”**
@@ -24495,15 +25557,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - normal joint cavitation
 - osteoarthritis
-- tendon movement
+- snapping tendon syndrome
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
 **“My joints keep giving way.”**
 
 **Common Causes**
 
-- ligament injury
-- muscle weakness
+- ligament sprain
+- periarticular muscle weakness
 - osteoarthritis
 - joint instability
 
@@ -24512,8 +25574,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- overuse
-- muscle or tendon strain
+- repetitive-use joint strain
+- periarticular muscle or tendon strain
 - osteoarthritis
 - stress injury
 
@@ -24525,7 +25587,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - osteoarthritis
 - rheumatoid arthritis
 - systemic lupus erythematosus
-- viral illness
+- systemic viral infection
 
 **Source:** [MedlinePlus: Joint Pain](https://medlineplus.gov/ency/article/003261.htm)
 **“My joint pain moves from place to place.”**
@@ -24533,7 +25595,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - viral arthritis
-- rheumatic disease
+- acute rheumatic fever
 - gout
 - inflammatory arthritis
 
@@ -24542,8 +25604,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- acute injury
-- severe arthritis
+- acute joint fracture or sprain
+- severe inflammatory arthritis
 - septic arthritis
 - joint effusion
 
@@ -24555,30 +25617,42 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- overuse
-- muscle strain
-- viral infection
-- medication effects
+- repetitive-use muscle strain
+- myofascial muscle strain
+- systemic viral infection
+- medication-induced myopathy
+
+**Less Common Causes**
+
+- polymyalgia rheumatica
+- inflammatory myopathy
+- statin-associated myopathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My muscles feel weak.”**
 
 **Common Causes**
 
-- deconditioning
-- electrolyte disturbance
+- physical deconditioning
+- hypokalemia or hypomagnesemia
 - myopathy
-- neurological disease
+- peripheral neuropathy or cervical myelopathy
+
+**Less Common Causes**
+
+- polymyositis
+- dermatomyositis
+- myasthenia gravis
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My muscles cramp.”**
 
 **Common Causes**
 
-- muscle fatigue
+- exertional muscle fatigue
 - dehydration
-- electrolyte disturbance
-- medication effects
+- hypokalemia or hypomagnesemia
+- medication-induced muscle cramp
 
 **Source:** [MedlinePlus: Muscle Cramps](https://medlineplus.gov/musclecramps.html)
 **“My muscles twitch.”**
@@ -24586,28 +25660,28 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - muscle fatigue
-- caffeine or stimulants
-- electrolyte disturbance
-- nerve irritation
+- stimulant-induced fasciculation
+- hypokalemia or hypomagnesemia
+- peripheral neuropathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My muscles feel stiff.”**
 
 **Common Causes**
 
-- overuse
-- muscle strain
-- inflammatory disease
-- neurological disease
+- repetitive-use muscle strain
+- myofascial pain syndrome
+- inflammatory myopathy
+- cervical myelopathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My muscles burn during exercise.”**
 
 **Common Causes**
 
-- normal exertion
-- overuse
-- muscle strain
+- physiologic exertional myalgia
+- repetitive-use muscle strain
+- exertional muscle strain
 - peripheral arterial disease
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -24615,9 +25689,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- nerve injury
+- peripheral nerve injury
 - tendon rupture
-- muscle tear
+- acute muscle tear
 - stroke-related weakness
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -24625,9 +25699,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- viral infection
-- bacterial infection
-- inflammatory disease
+- systemic viral infection
+- systemic bacterial infection
+- inflammatory myopathy
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My muscles hurt after exercise.”**
@@ -24636,7 +25710,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - delayed-onset muscle soreness
 - muscle strain
-- overuse injury
+- repetitive-use muscle injury
 - rhabdomyolysis
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
@@ -24645,9 +25719,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - disuse atrophy
-- nerve injury
-- chronic illness
+- peripheral nerve injury
+- chronic kidney disease or heart failure
 - neuromuscular disease
+
+**Less Common Causes**
+
+- amyotrophic lateral sclerosis
+- spinal muscular atrophy
+- cancer cachexia
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 
@@ -24657,10 +25737,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- injury
+- bone contusion
 - fracture
 - osteoporosis-related injury
-- infection
+- osteomyelitis
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“Several bones hurt.”**
@@ -24669,8 +25749,14 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - vitamin D deficiency
 - metabolic bone disease
-- viral illness
+- systemic viral infection
 - metastatic cancer
+
+**Less Common Causes**
+
+- multiple myeloma
+- leukemia
+- hyperparathyroidism
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“My bone is tender when I touch it.”**
@@ -24679,8 +25765,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - contusion
 - fracture
-- infection
-- bone inflammation
+- osteomyelitis
+- osteitis or periostitis
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“I have a lump on a bone.”**
@@ -24689,8 +25775,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - osteophyte
 - healing fracture
-- benign bone lesion
-- bone tumor
+- osteochondroma
+- primary bone neoplasm
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“My bones break easily.”**
@@ -24710,7 +25796,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - fracture
 - stress fracture
 - osteoporosis
-- soft-tissue injury
+- soft-tissue contusion
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“My bones hurt at night.”**
@@ -24718,16 +25804,21 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - osteoarthritis-related pain
-- stress injury
-- infection
-- bone malignancy
+- stress fracture
+- chronic osteomyelitis
+- primary or metastatic bone malignancy
+
+**Less Common Causes**
+
+- multiple myeloma
+- osteoid osteoma
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“My ribs hurt when I breathe.”**
 
 **Common Causes**
 
-- rib injury
+- rib contusion
 - costochondritis
 - pleurisy
 - fracture
@@ -24739,8 +25830,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - anemia
 - vitamin D deficiency
-- metabolic bone disease
-- chronic illness
+- osteomalacia or hyperparathyroidism
+- chronic kidney disease
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
 **“My back bone hurts after a fall.”**
@@ -24748,8 +25839,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - vertebral fracture
-- contusion
-- ligament injury
+- vertebral contusion
+- spinal ligament sprain
 - osteoporosis-related fracture
 
 **Source:** [MedlinePlus: Bone Pain or Tenderness](https://medlineplus.gov/ency/article/003180.htm)
@@ -24760,10 +25851,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- dehydration
+- volume-depletion dehydration
 - diabetes mellitus
-- medication effects
+- medication-induced xerostomia or polyuria
 - hypercalcemia
+
+**Less Common Causes**
+
+- diabetes insipidus
+- primary polydipsia
+- adrenal insufficiency
 
 **Source:** [MedlinePlus: Excessive Thirst](https://medlineplus.gov/ency/article/003085.htm)
 **“I am urinating all the time.”**
@@ -24772,7 +25869,7 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - diabetes mellitus
 - urinary tract infection
-- diuretic use
+- diuretic-induced polyuria
 - overactive bladder
 
 **Source:** [MedlinePlus: Excessive Urination](https://medlineplus.gov/ency/article/003146.htm)
@@ -24781,9 +25878,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - hyperthyroidism
-- menopause
-- medications
+- menopausal vasomotor symptoms
+- medication-induced heat intolerance
 - dehydration
+
+**Less Common Causes**
+
+- pheochromocytoma
+- carcinoid syndrome
+- autonomic neuropathy
 
 **Source:** [MedlinePlus: Thyroid Diseases](https://medlineplus.gov/thyroiddiseases.html)
 **“I cannot tolerate cold.”**
@@ -24792,8 +25895,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - hypothyroidism
 - anemia
-- low body weight
-- peripheral vascular disease
+- low body mass index
+- peripheral arterial disease
 
 **Source:** [MedlinePlus: Thyroid Diseases](https://medlineplus.gov/thyroiddiseases.html)
 **“I am hungry all the time.”**
@@ -24803,35 +25906,41 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - diabetes mellitus
 - hyperthyroidism
 - hypoglycemia
-- increased energy requirements
+- hypermetabolic state
 
 **Source:** [MedlinePlus: Increased Appetite](https://medlineplus.gov/ency/article/003134.htm)
 **“I am gaining weight without trying.”**
 
 **Common Causes**
 
-- excess caloric intake
+- caloric excess
 - hypothyroidism
-- fluid retention
-- medication effects
+- edema from heart or renal disease
+- medication-induced weight gain
+
+**Less Common Causes**
+
+- Cushing syndrome
+- polycystic ovary syndrome
+- nephrotic syndrome
 
 **Source:** [MedlinePlus: Unintentional Weight Gain](https://www.medlineplus.gov/ency/article/003084.htm)
 **“I am losing weight without trying.”**
 
 **Common Causes**
 
-- reduced food intake
+- inadequate caloric intake
 - hyperthyroidism
 - diabetes mellitus
-- chronic disease
+- chronic infection or inflammatory bowel disease
 
 **Source:** [MedlinePlus: Unintentional Weight Loss](https://www.medlineplus.gov/ency/article/003107.htm)
 **“I sweat more than usual.”**
 
 **Common Causes**
 
-- heat or exercise
-- anxiety
+- heat-induced sweating
+- generalized anxiety disorder
 - hyperthyroidism
 - menopause
 
@@ -24841,9 +25950,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - hyperthyroidism
-- anxiety
+- generalized anxiety disorder
 - cardiac arrhythmia
-- stimulant use
+- stimulant-induced tachycardia
 
 **Source:** [MedlinePlus: Thyroid Diseases](https://medlineplus.gov/thyroiddiseases.html)
 **“I feel shaky when I have not eaten.”**
@@ -24851,9 +25960,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - hypoglycemia
-- medication-related glucose lowering
-- anxiety
-- caffeine excess
+- medication-induced hypoglycemia
+- generalized anxiety disorder
+- caffeine-induced tremor
 
 **Source:** [MedlinePlus: Hypoglycemia](https://medlineplus.gov/hypoglycemia.html)
 
@@ -24863,20 +25972,32 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- minor trauma
-- aging
-- corticosteroid use
-- anticoagulant use
+- minor skin or soft-tissue contusion
+- senile purpura
+- corticosteroid-induced skin fragility
+- anticoagulant-associated bruising
+
+**Less Common Causes**
+
+- von Willebrand disease
+- immune thrombocytopenia
+- leukemia
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 **“I bleed for a long time after a small cut.”**
 
 **Common Causes**
 
-- anticoagulant use
-- platelet disorder
-- clotting-factor disorder
-- liver disease
+- anticoagulant-associated bleeding
+- thrombocytopenia
+- coagulation-factor deficiency
+- cirrhosis-associated coagulopathy
+
+**Less Common Causes**
+
+- hemophilia
+- von Willebrand disease
+- disseminated intravascular coagulation
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 **“I have tiny red or purple spots.”**
@@ -24884,9 +26005,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - thrombocytopenia
-- trauma or pressure
-- infection
+- traumatic petechiae
+- systemic infection
 - vasculitis
+
+**Less Common Causes**
+
+- thrombotic thrombocytopenic purpura
+- disseminated intravascular coagulation
+- leukemia
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 **“I look pale.”**
@@ -24894,8 +26021,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - anemia
-- blood loss
-- reduced circulation
+- acute or chronic blood-loss anemia
+- peripheral arterial disease
 - shock
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
@@ -24905,18 +26032,18 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - gingivitis
 - periodontitis
-- anticoagulant use
-- platelet disorder
+- anticoagulant-associated bleeding
+- thrombocytopenia
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 **“My nose bleeds often.”**
 
 **Common Causes**
 
-- nasal dryness
-- nose picking or trauma
-- anticoagulant use
-- bleeding disorder
+- nasal mucosal xerosis
+- digital nasal trauma
+- anticoagulant-associated bleeding
+- coagulopathy
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 **“I have blood in my urine.”**
@@ -24925,8 +26052,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - urinary tract infection
 - kidney stone
-- kidney disease
-- urinary-tract tumor
+- glomerulonephritis or chronic kidney disease
+- urothelial carcinoma
 
 **Source:** [MedlinePlus: Bloody Urine](https://medlineplus.gov/ency/article/003138.htm)
 **“I have blood in my stool.”**
@@ -24935,8 +26062,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 - hemorrhoids
 - anal fissure
-- diverticular disease
-- colorectal disease
+- colonic diverticulosis
+- colorectal carcinoma or inflammatory bowel disease
 
 **Source:** [MedlinePlus: Rectal Bleeding](https://medlineplus.gov/ency/article/007741.htm)
 **“I feel dizzy and look pale.”**
@@ -24953,23 +26080,23 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- significant injury
-- anticoagulant effect
-- platelet disorder
-- clotting-factor disorder
+- major hemorrhage from traumatic injury
+- anticoagulant-associated bleeding
+- thrombocytopenia
+- coagulation-factor deficiency
 
 **Source:** [MedlinePlus: Bleeding](https://www.medlineplus.gov/ency/article/000045.htm)
 
 ## Immune and Allergic Symptoms
 
-**“I have hives.”**
+**“I have an itchy, raised rash.”**
 
 **Common Causes**
 
-- food allergy
-- medication reaction
-- infection
-- insect sting
+- IgE-mediated food allergy
+- medication-induced urticaria
+- viral exanthem
+- Hymenoptera sting reaction
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“My lips are swelling.”**
@@ -24977,19 +26104,19 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - angioedema
-- food allergy
-- medication reaction
-- contact allergy
+- IgE-mediated food allergy
+- medication-induced angioedema
+- allergic contact cheilitis
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“My face is swelling.”**
 
 **Common Causes**
 
-- allergic reaction
+- acute allergic angioedema
 - angioedema
-- infection
-- medication reaction
+- facial cellulitis
+- medication-induced angioedema
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“I am wheezing after an exposure.”**
@@ -24997,9 +26124,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - asthma
-- allergic reaction
+- acute allergic bronchospasm
 - anaphylaxis
-- irritant exposure
+- irritant-induced bronchospasm
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“My throat feels tight after eating.”**
@@ -25009,27 +26136,33 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - food allergy
 - angioedema
 - anaphylaxis
-- reflux
+- laryngopharyngeal reflux
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“I keep getting infections.”**
 
 **Common Causes**
 
-- frequent exposure
+- recurrent infectious exposure
 - diabetes mellitus
-- chronic skin-barrier disease
-- immune deficiency
+- atopic dermatitis
+- primary or secondary immunodeficiency
+
+**Less Common Causes**
+
+- common variable immunodeficiency
+- severe combined immunodeficiency
+- complement deficiency
 
 **Source:** [MedlinePlus: Immune System and Disorders](https://medlineplus.gov/immunesystemanddisorders.html)
 **“My glands swell when I am ill.”**
 
 **Common Causes**
 
-- viral infection
-- bacterial infection
-- local inflammation
-- immune response
+- viral lymphadenitis
+- bacterial lymphadenitis
+- regional inflammatory lymphadenopathy
+- reactive lymphadenopathy
 
 **Source:** [MedlinePlus: Swollen Lymph Nodes](https://medlineplus.gov/ency/article/003097.htm)
 **“I react to many foods.”**
@@ -25046,10 +26179,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- local allergic reaction
-- insect bite
+- large local hypersensitivity reaction
+- arthropod bite reaction
 - cellulitis
-- secondary infection
+- secondary bacterial cellulitis
 
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 **“I have a severe allergic reaction.”**
@@ -25061,6 +26194,12 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 - insect-sting allergy
 - latex allergy
 
+**Less Common Causes**
+
+- mastocytosis
+- exercise-induced anaphylaxis
+- hereditary angioedema
+
 **Source:** [MedlinePlus: Allergies](https://medlineplus.gov/ency/article/000812.htm)
 
 ## Pain
@@ -25069,10 +26208,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- viral infection
+- systemic viral infection
 - fibromyalgia
-- inflammatory disease
-- medication effects
+- polymyalgia rheumatica or inflammatory myopathy
+- medication-induced myalgia
+
+**Less Common Causes**
+
+- sickle-cell disease
+- systemic lupus erythematosus
+- polymyalgia rheumatica
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My pain is burning.”**
@@ -25080,26 +26225,32 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - peripheral neuropathy
-- nerve compression
+- peripheral nerve entrapment
 - shingles
-- inflammatory skin disease
+- inflammatory dermatitis
+
+**Less Common Causes**
+
+- complex regional pain syndrome
+- erythromelalgia
+- small-fiber neuropathy
 
 **Source:** [MedlinePlus: Neurologic Diseases](https://medlineplus.gov/neurologicdiseases.html)
 **“My pain is shooting.”**
 
 **Common Causes**
 
-- radiculopathy
-- neuralgia
-- nerve compression
-- disc disease
+- cervical or lumbar radiculopathy
+- trigeminal or postherpetic neuralgia
+- peripheral nerve entrapment
+- intervertebral disc herniation
 
 **Source:** [MedlinePlus: Sciatica](https://medlineplus.gov/ency/article/000686.htm)
 **“My pain moves from place to place.”**
 
 **Common Causes**
 
-- viral illness
+- systemic viral infection
 - fibromyalgia
 - inflammatory arthritis
 - neuropathic pain
@@ -25109,10 +26260,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- musculoskeletal disease
+- osteoarthritis or myofascial pain syndrome
 - neuropathy
-- inflammatory disease
-- chronic pain disorder
+- rheumatoid arthritis
+- chronic pain syndrome
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My pain is worse when I move.”**
@@ -25120,17 +26271,17 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - muscle strain
-- arthritis
-- tendon injury
-- fracture
+- osteoarthritis
+- tendinopathy
+- bone fracture
 
 **Source:** [MedlinePlus: Muscle Aches](https://medlineplus.gov/ency/article/003178.htm)
 **“My pain is worse when I touch the area.”**
 
 **Common Causes**
 
-- inflammation
-- infection
+- localized inflammation
+- cellulitis or osteomyelitis
 - shingles
 - neuropathic allodynia
 
@@ -25139,27 +26290,33 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- acute injury
+- acute traumatic injury
 - kidney stone
-- acute infection
-- vascular emergency
+- acute bacterial infection
+- acute limb ischemia or pulmonary embolism
+
+**Less Common Causes**
+
+- aortic dissection
+- mesenteric ischemia
+- testicular or ovarian torsion
 
 **Source:** [MedlinePlus: Pain](https://medlineplus.gov/pain.html)
 **“My pain is getting worse.”**
 
 **Common Causes**
 
-- worsening inflammation
-- infection
-- progressive injury
-- chronic disease
+- progressive inflammatory disease
+- progressive infection
+- worsening traumatic injury
+- chronic malignancy or degenerative disease
 
 **Source:** [MedlinePlus: Pain](https://medlineplus.gov/pain.html)
 **“Pain stops me doing normal activities.”**
 
 **Common Causes**
 
-- musculoskeletal disorder
+- musculoskeletal pain syndrome
 - arthritis
 - neuropathy
 - chronic pain syndrome
@@ -25173,19 +26330,25 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - chronic venous insufficiency
-- prolonged standing
-- medication effects
-- heart failure
+- dependent edema from prolonged standing
+- medication-induced edema
+- congestive heart failure
+
+**Less Common Causes**
+
+- nephrotic syndrome
+- cirrhosis
+- lymphedema
 
 **Source:** [MedlinePlus: Foot, Leg, and Ankle Swelling](https://medlineplus.gov/ency/article/003104.htm)
 **“Both my legs are swollen.”**
 
 **Common Causes**
 
-- venous insufficiency
+- chronic venous insufficiency
 - heart failure
-- kidney disease
-- liver disease
+- chronic kidney disease
+- cirrhosis
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“One leg suddenly became swollen.”**
@@ -25193,8 +26356,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - deep-vein thrombosis
-- injury
-- infection
+- leg contusion or fracture
+- cellulitis
 - ruptured Baker cyst
 
 **Source:** [MedlinePlus: Deep Vein Thrombosis](https://medlineplus.gov/deepveinthrombosis.html)
@@ -25202,10 +26365,16 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- allergy
-- kidney disease
-- sinus infection
-- medication effects
+- allergic angioedema
+- chronic kidney disease
+- acute sinusitis
+- medication-induced edema
+
+**Less Common Causes**
+
+- angioedema
+- nephrotic syndrome
+- superior vena cava syndrome
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My hands are swollen.”**
@@ -25213,18 +26382,18 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - heat-related edema
-- inflammatory arthritis
-- injury
-- kidney disease
+- rheumatoid arthritis
+- hand contusion
+- chronic kidney disease
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My stomach is swollen.”**
 
 **Common Causes**
 
-- intestinal gas
+- intestinal gas from aerophagia or irritable bowel syndrome
 - constipation
-- fluid accumulation
+- ascites
 - bowel obstruction
 
 **Source:** [MedlinePlus: Abdominal Pain](https://medlineplus.gov/abdominalpain.html)
@@ -25232,10 +26401,10 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 
 **Common Causes**
 
-- venous insufficiency
-- heart failure
-- kidney disease
-- medication effects
+- chronic venous insufficiency
+- congestive heart failure
+- chronic kidney disease
+- medication-induced edema
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My swelling is worse at the end of the day.”**
@@ -25243,9 +26412,9 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - dependent edema
-- venous insufficiency
-- prolonged standing
-- medication effects
+- chronic venous insufficiency
+- prolonged-standing dependent edema
+- medication-induced edema
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“My swelling improves overnight.”**
@@ -25253,8 +26422,8 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - dependent edema
-- venous insufficiency
-- prolonged standing
+- chronic venous insufficiency
+- prolonged-standing dependent edema
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
 **“I am swollen all over.”**
@@ -25262,11 +26431,15 @@ This is an educational reference, not a diagnostic tool. Seek urgent medical car
 **Common Causes**
 
 - heart failure
-- kidney disease
-- liver disease
+- chronic kidney disease
+- cirrhosis
 - severe malnutrition
 
 **Source:** [MedlinePlus: Edema](https://www.medlineplus.gov/edema.html)
+
+### Important swelling and fluid-retention warning patterns
+
+Sudden one-sided swelling, swelling with chest pain or shortness of breath, rapidly worsening generalized swelling, facial or tongue swelling with breathing difficulty, or swelling with very little urine requires urgent medical assessment.
 
 ## Reference sources
 
