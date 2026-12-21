@@ -1,0 +1,190 @@
+{
+  "batch_index": 6,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing pediatric presentation notes: children with narcolepsy type 1 can present with prominent facial weakness (\"cataplectic facies\"), tongue protrusion, or chorea-like movements rather than classic adult drop attacks.",
+        "Missing pregnancy and lactation medication counseling (e.g., safety/teratogenicity and hormonal-contraceptive interactions for wake-promoting agents, pitolisant, antidepressants, and sodium oxybate).",
+        "Unexplained medical terms for lay readers: \"polysomnography\" (overnight sleep study), \"multiple sleep latency test (MSLT)\" (daytime nap study), \"cerebrospinal fluid\" (spinal fluid), \"demyelination\", and \"automatic behaviors\".",
+        "Outdated guideline citation: cites the 2007 AASM practice parameters (cataplexy:ref4) rather than the updated 2021 AASM clinical practice guideline for central disorders of hypersomnolence."
+      ],
+      "path": "chapters/symptom_cataplexy.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate and safety-conscious chapter (covers REM-paralysis pathophysiology, rebound cataplexy from abrupt antidepressant withdrawal, and sodium oxybate respiratory/sodium warnings), with minor gaps in pediatric presentation, pregnancy counseling, lay glosses for sleep-study terms, and an outdated 2007 AASM guideline reference."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Leukocoria (white/cloudy pupil) in an infant or child is grouped under \"Routine or prompt eye evaluation\" rather than urgent evaluation, and retinoblastoma is omitted as an urgent sight- and life-threatening differential diagnosis for leukocoria.",
+        "Missing post-cataract surgery red flags (e.g., worsening eye pain, redness, discharge, or vision drop days after surgery suggesting endophthalmitis or raised intraocular pressure).",
+        "Heavy cluster of unexplained ophthalmology jargon in Causes, Related Symptoms, Evaluation, and Treatment: \"polyopia\", \"nuclear, cortical, or posterior subcapsular\", \"chronic uveitis\", \"high myopia\", \"vitrectomy\", \"second sight (temporary myopic shift in nuclear sclerosis)\", \"slit-lamp biomicroscopy\", \"dilated fundus examination\", \"ocular biometry\", \"phacoemulsification\", \"posterior capsule opacification\", and \"amblyopia\".",
+        "Two older citations (Asbell et al. 2005 and Kohnen et al. 2009) alongside newer 2017\u20132025 sources."
+      ],
+      "path": "chapters/symptom_cataract_symptoms.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Generally accurate on cataract causes, evaluation, surgery, and avoiding dilating/unproven drops, but places childhood leukocoria under routine/prompt rather than urgent care without mentioning retinoblastoma, omits post-op endophthalmitis warnings, and relies on dense unglossed ophthalmology jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "For one-sided nasal blockage or discharge, explicitly mention retained nasal foreign body in young children; pregnancy rhinitis is also a common omitted cause of persistent nasal congestion.",
+        "Minor repetition across Treatment Options and Self-Care (saline irrigation, avoiding irritants, and red-flag reminders appear in multiple sections).",
+        "Minor unexplained terms (\"gastroesophageal or laryngopharyngeal reflux\", \"intranasal corticosteroid sprays\") and an older 2008 rhinitis practice parameter (ref4, updated in 2020)."
+      ],
+      "path": "chapters/symptom_catarrh.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and safe chapter with appropriate warnings against prolonged topical decongestants, oral decongestant risks, non-sterile nasal rinse water, and unnecessary antibiotics; minor omissions include pediatric nasal foreign bodies, pregnancy rhinitis, and slight cross-section repetition."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms is a single bullet listing 10 unglossed psychiatric/neurologic terms (\"mutism, stupor, waxy flexibility, posturing, stereotypy, echolalia, echopraxia, grimacing, negativism, excitement\") that will confuse lay readers and families.",
+        "Additional unexplained technical terms in Definition and How It Develops (\"psychomotor syndrome\", \"echophenomena\", \"GABAergic, glutamatergic\") and \"thrombosis\" in Treatment Options instead of plain \"blood clots\".",
+        "Minor special-population omissions: pediatric/adolescent catatonia (e.g., in autism spectrum disorder or anti-NMDA receptor encephalitis) and pregnancy considerations (safety of lorazepam vs ECT)."
+      ],
+      "path": "chapters/symptom_catatonia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically strong and up to date (cites 2023 BAP guidelines, warns against antipsychotic worsening/NMS and oral force-feeding, emphasizes lorazepam and urgent ECT), but heavily limited for patients by an unglossed list of technical signs in Related Symptoms and neurochemical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits lipedema as an important differential diagnosis when symmetric lower-body fat accumulation is accompanied by tenderness, easy bruising, or disproportionate swelling.",
+        "Minor unexplained procedural/anatomic terms (\"subcutaneous fat\", \"subcision\") and slightly dated cosmetic trials (2004\u20132013) alongside the 2021 review and 2023\u20132026 Mayo/AAD guidance."
+      ],
+      "path": "chapters/symptom_cellulite.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Accurate, reassuring, and well-structured chapter that clearly distinguishes harmless cellulite from bacterial cellulitis and warns against retinoids in pregnancy and unsafe weight-loss practices; could mention lipedema as a mimic and gloss \"subcision\"."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes omit high-risk exposure pathogens (animal/human bites such as Pasteurella, and freshwater/saltwater exposures such as Aeromonas or Vibrio vulnificus, which can cause rapid sepsis in liver disease) as well as pediatric nuances (e.g., facial/periorbital cellulitis or infants with fever).",
+        "Several unglossed clinical terms for patients (\"subcutaneous tissues\", \"erysipelas\", \"hemorrhagic patches\", \"necrosis\", \"lymphangitis\", \"purulence\", \"immunocompromise\", \"venous stasis dermatitis\").",
+        "Minor repetition of the 48-hour reassessment warning and avoiding acute compression in both Treatment Options and Self-Care."
+      ],
+      "path": "chapters/symptom_cellulitis_infection.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically sound and safety-focused chapter covering sepsis, necrotizing infection, and orbital red flags, non-purulent vs abscess management, and common mimics; minor gaps in bite/water exposure causes, pediatric context, and plain-language glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing special-population and systemic causes: lip-licking/pacifier dermatitis in children, refractory candidiasis or HSV in immunocompromised patients, and granulomatous cheilitis (e.g., Crohn disease, sarcoidosis) for persistent lip swelling.",
+        "Perioral dermatitis is listed under Related Symptoms without noting it can also be triggered by topical corticosteroid use around the mouth.",
+        "Multiple unglossed dermatologic terms (\"vermilion border\", \"fissuring\", \"maceration\", \"purulent drainage\", \"spreading erythema\", \"vesicular\", \"stomatitis\", \"dermatoses\", \"cryotherapy\", \"vermilionectomy\")."
+      ],
+      "path": "chapters/symptom_cheilitis.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Accurate and practical coverage of irritant, allergic, infectious, nutritional, and actinic cheilitis with appropriate steroid cautions and skin-cancer red flags; would benefit from glossing dermatologic terms and noting pediatric, immunocompromised, and granulomatous causes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists seven unglossed medical terms (\"Dyspnea\", \"Orthopnea\", \"Paroxysmal nocturnal dyspnea\", \"Presyncope\", \"Syncope\", \"Hemoptysis\", \"Odynophagia\") alongside other unglossed clinical terms in text (\"ischemia\", \"reperfusion\", \"antithrombotic\", \"pleura\", \"pericardium\").",
+        "Missing important special-population and differential details: atypical/non-classic ACS presentations in women, older adults, and people with diabetes; pediatric/adolescent chest pain considerations; and cocaine/stimulant-induced coronary vasospasm.",
+        "Self-care warning not to take aspirin or nitroglycerin without medical guidance could briefly clarify exceptions for patients using their own prescribed nitroglycerin for known angina or taking aspirin if instructed by emergency dispatchers.",
+        "Cites superseded 2012 SIHD (ref2) and 2014 NSTE-ACS (ref1) ACC/AHA guidelines alongside the 2021 Chest Pain guideline."
+      ],
+      "path": "chapters/symptom_chest_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Safe, high-yield emergency triage and workup (prioritizes the six life-threatening causes, warns against self-driving, and notes antithrombotic contraindications in suspected dissection), but contains an unglossed block of technical symptom terms, omits atypical ACS presentations and stimulant use, and includes two older ACC/AHA refs."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits atypical cardiac/ACS presentations in women, older adults, and people with diabetes, as well as pregnancy-specific risk (e.g., pulmonary embolism, peripartum cardiomyopathy).",
+        "Minor unexplained terms (\"bronchoconstriction\", \"ischemia\", \"orthopnea\", \"revascularization\", \"bronchoprovocation testing (such as methacholine challenge)\").",
+        "Includes one older 1995 NEJM review (ref3) alongside current 2024 GINA/GOLD and 2021 AHA/ACC guidelines."
+      ],
+      "path": "chapters/symptom_chest_tightness_and_discomfort.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-written, safe, and patient-oriented chapter with strong guidance on cardiac/PE red flags, individualized asthma/COPD inhaler plans (avoiding color-based inhaler assumptions), and not using others' medications; minor improvements would be glossing a few terms and noting atypical cardiac/pregnancy presentations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits urgent red flag for fever or chills in young infants (especially under 3 months of age, which requires immediate emergency evaluation) and febrile seizure context in young children.",
+        "Pregnancy NSAID warning (\"avoid or use caution with NSAIDs in ... pregnancy\") should clearly state NSAIDs are generally avoided in pregnancy (and contraindicated in the third trimester/after 20 weeks).",
+        "\"Non-blanching rash\" could be briefly explained in plain language (e.g., a rash that does not fade when pressed with a clear glass), and minor jargon (\"hemodynamic stability\", \"neoplastic\", \"antimicrobials\") glossed."
+      ],
+      "path": "chapters/symptom_chills.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, balanced, and practical chapter covering sepsis, meningitis, hypothermia, malaria travel history, and antipyretic cautions (including Reye syndrome); minor enhancements include highlighting young infant (<3 months) fever emergencies, sharper third-trimester NSAID avoidance, and explaining the glass test for non-blanching rashes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Could strengthen toddler prevention guidance by explicitly warning against highest-risk foods under age 4 (e.g., whole nuts, popcorn, raw carrots, whole grapes, hot dog rounds) and small-part toy hazards, plus delayed signs of an unrecognized bronchial foreign body (persistent focal wheeze or recurrent pneumonia).",
+        "Minor unexplained clinical terms (\"stridor\", \"radiolucent\", \"auscultation\", \"flexible laryngoscopy\", \"bronchoscopy\", \"epiglottitis\"), and \"cyanosis\" is defined in When to See a Doctor but left unglossed in Related Symptoms."
+      ],
+      "path": "chapters/symptom_choking.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and up to date with 2025 AHA BLS choking guidance (alternating 5 back blows and 5 abdominal thrusts for adults/children, chest thrusts for infants/pregnant patients, no intervention during effective cough, no blind finger sweeps), with clear airway-swelling differentials and radiolucent X-ray limits; minor jargon and toddler prevention polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy jargon cluster in Related Symptoms (\"Athetosis\", \"Ballism (hemiballismus)\", \"Dystonia\", \"Tics\", \"Myoclonus\", \"Gait instability\") and elsewhere (\"hyperkinetic movement disorder\", \"phenomenology\", \"caudate, putamen, subthalamic nucleus\", \"nonketotic hyperglycemia\", \"akathisia\", \"extrapyramidal effects\", \"antiphospholipid syndrome\") without lay definitions.",
+        "Could mention valbenazine among VMAT2 inhibitors (where approved) and pregnancy/teratogenicity considerations for medications used in chorea gravidarum or fertile patients.",
+        "Reference chorea:ref1 (2019 Tourette/tics guideline) is tangential to chorea; could be replaced with a movement-disorder, Huntington, or Sydenham chorea reference."
+      ],
+      "path": "chapters/symptom_chorea.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically thorough and accurate (covers stroke, Sydenham chorea, Wilson disease, Huntington genetic-counseling ethics, and VMAT2 inhibitor depression/suicidality warnings), but needs plain-language glosses for numerous neurology terms and a more relevant first citation."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Chapter is overly thin/superficial (45 lines total; Treatment Options and Self-Care are only 4 lines each) and uses non-standard paragraph formatting instead of bulleted lists in When to See a Doctor, Treatment Options, and Self-Care.",
+        "Despite defining pediatric chronic cough (>=4 weeks), it omits pediatric-specific causes (protracted bacterial bronchitis, inhaled foreign body, congenital airway anomalies, cystic fibrosis, secondhand smoke) and pediatric evaluation/management differences.",
+        "Treatment Options lacks concrete detail on evidence-based therapies (e.g., inhaled corticosteroids for asthma/eosinophilic bronchitis, intranasal steroids/antihistamines for upper-airway cough syndrome, speech therapy or neuromodulators for refractory cough) and omits immunocompromised/pregnancy considerations and lung cancer screening in smokers.",
+        "Weak reference list and citation coverage: only 4 references total, only 2 are cited in the body (ERS 2020 and ALA 2026), and the 2006 ACCP executive summary (chronic_cough:accp) is dated.",
+        "Unexplained terms for patients (\"upper-airway cough syndrome\", \"non-asthmatic eosinophilic bronchitis\", \"fractional exhaled nitric oxide (FeNO)\", \"interstitial lung disease\", \"empiric treatment\")."
+      ],
+      "path": "chapters/symptom_chronic_cough.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Safe on red flags (hemoptysis, ACE-inhibitor review, avoiding OTC cough meds in young children and leftover antibiotics), but seriously incomplete and structurally non-standard: far too brief, missing pediatric causes/workup and specific treatment options, with only 4 references (2 uncited in text)."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Significant cluster of unexplained pain-medicine terms for patients (\"Nociceptive\", \"Neuropathic\", \"Nociplastic\", \"radiculopathy\", \"complex regional pain syndrome type I/II\", \"allodynia\", \"hyperalgesia\", \"electrodiagnostic studies\", \"SNRIs\", \"tricyclic antidepressants\", \"gabapentinoids\", \"deconditioning\").",
+        "Minor special-population omissions: heightened anticholinergic/fall sensitivity to tricyclic antidepressants and NSAID risks in older adults, pregnancy/lactation analgesic cautions, and pediatric/adolescent chronic pain considerations.",
+        "Could briefly note serotonin-syndrome caution when combining serotonergic pain medicines (e.g., SNRIs/TCAs) and overdose/naloxone education when opioids are prescribed."
+      ],
+      "path": "chapters/symptom_chronic_pain.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Clinically strong, empathetic, and up to date with IASP primary/secondary pain definitions and 2022 CDC opioid guidance (includes cauda equina, infection, and suicidality red flags, warns against routine imaging and opioids for primary pain, and gives safe heat/cold advice); main improvement needed is glossing technical pain terms."
+    }
+  ]
+}

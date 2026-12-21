@@ -1,0 +1,185 @@
+{
+  "batch_index": 0,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Missing red flags for conditions named in its own summary sentence (sepsis signs/shock, non-blanching petechial/purpuric rash or stiff neck + fever/photophobia for meningitis, pleuritic pain/hemoptysis/leg swelling for PE).",
+        "Omits other major emergencies: acute severe/rigid abdominal pain, vomiting blood or black stools, choking/airway obstruction/stridor, acute testicular pain, sudden painful red eye with vision loss, and urgent obstetric/pregnancy warning signs.",
+        "States 'High fever (>40\u00b0C)' without Fahrenheit equivalent (104\u00b0F) and 'fever in infants under 3 months' without specifying the >=38.0\u00b0C (100.4\u00b0F) emergency threshold or fever in immunocompromised patients.",
+        "Lacks an explicit instruction at the top to call local emergency services (only mentioned inside the heat stroke bullet) and to avoid driving oneself."
+      ],
+      "path": "chapters/appendix_emergency_warnings.tex",
+      "readability_score": 5,
+      "severity": "moderate",
+      "summary": "Concise book-wide emergency warning list with clear lay language, but too thin and omits key emergency red flags including meningitis signs, GI bleeding/acute abdomen, pregnancy emergencies, choking, and the >=38\u00b0C infant fever threshold."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 4,
+      "issues": [
+        "Factual/terminology misclassifications: 'Xerosis' (dry skin) is listed under Mouth (dry mouth is xerostomia, and 'Dry Mouth' is already listed); 'Electric Shock Sensation (Formication)' under Nervous System conflates electric-shock pain with formication (crawling-insects sensation); 'Hiccups (Singultus)' is placed under Mouth; 'Acanthosis Nigricans' is under Endocrine rather than Skin.",
+        "Questionable grouping: 'Immune System' contains mostly localized skin infections/infestations (Abscess, Boils, Cellulitis, Folliculitis, Impetigo, Insect Bites) plus Shock and Night Sweats; 'Back / Spine' and 'Spine' (containing only Neck Pain) are split into two separate categories.",
+        "Numerous duplicate or near-duplicate entries: Urinary Retention / Inability to Urinate; Syncope / Fainting; Raynaud Phenomenon / Cold Hands and Feet; Excessive Sweating / Hyperhidrosis; Polydipsia / Excessive Thirst; Hypoglycemia Symptoms / Low Blood Sugar; Balanitis / Penis Irritation; Canker Sores / Mouth Ulcers; Pelvic Organ Prolapse / Vaginal Prolapse; Nausea / Vomiting and Nausea; Swollen or Painful Testicle / Testicular Pain.",
+        "Unexplained jargon throughout (e.g., Akathisia, Apraxia, Ataxia, Cataplexy, Myoclonus, Photopsia, Scotoma, Cheilitis, Glossitis, Sialadenitis, Trismus, Paronychia, Allodynia, Anhedonia, Avolition), formatting typo 'Itching Pruritus', 'Orchalgia' spelling, mixed UK/US spelling ('Haemoptysis'), and omission of batch chapter titles like Acute Kidney Injury and Abdominal Distension."
+      ],
+      "path": "chapters/appendix_organs.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Useful organ-based symptom index, but contains multiple factual misclassifications (Xerosis under Mouth, Formication defined as electric shock), awkward category splits, extensive duplicate entries, and unglossed jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Claims chapters follow a 9-section template and focus on symptoms rather than diseases or syndromes, omitting 'Recovery and Follow-Up' (present in most chapters) and overlooking sign/condition chapters like Acute Kidney Injury, Acne, and Abscess.",
+        "Does not mention the book's appendices ('When to Seek Emergency Medical Care' and 'Appendix: Symptoms by Organ') in 'How to Use This Book'.",
+        "'Important Disclaimer' lacks an explicit instruction to call emergency services immediately in an emergency (unlike the Preface), and the footer is dated 2025 while chapters cite 2026 sources."
+      ],
+      "path": "chapters/introduction.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, well-written introduction with standard disclaimer, but its structural description omits 'Recovery and Follow-Up', appendices, and emergency-call guidance, and is dated 2025."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "States 'The book covers 520 symptoms', which should be verified against the actual chapter list (especially since several chapters cover diseases/signs and some topics overlap as standalone vs. embedded sections).",
+        "Lists the 9-section structure without noting 'Recovery and Follow-Up' or directing readers to the emergency and organ-based appendices.",
+        "Minor LaTeX formatting inconsistency: ends with \\\\endinput rather than \\\\clearpage used in other front/back matter files."
+      ],
+      "path": "chapters/preface.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Short, clear preface with appropriate medical and emergency disclaimers, needing only verification of the 520-symptom count and alignment with actual chapter sections and appendices."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Does not explicitly address older adults (e.g., higher risk of sigmoid volvulus, malignancy, or blunted pain/fever) or immunocompromised patients.",
+        "Does not explicitly name spontaneous bacterial peritonitis as an urgent complication of pre-existing ascites (though diagnostic paracentesis to check for infection is mentioned).",
+        "Minor jargon polish: 'CA-125' is described as a blood test without briefly noting it is a tumor-marker protein that can also rise in benign conditions."
+      ],
+      "path": "chapters/symptom_abdominal_distension.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Thorough, evidence-based, and patient-friendly chapter citing current AGA, AASLD, ACR, and NICE guidelines, including pediatric and ovarian-cancer red flags; only minor omissions around older/immunocompromised adults and CA-125 glossing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Tumor markers 'CA-125, AFP or CEA' are listed without brief plain-English glosses, and 'medicines that act throughout the body' under cancer treatment is vague compared with naming chemotherapy, targeted therapy, or immunotherapy.",
+        "Could explicitly note older adults (higher risk of abdominal aortic aneurysm, malignancy, and fecal impaction) and ectopic pregnancy as a lower-abdominal/pelvic mass emergency in Medical Evaluation/Causes."
+      ],
+      "path": "chapters/symptom_abdominal_mass.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically sound, well-organized chapter with strong anatomical differentials, pediatric coverage, and critical safety warnings against biopsying vascular lesions or unscreened adrenal masses; needs only minor jargon and population polish."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Severe structural bloat and duplication: embeds near-verbatim copies of the entire standalone chapters 'Abdominal Rigidity' and 'Abdominal Pain During Pregnancy' after 'Self-Care and Home Management', breaking the standard section order.",
+        "Bibliography anomalies from merging sections: omits 'abdominal_pain_pregnancy:ref1' and 'abdominal_rigidity:ref2', while 'abdominal_rigidity:ref1' and 'abdominal_rigidity:ref3' are listed but never cited in the text.",
+        "Pediatric section is too brief (misses key causes like intussusception, mesenteric adenitis, and diabetic ketoacidosis in children), and immunocompromised patients are omitted."
+      ],
+      "path": "chapters/symptom_abdominal_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Core abdominal pain guidance is accurate and well-structured by region, but the chapter is bloated by pasting full duplicate sections for Abdominal Rigidity and Abdominal Pain During Pregnancy with messy citations, and has thin pediatric/immunocompromised coverage."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several clinical terms appear without plain-English glosses for patients: 'HELLP syndrome', 'pyelonephritis', 'placenta previa', 'quantitative hCG', 'chorioamnionitis', and 'Rh(D) immune globulin / RhIG'.",
+        "Self-Care warns against NSAIDs 'from 20 weeks onward' per FDA guidance, which could be clarified to advise avoiding OTC NSAIDs throughout pregnancy unless specifically directed by a clinician.",
+        "Omits 'Recovery and Follow-Up' section (present in most chapters) and rare critical causes like acute fatty liver of pregnancy."
+      ],
+      "path": "chapters/symptom_abdominal_pain_during_pregnancy.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, up-to-date obstetric chapter incorporating 2024 ACOG RhIG updates, CDC HEAR HER postpartum warnings, and the placenta previa digital-exam contraindication; only minor jargon glossing and NSAID phrasing polish needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits critical clinical caveats: abdominal rigidity and fever may be absent or blunted in older adults, immunocompromised patients, and pregnant patients (due to stretched abdominal musculature), and a normal lactate does not exclude early mesenteric ischemia.",
+        "Omits pediatric assessment nuances (difficulty distinguishing voluntary guarding in frightened or crying children; perforated appendicitis/intussusception) and causes such as spontaneous bacterial peritonitis or ruptured tubo-ovarian abscess.",
+        "Lacks a 'Recovery and Follow-Up' section; bibliography lists 'ref1' (Bailey & Love) and 'ref3' (Cope's 2010) without citing them inline, and relies on a 2017 J Clin Diagn Res review ('ref4') rather than ACR Appropriateness Criteria."
+      ],
+      "path": "chapters/symptom_abdominal_rigidity.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear, safe emergency guidance on true rigidity, avoiding home testing/delay, and not withholding analgesia, but omits vital caveats on absent rigidity in elderly/immunocompromised/pregnant patients, pediatric nuances, and lactate limitations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Very minor citation polish: 'abscess:ref3' (CDC PDF) is listed in the bibliography without an inline citation, and explicit pediatric fever/doxycycline-age caveats could be spelled out alongside the existing mention of age and pregnancy status."
+      ],
+      "path": "chapters/symptom_abscess.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Exemplary, patient-friendly, evidence-based chapter covering high-risk anatomical sites, necrotizing soft-tissue infection red flags, dark-skin assessment, hidradenitis suppurativa/pilonidal disease, bedside ultrasound, and balanced post-drainage antibiotic guidance."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "'Cushing's syndrome' and 'acromegaly' are listed under Causes without brief plain-English explanations for patients.",
+        "Reference list is relatively thin (4 general dermatology/patient sources) and lacks diabetes/prediabetes screening or PCOS clinical guidelines (e.g., ADA/Endocrine Society)."
+      ],
+      "path": "chapters/symptom_acanthosis_nigricans.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, culturally sensitive, and practical chapter covering insulin resistance, pediatric metabolic evaluation, malignancy red flags, and realistic expectations for skin clearing; only minor jargon glossing and thin guideline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Substantial overlap between 'Treatment Options' and 'Treatment According to Severity', repeating guidance on retinoids, benzoyl peroxide, azelaic acid, oral antibiotics, hormonal therapy, and isotretinoin monitoring.",
+        "Inconsistent US/UK spelling ('moisturisers' and 'labelled' in Self-Care vs. 'moisturizer' and 'labeled' elsewhere) and some unglossed jargon ('virilization', 'DHEAS', 'teratogenic', 'subcision', 'acneiform eruptions').",
+        "Bibliography includes superseded 2016 Zaenglein guideline ('acne:ref5') alongside 2024 AAD ('acne:ref1') without citing 'ref5' inline."
+      ],
+      "path": "chapters/symptom_acne.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, comprehensive chapter aligned with AAD 2024 and NICE NG198 2026 guidelines, covering neonatal/childhood androgen excess, pregnancy contraindications, and mental health; needs minor deduplication, spelling consistency, and jargon glosses."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Topic mismatch and structural gaps: acute kidney injury is a laboratory-defined clinical syndrome/diagnosis rather than a symptom, and the chapter lacks a 'Recovery and Follow-Up' section (tucking CKD follow-up under Treatment Options).",
+        "Omits major special populations completely: pregnancy-related AKI (preeclampsia/HELLP, hyperemesis, hemorrhage) and pediatric AKI (dehydration, hemolytic uremic syndrome, congenital urinary anomalies).",
+        "Omits common medication contributors under Causes (ACE inhibitors/ARBs, diuretics, SGLT2 inhibitors, metformin 'sick-day' interactions, PPIs) even though Self-Care alludes to pausing blood-pressure/diabetes/heart drugs, and omits ECG in Medical Evaluation when hyperkalemia or chest pressure is suspected.",
+        "Definition introduces academic staging acronyms ('KDIGO' and 'RIFLE') unnecessarily for patients; bibliography is limited to 4 older references (2004--2018) with bibitem key typo 'kdogi' and no recent guideline or patient-facing reference."
+      ],
+      "path": "chapters/symptom_acute_kidney_injury.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Solid core red flags and safe sick-day/NSAID warnings, but covers a syndrome rather than a symptom, omits pregnancy and pediatric AKI, omits ECG for hyperkalemia and key culprit drug classes, uses academic staging jargon, and lacks recent citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained technical jargon for a general patient audience ('erythema', 'nociceptors', 'somatosensory nervous system', 'radiculopathy', 'myocardial ischemia', 'mesenteric ischemia').",
+        "Slight repetition between 'Self-Care and Home Management' and 'Medication Safety' on acetaminophen liver toxicity and NSAID risks; 'acute_pain:ref3' and 'ref4' are listed in References without inline citations."
+      ],
+      "path": "chapters/symptom_acute_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive, well-referenced chapter with strong red flags, multimodal and naloxone safety guidance, and thorough coverage of children (FLACC, Reye syndrome, codeine/tramadol), pregnancy/lactation (FDA NSAID thresholds), and older adults; only minor jargon and citation polish needed."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "batch_index": 4,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Heavy unexplained medical jargon in patient-facing sections: When to See a Doctor ('petechiae, ecchymoses', 'gingival hyperplasia', 'necrotic papillae'), Related Symptoms ('Gingival erythema', 'Gingival edema and hypertrophy', 'Halitosis', 'Oral mucosal petechiae'), and Treatment Options ('bleeding diathesis', 'Gingivectomy or gingivoplasty', 'absorbable gelatin sponge, oxidized cellulose').",
+        "Vitamin K deficiency is duplicated across both Systemic bleeding disorders and Nutritional deficiencies in Causes.",
+        "Minor LaTeX escaping artifact in ref 3 ('Carranza\\\\'s') produces an accented character rather than an apostrophe."
+      ],
+      "path": "chapters/symptom_bleeding_gums.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate and thorough coverage of dental and systemic causes, red flags, and safe self-care (including not stopping anticoagulants or brushing). Main weakness is dense unexplained clinical jargon in Related Symptoms, When to See a Doctor, and Treatment Options."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care omits immediate copious water/saline irrigation for chemical eye burns (only mentions not rubbing/applying pressure after trauma or eye pain), even though chemical exposure is listed as an emergency.",
+        "Missing pediatric causes of vision loss (e.g., amblyopia, congenital cataract/glaucoma, retinopathy of prematurity) and toxic/medication causes (e.g., ethambutol, hydroxychloroquine, methanol), as well as vitamin A deficiency globally.",
+        "When to See a Doctor could explicitly note sudden vision loss accompanied by stroke signs (slurred speech, facial droop, limb weakness).",
+        "Extensive unexplained ophthalmologic jargon throughout How It Develops, Causes, Medical Evaluation, and Treatment Options (e.g., 'amaurosis fugax', 'jaw claudication', 'neuronal apoptosis', 'hyphema', 'gonioscopy', 'mydriatic drops', 'laser peripheral iridotomy', 'scleral buckle').",
+        "Minor LaTeX apostrophe escaping issue in ref 4 ('Kanski\\\\'s')."
+      ],
+      "path": "chapters/symptom_blindness_vision_loss.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers major sight-threatening emergencies and modern evaluation/treatment accurately (including deferring mydriatics in suspected angle-closure glaucoma and urgent steroids for GCA). Needs plain-language explanations of technical terms, pediatric/toxic causes, and immediate irrigation first aid for chemical burns."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few specialized terms lack plain-language glosses for patients ('visceral hypersensitivity', 'abdominophrenic dyssynergia', 'dyssynergic defecation', 'tympany', 'tardive dyskinesia').",
+        "Causes could briefly note gynecologic contributors beyond ovarian pathology (e.g., pregnancy, endometriosis, uterine fibroids) and hypothyroidism.",
+        "Ref 3 is the 2014 ACG IBS monograph, which has since been updated by newer ACG guidelines."
+      ],
+      "path": "chapters/symptom_bloating.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, accurate, well-structured chapter with appropriate cautions against premature gluten-free diets, restrictive diets without guidance, routine antibiotics, and prokinetic side effects. Only minor jargon glosses and minor cause/citation polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "When to See a Doctor is compressed into a single bullet and omits limb-threatening DVT signs (severe swelling with pale or bluish skin, coldness, or severe pain) as well as upper-extremity/catheter-site clots (arm or neck swelling).",
+        "Self-Care duplicates the DVT/PE urgent and emergency advice from When to See a Doctor almost verbatim in its opening bullet.",
+        "How It Develops, Medical Evaluation, and Treatment Options contain unexplained clinical jargon ('Virchow triad', 'venous stasis', 'endothelial injury', 'hypercoagulability', 'hemodynamic collapse', 'Homans sign', 'pre-test probability', 'iliofemoral DVT', 'thrombolysis').",
+        "Ref 2 cites the 2016 CHEST VTE guideline rather than the 2021 update."
+      ],
+      "path": "chapters/symptom_blood_clots.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate, evidence-based coverage of DVT/PE workup (selective D-dimer, unreliable Homans sign) and anticoagulation choices (DOACs, warfarin in APS/severe renal impairment, LMWH in pregnancy). Weakened by a thin single-bullet When to See a Doctor section, repetition in Self-Care, and textbook jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor technical terms ('prostatic calculi', 'coagulopathy', 'transrectal ultrasound', 'transurethral resection') could use brief plain-language glosses, and prolonged sexual abstinence or vigorous sexual activity could be noted as benign causes."
+      ],
+      "path": "chapters/symptom_blood_in_semen.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Clear, reassuring, medically sound chapter aligned with ACR 2025 appropriateness criteria, including age-stratified evaluation, informed PSA discussion, avoiding routine antibiotics, and dispelling unnecessary strict abstinence myths."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits pediatric causes of blood in stool (e.g., intussusception, Meckel diverticulum, juvenile polyps, cow's milk protein allergy) and common benign dietary/medication mimics (iron or bismuth turning stool black; beets turning stool red).",
+        "Causes could briefly mention esophageal varices/cirrhosis as a cause of severe upper GI bleeding.",
+        "Ref 4 (1998) is dated, and ref 3 has the LaTeX escaping artifact ('Fordtran\\\\'s')."
+      ],
+      "path": "chapters/symptom_blood_in_stool.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Excellent patient-oriented language, clear red flags, strong safety guidance (not relying on hemorrhoid creams or fecal occult-blood tests for visible bleeding, not stopping blood thinners independently). Only minor omissions for children, benign stool-color mimics, and one older citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation reads like a specialist diagnostic guide with unexplained clinical jargon ('DSM-5 criteria', 'specifiers for insight level', 'BDD Diagnostic Module', 'BDD-YBOCS', 'excoriation disorder', 'gender dysphoria').",
+        "Related Symptoms is formatted as a single comma-separated bullet and leaves 'muscle dysmorphia' unexplained.",
+        "Does not explicitly note that BDD commonly begins in adolescence or address caregiver/pediatric considerations beyond SSRI monitoring in younger people.",
+        "Refs 5 and 6 use plain-text URLs instead of \\\\url{...} macros, and ref 4 has the LaTeX escaping artifact ('Sadock\\\\'s')."
+      ],
+      "path": "chapters/symptom_body_dysmorphic_disorder.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate, sensitive, and safe (covers suicide/self-procedure emergencies, CBT-ERP, SSRI timelines/monitoring, and cautions against cosmetic procedures as BDD treatment). Needs plain-language translation in Medical Evaluation, better formatting/glossing in Related Symptoms, and adolescent-onset context."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "In When to See a Doctor, the last three bullets ('Persistent fishy odor...', 'Signs of a local skin infection...', 'Accompanied by systemic symptoms...') are sentence fragments lacking an explicit urgency/action verb.",
+        "Multiple unexplained dermatologic and metabolic terms in Causes and Treatment Options ('axillae', 'apocrine', 'eccrine', 'intertriginous maceration', 'intertrigo', 'erythrasma', 'fetor hepaticus', 'uremic fetor', 'subcutaneous curettage').",
+        "Omits pediatric/pubertal onset (including premature body odor/adrenarche in young children needing evaluation) and olfactory reference syndrome (perceived odor not detectable by others) when exam is normal.",
+        "Ref 4 has the LaTeX escaping artifact ('Andrews\\\\'')."
+      ],
+      "path": "chapters/symptom_body_odor.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate overview distinguishing normal apocrine/eccrine odor from metabolic emergencies (DKA, liver/kidney failure) and trimethylaminuria, with safe aluminum chloride and hygiene advice. Needs clearer urgency phrasing on triage bullets, plain-language glosses, and pediatric/olfactory-reference context."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Related Symptoms lists several diagnoses/conditions ('Cellulitis', 'Abscess', 'Folliculitis', 'Impetigo', 'Hidradenitis suppurativa') rather than patient-recognizable symptoms.",
+        "In When to See a Doctor, the final three bullets lack an explicit urgency header (unlike the emergency and prompt bullets above).",
+        "Minor unexplained terms ('rigors', 'fluctuant', 'lymphadenopathy') and ref 4 LaTeX apostrophe escaping ('Andrews\\\\'')."
+      ],
+      "path": "chapters/symptom_boils.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very strong, IDSA-aligned chapter with thorough red flags (central face, spine, perianal, diabetes/immunocompromise) and clear home-care warnings against squeezing or lancing boils. Minor issues in Related Symptoms listing diagnoses and unheaded triage bullets."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes omits benign pediatric 'growing pains' (a key differential when discussing pediatric bone pain) and avascular necrosis (osteonecrosis).",
+        "Unexplained clinical terms in Related Symptoms, Medical Evaluation, and Treatment Options ('antalgic gait', 'erythema', 'osteomalacia', 'alkaline phosphatase', 'serum protein electrophoresis', 'serum free light chains', 'osseous metastases', 'osteonecrosis of the jaw').",
+        "Final four bullets in When to See a Doctor are fragments under the 'Seek prompt medical evaluation' bullet, and refs 5-6 use raw URLs without \\\\url{...}."
+      ],
+      "path": "chapters/symptom_bone_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically thorough and accurate, including spinal cord compression red flags, pediatric limp/fever warnings, specialist-coordinated bone biopsy guidance, and denosumab rebound fracture risk. Minor jargon, missing growing-pains/avascular-necrosis differentials, and minor formatting polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Structure is noticeably thin in Related Symptoms (single inline bullet), Medical Evaluation (3 brief bullets), and Treatment Options (2 dense bullets) compared with other chapters.",
+        "Omits children (overflow fecal incontinence/encopresis from chronic constipation) as a major special population.",
+        "Several terms lack plain-language explanation for patients ('saddle area' in When to See a Doctor, 'anorectal manometry', 'endoanal ultrasound', 'sacral nerve stimulation', 'injectable bulking agents').",
+        "Mixed British/US spelling ('fibre' alongside 'fecal', 'diarrhea') and raw URLs in refs 5-6."
+      ],
+      "path": "chapters/symptom_bowel_incontinence.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Accurate, empathetic, and up-to-date (2022-2023 ACG/ASCRS guidelines) with critical safety warnings for cauda equina red flags and against self-treating with loperamide or fiber before clearing impaction. Marked down for thin structure in Evaluation/Treatment/Related Symptoms and omitting pediatric encopresis."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Overly technical, textbook/ACLS-style phrasing in How It Develops, Medical Evaluation, and Treatment Options (e.g., 'automaticity of the sinoatrial node', 'His-Purkinje system', 'Mobitz I/II', 'junctional or idioventricular escape rhythm', 'chronotropic competence', 'infranodal AV block', IV atropine dosing protocol).",
+        "Omits pediatric considerations (age-dependent normal heart rates and bradycardia as a late/hypoxic emergency sign in infants and children) and cholinesterase inhibitors (e.g., donepezil) as common pharmacologic causes in older adults.",
+        "Related Symptoms is compressed into a single inline bullet, and 'presyncope' is used without a plain-language gloss.",
+        "Ref 4 has the LaTeX escaping artifact ('Braunwald\\\\'s')."
+      ],
+      "path": "chapters/symptom_bradycardia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically precise and up to date (reflecting the AHA 2025 adult bradycardia algorithm and atropine cautions in infranodal block/heart transplant), with safe home advice. However, several sections read like a clinician reference rather than patient-friendly guidance, and pediatric context is missing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "A few terms in Medical Evaluation and Self-Care ('orthostatic vital signs', 'polysomnography', 'neuropsychological testing', 'post-exertional malaise') could be briefly glossed in plain English.",
+        "Ref 1 ('mast cells and microglia') is a speculative mechanistic review, and ref 5 cites a paywalled UpToDate overview rather than an open clinical guideline or peer-reviewed review."
+      ],
+      "path": "chapters/symptom_brain_fog.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Thoughtful, well-balanced, and patient-centered chapter with appropriate restraint on broad lab panels and stimulants, strong medication-review focus, and crucial ME/CFS/Long COVID activity-pacing guidance. Only minor jargon glosses and citation polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "When to See a Doctor and Treatment Options could explicitly note that breast redness/swelling/warmth that fails to improve promptly with mastitis treatment requires re-evaluation to rule out inflammatory breast cancer.",
+        "A few clinical terms ('axillary', 'supine', 'discordance', 'concordant', 'atypia') could be translated into simpler patient language.",
+        "References lean on a 2016 breast cancer screening review (ref 1) and older 2012/2014 sources (refs 2, 4) rather than current diagnostic guidelines for palpable breast masses (e.g., ACR Appropriateness Criteria)."
+      ],
+      "path": "chapters/symptom_breast_lump.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, accurate, and inclusive (explicitly addressing men, pregnancy, and lactation) with sound age-tailored imaging, biopsy guidance, and self-care cautions. Only minor refinements needed for inflammatory breast cancer follow-up, minor jargon, and fresher diagnostic references."
+    }
+  ]
+}

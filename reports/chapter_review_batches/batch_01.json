@@ -1,0 +1,187 @@
+{
+  "batch_index": 1,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical terms for lay readers: 'neuroadaptation', 'delirium tremens', 'polysubstance use', 'precipitate acute withdrawal', and 'thiamine' (without noting it is vitamin B1).",
+        "Special populations: pregnancy is appropriately addressed, but older adults (higher sensitivity to sedatives/delirium) and neonatal withdrawal after delivery are not mentioned.",
+        "Reference polish: ref5 ('World Health Organization. Management of Alcohol Withdrawal. Current online guidance.') lacks a publication year, URL, and access date; refs 2--4 lack access dates."
+      ],
+      "path": "chapters/symptom_addiction_withdrawal.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate, safe, and comprehensive chapter covering major substance withdrawals, naloxone, naltrexone washout intervals, buprenorphine precipitated-withdrawal precautions, pregnancy risks, and appropriate limits on CIWA-Ar/COWS and urine toxicology. Needs minor plain-language glosses and reference formatting polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Non-standard structure and repetition: adds four extra sections ('Symptoms, Observable Signs, and Severity', 'Differential Diagnosis', 'Special Populations', 'Monitoring, Recovery, and Prevention') that repeat content already covered in 'When to See a Doctor', 'Causes', 'Medical Evaluation', and 'Treatment Options'.",
+        "Clinician-oriented rather than patient-oriented tone in places (e.g., 'Before discharge, assess the underlying cause... decision-making capacity', 'Clinicians may use a standardized instrument such as the Behavioral Activity Rating Scale', 'have resuscitation capability available').",
+        "Cluster of unexplained jargon: 'clonus and hyperreflexia', 'serotonergic exposure', 'neuroleptic malignant syndrome', 'autonomic instability', 'parenteral benzodiazepines', 'QT prolongation', 'rhabdomyolysis', 'anticholinergic toxicity', 'grandiosity', 'non-convulsive seizure'."
+      ],
+      "path": "chapters/symptom_agitation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically thorough and accurate (including delirium vs. psychosis/akathisia, dementia antipsychotic warnings, Lewy body/Parkinson cautions, and avoiding prone restraint), but includes non-standard sections that create repetition and reads like an emergency clinician protocol with dense unexplained jargon in several sections."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained medical jargon and technical terms: 'dysphoria', 'dyskinesia, dystonia, or parkinsonism', 'tardive dyskinesia', 'autonomic instability', 'bradycardia, heart block, or hypotension', 'serotonergic interactions', 'neuropathy', 'Barnes Akathisia Rating Scale', and switching from 'Vitamin B6' to 'pyridoxine' without noting they are the same.",
+        "Missing special populations: no guidance for pregnancy/breastfeeding (important when considering propranolol, mirtazapine, or benzodiazepines) or older adults (higher fall/sedation risk).",
+        "Missing common acute context: does not note that IV antiemetics (such as metoclopramide or prochlorperazine) given in clinics or emergency departments for nausea or migraine are frequent triggers of acute akathisia.",
+        "Citation weakness: ref5 is a generic 'UpToDate ... 2023' entry without authors or URL, and most cited literature is from 2003--2017."
+      ],
+      "path": "chapters/symptom_akathisia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate diagnosis and management guidance (appropriately warns about suicide risk, NMS/serotonin syndrome, avoiding abrupt psychotropic cessation, and limited role of anticholinergics), but contains unexplained psychiatric/neurologic jargon, omits pregnancy and older-adult considerations, and relies on an older reference base plus a generic UpToDate citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained immunology/clinical jargon for lay readers: 'IgE-mediated', 'mast cells and basophils', 'degranulation', 'histamine, leukotrienes, and prostaglandins', 'vascular permeability', 'bronchoconstriction', 'angioedema', 'urticaria', 'stridor', 'serum tryptase', and 'biphasic anaphylaxis' (implicitly described as recurring symptoms, not explicitly defined).",
+        "Minor completeness gaps: no mention of pediatric-specific presentation or weight-based epinephrine auto-injector dosing tiers (and infant positioning), nor of non-allergic medication-induced angioedema (such as ACE-inhibitor angioedema) as a key mimic of allergic lip/tongue swelling."
+      ],
+      "path": "chapters/symptom_allergic_reaction.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Up-to-date, accurate, and practical chapter aligned with current anaphylaxis guidelines (IM epinephrine first-line, no skin signs required, antihistamine/steroid limits, pregnancy/anaphylaxis positioning, tryptase timing). Needs only minor jargon glosses and brief notes on children and ACE-inhibitor angioedema."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Substantial unexplained medical jargon across Causes, Related Symptoms, and Evaluation: 'paresthesias', 'dysesthesias', 'autonomic changes', 'edema', 'radiculopathy', 'syringomyelia', 'Fabry disease', 'platinum-based drugs, taxanes, bortezomib, thalidomide', 'quantitative sensory testing', 'small-fiber/large-fiber neuropathy', 'dorsal root ganglion stimulation', 'graded motor imagery', and 'central excitability'.",
+        "Missing special populations: omits safety and medication considerations in pregnancy/breastfeeding (e.g., teratogenicity of carbamazepine and cautions with gabapentinoids/duloxetine) and older adults (anticholinergic/fall risk with amitriptyline and gabapentinoids).",
+        "Self-care practical detail: mentions capsaicin and lidocaine precautions well, though warning patients that capsaicin commonly causes temporary burning initially and that lidocaine patches require scheduled off-periods would improve practical safety.",
+        "Citation polish: ref5 is a generic 'UpToDate ... 2023' entry without authors or URL."
+      ],
+      "path": "chapters/symptom_allodynia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate overview distinguishing allodynia from hyperalgesia, highlighting cauda equina/stroke/GBS/ophthalmic zoster red flags, and reflecting NICE CG173 neuropathic pain management. Needs simplification of dense neurologic/pharmacologic jargon and brief coverage of pregnancy and older-adult medication risks."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained immunology, pathology, and dermatology jargon: 'CD8+ NKG2D+ cytotoxic T lymphocytes', 'anagen stage', 'premature involution', 'IFN-gamma and IL-15', 'JAK-STAT pathway', 'HLA class II alleles (DRB1*04, DQB1*03), ULBP3', 'trachyonychia', 'Beau's lines', 'red lunulae', 'cadaverized hairs', 'peribulbar lymphocytic infiltrate (swarm of bees)', 'KOH preparation', 'moth-eaten' hair loss, and 'CYP2C9 poor metabolizers'.",
+        "Unexplained clinical abbreviation: 'Minoxidil 5% topical BID' uses medical shorthand ('BID') instead of 'twice daily'.",
+        "Notable treatment omission: does not mention spontaneous hair regrowth or watchful waiting as a valid, common approach for mild, limited patchy alopecia areata.",
+        "References: omits primary/regulatory citations for ritlecitinib, deuruxolitinib, and JAK-inhibitor boxed warnings despite covering them in detail; relies on an older 2012 BAD guideline and a generic 2023 UpToDate citation."
+      ],
+      "path": "chapters/symptom_alopecia_areata.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate and up-to-date on JAK inhibitors (baricitinib, ritlecitinib, deuruxolitinib), CYP2C9/safety warnings, and scarring/tinea capitis mimics, but overly academic with dense immunology/dermatopathology jargon, uses the medical abbreviation 'BID', and omits watchful waiting/spontaneous remission for mild patchy disease."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Non-standard structure and bloat: includes four extra sections ('Clinical Presentations and Signs', 'Clinical Assessment and Time-Critical Decisions', 'Special Populations', 'Recovery, Complications, and Follow-up') that duplicate information across 'When to See a Doctor', 'Causes', 'Medical Evaluation', and 'Treatment Options' (e.g., repeated discussion of ABCs, glucose, stroke, meningitis, CT/LP/EEG, collateral history, and older-adult triggers).",
+        "Clinician-directed phrasing in the added middle sections (e.g., 'Clinicians should stabilize...', 'necessary imaging or lumbar puncture should not cause avoidable delays in empiric therapy', 'Disposition depends on...').",
+        "Unexplained medical terms in the middle sections: 'hypoactive delirium', 'stupor', 'mass effect', 'empiric therapy', 'nonconvulsive status epilepticus', 'cerebral venous thrombosis', 'anticholinergic burden', 'hypoxemia', '4AT, or Confusion Assessment Method'."
+      ],
+      "path": "chapters/symptom_altered_mental_status.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Highly accurate and clinically thorough (covers ABCs, carbon monoxide pulse-oximetry pitfall, thiamine/glucose timing, asymptomatic bacteriuria pitfall in older adults, pregnancy/pediatric considerations, and ADA 15-15 hypoglycemia self-care), but expanded with non-standard clinician-facing sections that introduce repetition and unexplained jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: does not explain how altitude sickness presents in preverbal/young children (e.g., unusual fussiness, poor feeding, vomiting, lethargy rather than reported headache).",
+        "Minor unexplained medical terms: 'hypoxemia', 'pulmonary hypertension', and 'phosphodiesterase-5 inhibitors'.",
+        "Citation polish: ref5 is a generic 'UpToDate ... 2023' entry without authors or URL."
+      ],
+      "path": "chapters/symptom_altitude_sickness.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and medically accurate chapter aligned with 2024 Wilderness Medical Society guidelines (emphasizing descent as definitive care, HACE/HAPE red flags, safe ascent rates, and medication limits). Needs only brief pediatric symptom notes and minor jargon/citation polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Substantial unexplained ophthalmology jargon: 'esotropia', 'exotropia', 'cortical suppression', 'diplopia', 'anisometropia', 'isoametropia', 'high hyperopia or astigmatism', 'ptosis', 'corneal opacity', 'visual axis', 'slit-lamp', 'cycloplegic refraction', 'fixation preference', 'Lea symbols, HOTV, or Snellen', 'cover-uncover and alternate cover test', 'neutral-density filter', 'reverse amblyopia', 'pharmacologic penalization', 'Bangerter filter foils', and 'dichoptic therapies'.",
+        "Minor phrasing inconsistency in Self-Care: mixes imperative verbs ('Use atropine...', 'Attend follow-up...') with noun phrases ('Compliance with...', 'Ensuring consistent spectacle wear...').",
+        "Citation issue: ref3 cites 'Preferred Practice Pattern: amblyopia. AAO, 2022' with an EyeWiki URL ('https://eyewiki.aao.org/Amblyopia') rather than the AAO Preferred Practice Pattern itself; ref5 is a generic 'UpToDate ... 2023' citation."
+      ],
+      "path": "chapters/symptom_amblyopia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate pediatric ophthalmology guidance (appropriate emergency red flags like leukocoria/acute diplopia, adult caution, optical correction first, patching/atropine monitoring, and polycarbonate eye protection), but heavy in unexplained ophthalmology jargon and has an EyeWiki/PPP citation mismatch."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms for lay readers: 'hypothalamic-pituitary-ovarian axis', 'gonadal dysgenesis', 'anovulation', 'oligomenorrhea', 'DHEA-S and 17-hydroxyprogesterone', 'hyperandrogenism', 'hypoestrogenic', and 'thromboembolism'.",
+        "Citation redundancy/polish: ref5 (ASRM 2006) is superseded by ref6 (ASRM 2024) in the same bibliography; ref3 is a generic 'UpToDate ... 2023' entry without URL."
+      ],
+      "path": "chapters/symptom_amenorrhea.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, thorough, and well-structured chapter aligned with current ASRM 2024 and Endocrine Society guidance (including ectopic pregnancy and pituitary apoplexy red flags, energy-restoration priority in FHA, contraception reminder despite absent periods, and bone health). Needs only brief jargon glosses and removal of the superseded 2006 ASRM reference."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: does not explicitly address special populations such as children (e.g., concussion, seizures, toxic ingestion) or older adults (differentiating acute delirium/medication effects from progressive dementia).",
+        "Minor structural variation: adds a helpful but non-standard 'Recovery and Outlook' section after 'Self-Care and Home Management'.",
+        "Citation weakness: ref5 is a generic 'UpToDate ... 2023' entry without authors or URL, and the bibliography lacks a clinical guideline (e.g., stroke, encephalitis, or Wernicke encephalopathy guidance)."
+      ],
+      "path": "chapters/symptom_amnesia.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Very readable, patient- and caregiver-friendly chapter that accurately highlights sudden memory loss as a medical emergency, covers TGA, seizures, Wernicke-Korsakoff thiamine/glucose timing, and practical daily memory aids. Needs only brief notes on children/older adults and citation polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: does not mention anal fissures in infants and young children (a very common cause of painful bowel movements and bright-red blood in pediatrics, managed conservatively without adult topical vasodilators/surgery).",
+        "Unexplained medical terms: 'internal sphincter tone', 'hypertrophied papilla', 'stenosis', 'neutropenia', 'anoscopy or proctoscopy', 'examination under anesthesia', 'lateral internal sphincterotomy', 'fecal incontinence', and 'phosphodiesterase-5 inhibitors' (which would benefit from examples like sildenafil/tadalafil, as done in the Anal Pain chapter).",
+        "Citation polish: ref5 is a generic 'UpToDate ... 2023' entry without URL."
+      ],
+      "path": "chapters/symptom_anal_fissure.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and aligned with 2023 ASCRS guidelines (correctly distinguishes anterior postpartum fissures from lateral/multiple atypical fissures, notes sentinel tags do not preclude medical healing, and covers CCB vs. nitroglycerin/PDE5i risks and sphincterotomy incontinence risk). Needs minor jargon glosses and brief pediatric coverage."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Citation weakness: only 1 of the 7 listed references (ref7, an ASCRS patient-information webpage) is cited anywhere in the text; journal names in refs 1--6 lack italics formatting, ref2 (StatPearls 2023) lacks a URL, and several journal reviews are older (1996, 2010).",
+        "Minor unexplained terms: 'lichen sclerosus', 'anal or perianal neoplasia (extramammary Paget's disease)', 'fecal incontinence', 'anoscopy', and 'refractory cases'; 'Behavioral modification to break the itch-scratch cycle' could be phrased more concretely for patients."
+      ],
+      "path": "chapters/symptom_anal_itching.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, practical, and patient-oriented chapter covering the itch-scratch cycle, morning adhesive-tape pinworm testing, avoidance of sensitizing topical anesthetics/antihistamines, and biopsy for atypical/refractory lesions. Main gaps are under-cited references (only one inline citation) and minor jargon/formatting polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: does not explicitly mention pregnancy/postpartum (a common setting for acute painful hemorrhoids and fissures where medication and procedural choices require obstetric/breastfeeding consideration) or pediatric causes (e.g., fissures, perianal streptococcal dermatitis).",
+        "Unexplained medical jargon: 'pudendal neuralgia', 'proctitis', 'strangulated internal hemorrhoid', 'anoscopy or proctoscopy', 'endoanal ultrasound', 'sclerotherapy', 'infrared coagulation', 'fistulotomy', 'lateral internal sphincterotomy', 'hemorrhoidectomy', 'cellulitis', and 'immunomodulatory therapy'.",
+        "Citation polish: ref5 is a generic 'UpToDate ... 2023' entry without URL, ref7 lacks a publication year, and the bibliography omits the 2023 ASCRS anal fissure guideline cited in the Anal Fissure chapter."
+      ],
+      "path": "chapters/symptom_anal_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate and practical (appropriately distinguishes abscess drainage from antibiotics, covers the 48--72 hour window for thrombosed external hemorrhoids, rubber-band ligation contraindications, nitroglycerin/PDE5i risk, and warns against donut cushions or home abscess lancing). Needs minor jargon glosses, pregnancy/pediatric notes, and citation polish."
+    }
+  ]
+}

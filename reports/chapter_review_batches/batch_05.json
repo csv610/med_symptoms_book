@@ -1,0 +1,185 @@
+{
+  "batch_index": 5,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Structure/formatting: Uses dense prose paragraphs in 'When to See a Doctor', 'Treatment Options', and 'Self-Care and Home Management' instead of tiered emergency/prompt/routine bullet lists, making urgent red flags harder to scan.",
+        "Completeness & overlap: Thin chapter (46 lines) that largely duplicates 'chapters/symptom_breast_tenderness.tex', omits male breast pain/gynecomastia, fibroadenomas, and duct ectasia, and repeats similar cause lists between 'How It Develops' and 'Causes'.",
+        "Patient language: Unexplained medical terms including 'extramammary', 'costochondritis', 'supraclavicular lymph nodes', 'tomosynthesis', 'analgesics', and 'malignancy'.",
+        "References: Only 4 references, relying on older 2012 (AFP) and 2016 (ACOG) publications."
+      ],
+      "path": "chapters/symptom_breast_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate and includes important cardiac and inflammatory cancer red flags, but structurally inconsistent (prose-heavy rather than scannable), thin compared with the overlapping Breast Tenderness chapter, and contains unexplained jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Multiple unexplained clinical terms for lay readers, notably 'mastalgia', 'peau d'orange' (French term not explained as orange-peel skin), 'extramammary', 'costochondral junctions', 'duct ectasia', 'fibroadenomas', and 'tomosynthesis'.",
+        "Completeness & overlap: Omits breast tenderness/pain in men (e.g., gynecomastia, drug-induced) and adolescents; substantially overlaps with 'chapters/symptom_breast_pain.tex'.",
+        "References: Citation discrepancy and age\u2014'ref1' cites Salzman et al. 'Common breast problems' as Am Fam Physician 2019;99(7):446-453 (whereas 'symptom_breast_pain.tex' cites the same title/authors as 2012;86:343-349), and refs 2-4 are from 2004-2014."
+      ],
+      "path": "chapters/symptom_breast_tenderness.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Well-tiered red flags and solid evidence-based treatment advice (including caution on supplements and NSAIDs), weakened by unexplained medical jargon, omission of male/adolescent tenderness, duplication with Breast Pain, and a citation discrepancy."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Academic phrasing in 'How It Develops' ('keratinocyte differentiation and keratinisation') and unexplained terms such as 'subungual melanoma' (meaning nail-bed cancer), 'Raynaud phenomenon', 'KOH microscopy', 'PAS staining', 'intralesional corticosteroids', and 'vitamin D analogue'.",
+        "Completeness: Does not mention the slow nail-regrowth timeline (several months) so patients have realistic expectations for treatment response, nor common physical signs like spoon nails (koilonychia) in plain language.",
+        "Consistency: Uses British spelling ('ageing', 'discolouration', 'anaemia', 'moisturising') inconsistently relative to other US-spelled chapters; journal refs 1-2 are from 2004-2005."
+      ],
+      "path": "chapters/symptom_brittle_nails.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and safe, notably warning about subungual melanoma and high-dose biotin assay interference; needs minor plain-language simplification, mention of nail-regrowth timelines, and spelling consistency."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structure: 'Related Symptoms' puts all symptoms into a single long bullet point instead of a scannable list.",
+        "Patient language: A few unexplained clinical terms ('sputum', 'tachypnea', 'tachycardia', 'focal lung findings', 'paroxysmal', 'post-tussive vomiting', 'bronchoprovocation testing').",
+        "Completeness: Could briefly mention preventive vaccinations (influenza, COVID-19, RSV, pertussis/Tdap) and pregnancy considerations for antivirals/medications."
+      ],
+      "path": "chapters/symptom_bronchitis_acute.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate, up-to-date, and thorough with strong medication safety warnings (benzonatate, MAOIs, infant honey, pediatric aspirin/OTC cough meds); only minor formatting, jargon, and prevention polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: High density of unexplained pulmonary/medical jargon, including 'bronchial smooth muscle', 'accessory respiratory muscles', 'tachypnea', 'prolonged expiratory phase', 'eosinophilic airway inflammation', 'exhaled nitric oxide (FeNO)', 'methacholine challenge test', 'laryngoscopy', 'vagal reflex', 'microaspiration', 'antimuscarinics', 'tripod position', and 'air trapping'.",
+        "Structure: 'Related Symptoms' combines all seven findings into one bullet point.",
+        "Completeness: Lacks pediatric-specific caveats (spirometry is typically unreliable under age 5-6, spacer/mask use in young children, and age limits for ICS-formoterol).",
+        "References: 'ref1' states 'GINA, 2025' with a 2026 URL, and 'ref3' cites the older 2007 NHLBI EPR-3 guideline rather than the 2020 focused update."
+      ],
+      "path": "chapters/symptom_bronchospasm.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound and aligned with current GINA asthma guidance, including silent-chest and epinephrine warnings, but contains a heavy cluster of unexplained respiratory jargon and omits pediatric testing/treatment caveats."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Minor unexplained terms such as 'subcutaneous tissue', 'compartment syndrome', 'uremia-related platelet dysfunction', and 'PT/INR and aPTT'.",
+        "Completeness: Could briefly note pregnancy-related thrombocytopenia (e.g., gestational thrombocytopenia or preeclampsia) and common OTC/herbal supplements that worsen bruising (such as high-dose fish oil, ginkgo, or vitamin E)."
+      ],
+      "path": "chapters/symptom_bruises.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, safe chapter that appropriately dispels bruise color-dating myths and highlights abuse, compartment syndrome, and anticoagulant/NSAID cautions; only minor jargon and supplement/pregnancy additions needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Patient language: Extensive unexplained dental and neurologic jargon, including 'masticatory muscle', 'myofascial pain (masseter, temporalis, medial pterygoid)', 'incisal/occlusal facets', 'abfraction lesions', 'gingival recession', 'hypertrophied masseters', 'tongue scalloping', 'oromandibular', 'cerebellar degeneration', 'malocclusion', and 'polysomnography with electromyography'.",
+        "Completeness: Completely omits pediatric bruxism despite citing a pediatric prevalence review ('ref2'); childhood grinding is common, often self-limited, and managed differently (e.g., assessing enlarged tonsils/OSA, avoiding rigid splints that restrict jaw growth).",
+        "Structure & references: 'Related Symptoms' uses a single crowded bullet; journal references ('ref1'-'ref6') are all from 2001-2015."
+      ],
+      "path": "chapters/symptom_bruxism.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate regarding OSA screening and cautious pharmacotherapy/bite-adjustment guidance, but hindered by heavy unexplained dental jargon, omission of pediatric bruxism, and dated journal references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Patient language: Many unexplained anatomical and surgical terms, including 'lateral deviation', 'medial prominence', 'first metatarsal head', 'pes planus', 'pes cavus', 'ligamentous laxity', 'metatarsalgia', 'hallux rigidus', 'sesamoiditis', and 'osteotomy, arthrodesis, exostectomy'.",
+        "Structure: 'When to See a Doctor' lists routine symptoms first and places the bolded urgent/emergency warnings at the bottom, reversing standard clinical priority.",
+        "Completeness: Omits juvenile/adolescent bunions, pregnancy-related ligamentous laxity, and realistic surgical risks/recovery expectations (swelling, stiffness, prolonged footwear limits, recurrence).",
+        "References: Journal citations ('ref1'-'ref5') are dated (1981-2011)."
+      ],
+      "path": "chapters/symptom_bunions.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate with good diabetic foot care warnings, but uses dense unexplained orthopedic jargon, places urgent warnings below routine symptoms, omits surgical recovery/juvenile cases, and relies on older journal references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Patient language: A few unexplained clinical terms ('length-dependent', 'axonal from demyelinating patterns', 'ankle-brachial index', 'serum protein electrophoresis', 'chronic limb-threatening ischemia', 'tarsal tunnel syndrome', 'erythromelalgia', 'skin maceration').",
+        "Completeness & references: Could note fall/sedation risks of gabapentinoids in older adults and duloxetine cautions; 'ref2' cites the 2011 AAN painful diabetic neuropathy guideline rather than the 2022 AAN update."
+      ],
+      "path": "chapters/symptom_burning_feet.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Exceptionally thorough and clinically safe (covering B6 toxicity, small-fiber neuropathy, PAD elevation caution, and renal/older-adult drug cautions); needs only minor jargon glosses and an updated AAN guideline citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Minor unexplained terms including 'erythema', 'atrophy', 'white plaques', 'parafunctional habits', 'allergic contact stomatitis', 'geographic tongue', and 'oral lichen planus'.",
+        "Completeness & consistency: Could note in 'Definition' or 'How It Develops' that primary BMS predominantly affects postmenopausal women; mixes British ('oedema/oesophageal/flavourings/behavioural') and US ('sulfate') spelling; 'ref1', 'ref2', and 'ref5' are older (2002-2008) though balanced by recent sources."
+      ],
+      "path": "chapters/symptom_burning_mouth_syndrome.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and safe with appropriate >2-week oral lesion red flags and cautions against unverified supplements or numbing gels; only minor jargon explanation and UK/US spelling consistency needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Consistency: Mixes British and US spelling within the same file ('oesophagus', 'coeliac', 'anaemia', 'behavioural' vs 'Gastroesophageal', 'Celiac', 'behavioral').",
+        "Patient language: A few unexplained terms ('dyspepsia', 'manometry', 'tardive dyskinesia', 'extrapyramidal effects', 'QT interval').",
+        "Completeness: Could briefly mention CPAP/positive airway pressure therapy as a common cause of aerophagia."
+      ],
+      "path": "chapters/symptom_burping.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically up-to-date (aligned with 2023 AGA guidance) with strong prokinetic safety warnings and celiac testing advice; needs only UK/US spelling standardization and minor jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Minor unexplained terms ('erythema', 'intra-articular joint pathology', 'skin atrophy, local depigmentation').",
+        "Completeness: Could list the most common bursitis locations in plain terms (shoulder, hip, elbow, knee, heel) under 'Causes' and note greater trochanteric pain syndrome overlap.",
+        "Formatting & references: Citations are placed after periods inconsistently compared with other chapters, and 'ref5' is a 1996 review."
+      ],
+      "path": "chapters/symptom_bursitis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and safe, clearly warning against corticosteroid injection or home drainage in suspected septic bursitis; minor improvements include glossing a few terms, updating the 1996 reference, and fixing citation punctuation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language & completeness: 'Definition' classifies canker sores as 'minor, major, or herpetiform' on 'non-keratinized mucosa' without explaining what these terms mean\u2014crucially, patients should be told that 'herpetiform' does not mean herpes virus. Also leaves 'Behcet disease' unexplained.",
+        "Formatting: Citations are placed after sentence periods rather than before punctuation."
+      ],
+      "path": "chapters/symptom_canker_sores.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very safe and practical, with strong warnings against aspirin burns, pediatric salicylates/benzocaine, and persistent >3-week ulcers; minor polish needed to explain 'minor/major/herpetiform' and fix citation placement."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: Several unexplained clinical terms, notably 'thenar' (fleshy base of the thumb), 'paresthesias', 'radial half', 'tenosynovitis', 'amyloidosis', 'acromegaly', 'Tinel sign or Phalen maneuver', and 'open or endoscopic'.",
+        "Completeness & references: Could explicitly note that delaying surgery once thenar muscle wasting develops risks incomplete nerve recovery; cites the 2016 AAOS clinical practice guideline ('ref5') alongside the 2024 summary ('ref7') rather than the 2024 CPG."
+      ],
+      "path": "chapters/symptom_carpal_tunnel_syndrome.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically sound and balanced on conservative versus surgical care and steroid injection limits; minor polish would clarify terms like 'thenar' and 'Tinel/Phalen' and note the risk of delayed surgery with muscle wasting."
+    }
+  ]
+}

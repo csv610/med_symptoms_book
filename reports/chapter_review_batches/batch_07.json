@@ -1,0 +1,169 @@
+{
+  "batch_index": 7,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several clinical terms lack brief plain-language glosses for general readers (e.g., \"venous hypertension\", \"osteomyelitis\", \"exudate\", \"purulent drainage\", \"eschar\", \"pathergy\", \"total contact casting\", and \"ankle-brachial pressure index\").",
+        "\"Prompt medical assessment\" for any new foot ulcer in a person with diabetes could more explicitly advise urgent/same-day or within-24-hour specialist foot assessment given rapid limb-threat risk."
+      ],
+      "path": "chapters/symptom_chronic_wounds.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate and thorough chapter covering vascular assessment before compression, osteomyelitis workup, debridement contraindications (ischemic dry eschar, pyoderma gangrenosum pathergy), and evidence-based wound care, with minor unexplained clinical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several medical terms are not glossed in plain language for patients (e.g., \"preputial adhesions\", \"smegma\", \"dermatoses\", \"neuropathic-pain\", \"biofeedback\", \"systemic absorption\").",
+        "Special populations could briefly note postpartum/lactation hypoestrogenism or perineal birth trauma under Causes/Evaluation (childbirth trauma is listed, but hormonal postpartum dryness/atrophy is not), as well as pediatric labial/clitoral adhesions if relevant."
+      ],
+      "path": "chapters/symptom_clitoral_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, sensitive, and well-structured chapter that clearly distinguishes clitorodynia from vulvodynia, flags clitoral priapism as an emergency, and gives safe precautions for topical estrogen and lidocaine."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Seriously thin (43 lines) and contains generic boilerplate in \"Related Symptoms\" (\"changes in normal organ function\", \"neurologic symptoms when a serious cause is present\") and \"Medical Evaluation\" (\"the organ systems suggested by the symptom\") instead of urinary-specific symptoms (dysuria, urgency, frequency, suprapubic/flank pain, foamy urine, urethral/vaginal discharge) and exam findings (costovertebral angle or suprapubic tenderness).",
+        "Omits key clinical and special-population nuances: asymptomatic bacteriuria in older adults or catheterized patients (where cloudy or malodorous urine alone is not an indication for antibiotics), pediatric UTI presentation (nonspecific fever, irritability, vomiting), and benign dietary/alkaline urine causes or chyluria.",
+        "Unexplained terms for patients (\"dysuria\", \"proteinuria\", \"phosphate crystals\") and brief, non-specific \"Treatment Options\" and \"Self-Care\" sections.",
+        "Weak citation depth (only 3 references, missing a major pediatric or urological/stone guideline and using older 2011 IDSA cystitis citation)."
+      ],
+      "path": "chapters/symptom_cloudy_urine.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Medically sound on core principles (cloudy urine is not proof of infection; avoid leftover antibiotics), but seriously incomplete and templated, with generic boilerplate in Related Symptoms and Medical Evaluation, missing special-population guidance (older adults/asymptomatic bacteriuria, pediatrics), and only 3 references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing pediatric context, particularly distinguishing benign milk residue (easily wiped away) from oral thrush in infants.",
+        "Several medical terms lack plain-language glosses for patients: \"dorsal tongue\", \"papillae desquamation\", \"erythema\", \"indurated\", \"dysphagia\" (used in \"When to See a Doctor\" without definition), and \"empirically\".",
+        "Minor structural gap: leukoplakia, oral hairy leukoplakia, and lichen planus appear in \"Related Symptoms\" or \"Medical Evaluation\" but are not listed in \"Causes\" (and geographic tongue is omitted as a benign differential)."
+      ],
+      "path": "chapters/symptom_coated_tongue.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and practical chapter that clearly distinguishes benign reversible tongue coating from persistent non-scrapable patches requiring biopsy, with minor jargon and a missing pediatric milk-coating vs thrush note."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several anatomical and diagnostic terms could use brief patient-friendly glosses (e.g., \"sacrococcygeal joint\", \"hypermobility\", \"hypomobility\", \"subluxation\", \"coccygeal spicule\", \"chordoma\", \"osteomyelitis\", \"piriformis\")."
+      ],
+      "path": "chapters/symptom_coccydynia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-balanced chapter with appropriate cauda equina, infection, and tumor red flags, conservative first-line management, and safe NSAID/heat precautions; only minor jargon needs glossing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few clinical terms would benefit from plain-language glosses for lay readers (e.g., \"visuospatial skills\", \"executive function\", \"subdural hematoma\", \"normal pressure hydrocephalus\", \"hepatic encephalopathy\", \"cholinesterase inhibitors\").",
+        "Causes and evaluation focus heavily on older-adult/neurodegenerative and systemic causes; could briefly note younger-adult contributors such as post-infectious/post-viral cognitive symptoms, migraine, or ADHD-related concentration complaints.",
+        "Minor LaTeX source formatting inconsistencies (extra leading spaces before a few `\\item` lines in Medical Evaluation)."
+      ],
+      "path": "chapters/symptom_cognitive_deficits.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Thorough, accurate, and practical chapter covering delirium red flags, reversible causes, medication cautions, and home safety; minor jargon glosses and brief younger-adult context would polish it further."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Contains several technical terms without plain-language explanations for patients (e.g., \"vasoconstriction\", \"ischemia\", \"cryoglobulinemia\", \"thromboangiitis obliterans\", \"nailfold capillaroscopy\", \"dihydropyridine calcium-channel blocker\", \"endothelin-receptor antagonists\", \"teratogenic\", \"vasospastic\")."
+      ],
+      "path": "chapters/symptom_cold_hands_and_feet.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate and up-to-date chapter distinguishing primary and secondary Raynaud phenomenon, flagging acute limb ischemia, and noting critical drug safety warnings (nitrate + PDE-5 inhibitor hypotension, ERA teratogenicity), with minor unexplained medical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor UK/US spelling inconsistency (\"anaemia\" and \"goitre\" alongside \"individualized\").",
+        "Minor unexplained jargon (\"vasomotor symptoms\", \"ergot derivatives\")."
+      ],
+      "path": "chapters/symptom_cold_intolerance.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, accurate, and patient-friendly chapter covering hypothyroidism, hypothermia/myxedema emergencies, anemia, PAD, eating disorders, and safe medication guidance, with only minor spelling inconsistency and jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [],
+      "path": "chapters/symptom_cold_sores.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Accurate, clear, and comprehensive chapter with strong emergency and urgent guidance for neonatal HSV exposure, ocular herpes, and eczema herpeticum, plus appropriate cautions against topical steroids and pediatric aspirin."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Typo in reference 3 title: \"Management of infantile coli.\" instead of \"Management of infantile colic.\"",
+        "Minor terms could use a brief parent-friendly gloss (\"hair tourniquet\", \"intussusception\", \"flatus\", \"antispasmodic\")."
+      ],
+      "path": "chapters/symptom_colic_infantile.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Excellent, evidence-based pediatric chapter with strong red flags, safe-sleep and shaken-baby prevention guidance, and warnings against unsafe colic remedies; contains a minor bibliography typo (\"infantile coli\") and a few unglossed medical terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several pathophysiology, diagnostic, and treatment terms are overly technical for lay readers without glosses (e.g., \"ascending reticular activating system\", \"hypoxic-ischemic encephalopathy\", \"hyperosmolar hyperglycemic state\", \"uremia\", \"post-ictal state\", \"herniation\", \"nonconvulsive status epilepticus\", \"empiric antimicrobials\").",
+        "Could briefly note pediatric-specific causes (e.g., accidental ingestion/poisoning, new-onset DKA, abusive head trauma) and pregnancy-related emergencies (eclampsia)."
+      ],
+      "path": "chapters/symptom_coma.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate emergency chapter with safe bystander first-aid instructions (CPR/AED, naloxone, recovery position, aspiration precautions) and thorough hospital workup, though parts use unglossed technical terminology and omit brief pediatric/pregnancy notes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Uses a non-standard section heading (\"Associated Conditions and Contributors\" instead of \"Causes\").",
+        "Some technical terms lack brief plain-language explanations (\"cortico-striato-thalamo-cortical circuits\", \"stereotypies\", \"excoriation disorder\", \"QTc prolongation\", \"ablative neurosurgery\")."
+      ],
+      "path": "chapters/symptom_compulsions_ocd.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically thorough and nuanced chapter covering suicide/self-harm triage, ERP and HRT, SSRI/clomipramine precautions, and balanced pediatric PANS/PANDAS guidance, with a non-standard section heading and minor technical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Reference 1 cites the 2017 Berlin Consensus Statement (McCrory et al.) rather than the newer 2022/2023 Amsterdam Consensus Statement, although the chapter text already reflects current 2023+ guidance (1--2 days relative rest, gradual return).",
+        "Minor plain-language glosses would help for \"neurometabolic\", \"vestibular\", \"cervical\", and \"anticoagulants or antiplatelet medicines\" (e.g., blood thinners)."
+      ],
+      "path": "chapters/symptom_concussion.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Accurate, current, and patient-friendly chapter reflecting modern concussion management (short relative rest, gradual return, pediatric and anticoagulant red flags, avoiding NSAIDs/aspirin initially); only minor citation currency and jargon polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [],
+      "path": "chapters/symptom_confusion.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Accurate, well-structured, and practical chapter distinguishing acute delirium from chronic cognitive decline, emphasizing non-pharmacologic management, aspiration safety before oral hypoglycemia treatment, and clear emergency warning signs."
+    }
+  ]
+}

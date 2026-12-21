@@ -1,0 +1,176 @@
+{
+  "batch_index": 3,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Heavy unexplained neuroanatomy and clinical jargon for patients in Definition, How It Develops, Causes, and Related Symptoms (e.g., 'afferent/efferent pathways', 'cortico-ponto-cerebellar', 'Purkinje cell', 'deep cerebellar nuclei', 'dorsal-column--medial-lemniscus system', 'dysmetria', 'dysdiadochokinesia', 'hypotonia', 'nystagmus', 'KCNA1/CACNA1A', 'anti-Yo/Hu/Tr').",
+        "Emergency red flags use unexplained medical terms ('diplopia', 'nuchal rigidity') instead of plain language ('double vision', 'neck stiffness'), which may hinder urgent self-triage.",
+        "Minor completeness note: briefly contrasting vestibular/inner-ear causes of unsteadiness vs. true cerebellar or sensory ataxia would help patients understand why vertigo is listed under Related Symptoms."
+      ],
+      "path": "chapters/symptom_ataxia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate and comprehensive coverage of acute, subacute, chronic, and episodic ataxia (including posterior-circulation stroke CT limitations, immediate parenteral thiamine for Wernicke encephalopathy, pediatric emergencies, and omaveloxolone), but written at a specialist textbook level with dense unexplained jargon, including in emergency red flags."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few medical terms lack plain-language explanations for patients (e.g., 'myocardial ischemia', 'coronary vasospasm', 'microvascular angina', 'pleural decompression', 'costochondritis').",
+        "Structure differs slightly from standard chapters: Treatment Options and Self-Care and Home Management are written as dense single paragraphs rather than scannable bullet lists.",
+        "Only 3 references are cited, and citation placement is inconsistent with other chapters (placed immediately after periods without spacing)."
+      ],
+      "path": "chapters/symptom_atypical_chest_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, high-yield chapter that appropriately warns against using 'atypical' to dismiss cardiac risk, highlights women/older adults/diabetes, and includes critical medication safety advice (avoiding non-aspirin NSAIDs and antithrombotics until dissection/bleeding are excluded). Minor polish needed for jargon glosses, bullet formatting, and reference depth."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few clinical terms lack brief plain-language explanations ('cauda equina', 'axial spondyloarthritis', 'radiculopathy', 'gastroprotection').",
+        "Self-Care and Home Management repeats the emergency cauda equina, abdominal/vascular, and fever red flags almost verbatim from When to See a Doctor.",
+        "While properly scoped to adults, adding a brief cross-reference to the pregnancy back-pain chapter and noting that back pain in children/adolescents warrants earlier evaluation would improve completeness."
+      ],
+      "path": "chapters/symptom_back_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Evidence-based and safe adult back pain chapter aligned with NICE NG59, ACR, and WHO 2023 guidance (avoiding routine early imaging, staying active, noting limited efficacy of paracetamol alone, and clear cauda equina and vascular red flags). Minor issues are red-flag repetition in Self-Care and a few unglossed terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Does not explicitly list preeclampsia/HELLP warning signs (e.g., upper back or right-upper-abdominal pain accompanied by severe headache, visual changes, or high blood pressure) among obstetric red flags.",
+        "A few unexplained terms for lay readers ('costovertebral angle', 'sacroiliac dysfunction', 'cauda equina', 'placental abruption').",
+        "When to See a Doctor, Treatment Options, and Self-Care and Home Management are formatted as single paragraphs rather than bullet lists, reducing emergency scannability; references rely solely on 4 ACOG/FDA guidance pages without peer-reviewed clinical reviews."
+      ],
+      "path": "chapters/symptom_back_pain_during_pregnancy.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and practical pregnancy chapter covering cauda equina, preterm labor, pyelonephritis, ACOG diagnostic imaging guidance, FDA 20-week NSAID precautions, side-sleeping, and exercise stop signs. Minor improvements would add preeclampsia/HELLP red flags, bulleted emergency formatting, and brief jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor unexplained dental/medical terms ('debridement', 'dental caries', 'mucosa', 'tonsilloliths' in Medical Evaluation).",
+        "In children, foul-smelling breath with unilateral foul nasal discharge is a classic presentation of a retained nasal foreign body; noting this pediatric nuance alongside chronic nasal discharge would strengthen completeness.",
+        "Brief mention of subjective halitosis (concern about bad breath without objective odor) could help patients whose exams are normal."
+      ],
+      "path": "chapters/symptom_bad_breath.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, accurate, and well-structured chapter covering oral vs. extra-oral causes, diabetic ketoacidosis and deep-neck infection red flags, chlorhexidine side effects, and alcohol-free oral care. Only minor jargon glosses and a pediatric nasal foreign body note are needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained terms ('dysgeusia', 'xerostomia', 'dental caries', 'amalgam fillings', 'tongue dorsum').",
+        "Formatting polish: bad_taste_in_the_mouth:ref1 includes a raw URL rather than wrapping it in \\\\url{...}."
+      ],
+      "path": "chapters/symptom_bad_taste_in_the_mouth.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and thorough chapter covering taste/olfactory interplay (including COVID-19), medication culprits, stroke and oral-cancer red flags, and appropriate warnings against independent drug cessation or unnecessary high-dose zinc (copper deficiency risk). Only minor jargon and LaTeX URL formatting polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Missing SGLT2 inhibitors as a common modern medication cause of recurrent candidal balanitis.",
+        "Lacks explicit pediatric guidance: balanitis/balanoposthitis is common in young boys with physiological non-retractile foreskin, where parents must be explicitly warned never to force retraction during cleaning.",
+        "Cluster of unexplained dermatologic and urologic terms in Causes and Related Symptoms ('erythema', 'purulent', 'meatal stenosis', 'lichen planus', 'Zoon's (plasma cell) balanitis', 'erythroplasia of Queyrat', 'circinate balanitis', 'glycemic control')."
+      ],
+      "path": "chapters/symptom_balanitis.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound on paraphimosis and urinary obstruction emergencies, diabetes screening, steroid-on-infection precautions, STI partner care, and biopsy for persistent lesions, but omits SGLT2 inhibitors and pediatric physiological phimosis guidance while leaving multiple specialist dermatology terms unglossed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor unexplained terms in Causes ('ADH' in 'insufficient nocturnal ADH secretion', and 'polydipsia and polyuria' where plain equivalents appear only in a later section).",
+        "The chapter is scoped strictly to children aged 5 and older; adding a brief sentence noting that adult-onset bedwetting has different underlying causes and requires prompt medical assessment would help adult readers."
+      ],
+      "path": "chapters/symptom_bedwetting.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Excellent, empathetic, guideline-aligned pediatric chapter (NICE CG111/Lancet 2020) with clear red flags for type 1 diabetes/DKA and neurogenic causes, strong desmopressin safety instructions (fluid restriction, pausing during vomiting/diarrhea), and anti-shaming guidance. Only minor jargon glosses and an adult-onset note would improve it."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several anatomical, pharmacologic, and surgical terms lack plain-language glosses ('tunica albuginea of the corpora cavernosa', 'corporal rupture', 'plication', 'PDE5 inhibitors', 'microvascular trauma', 'hinge-effect instability').",
+        "Cites the 2015 AUA Peyronie's guideline (ref1) alongside the 2026 EAU guideline (ref5); updating or confirming the latest AUA guideline status would polish references."
+      ],
+      "path": "chapters/symptom_bent_penis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and well-structured chapter clearly distinguishing penile fracture emergencies, congenital vs. acquired curvature, active vs. stable phases, evidence-based vs. unproven therapies (vitamin E/tamoxifen), and surgical trade-offs. Main polish needed is simplifying anatomical and surgical terminology for patients."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Trivial reference polish: binge_eating:ref5 links to an APA URL containing 'Under-Copyediting.pdf'; also 'negative affect' in Causes could be lightly glossed (e.g., 'distressing emotions')."
+      ],
+      "path": "chapters/symptom_binge_eating.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Exemplary, non-stigmatizing, evidence-based chapter aligned with APA 2023 and NICE NG69 guidelines. Distinguishes crisis support from emergency care, emphasizes BED occurs at any body size, warns against dieting triggers, and accurately details lisdexamfetamine contraindications and bupropion seizure risk in purging."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "A few specialist eye-trauma terms lack brief plain-language explanations ('retrobulbar hemorrhage', 'orbital compartment syndrome', 'traumatic iritis', 'subgaleal hematoma', 'anterior chamber')."
+      ],
+      "path": "chapters/symptom_black_eye.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very strong, clinically accurate chapter covering globe/orbital emergencies, basilar skull fracture/CSF leak signs, infraorbital numbness, non-accidental trauma screening, cellulitis mimics, rigid eye-shield protection, and practical self-care (avoiding aspirin/NSAIDs early, avoiding nose-blowing, and avoiding raw meat). Minor jargon polish only."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several gynecologic terms lack brief plain-language explanations ('cervical ectropion (ectopy)', 'submucosal fibroids', 'adnexal masses', 'colposcopy', 'hysteroscopy', 'cervical friability', 'genitourinary syndrome of menopause').",
+        "Minor editorial and citation polish: mixes UK and US spellings ('visualise/oestrogen/colour' vs. 'etiology/gonorrhea'), and ref6 points to the generic RCOG homepage rather than a specific guidance page."
+      ],
+      "path": "chapters/symptom_bleeding_after_vaginal_sex.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Thorough and medically accurate chapter with clear pregnancy/ectopic and hemorrhage red flags, important clarification that cervical screening is not a diagnostic test for symptomatic bleeding, appropriate vaginal estrogen cautions, and practical lubricant/condom guidance. Minor jargon, spelling consistency, and URL polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several gynecologic and diagnostic terms lack plain-language glosses ('adenomyosis', 'cervical ectropion', 'dysplasia', 'endometrial hyperplasia', 'anovulatory cycles', 'hysteroscopy', 'colposcopy')."
+      ],
+      "path": "chapters/symptom_bleeding_between_periods.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-structured and accurate chapter covering hormonal, structural, infectious, pregnancy, and malignant causes, clear postmenopausal and ectopic pregnancy warnings, age/risk-based endometrial sampling criteria, and appropriate NSAID/pregnancy cautions. Only minor jargon glosses are needed for lay readers."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several obstetric terms could use brief plain-language explanations ('subchorionic hematoma', 'placenta accreta spectrum', 'cervical insufficiency', 'cardiotocography', 'cervical cerclage', 'effacement', 'chorionic membrane').",
+        "Formatting polish: bleeding_during_pregnancy:ref5 and ref6 use bare URLs instead of \\\\url{...}."
+      ],
+      "path": "chapters/symptom_bleeding_during_pregnancy.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically exemplary chapter covering trimester-specific causes, clear emergency triage, Rh-negative precautions, explicit contraindication of digital cervical exam before ultrasound excludes placenta/vasa previa, evidence-based miscarriage management (noting routine bed rest lacks benefit), and safe self-care. Minor jargon and URL formatting polish only."
+    }
+  ]
+}

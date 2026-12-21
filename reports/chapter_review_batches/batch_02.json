@@ -1,0 +1,196 @@
+{
+  "batch_index": 2,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing pediatric considerations, such as how anaphylaxis may present in infants/young children and weight-based adrenaline auto-injector dosing.",
+        "Missing mention that certain medications (such as beta-blockers or ACE inhibitors) and cardiovascular comorbidities can worsen reactions or blunt the response to adrenaline.",
+        "Minor regional inconsistency: specifies India's emergency number (112), whereas other chapters in the book reference US emergency numbers (e.g., 988) or generic local emergency services.",
+        "Reference `anaphylaxis:ascia-position` lists 'Updated 2026'; verify publication/update year formatting."
+      ],
+      "path": "chapters/symptom_anaphylaxis.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clinically accurate, up-to-date, and very patient-friendly chapter covering adrenaline first-line use, positioning, biphasic reactions, and 2023 practice parameter steroid guidance. Only minor gaps in pediatric/medication-interaction nuances and regional emergency number consistency."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing pediatric causes (e.g., excessive cow's milk intake in toddlers) and parasitic/hookworm infection as a major cause of iron-deficiency anemia in some regions.",
+        "A few technical terms in Causes and Medical Evaluation (e.g., LDH, myelodysplasia, hereditary spherocytosis, transferrin saturation) lack plain-language glosses.",
+        "Duplicate citation: `anemia:ref5` (AGA webpage) and `anemia:ref8` (AGA 2020 guideline DOI) cite the same guidance; `anemia:ref10` cites 'KDIGO 2026' and `anemia:ref3` is from 2013."
+      ],
+      "path": "chapters/symptom_anemia.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Strong, medically accurate, and accessible chapter that clearly separates causes, evaluation (including GI endoscopy in men and postmenopausal women), and safe treatment. Needs only minor jargon glossing, brief pediatric/parasitic cause coverage, and reference deduplication."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits special populations: children/adolescents (e.g., ADHD, DMDD, trauma/bullying, and youth suicidality monitoring on antidepressants), older adults (dementia-related agitation, delirium), and perinatal/postpartum mood changes.",
+        "Cluster of unexplained clinical/neuroanatomical jargon: 'focal neurologic signs', 'orbitofrontal cortex', 'temporal lobe', 'tachycardia', 'anhedonia', 'hyperthyroidism', 'hypoglycemia', 'delirium', and 'mania'.",
+        "Mentions threats of violence and self-harm without pointing to crisis helplines or domestic/intimate partner violence support resources.",
+        "References are mostly dated (2008--2017, citing DSM-5 2013 rather than DSM-5-TR) with only one recent NHS webpage."
+      ],
+      "path": "chapters/symptom_anger.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound overview of psychiatric, medical, neurologic, and substance-related anger with good safety caveats, but misses pediatric, older-adult, and perinatal contexts, relies on unglossed clinical jargon, and has dated references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits how anhedonia and depression present in children/adolescents (e.g., irritability, school decline) and older adults (vascular depression, early dementia overlap).",
+        "Several clinical terms are not glossed for patients: 'schizoaffective disorder', 'hypomanic', 'dopamine depletion', 'emotional blunting', 'negative symptoms', 'PHQ-9', and 'Snaith-Hamilton Pleasure Scale'.",
+        "Minor repetition: behavioural activation is described separately in two bullets in Treatment Options and again in Self-Care; minor UK/US spelling inconsistency ('behavioural'/'prioritise').",
+        "Reference `anhedonia:ref5` is a generic 'UpToDate 2023' citation without author or URL, and '988' is US-specific compared with other chapters."
+      ],
+      "path": "chapters/symptom_anhedonia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, safe, and nuanced chapter covering psychiatric and medical causes, bipolar screening before antidepressants, bupropion contraindications, and perimenopause caveats. Minor improvements needed in jargon glossing, age-group coverage, repetition, and citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Structural issue: the Related Symptoms section lists medical complications and diagnoses (cellulitis, lymphangitis, abscess, tenosynovitis, septic arthritis, osteomyelitis, sepsis, tetanus, rabies, blood-borne viruses) rather than patient-experienced symptoms (pain, swelling, warmth, pus, fever, numbness).",
+        "Dense cluster of unexplained medical jargon: 'purulent drainage', 'erythema', 'Pasteurella', 'anaerobes', 'tenosynovitis', 'osteomyelitis', 'asplenic', 'neurovascular', 'radiopaque foreign body', and 'debridement'.",
+        "Does not clarify scope against venomous bites (e.g., snakebites, where prolonged wound washing/manipulation can be inappropriate) and omits the high risk of head, neck, and face bites in young children."
+      ],
+      "path": "chapters/symptom_animal_bites.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate on high-risk bites (cat, human, hand, immunocompromised), rabies/tetanus PEP, and wound closure, but misplaces complications under Related Symptoms, uses heavy unexplained infectious-disease/surgical jargon, and omits pediatric head/neck risk and venomous-bite scope clarification."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Heavy unexplained anatomical and orthopedic jargon beginning in the Definition ('medial and lateral malleoli', 'talocrural joint') and continuing through Causes/Evaluation ('syndesmotic', 'bimalleolar/trimalleolar', 'peroneal subluxation', 'osteochondral lesion', 'pseudogout', 'Thompson test', 'fifth metatarsal', 'navicular', 'diastasis', 'synovial fluid analysis').",
+        "Omits pediatric growth-plate (Salter-Harris) injuries in children/adolescents with open physes (despite mentioning tarsal coalition) and omits diabetic neuropathy/Charcot joint as a cause of a hot, swollen ankle.",
+        "Includes a generic 'UpToDate 2023' citation without author or URL (`ankle_pain:ref5`)."
+      ],
+      "path": "chapters/symptom_ankle_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate trauma red flags, Ottawa Ankle Rules application, and functional rehabilitation advice, with good NSAID safety caveats. Weakened by dense unexplained anatomical/orthopedic jargon and omission of pediatric growth-plate fractures and diabetic Charcot arthropathy."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural bloat: the 'Important:' paragraph at the end of Related Symptoms repeats the Medical Evaluation and Treatment Options sections (GAD-7, medical/substance mimics, CBT, SSRIs/SNRIs, benzodiazepine cautions, urgent psychiatric care).",
+        "Omits perinatal/postpartum anxiety and pediatric/adolescent anxiety presentations (e.g., school refusal, somatic stomachaches, selective mutism).",
+        "A few unglossed medical terms: 'autonomic', 'ischemia', 'pulmonary embolism', 'catastrophizing', 'hypervigilance', and 'serotonin syndrome'.",
+        "Includes an older 2010 APA panic disorder guideline (`anxiety:ref5`) alongside newer NICE and NIMH sources."
+      ],
+      "path": "chapters/symptom_anxiety.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and comprehensive on medical/cardiopulmonary mimics, suicide red flags, antidepressant precautions, and benzodiazepine/withdrawal risks. Needs removal of the redundant 'Important:' summary in Related Symptoms, brief perinatal/pediatric coverage, and minor jargon glossing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "High density of unexplained neurological and psychiatric jargon: 'abulia', 'flat affect', 'psychomotor retardation', 'anhedonia', 'basal ganglia', 'progressive supranuclear palsy', 'D2 blockade', 'emotional blunting', 'AES', 'LARS', 'MoCA', 'MMSE', and 'cognitive rehabilitation'.",
+        "Limited practical guidance for family members and caregivers, who typically manage routines and gentle prompting when severe apathy impairs self-initiation.",
+        "Omits systemic chronic medical conditions (e.g., heart failure, advanced cancer, COPD) and younger-adult/adolescent presentations (e.g., prodromal psychosis, substance-related amotivation).",
+        "Includes a generic 'UpToDate 2023' citation without author or URL (`apathy:ref5`)."
+      ],
+      "path": "chapters/symptom_apathy.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound distinction between apathy and depression with appropriate cautions on antidepressants, testosterone, and off-label stimulants, but overly technical for lay readers and light on caregiver guidance and non-neurodegenerative/younger-adult contexts."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained medical jargon: lists 'Broca, Wernicke, global, and conduction aphasia' without explaining how they differ, and uses 'ictal', 'post-ictal Todd paresis', 'hemisensory loss', 'hepatic or uremic encephalopathy', 'reperfusion treatment', and 'mass effect' without plain-language glosses.",
+        "Omits acquired childhood aphasia (e.g., pediatric stroke, encephalitis, epileptic aphasia) and distinction from developmental speech delay.",
+        "Minor duplication in references: cites both 2015 (`aphasia:ref4`) and 2025 (`aphasia:ref6`) NIDCD aphasia pages and generic 'UpToDate 2023' (`aphasia:ref5`), while missing a primary acute stroke guideline."
+      ],
+      "path": "chapters/symptom_aphasia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Excellent acute stroke safety (emergency evaluation, last-known-well time, avoiding aspirin/oral intake before imaging and swallow screening). Needs plain-language glossing of neurological/aphasia subtypes, brief pediatric context, and cleaner references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Overly dense medical jargon and specialist-level guideline prose unsuitable for patients: 'retrognathia', 'micrognathia', 'macroglossia', 'adenotonsillar hypertrophy', 'Cheyne-Stokes respiration', 'hypersomnolence', 'nocturia', 'apnea-hypopnea index', 'nocturnal oxygen nadir', 'uvulopalatopharyngoplasty', 'NYHA class II--IV', and 'LVEF <= 45%'.",
+        "The adaptive servo-ventilation (ASV) paragraph in Treatment Options reads like a clinician regulatory memo rather than patient-oriented guidance.",
+        "Omits pregnancy-associated obstructive sleep apnea (and its link to gestational hypertension) and perioperative anesthesia precautions for OSA.",
+        "Includes a generic 'UpToDate 2023' citation (`apnea_general:ref5`) and an access date of December 13, 2026 (`apnea_general:ref8`)."
+      ],
+      "path": "chapters/symptom_apnea_general.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate and up-to-date across adult OSA, central sleep apnea (2025 AASM guideline nuances), and neonatal/infant apnea safety, but heavily burdened by unexplained clinical jargon and specialist-level phrasing in treatment details."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits childhood apraxia of speech and developmental dyspraxia (developmental coordination disorder), which are major reasons patients/parents look up apraxia, and gives minimal explanation of gait apraxia (e.g., normal pressure hydrocephalus).",
+        "Heavy cluster of unexplained neurological jargon: 'hemispatial neglect', 'hemiparesis', 'superior parietal lobule', 'supramarginal gyrus', 'supplementary motor area', 'corticobasal degeneration', 'diffuse axonal injury', 'gliomas', 'agraphia', 'alexia', 'ideomotor/ideational/limb-kinetic apraxia', 'alien limb phenomenon', and 'transitive and intransitive gesture pantomime'.",
+        "Clinician-facing phrasing in Related Symptoms ('Important: Limb apraxia is often overlooked during bedside examination...').",
+        "Includes a generic 'UpToDate 2023' citation (`apraxia:ref5`)."
+      ],
+      "path": "chapters/symptom_apraxia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate on adult acquired apraxia, stroke red flags, and home/safety adaptations, but omits childhood apraxia of speech/developmental dyspraxia, retains bedside-exam clinician phrasing, and uses dense unexplained neuroanatomical terminology."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits pediatric causes\u2014most notably nursemaid's elbow (radial head subluxation) in young children and pediatric fractures/non-accidental injury.",
+        "Omits notable adult differentials: herpes zoster (shingles, which can cause severe burning arm pain before rash appears), polymyalgia rheumatica, Pancoast/bone malignancy, and acute compartment syndrome.",
+        "Unexplained medical terms in How It Develops and Causes: 'nociceptive', 'neuropathic', 'cervical radiculopathy', 'foraminal stenosis', 'olecranon', and 'subacromial'.",
+        "Includes a generic 'UpToDate 2023' citation without author or URL (`arm_pain:ref5`)."
+      ],
+      "path": "chapters/symptom_arm_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong cardiac, vascular, and neurologic red-flag triage and safe musculoskeletal self-care guidance, but omits pediatric causes (e.g., nursemaid's elbow), shingles, polymyalgia rheumatica, and compartment syndrome, and leaves several anatomical/pain terms unglossed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained medical jargon: 'portal hypertension', 'early satiety', 'nephrotic syndrome', 'peritoneal carcinomatosis', 'chylous ascites', 'myxedema', 'serositis', 'hepatomegaly or splenomegaly', 'paracentesis', 'SAAG', 'hyponatremia', 'hepatic encephalopathy', and 'irreducible'.",
+        "Limited discussion of malignant ascites management (e.g., repeated paracentesis or tunneled indwelling peritoneal catheters when diuretics are ineffective) and omits gynecologic-specific causes (such as ovarian cancer or ovarian hyperstimulation syndrome) and pediatric/pregnancy considerations.",
+        "References focus exclusively on cirrhosis/hepatology guidelines; lacks a reference covering non-cirrhotic or malignant ascites."
+      ],
+      "path": "chapters/symptom_ascites.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and well aligned with AASLD 2021 ascites/SBP guidance, including albumin with >5 L paracentesis and NSAID avoidance. Needs plain-language definitions for hepatology terms and broader coverage of malignant, gynecologic, and pediatric ascites."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained jargon: 'negative myoclonus', 'sustained dorsiflexion', 'bilaterally asynchronous', 'uremia', 'hypercapnia', 'hypoxemia', 'hyponatremia', 'spider angiomata', 'meningoencephalitis', 'coagulopathy', and 'parenteral thiamine'; also does not explain how lactulose works in plain language.",
+        "Somewhat clinician-oriented phrasing ('elicited at the ankle (dorsiflexion)').",
+        "Omits older-adult polypharmacy/CKD-related medication causes (e.g., gabapentin, pregabalin, or cefepime accumulation) and pediatric causes (e.g., acute liver failure, inherited metabolic disorders).",
+        "Includes a generic 'UpToDate 2023' citation (`asterixis:ref5`) and 'Updated 2026' StatPearls date (`asterixis:ref7`)."
+      ],
+      "path": "chapters/symptom_asterixis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically accurate and appropriately avoids outdated protein restriction while noting ammonia's diagnostic limits and cautious oxygen titration in hypercapnia. Weakened by dense unexplained medical jargon and omission of CKD drug-accumulation (e.g., gabapentinoids) and pediatric contexts."
+    }
+  ]
+}
