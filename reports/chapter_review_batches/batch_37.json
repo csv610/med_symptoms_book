@@ -1,0 +1,93 @@
+{
+  "batch_index": 37,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical accuracy / misleading ranking: Claims \"Oral thrush (candidiasis) \u2014 most common\" in Causes, whereas benign coated tongue from trapped debris/keratin/bacteria is at least as common in the general population.",
+        "Terminology inconsistency: Lists \"Oral hairy white patch (EBV, HIV-associated)\" in Causes but \"oral hairy leukoplakia\" in Medical Evaluation and Treatment Options.",
+        "Missing red flags & causes: When to See a Doctor lacks a clear persistence threshold (e.g., >2 weeks) and neck lump/unexplained weight loss red flags; Causes omits frictional keratosis/denture irritation, oral squamous cell carcinoma as an explicit differential, and secondary syphilis.",
+        "Special populations: Does not address thrush in breastfeeding infants/parents or denture wearers.",
+        "Related Symptoms & structure: Lists \"Oral thrush\" (a diagnosis/cause) under Related Symptoms; When to See a Doctor has \"See your doctor if:\" followed by a single imperative bullet (\"Seek assessment...\").",
+        "Patient-oriented language: Heavy unexplained medical jargon (\"dorsal surface\", \"epithelial abnormalities\", \"reticular white striae\", \"erythematous base\", \"KOH wet mount\", \"pseudohyphae and budding yeast\", \"dysplasia risk\", \"tongue dorsum\", \"mucosa\", \"oral flora\")."
+      ],
+      "path": "chapters/symptom_white_tongue.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically sound core differentiation between scrapable thrush and adherent white patches, but marred by heavy unexplained jargon, an editing inconsistency (\"Oral hairy white patch\" vs \"oral hairy leukoplakia\"), overstated frequency of candidiasis, and missing oral cancer/denture/infant details."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Confusing terminology: Definition equates \"pinworms (threadworms)\", but Causes separately lists \"Threadworms (Strongyloides stercoralis)\", creating conflicting naming for patients.",
+        "Missing critical red flags & complications: When to See a Doctor omits bowel obstruction warning signs (severe pain, persistent vomiting, inability to pass gas/stool), GI bleeding, severe anemia symptoms, and the potentially fatal risk of Strongyloides hyperinfection/dissemination in immunocompromised patients or those starting corticosteroids.",
+        "Diagnostic nuance: Medical Evaluation does not clarify that routine stool O&P rarely detects pinworms (making morning tape tests\u2014often over 3 days\u2014necessary) or that Strongyloides often requires serology or specialized stool testing.",
+        "Special populations & myths: Mentions pregnancy status in Treatment Options without summarizing pregnancy/infant precautions, and does not clarify that human pinworms are not transmitted from household pets.",
+        "Repetition: Nighttime anal itching, flashlight inspection, 2-week repeat dosing for pinworms, and hygiene measures are repeated across multiple sections."
+      ],
+      "path": "chapters/symptom_worms.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear, patient-friendly language and strong practical hygiene advice, but suffers from conflicting \"threadworm\" naming between pinworms and Strongyloides, missing Strongyloides hyperinfection and bowel-obstruction red flags, and moderate cross-section repetition."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Seriously incomplete depth: Medical Evaluation has only 2 brief bullets (omitting snuffbox palpation, ligament stability testing, and concrete follow-up timing/MRI/repeat X-ray protocol for suspected occult scaphoid fracture); Treatment Options has only 3 terse bullets (omitting thumb spica immobilization, hand/occupational therapy, and acute nerve decompression).",
+        "Missing practical safety & special populations: Self-Care omits removing rings, watches, and bracelets immediately before swelling worsens and gives no ice-application safety/timing guidance; misses pediatric wrist fractures (buckle/torus and growth-plate injuries).",
+        "Structural/formatting flaws: When to See a Doctor omits the \"See your doctor if:\" lead-in and repeats \"deformity\" and \"numbness\" right after the urgent-care bullet; Related Symptoms lists diagnoses (\"Wrist fracture\", \"Carpal tunnel syndrome\", \"De Quervain tenosynovitis\", \"Wrist sprain\", \"Arthritis of the wrist\") instead of symptoms.",
+        "Unexplained medical/surgical jargon: Uses \"avascular tissue death\", \"occult fracture\", \"neurovascular assessment\", \"closed reduction\", \"open reduction with internal fixation\", \"tenosynovitis\", and \"anatomical snuffbox\" (never explaining where the snuffbox is located).",
+        "References: Mostly older surgical/epidemiologic references (2001\u20132012) rather than current clinical guidelines."
+      ],
+      "path": "chapters/symptom_wrist_injury.tex",
+      "readability_score": 2,
+      "severity": "high",
+      "summary": "Too thin and superficial in Medical Evaluation and Treatment Options, relies on unexplained orthopedic surgical jargon, lists diagnoses in Related Symptoms, and omits key acute safety advice (removing rings/jewelry) and pediatric fracture considerations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Internal inconsistency & treatment nuance: When to See a Doctor flags \"fever with a hot swollen wrist\", yet septic arthritis is omitted from Causes, Medical Evaluation (joint aspiration/fluid analysis), and Treatment Options; lists \"NSAIDs\" for carpal tunnel syndrome despite weak evidence compared with splinting/steroid injection, and bases surgery solely on EMG rather than persistent symptoms or thenar muscle wasting.",
+        "Special populations: Omits pregnancy/postpartum carpal tunnel syndrome and De Quervain tenosynovitis as well as pediatric/adolescent wrist injuries (e.g., growth-plate stress injuries).",
+        "Heavy unexplained jargon: Uses \"TFCC tear\" (never spelled out), \"volar\", \"dorsal\", \"intersection syndrome\", \"extensor carpi ulnaris tendinopathy\", \"Kienb\u00f6ck disease (avascular tissue death of lunate)\", \"anatomical snuffbox\", \"radial styloid\", \"Tinel sign\", \"Phalen manoeuvre\" (mixed UK spelling), \"Allen test\", \"patency\", \"PA, lateral, oblique views\", \"first dorsal compartment\", \"EMG\", \"arthroscopic debridement\", \"total wrist arthroplasty\", and \"cock-up brace\".",
+        "Structure/phrasing: When to See a Doctor has \"See your doctor if:\" followed by imperative bullets (\"Seek urgent care...\", \"Arrange evaluation...\")."
+      ],
+      "path": "chapters/symptom_wrist_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically thorough anatomical coverage and strong red-flag recognition, but written in dense orthopedic jargon unsuitable for patients and omits septic arthritis from Causes/Evaluation/Treatment despite flagging a hot swollen wrist with fever."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Misleading treatment claim: Treatment Options lists \"phosphate binders\" for \"uremic dry skin\"; phosphate binders manage hyperphosphatemia in kidney disease rather than treating xerosis directly.",
+        "Capitalization & duplication artifacts: Sentences start with lowercase \"dry skin\" in Definition, How It Develops, and Causes; Self-Care repeats \"pat skin dry instead of rubbing\" in two consecutive bullets.",
+        "Structural flaw: Related Symptoms is a single comma-separated bullet (\"itching, scaling, fissures, lichenification, asteatotic eczema, ichthyosis\") mixing diseases with symptoms.",
+        "Academic/histology jargon: How It Develops, Medical Evaluation, and Causes contain heavy unexplained technical prose (\"stratum corneum\", \"epidermal barrier lipids\", \"filaggrin proteolysis\", \"natural moisturizing factor (NMF)\", \"aquaporin water channel\", \"transepidermal water loss (TEWL)\", \"impetiginization\", \"eczema craquel\u00e9\", \"atopic diathesis\", \"compact orthokeratosis, diminished granular layer, and mild perivascular inflammation\", \"antipruritic monotherapy\", \"urticaria\").",
+        "Omissions: Missing urgent red flags for spreading cellulitis (rapidly spreading redness, warmth, pus, fever), distinction between ointments/creams/lotions, environmental/occupational irritants (hand sanitizers, wet work), paraneoplastic acquired ichthyosis/xerosis, and pediatric/pregnancy considerations."
+      ],
+      "path": "chapters/symptom_xerosis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Core emollient and systemic-workup guidance is reasonable, but the chapter reads like a dermatology textbook, contains lowercase \"dry skin\" replacement artifacts, repeats a self-care line, and misleadingly lists phosphate binders as a xerosis treatment."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Editing & structural glitches: Causes contains \"Dry mouth (dry mouth)\"; When to See a Doctor pairs \"See your doctor if:\" with an imperative bullet (\"Seek assessment...\"); Related Symptoms lists \"Oral thrush\" (a condition) as a symptom.",
+        "Omissions & diagnostic clarity: Discusses jaundice in When to See a Doctor, Medical Evaluation, and Treatment Options, yet omits jaundice/hyperbilirubinemia from Causes and fails to clarify that jaundice turns the eyes and under-tongue area yellow rather than creating a brushable coating on top of the tongue; omits mouth breathing and gastroesophageal reflux; notes bismuth subsalicylate in Medical Evaluation even though bismuth classically causes black tongue.",
+        "Unexplained medical jargon: Uses \"dorsal tongue surface\", \"filiform papillae\", \"chromogenic bacteria\", \"desquamation\", \"tongue dorsum\", \"xerostomia\" (in Medical Evaluation despite being replaced in Causes), \"sclera\", \"hepatocellular disease\", \"obstructive jaundice\", and \"ERCP\"."
+      ],
+      "path": "chapters/symptom_yellow_tongue.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Captures the key distinction between benign tongue coating/staining and systemic jaundice, but needs cleanup of editing artifacts (\"Dry mouth (dry mouth)\"), clearer explanation of where jaundice appears, inclusion of jaundice/reflux in Causes, and simplification of medical jargon."
+    }
+  ]
+}

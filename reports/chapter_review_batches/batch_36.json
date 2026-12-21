@@ -1,0 +1,202 @@
+{
+  "batch_index": 36,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained medical jargon for patients: 'valvular incompetence', 'hemosiderin pigmentation', 'lipodermatosclerosis', 'atrophie blanche', 'telangiectasias', 'matrix metalloproteinases', 'gaiter area (medial malleolus)', 'CEAP classification', 'mechanochemical', 'iliofemoral', 'micronized purified flavonoid fraction (MPFF)'.",
+        "Typo in Causes: 'Idopathic' should be 'Idiopathic'; 'arteriovenous abnormal connection' is awkward phrasing for arteriovenous fistula/malformation.",
+        "Missing key red flags: signs of venous ulcer infection/cellulitis (spreading warmth, redness, fever, pus) and severe bleeding from a ruptured varicose vein.",
+        "Self-care says 'Elevate the legs when comfortable' rather than specifying elevation above the level of the heart to effectively reduce venous pressure; omits avoiding tight/constricting clothing.",
+        "Treatment mentions MPFF without noting limited regulatory availability (not FDA-approved as a drug in the US) and omits sclerotherapy/phlebectomy options for varicose veins.",
+        "Grammar mismatch in 'When to See a Doctor': 'See your doctor if:' is followed by noun phrases mixed with full sentences."
+      ],
+      "path": "chapters/symptom_venous_insufficiency.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound on venous reflux, DVT/PE red flags, and checking ABI before compression, but overly academic and jargon-heavy for patients, with a typo ('Idopathic') and missing infection/bleeding red flags."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Major template mismatch in Medical Evaluation: lists generic neurology testing ('EEG for seizures, nerve conduction studies for neuropathy, lumbar puncture for meningitis') that is inappropriate for routine vertigo workup, while omitting essential vertigo exams (Dix-Hallpike maneuver, supine roll test, HINTS exam, audiometry, orthostatic vitals).",
+        "Severely incomplete Causes: lists only 5 items and omits major common causes including vestibular migraine, labyrinthitis, medications/ototoxicity, acoustic neuroma, and head trauma.",
+        "Thin Treatment Options (3 bullets): omits acute short-term antiemetics/vestibular suppressants (with warning against prolonged use), Meniere treatments, vestibular migraine management, and repeats stroke emergency advice.",
+        "Minor issues: 'Nystagmus' is unexplained jargon; lowercase typo 'loss of coordination' in Related Symptoms; awkward 'See your doctor if: Seek emergency care...'; LaTeX typo 'Harrison\\\\'s' and single-author 'et al.' citation style."
+      ],
+      "path": "chapters/symptom_vertigo.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Clear definition and emergency stroke red flags, but seriously weakened by a copy-pasted generic neurology workup (EEG, nerve conduction studies, lumbar puncture) instead of Dix-Hallpike/HINTS/audiometry, plus thin Causes and Treatment sections."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Inappropriate patient-facing details: lists specific prescription dosing including a controlled benzodiazepine ('diazepam 2--5 mg, meclizine 25 mg, or dimenhydrinate 50 mg PO q8h') using clinical shorthand ('PO q8h') without elderly/fall/sedation cautions.",
+        "Clinician-focused symptom/exam phrasing: 'When to See a Doctor' includes 'Nystagmus that persists when visual fixation is prevented (spontaneous nystagmus in the dark)', which a patient cannot self-assess; unexplained jargon includes 'SNHL', 'oscillopsia', 'corrective saccade', 'caloric testing', and 'HINTS'.",
+        "Ambiguous wording in Medical Evaluation: 'negative HINTS' can confuse readers about whether it means normal/central versus peripheral findings, and HINTS requires trained examiner interpretation in acute continuous vertigo.",
+        "Self-care advises 'Bed rest in a quiet, dark room' without emphasizing early gentle mobilization after the first 24--48 hours so central compensation is not delayed.",
+        "Off-topic reference: ref5 (Fife et al. 2008) is a BPPV practice parameter rather than vestibular neuritis."
+      ],
+      "path": "chapters/symptom_vestibular_neuritis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate pathophysiology and strong stroke-exclusion cautions, but written more like clinician notes than a patient guide, with prescription dosing shorthand ('PO q8h'), unexplained jargon ('SNHL'), and an off-topic BPPV citation."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Major template mismatch in Treatment Options and Self-Care (and parts of Medical Evaluation): content is copied from a red-eye/corneal-abrasion chapter (focusing on dry eye, corneal abrasions, red-eye antibiotics, blepharitis/styes, and 'get the red out' drops) and completely omits core blurred-vision treatments (glasses/refraction, cataract surgery, diabetic retinopathy/AMD therapies, glaucoma drops, glycemic or migraine management).",
+        "Incomplete Causes and Related Symptoms: omits major causes of blurred vision such as age-related macular degeneration, retinal vascular occlusion, optic neuritis, giant cell arteritis, uveitis, glycemic swings, and medications (e.g., anticholinergics, steroids).",
+        "Red flags omit acute angle-closure glaucoma symptoms (halos around lights with headache/nausea), giant cell arteritis symptoms in older adults (jaw claudication, scalp tenderness), and ocular trauma/chemical exposure (only briefly mentioned at the end of Self-Care).",
+        "Citation issues: typo 'Colenbrader A' (ref6) and dated 1980 Framingham reference (ref3)."
+      ],
+      "path": "chapters/symptom_vision_blurred.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Simple language and good basic stroke/retinal detachment red flags, but Treatment and Self-Care are clearly pasted from a red-eye/abrasion template and omit core blurred-vision causes and treatments."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Structural/accuracy error: 'Related Symptoms' lists differential diagnoses ('Leukoderma, piebaldism, tinea versicolor, pityriasis alba, post-inflammatory hypopigmentation') rather than symptoms of vitiligo.",
+        "Typos: 'hair loss areata' instead of 'alopecia areata' (Causes), and 'Segmenter vitiligo' instead of 'Segmental vitiligo' (Related Symptoms).",
+        "Missing treatment safety and pediatric nuances: mentions oral tofacitinib without boxed-warning/safety context, omits potency/duration cautions for topical steroids on the face/intertriginous areas, omits depigmentation options for extensive refractory disease, and does not note pediatric preferences (e.g., calcineurin inhibitors, age thresholds).",
+        "Unexplained jargon and structural issue: lists genetic polymorphisms ('HLA, PTPN22, NLRP1, FOXP3, and TYR') and places 'Subtypes' under 'Causes'; mixed grammar in 'When to See a Doctor'."
+      ],
+      "path": "chapters/symptom_vitiligo.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Up-to-date overview of vitiligo and selective autoimmune screening, but lists differential diagnoses under Related Symptoms, has typos ('hair loss areata', 'Segmenter vitiligo'), and lacks topical steroid/JAK inhibitor safety cautions."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Missing special-population red flags and causes: lacks pediatric dehydration signs (e.g., very few wet diapers, sunken fontanelle/eyes, lethargy) and infant projectile vomiting (pyloric stenosis), and omits myocardial infarction (chest pain/epigastric discomfort) and cannabis hyperemesis syndrome in Causes/Evaluation.",
+        "Treatment Options lists antiemetics (ondansetron, promethazine, metoclopramide, prochlorperazine) without noting major adverse-effect/pregnancy cautions (e.g., extrapyramidal symptoms, QT prolongation, sedation/tissue injury).",
+        "Redundant bullets in Self-Care: consecutive bullets both recommend ginger ('Ginger (tea, candied, or supplements)...' followed by 'Ginger or acupressure may help...').",
+        "Technical neuroanatomy jargon in How It Develops ('medulla oblongata', 'chemoreceptor trigger zone (CTZ) in the area postrema', 'vagal afferents', 'palatal elevation'); references are dated (2001--2016)."
+      ],
+      "path": "chapters/symptom_vomiting_and_nausea.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong adult GI/CNS red flags and appropriate selective workup, but misses pediatric dehydration/pyloric stenosis and cardiac ischemia considerations, repeats ginger advice in Self-Care, and uses dated references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Conceptual inconsistency: Definition states vulvodynia has no identifiable neurologic cause, yet Causes lists specific neurologic diagnoses ('Pudendal neuralgia, nerve entrapment, complex regional pain syndrome, peripheral neuropathy') without clarifying these are exclusions/overlapping mimics.",
+        "Treatment nuance: 'Trigger point injections with lidocaine and corticosteroid' are listed alongside core therapies despite limited evidence and potential steroid atrophy risk; 'vestibulectomy' should be more clearly framed as a last-resort option after conservative multidisciplinary care; hormonal/topical estrogen options could be clarified.",
+        "Minor readability and grammar issues: unexplained terms ('allodynia', 'lichen sclerosus', 'vestibule'); mixed imperatives/clauses and tense mismatch ('has persisted or recurs') in 'When to See a Doctor'."
+      ],
+      "path": "chapters/symptom_vulvodynia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Empathetic, accurate, and well-balanced chapter with thoughtful caveats on compounded topicals and pain mechanisms; only minor conceptual overlap in Causes, jargon glosses, and grammar polish needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Severely thin Treatment Options: reduced to a single generic sentence ('hospital-based, cause-specific treatment') without explaining key interventions patients may encounter (e.g., antihypertensives, magnesium sulfate, antenatal corticosteroids, antibiotics for chorioamnionitis, Rh immune globulin, anticoagulation).",
+        "Notable omissions: misses intrahepatic cholestasis of pregnancy (severe itching of palms/soles without rash) in Causes/red flags, omits unilateral leg swelling/calf pain (DVT) in the 'When to See a Doctor' prompt despite listing it in Causes, and lists only 5 generic items in Related Symptoms.",
+        "Timing nuance in Self-Care: states 'decreased fetal movement after 28 weeks', whereas reduced fetal movement should be evaluated whenever felt once movements are regularly established (often earlier than 28 weeks).",
+        "Unexplained jargon and formatting: 'RUQ pain', 'chorioamnionitis', 'Kleihauer-Betke test', 'biometry', 'amniotic fluid index'; inconsistent US/UK spelling ('labour'/'labor', 'colour, odour'); LaTeX typo 'Harrison\\\\'s' in References."
+      ],
+      "path": "chapters/symptom_warning_signs_during_pregnancy.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong pregnancy red flags and vital home-safety warnings (no NSAIDs/aspirin without clearance, no tampons with fluid leakage), but Treatment Options is a single sentence and cholestasis/DVT prompt details are missing."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Critical self-care safety omissions: recommends OTC salicylic acid (17--40%) and pumice stone filing without warning that people with diabetes, neuropathy, or poor circulation must NOT self-treat plantar warts (ulcer/infection risk), and without warning never to use salicylic acid on the face or genitals.",
+        "Missing pregnancy contraindications in Treatment Options: lists podofilox, 5-fluorouracil, bleomycin, and imiquimod without noting pregnancy contraindications/avoidance; 'TCA' is unexplained.",
+        "Wrong abbreviation typo: 'Candida/MMP antigen' should be 'Candida/MMR antigen'.",
+        "Structure/accuracy error: 'Related Symptoms' lists differential diagnoses ('Molluscum contagiosum, seborrheic keratosis, corns and calluses, acrochordon, squamous cell carcinoma') rather than symptoms; omits HPV vaccination for genital wart prevention.",
+        "Overly technical language in Definition/How It Develops/Evaluation ('keratinocytes', 'acanthosis', 'papillomatosis', 'MHC class I', 'dermatoglyphics', 'acrochordon')."
+      ],
+      "path": "chapters/symptom_warts.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Good nuanced safeguarding advice for pediatric genital warts, but omits critical safety warnings against OTC salicylic acid/filing in diabetes or on face/genitals, omits pregnancy contraindications, and has a 'Candida/MMP' typo."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Seriously incomplete 'When to See a Doctor': contains only 1 bullet and omits ophthalmic emergencies (sudden vision loss, severe pain, photophobia, chemical exposure, trauma, contact-lens pain/redness, acute dacryocystitis/orbital cellulitis) and pediatric red flags (tearing with photophobia/cloudy or enlarged cornea in congenital glaucoma).",
+        "Weak/outdated treatment detail: recommends 'oral omega-3 supplements' for dry eye without noting lack of benefit over placebo in the DREAM randomized trial; omits management of allergic conjunctivitis, blepharitis, or corneal foreign bodies despite listing them in Causes, and does not note that infant congenital NLD obstruction often resolves conservatively with massage.",
+        "Technical jargon in Evaluation/Treatment ('tear meniscus height', 'punctal patency', 'dacryocystography', 'dacryocystitis', 'meibomian gland expression', 'dacryocystorhinostomy').",
+        "Minor self-care/citation issues: could caution against downward rubbing/wiping of lower eyelids and contact lens wear during irritation; LaTeX typo 'Harrison\\\\'s' in References."
+      ],
+      "path": "chapters/symptom_watery_eyes.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Clear explanation of reflex tearing vs drainage obstruction, but 'When to See a Doctor' has only one bullet lacking ophthalmic and pediatric emergencies, and Treatment omits allergic/infectious options while citing omega-3s without nuance."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Generic copy-pasted Self-Care section: all 5 bullets are boilerplate ('Prioritize adequate rest', 'Maintain a balanced diet', etc., identical to Weight Loss) and omit weakness-specific safety advice such as fall prevention, avoiding driving/heights if limbs are weak, swallowing/choking precautions, and not stopping prescribed medicines without medical advice.",
+        "Missing red flag and causes: 'When to See a Doctor' omits new bowel/bladder dysfunction or saddle numbness (spinal cord compression / cauda equina syndrome); Causes omits Guillain-Barre syndrome and vitamin deficiencies (B12, vitamin D).",
+        "Thin Treatment Options (2 generic bullets) and minor grammar/citation issues: 'See your doctor if: Seek emergency care...' and LaTeX typo 'Harrison\\\\'s' in References."
+      ],
+      "path": "chapters/symptom_weakness.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Very clear distinction between true weakness and fatigue with good stroke/bulbar red flags, but Self-Care is a generic copy-pasted boilerplate lacking fall/swallowing safety, and spinal cord compression red flags are missed."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Major scope mismatch: file 'symptom_weight_gain.tex' is titled 'Weight Gain (Menopausal Weight Change)' and defines weight gain solely in terms of perimenopause/postmenopause, excluding men, younger adults, children, and general medical causes.",
+        "Incomplete Causes: omits fluid-retention causes (heart failure, nephrotic syndrome, cirrhosis/ascites) despite warning about sudden swelling in 'When to See a Doctor', and omits PCOS, smoking cessation, and diabetes medications (insulin, sulfonylureas, thiazolidinediones).",
+        "Internal inconsistency: lists 'hormonal contraceptives' under Medication evaluation despite framing the chapter around menopause; mixed US/UK spelling ('Oestrogen'/'hot flashes').",
+        "Multiple LaTeX formatting errors in References: 'Bl\\\\``uher', 'M\\\\''uller', 'Harrison\\\\'s', and mismatched quotes (''...``)."
+      ],
+      "path": "chapters/symptom_weight_gain.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Reasonable menopause-related weight guidance, but inappropriately narrows the general Weight Gain chapter to menopause\u2014omitting men, PCOS, and edema/organ-failure causes\u2014and contains multiple LaTeX encoding errors in References."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Generic copy-pasted Self-Care section: identical to Weakness and poorly suited to unintentional weight loss\u2014even advising to 'gradually increase activity levels as tolerated' while omitting nutrient/calorie-dense small meals, weekly weight tracking, oral nutrition supplements, and dental/appetite strategies.",
+        "Notable omissions in Causes and Red Flags: omits uncontrolled diabetes mellitus (new excessive thirst/frequent urination), celiac disease/IBD explicitly, advanced heart/lung/kidney cachexia, and jaundice.",
+        "Repetition and minor formatting issues: Treatment Options has two consecutive bullets saying treatment addresses the underlying cause; 'See your doctor if: Seek prompt evaluation...'; LaTeX typo 'Harrison\\\\'s' in References."
+      ],
+      "path": "chapters/symptom_weight_loss.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear definition and targeted evaluation framework, but Self-Care is a generic boilerplate (advising increased activity instead of calorie-dense nutrition) and Causes/Red Flags omit uncontrolled diabetes and jaundice."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Major template mismatch in Medical Evaluation and Self-Care: Evaluation focuses on 'nasal discharge color', 'nasal inspection', 'oropharyngeal examination', and 'rapid antigen/PCR for respiratory viruses', relegating pulmonary function tests to an afterthought; Self-Care recommends 'saline nasal spray, cough drops, or honey (for adults)' from a common-cold template rather than inhaler/spacer technique and trigger avoidance.",
+        "Incomplete Causes and Evaluation: omits anaphylaxis (even though 'After a new medicine' is a red flag) and infant bronchiolitis; omits BNP/echocardiography for cardiac wheezing or bronchoscopy for foreign body aspiration.",
+        "Thin Treatment Options: omits bronchodilators, inhaled/systemic corticosteroids, epinephrine for anaphylaxis, and heart-failure therapy.",
+        "Other issues: 'When to See a Doctor' misses hives/facial swelling for anaphylaxis; Related Symptoms uses clinical jargon ('Use of accessory muscles', 'Prolonged expiration')."
+      ],
+      "path": "chapters/symptom_wheezing.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Clear definition and breathing red flags, but Medical Evaluation and Self-Care are clearly pasted from a common-cold/URI template (nasal spray, cough drops, nasal inspection) while omitting spirometry, anaphylaxis/bronchiolitis, and core airway treatments."
+    }
+  ]
+}

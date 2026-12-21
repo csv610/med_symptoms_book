@@ -1,0 +1,200 @@
+{
+  "batch_index": 35,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for patients: \"nocturia\", \"hesitancy\", \"cystoscopy\", \"urodynamic testing\", \"post-void residual volume\", \"hematuria\", and \"saddle numbness\" (needs a plain-language gloss such as groin/buttocks numbness).",
+        "Limited coverage of pediatric causes (e.g., constipation, UTI, daytime bladder dysfunction) and specific pharmacologic cautions (e.g., anticholinergic risks in older adults).",
+        "Only 3 references, with citation inaccuracies: ref1 attributes Lightner et al. (2019 J Urol;202:558-563) to Gormley EA, and ref3 attributes Gupta et al. (2011 Clin Infect Dis;52:e103-e120) to Hooton TM 2010."
+      ],
+      "path": "chapters/symptom_urinary_urgency.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound overview with good cauda equina and infection red flags, but weakened by unexplained urologic jargon, thin pediatric/medication detail, and only three references with author/year attribution errors."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options gives specific outpatient cystitis antibiotic regimens and doses (\"nitrofurantoin 100 mg BID or TMP-SMX 160/800 mg BID for three to five days\") that encourage self-dosing, blur distinct durations (3 vs 5 days), and omit pregnancy, resistance, and pyelonephritis caveats.",
+        "Self-Care recommends 2-3 liters of water daily without noting fluid-restriction caveats for patients with heart failure or advanced kidney disease.",
+        "Frames maple syrup urine disease alongside chronic adult outpatient workups without highlighting that it presents in neonates/infants as a life-threatening metabolic emergency; also omits enterovesical fistula as a cause of foul/fecal odor.",
+        "Heavy medical jargon (\"leukocyte esterase\", \"beta-hydroxybutyrate\", \"KOH whiff test\", \"clue cells\", \"motile trichomonads\", \"BID\", \"TMP-SMX\", \"polyuria\") and inconsistent US/UK spelling (\"odor\" vs \"odour\").",
+        "Formatting glitch in When to See a Doctor (\"See your doctor if: Seek emergency care...\") and questionable/templated reference metadata (e.g., Giesen Cochrane 2023 CD014632, Harrison Ch 42 Urinalysis)."
+      ],
+      "path": "chapters/symptom_urine_odor.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Covers key causes and DKA red flags, but includes imprecise antibiotic dosing without pregnancy/resistance caveats, blanket 2-3 L fluid advice, heavy laboratory jargon, mixed US/UK spelling, and questionable citations."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor fails to explicitly state that unilateral eye pain, photophobia, redness, and blurred vision require urgent same-day ophthalmologic/emergency assessment to protect vision and rule out acute angle-closure glaucoma or infectious keratitis.",
+        "Mentions juvenile idiopathic arthritis (JIA) as a cause without noting that pediatric JIA-associated uveitis is often painless/asymptomatic and requires routine slit-lamp screening.",
+        "Very dense, unexplained ophthalmology jargon throughout (\"uveal tract\", \"iridocyclitis\", \"pars planitis\", \"choroiditis\", \"retinitis\", \"panuveitis\", \"posterior synechiae\", \"ciliary flush\", \"blepharospasm\", \"keratic precipitates\", \"SUN grading system\", \"snowballs\", \"band keratopathy\", \"cycloplegic\", \"IOP\", \"HLA-B27\", \"ACE level\").",
+        "Awkward machine-like phrasing (\"Immune signaling proteins-mediated infiltration\", \"cystoid macular swelling\") and lowercase \"idiopathic\" in Causes."
+      ],
+      "path": "chapters/symptom_uveitis_symptoms.tex",
+      "readability_score": 1,
+      "severity": "high",
+      "summary": "Clinically detailed but reads like ophthalmology board notes rather than a patient guide, and critically omits explicit urgent same-day eye-care framing for painful red eye with blurred vision and photophobia."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Related Symptoms misclassifies diagnoses/causes (\"Uterine fibroids\", \"Endometrial polyps\", \"Cervical cancer\") as symptoms.",
+        "Causes omits inherited or acquired bleeding disorders (such as von Willebrand disease, especially in adolescents with heavy menses) despite listing coagulation testing in Medical Evaluation, and omits pediatric/adolescent nuances.",
+        "Self-Care advises \"Use pads or tampons\" without noting that pads are preferred over tampons when quantifying heavy bleeding or when pregnancy/infection is suspected.",
+        "Several unexplained terms (\"endometrial lining\", \"anovulation\", \"hyperprolactinemia\", \"adenomyosis\", \"menorrhagia\", \"speculum\", \"bimanual exam\", \"hysteroscopy\", \"endometrial ablation\", \"D&C\") and references limited to 2011-2018."
+      ],
+      "path": "chapters/symptom_vaginal_bleeding.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency and postmenopausal bleeding red flags and careful treatment caveats, but misclassifies diagnoses under Related Symptoms, omits bleeding disorders from Causes, and lacks tampon caveats in Self-Care."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Contains obvious generic template boilerplate inappropriate to the chapter: Related Symptoms lists \"changes in normal function\" and \"neurologic symptoms\", and Self-Care advises \"Avoid known triggers, protect the affected area\" and \"age- or pregnancy-appropriate medicines\".",
+        "Omits critical pregnancy-bleeding evaluation and management steps, including Rh blood typing and anti-D immunoglobulin prophylaxis for Rh-negative patients, plus practical self-care guidance to avoid tampons or intercourse until evaluated.",
+        "Overly brief (42 lines) with a single-bullet Causes list that omits common entities such as subchorionic hematoma, cervical ectropion, vasa previa, and molar pregnancy.",
+        "Unexplained obstetric terms (\"threatened miscarriage\", \"placenta previa\", \"placental abruption\", \"gestational age\")."
+      ],
+      "path": "chapters/symptom_vaginal_bleeding_in_pregnancy.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Emergency triage advice is safe, including deferring vaginal exam until placental location is considered, but the chapter is severely under-developed with generic template boilerplate and omits Rh/anti-D testing and pelvic-rest guidance."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation omits essential diagnostic tests for vaginal discharge: vaginal pH, wet mount microscopy, KOH whiff test, and STI NAAT swabs (chlamydia, gonorrhea, trichomoniasis).",
+        "Causes is sparse and omits retained foreign body (e.g., tampon), pelvic inflammatory disease (PID), physiologic/pregnancy discharge, chemical irritants, malignancy, and pediatric vulvovaginitis.",
+        "Multiple unpolished bullets with missing punctuation or capitalization in Causes and Related Symptoms (\"Yeast infections Candida\", \"Trichomoniasis sexually transmitted\", \"Cervicitis STDs\", \"Vaginal itching burning\", \"pain during intercourse painful urination\").",
+        "Unexplained \"adnexa\" in Medical Evaluation and awkward lead-in (\"See your doctor if: ... Seek emergency care...\")."
+      ],
+      "path": "chapters/symptom_vaginal_discharge.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers key red flags and advises against empiric antibiotics or douching, but omits point-of-care microscopy/pH/STI testing in Evaluation, misses important causes like retained foreign body and PID, and needs copy-editing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Inconsistent US/UK spelling throughout (\"estrogen\" vs \"oestrogen\", \"moisturizers\" vs \"moisturisers\").",
+        "Minor unexplained pelvic exam jargon (\"mucosal atrophy\", \"pallor\", \"loss of rugae\", \"Bartholin gland\") and slight redundancy in Causes listing surgical menopause separately from oophorectomy.",
+        "Could briefly note vulvar skin conditions (e.g., lichen sclerosus) as a differential for persistent irritation and emphasize evaluating any postmenopausal bleeding.",
+        "References contain templated-looking 2023-2025 metadata (e.g., NAMS 2024 Menopause 31(1):1-12, Lethaby Cochrane 2023 CD013902)."
+      ],
+      "path": "chapters/symptom_vaginal_dryness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate, balanced, and patient-centered chapter on vaginal dryness and GSM; only minor spelling inconsistencies, light exam jargon, and citation verification polish are needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options is overly thin (only 2 bullets) and omits management of irritant/allergic triggers (the chapter's title includes irritation) and partner treatment for trichomoniasis/STIs.",
+        "When to See a Doctor mentions \"significant pelvic pain\" and \"heavy bleeding\" under \"Seek prompt care\", but lacks explicit emergency-care framing for severe pelvic pain, high fever, or fainting.",
+        "Omits vulvar dermatoses (e.g., lichen sclerosus), retained foreign body, and pediatric vulvovaginitis from Causes.",
+        "Heavy unexplained laboratory jargon (\"lactobacillus-dominated flora\", \"pseudohyphae\", \"clue cells\", \"motile flagellated organisms\", \"KOH\", \"NAAT\", \"HSV PCR\"), mixed US/UK spelling (\"odor\" vs \"odour\", \"estrogen\" vs \"oestrogen\"), and inaccurate citation metadata (CDC STI guidelines misdated as 2024 MMWR 73(RR-4) instead of 2021)."
+      ],
+      "path": "chapters/symptom_vaginal_irritation_and_infection.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good diagnostic overview and sensible OTC yeast-treatment warnings, but Treatment Options is thin, irritant management and partner therapy are omitted, and microbiology jargon plus misdated references reduce quality."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Contains medically inappropriate generic template text: Causes lists \"vascular disease, or organ failure\" and Self-Care advises \"maintain reasonable hydration\" for vaginal odor.",
+        "Very thin (42 lines) with only 2 references and lacks practical hygiene self-care (external washing with warm water/unscented cleanser, breathable cotton underwear).",
+        "Omits toxic shock syndrome red flags (high fever, rash, dizziness, vomiting) when a retained tampon is suspected, and omits specific diagnostic tests (KOH whiff test, clue cells) in Medical Evaluation.",
+        "Unexplained terms (\"rectovaginal fistula\", \"speculum examination\")."
+      ],
+      "path": "chapters/symptom_vaginal_odor.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Superficial 42-line chapter marred by copy-pasted template text (\"vascular disease, or organ failure\" in Causes; \"maintain reasonable hydration\" in Self-Care), missing tampon-related TSS red flags and practical self-care."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor mixes 1 urgent-care bullet with 8 symptom-description bullets (e.g., \"Sensation of a bulge\", \"Symptoms worsen with standing\") without a clear routine-visit prompt.",
+        "Related Symptoms misclassifies prolapse types/diagnoses (\"Rectocele\", \"Cystocele\") as symptoms, with awkward wording (\"bladder dropping of an organ\").",
+        "Substantial unexplained clinical and surgical jargon (\"cystocele\", \"rectocele\", \"apical prolapse\", \"Valsalva\", \"POP-Q\", \"urodynamics\", \"sacrocolpopexy\", \"uterosacral ligament suspension\", \"colpocleisis\", \"splint the vagina\").",
+        "Omits routine pessary follow-up care to prevent vaginal mucosal erosion, ulceration, or bleeding; references are all from 2007-2019."
+      ],
+      "path": "chapters/symptom_vaginal_prolapse.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound coverage of prolapse types, urgent retention/incarceration red flags, and treatments, but weakened by misplaced symptom bullets under When to See a Doctor, diagnoses listed as symptoms, and heavy surgical jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends practicing \"Kegel exercises followed by active relaxation\", which can worsen pelvic floor hypertonicity/spasm if strengthening/squeezing is performed without pelvic-floor physical therapist guidance; pelvic floor relaxation/downtraining should be prioritized.",
+        "Lacks red flags indicating when penetration pain needs prompt medical evaluation (e.g., abnormal bleeding, fever, foul discharge, or acute pelvic pain).",
+        "Dense unexplained neurobiologic and clinical jargon (\"pubococcygeus\", \"hyperexcitability of the sacral spinal reflex\", \"descending inhibitory control from the prefrontal cortex and anterior cingulate\", \"catastrophizing\", \"vulvodynia\", \"vestibulodynia\", \"lichen sclerosus\", \"pelvic floor hypertonicity\").",
+        "Inconsistent voice (\"The individual desires...\" vs \"if you can tolerate\") and lowercase bullet in Related Symptoms (\"pain during intercourse\"); references stop at 2018."
+      ],
+      "path": "chapters/symptom_vaginismus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Sensitive, accurate overview of multimodal treatment and exam deferral, but recommends Kegel exercises without cautioning against strengthening in hypertonic pelvic floors, lacks red flags, and uses dense neurobiologic jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor omits urgent/emergency red flags such as fever, severe pelvic/abdominal pain, heavy bleeding, or genital sores/ulcers.",
+        "Treatment Options omits advising sexual abstinence until partners complete trichomoniasis treatment, and contains an ungrammatical bullet (\"treat sexual partner not required\").",
+        "Misses non-infectious vulvovaginal dermatoses (e.g., lichen sclerosus), retained foreign body, and pediatric vulvovaginitis; also substantially overlaps with the Vaginal Discharge and Vaginal Irritation and Infection chapters.",
+        "Heavy unexplained microbiology jargon (\"Gardnerella vaginalis\", \"Atopobium vaginae\", \"anaerobes\", \"clue cells\", \"pseudohyphae\", \"motile trichomonads\", \"Whiff test (amine odor with KOH)\", \"NAAT\", \"azole\")."
+      ],
+      "path": "chapters/symptom_vaginitis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurately differentiates the three major infectious causes and advises appropriately on OTC yeast self-treatment, but lacks acute pelvic/fever red flags, trichomoniasis abstinence counseling, and plain-language explanations of lab terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Notable unexplained anatomical and surgical jargon (\"pampiniform venous plexus\", \"retrograde blood flow\", \"incompetent valves\", \"spermatogenesis\", \"nutcracker syndrome\", \"hydronephrosis\", \"situs inversus\", \"tumor thrombus\", \"portosystemic collaterals\", \"ipsilateral testicular atrophy\", \"lie supine\", \"microsurgical varicocelectomy\", \"percutaneous embolization\").",
+        "Typo in Causes: \"Tall, lean body habitat\" instead of \"habitus\".",
+        "Omits common differential diagnoses for scrotal swelling/ache (e.g., hydrocele, spermatocele, inguinal hernia, epididymitis) and explicit adolescent monitoring nuance.",
+        "References contain questionable/inaccurate metadata (e.g., Sharlip ID AUA guideline 2024 J Urol 212(2):218-228; Kroese Cochrane 2023 CD014838)."
+      ],
+      "path": "chapters/symptom_varicocele.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate with key red flags for sudden/right-sided varicoceles and sound conservative vs surgical criteria, but hampered by heavy unexplained jargon, a \"body habitat\" typo, and questionable citation metadata."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained vascular and dermatologic jargon (\"tortuous\", \"CEAP\", \"lipodermatosclerosis\", \"stasis dermatitis\", \"atrophie blanche\", \"medial malleolus\", \"hemosiderin deposition\", \"post-thrombotic syndrome\", \"arteriovenous fistulas\", \"Klippel-Trenaunay syndrome\", \"telangiectasias\", \"phlebectomy (ambulatory or stab avulsion)\", \"VCSS\", \"perforator\").",
+        "Mentions bleeding/rupture as a reason to see a doctor, but omits immediate first-aid guidance for a bleeding varicose vein (firm direct pressure and leg elevation) and omits superficial thrombophlebitis from the differential/complications.",
+        "References show templated/questionable 2023-2025 metadata (e.g., Lurie F 2024 AVF guidelines, Raju S NEJM 2023, Patel SB Cochrane 2023)."
+      ],
+      "path": "chapters/symptom_varicose_veins.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically strong with DVT/PE red flags and an important warning against compression over untreated arterial disease, but needs plain-language translation of vascular jargon, variceal bleeding first-aid, and verified references."
+    }
+  ]
+}

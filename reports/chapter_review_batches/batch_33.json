@@ -1,0 +1,210 @@
+{
+  "batch_index": 33,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "In Treatment Options, listing amoxicillin-clavulanate, clindamycin, or TMP-SMX as general options for bacterial lymphadenitis is overly prescriptive and misses organism-specific care (e.g., azithromycin for Bartonella, TMP-SMX is ineffective for Group A Strep).",
+        "Heavy unexplained jargon for a patient audience: \"contiguous\", \"scalene node\", \"Virchow node\", \"fluctuance\", \"suppurative lymphadenitis\", \"reactive hyperplasia\", \"antigenic stimulation\", \"germinal centers\", \"splenomegaly\", \"hepatomegaly\", \"flow cytometry\", \"cytogenetics\", and \"incision and drainage\".",
+        "Missing pediatric considerations (normal shotty cervical/inguinal nodes in children and higher size thresholds), immunocompromised context (e.g., HIV, opportunistic infections), and typical observation timeframes (e.g., nodes persisting >2-4 weeks).",
+        "Internal repetition and grammar/formatting flaws: When to See a Doctor repeats persistent and generalized node bullets (and starts with ungrammatical fragments), Self-Care repeats \"avoid repeated palpation\" in bullets 1 and 4, and Related Symptoms has lowercase \"joint pain\" and \"itching\".",
+        "Most references are dated (1993-2002) for an adult primary-care overview."
+      ],
+      "path": "chapters/symptom_swollen_lymph_nodes.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically reasonable overall, but suffers from dense unexplained pathology jargon, duplicated bullets in self-care and red flags, missing pediatric/immunocompromised nuance, and overly narrow antibiotic suggestions."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "How It Develops contains an awkward/inaccurate statement: \"compromises blood flow causing reduced blood flow within 4-6 hours\"; torsion cuts off blood flow immediately, and the 4-6 hour window refers to irreversible testicular damage/loss of salvageability.",
+        "Heavy unexplained medical jargon: \"Prehn sign\", \"cremasteric reflex\", \"testicular lie\", \"NAAT\", \"AFP, beta-hCG, LDH\", \"radical inguinal orchiectomy\", \"RPLND\", \"bilateral orchidopexy\", \"hydrocelectomy\", \"varicocelectomy\", and \"enteric regimens\".",
+        "Missing pediatric/adolescent context (peak torsion ages, appendix testis torsion in prepubertal boys, Henoch-Schonlein purpura) and Fournier gangrene red flags.",
+        "Very thin When to See a Doctor (2 bullets) and How It Develops sections; inconsistent US/UK spelling (\"tumors\" vs \"tumour\", \"gonorrhoea\").",
+        "Substantial topic duplication with chapters/symptom_testicular_pain.tex in the same book, sharing identical citations whose details appear questionable (e.g., Ringdahl E in NEJM 2023; Jarow JP AUA guideline in J Urol 2024; Powell JL in BMJ 2024)."
+      ],
+      "path": "chapters/symptom_swollen_or_painful_testicle.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Captures testicular torsion urgency and warns against Prehn sign reliance, but has misleading 4-6 hour blood-flow wording, unexplained urologic jargon, thin sections, duplicate coverage with symptom_testicular_pain.tex, and suspect citations."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Medical Evaluation states \"Detailed neurological history includes onset pattern...\", misframing the primary syncope history as neurological rather than cardiovascular/autonomic/situational.",
+        "Causes list is severely incomplete (only 5 sparse bullets, including \"Seizure mimic\" which is a differential rather than a cause) and omits critical life-threatening causes: structural heart disease (aortic stenosis, hypertrophic cardiomyopathy), pulmonary embolism, aortic dissection, acute coronary syndrome, hemorrhage/hypovolemia, and medication effects.",
+        "Missing key special-population and safety guidance, particularly elderly polypharmacy/orthostasis and driving or occupational restrictions after unexplained or recurrent syncope.",
+        "Thin structure and repetition: When to See a Doctor has one bullet followed by unbulleted prose, Medical Evaluation lacks specific diagnostic modality explanations (e.g., ambulatory ECG/loop recorder, echocardiogram), and Treatment Options repeats the urgent-evaluation red flags verbatim.",
+        "References appear inaccurate/anachronistic (e.g., citing \"2023 ESC Guidelines for the diagnosis and management of syncope\" when ESC syncope guidelines were published in 2018, alongside questionable 2023-2024 NEJM/JAMA/Cochrane entries)."
+      ],
+      "path": "chapters/symptom_syncope.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Seriously incomplete syncope chapter that omits major cardiac, vascular, and hemorrhagic causes as well as driving safety advice, mislabels the initial history as \"neurological\", and uses questionable citations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Defines tachycardia as >100 beats per minute at rest without noting this applies to adults; normal resting heart rates in infants and young children exceed 100 bpm.",
+        "Substantial unexplained cardiology jargon and acronyms: \"AVNRT\", \"WPW\", \"delta wave\", \"QRS width\", \"ischaemia\" (inconsistent UK spelling), \"pericardial effusion\", \"CHA2DS2-VASc\", \"vagal maneuvers\" (never explained for patients), \"cardioversion\", and \"mobile cardiac telemetry\".",
+        "Causes uses awkward hybrid phrasing (\"Sinus rapid heart rate\", \"Supraventricular rapid heart rate (SVT, AVNRT, WPW)\", \"Ventricular rapid heart rate (VT)\") while leaving the acronyms unexplained.",
+        "Missing postural orthostatic tachycardia syndrome (POTS) and pregnancy-specific tachycardia considerations.",
+        "References appear questionable/inaccurate (e.g., citing \"2023 ESC Guidelines for the management of ventricular arrhythmias\" when the ESC guideline was 2022, plus suspect 2023-2024 NEJM/JAMA/Cochrane citations)."
+      ],
+      "path": "chapters/symptom_tachycardia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Covers major arrhythmia workup and treatment principles well, but omits pediatric heart rate norms, POTS, and pregnancy context, leaves dense cardiology acronyms unexplained, and has questionable citations."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options recommends \"benzodiazepines cautiously for psychogenic hyperventilation\" without stressing that organic/hypoxic causes must be excluded first and non-pharmacologic breathing strategies are first-line.",
+        "Confusing or awkward phrasing for patients: \"pulmonary swelling\" instead of fluid in the lungs (pulmonary edema), and \"low-normal CO2 is preferable to rebreathing into a paper bag\" in Self-Care.",
+        "Unexplained physiology/clinical jargon: \"chemoreceptors\", \"hypoxemia\", \"hypercapnia\", \"acidosis\", \"minute ventilation\", \"tidal volume\", \"pulmonary stretch receptors\", \"ARDS\", \"pericardial tamponade\", \"Kussmaul breathing\", \"salicylate poisoning\", and \"D-dimer\".",
+        "Medical Evaluation is overly thin (only 2 bullets), and Related Symptoms is formatted as a single comma-separated bullet; How It Develops begins with an uncapitalized sentence (\"rapid breathing...\").",
+        "Could provide concrete normal adult respiratory rate ranges (e.g., 12-20 breaths/min) and brief examples of age-dependent pediatric norms, plus anaphylaxis/upper airway obstruction as acute causes."
+      ],
+      "path": "chapters/symptom_tachypnea.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Includes strong DKA/PE red flags and warns against paper-bag rebreathing, but has a thin evaluation section, confusing patient phrasing, unexplained respiratory physiology jargon, and unqualified mention of benzodiazepines."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Causes includes generic boilerplate (\"Medication effects, environmental exposures, and underlying chronic disease may also contribute\") that is clinically irrelevant to tailbone pain.",
+        "Chapter is very thin (41 lines), with Treatment Options and Self-Care written as single short paragraphs rather than structured bullets.",
+        "Lacks practical clinical detail: does not specify U-shaped/wedge coccyx-cutout cushions (versus donut cushions that can worsen pressure), dynamic sitting/standing X-rays, or referred pelvic/rectal/gynecologic causes (e.g., endometriosis, anal fissure, chordoma).",
+        "Medical terms such as \"saddle anesthesia\", \"pilonidal disease\", and \"coccyx instability\" lack plain-language explanations for patients.",
+        "Weak reference base: only 2 dated citations (2004 and 2010)."
+      ],
+      "path": "chapters/symptom_tailbone_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Captures key cauda equina and infection red flags in plain language, but is very superficial, contains irrelevant boilerplate in Causes, lacks bulleted treatment/self-care structure, and cites only two older articles."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Could explicitly warn against homeopathic teething tablets/gels (belladonna toxicity risk) alongside benzocaine/lidocaine and amber necklaces, and note when delayed tooth eruption (e.g., no teeth by 18 months) warrants dental/medical review.",
+        "Minor repetition between bullets 1 and 2 of Related Symptoms (both repeat that fever and diarrhea are not caused by teething), and \"Ear infection\" is listed under Related Symptoms rather than differential/mimics.",
+        "Minor repetition between Treatment Options and Self-Care on acetaminophen/ibuprofen guidance; references (2000-2016) could be supplemented with current AAP/FDA guidance."
+      ],
+      "path": "chapters/symptom_teething.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Accurate, safe, parent-friendly guidance that clearly dispels teething fever/diarrhea myths and warns against benzocaine, lidocaine, and amber necklaces; only minor repetition and small completeness/citation polish needed."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Omits the critical safety warning against corticosteroid injections directly into weight-bearing tendons (especially the Achilles and patellar tendons) due to tendon rupture risk.",
+        "Misses infectious tenosynovitis red flags (fever, spreading redness, warmth, severe pain, inability to flex/extend digit) and systemic enthesitis (e.g., spondyloarthritis).",
+        "When to See a Doctor sets a short 2-week threshold for persistent pain; Treatment Options repeats itself and undercuts its own caveat by listing shock wave therapy and dry needling as unqualified bullets right after stating their benefits are uncertain.",
+        "Heavy unexplained jargon: \"eccentric loading\", \"crepitus\", \"hypovascular zones\", \"supraspinatus\", \"Haglund deformity\", \"elastography\", \"PRP\", \"extracorporeal shock wave therapy\", \"percutaneous needle tenotomy\", and \"recalcitrant\".",
+        "All 6 references are old (1999-2015) and narrowly focused on patellar tendinopathy (\"jumper's knee\") rather than general tendinopathy."
+      ],
+      "path": "chapters/symptom_tendinopathy.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Reflects modern load-management concepts, but omits corticosteroid-induced tendon rupture warnings and infectious tenosynovitis red flags, repeats/contradicts treatment caveats, uses dense jargon, and relies entirely on dated patellar-tendon references."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Dangerous diagnostic implication in When to See a Doctor: lists \"Pain that improves with elevation (epididymitis)\", implying Prehn's sign identifies epididymitis; Prehn's sign is unreliable and must never be used to exclude testicular torsion.",
+        "Treatment Options lists \"Orchitis: supportive care, NSAIDs, scrotal elevation\", omitting antibiotics for bacterial orchitis/epididymo-orchitis.",
+        "Self-Care places supportive underwear, ice, elevation, and pain medicine ahead of \"Seek immediate care for sudden, severe pain\" without warning not to try home measures before torsion is ruled out.",
+        "Substantial overlap with chapters/symptom_swollen_or_painful_testicle.tex, misses bilateral orchidopexy, pediatric/adolescent nuances, Fournier gangrene red flags, and uses unexplained jargon (\"orchalgia\", \"pampiniform plexus\", \"orchiopexy\", \"AFP, hCG\").",
+        "Identical suspect references to symptom_swollen_or_painful_testicle.tex (e.g., Jarow JP J Urol 2024, Ringdahl E NEJM 2023, Powell JL BMJ 2024)."
+      ],
+      "path": "chapters/symptom_testicular_pain.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Clinically risky chapter due to listing pain relief with elevation as a sign of epididymitis (unreliable Prehn sign), omitting antibiotics for bacterial orchitis, ordering home care before emergency triage, and duplicating symptom_swollen_or_painful_testicle.tex with suspect citations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Extremely dense, academic/board-review jargon inappropriate for a patient book: \"neuromuscular hyperexcitability\", \"carpopedal spasm\", \"MCP, and IP joints\", \"voltage-gated sodium channel in its resting (inactivated) state\", \"spontaneous depolarization\", \"PTH secretion and end-organ responsiveness\", \"DiGeorge syndrome\", \"hungry bone syndrome\", \"tumor lysis syndrome\", \"Gitelman syndrome\", and \"ipsilateral\".",
+        "Self-Care advises \"Avoidance of alcohol and PPI medications if hypomagnesemic\" without advising patients to consult their prescribing clinician before stopping a PPI.",
+        "Related Symptoms lists physical examination maneuvers (\"Chvostek sign\", \"Trousseau sign\") as symptoms, and Causes places \"Hypocalcemic tetany of the newborn\" under Other rather than Hypocalcemia.",
+        "References appear questionable/inaccurate (e.g., Fong J in BMJ 2023, Shoback DM in NEJM 2023, Pepe J in JAMA Intern Med 2024)."
+      ],
+      "path": "chapters/symptom_tetany.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically thorough on hypocalcemia, hypomagnesemia, and alkalosis mechanisms and includes good warnings against paper-bag rebreathing and self-dosing calcium, but reads like an advanced physiology textbook for clinicians and has minor PPI/formatting/citation issues."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Inaccurate evaluation claim: \"Venography or CT pulmonary angiography for confirmed thrombosis\" \u2014 venography is largely obsolete and CT pulmonary angiography evaluates suspected pulmonary embolism, not confirmed DVT without PE symptoms.",
+        "Missing critical emergencies and special populations: thigh compartment syndrome (post-trauma or anticoagulation hematoma), pulmonary embolism symptoms alongside DVT red flags, and pediatric hip-to-thigh referred pain (SCFE, Legg-Calve-Perthes).",
+        "Treatment Options mentions corticosteroid injection for \"trochanteric bursitis\" even though trochanteric bursitis is omitted from Causes, and contains typos (\"The causes ranges from\", \"surgical surgical removal\").",
+        "Heavy unexplained jargon: \"myofibrils at the myotendinous junction\", \"eccentric overload\", \"L1--L4\", \"meralgia paresthetica\", \"diabetic amyotrophy\", \"femoroacetabular impingement\", \"pyomyositis\", \"hemarthrosis\", \"antalgic gait\", \"Homan sign\", and \"osteoid osteoma\".",
+        "References (2008-2016) are exclusively orthopedic/sports-medicine sources and omit DVT/vascular and general acute thigh-pain literature."
+      ],
+      "path": "chapters/symptom_thigh_pain.tex",
+      "readability_score": 2,
+      "severity": "high",
+      "summary": "Contains a materially wrong diagnostic statement recommending venography or CT pulmonary angiography for confirmed DVT, omits thigh compartment syndrome and pediatric hip-referred causes, has typos, and uses heavy unexplained jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options inaccurately equates a felon with paronychia (\"felon (paronychia)\") and mentions only antibiotics; a felon is a deep pulp-space infection requiring urgent surgical incision and drainage in addition to antibiotics.",
+        "Medical Evaluation omits joint aspiration (crystal/culture analysis) to distinguish gout from septic arthritis and omits the caveat that serum uric acid can be normal during an acute gout flare.",
+        "Could briefly address septic arthritis and flexor tenosynovitis as urgent hand-infection differentials alongside felon.",
+        "References have questionable/anachronistic publication details (e.g., AAOS 2023 thumb CMC guideline, Berger AJ JBJS 2024, Adams JE BMJ 2024, Cochrane CD004631 attributed to 2023 instead of 2015)."
+      ],
+      "path": "chapters/symptom_thumb_pain.tex",
+      "readability_score": 5,
+      "severity": "moderate",
+      "summary": "Very clear, patient-friendly chapter overall, but inaccurately conflates felon with paronychia while omitting mandatory surgical drainage for felon, misses joint aspiration in gout/septic arthritis workup, and has questionable citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care advises not repeatedly taking analgesics to mask symptoms, but could explicitly warn against aspirin/NSAIDs before hemorrhage is excluded.",
+        "Contains several unexplained neurologic terms for lay readers (\"meninges\", \"meningismus\", \"funduscopic\", \"pituitary apoplexy\", \"spontaneous intracranial hypotension\", \"vasoactive drugs\", \"antiemetics\").",
+        "Multiple sections (When to See a Doctor, Treatment Options, Self-Care) are written as single prose paragraphs rather than bulleted lists used in standard chapters.",
+        "Reference 2 mixes the 2012 AHA/ASA SAH guideline author (Connolly ES Jr) with the 2023 guideline citation (Stroke 2023;54:e314-e370, which was authored by Hoh BL et al.)."
+      ],
+      "path": "chapters/symptom_thunderclap_headache.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, urgent, and concise coverage of thunderclap headache emergencies and diagnostic workup; needs only minor plain-language glosses, an explicit NSAID/aspirin caution, bullet formatting, and a citation author correction."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "In Causes, \"Sydenham chorea (PANDAS pediatric autoimmune neuropsychiatric disorders)\" inaccurately conflates Sydenham chorea with PANDAS and misclassifies chorea as a tic cause.",
+        "Medical Evaluation inaccurately states that the Yale Global Tic Severity Scale (YGTSS) screens for comorbid ADHD, OCD, and anxiety (YGTSS measures tic severity, not comorbidities).",
+        "Inconsistent diagnostic naming across sections (\"transient tic disorder\" in Definition vs \"provisional tic disorder\" in Causes), and omits typical natural history (adolescent improvement) and medication adverse effects.",
+        "Unexplained medical jargon (\"premonitory urge\" used without plain gloss, \"echopraxia\", \"copropraxia\", \"echolalia\", \"palilalia\", \"chorea\", \"neuroacanthocytosis\", \"hyperkinetic movement disorders\", \"alpha-2 agonists\", \"thalamic or pallidal\") plus awkward grammar (\"Educate you, family...\", \"Tourette syndrome people\").",
+        "References appear questionable/inaccurate (e.g., Robertson MM NEJM 2023, Singer HS BMJ 2024, Pringsheim T Cochrane 2023 CD013576)."
+      ],
+      "path": "chapters/symptom_tics.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Good modern overview of CBIT, functional tic-like symptoms, and anti-stigma self-care, but conflates Sydenham chorea with PANDAS, misstates what YGTSS measures, contains grammar/jargon issues, and has suspect citations."
+    }
+  ]
+}

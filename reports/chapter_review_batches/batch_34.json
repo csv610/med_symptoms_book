@@ -1,0 +1,210 @@
+{
+  "batch_index": 34,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation omits routine first-line blood tests (e.g., glucose/HbA1c, vitamin B12, thyroid, electrolytes/renal function) despite highlighting diabetes and B12 deficiency in Causes and How It Develops, while listing atypical examples like EEG for seizures and lumbar puncture for meningitis.",
+        "When to See a Doctor omits acute limb ischemia red flags (sudden numbness with a cold, pale, or painful limb) despite Definition citing vascular disease.",
+        "How It Develops mentions anxiety-related overbreathing, but hyperventilation/anxiety is missing from Causes; special populations such as pregnancy (carpal tunnel, meralgia paresthetica) are not addressed.",
+        "Unexplained medical jargon including 'paresthesia', 'radiculopathy', 'dermatome', 'focal', and 'lumbar puncture'.",
+        "Related Symptoms has only a single bullet, and references focus almost exclusively on peripheral neuropathy (2009-2021) without stroke, MS, or spinal compression citations."
+      ],
+      "path": "chapters/symptom_tingling_numbness.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers stroke and cauda equina red flags well, but omits basic metabolic/nutritional blood testing in Medical Evaluation, misses acute limb ischemia red flags, and leaves neurological jargon unexplained."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes omits common middle-ear/Eustachian tube causes (e.g., otitis media, Eustachian tube dysfunction) and chemotherapy ototoxicity (e.g., cisplatin); aspirin ototoxicity is typically dose-dependent rather than low-dose.",
+        "Self-Care omits avoiding cotton swabs/ear candling, and special populations (e.g., pulsatile tinnitus/IIH in pregnancy, occupational noise exposure) are minimally covered.",
+        "Heavy unexplained ENT jargon ('presbycusis', 'otosclerosis', 'cerumen impaction', 'ototoxic', 'audiometry', 'tympanometry', 'retrocochlear', 'auscultation', 'central auditory gain').",
+        "British spellings ('behavioural', 'custom-moulded', 'practise') conflict with American style elsewhere; references use truncated single-author 'et al.' formatting."
+      ],
+      "path": "chapters/symptom_tinnitus.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically sound chapter with appropriate urgent red flags and evidence-based CBT/hearing-aid guidance, needing plain-language glosses for ENT jargon and minor additions for ear infections/Eustachian tube dysfunction."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Misses two critical red-flag differentials for jaw pain: giant cell arteritis (jaw claudication with headache, scalp tenderness, or vision changes in adults >50) and cardiac ischemia/angina radiating to the jaw.",
+        "Causes lists 'Malocclusion' without noting that current evidence places minimal causal weight on bite alignment in most TMD cases.",
+        "Dense unexplained jargon ('ginglymoarthrodial joint', 'mastication', 'capsulitis', 'synovitis', 'parafunctional habits', 'crepitus', 'interincisal distance', 'masseter hypertrophy', 'otalgia', 'CBCT', 'arthrocentesis', 'condyloplasty') and awkward 'odontogenic collection of pus' phrasing.",
+        "References use truncated single-author 'et al.' citations."
+      ],
+      "path": "chapters/symptom_tmj_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Conservative first-line TMJ management is accurate, but the chapter misses vital jaw-pain red flags (giant cell arteritis and cardiac referred pain) and uses heavy unexplained medical/dental jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends 'warm tea with honey' without warning never to give honey to infants under 12 months (infant botulism risk), and recommends acetaminophen or ibuprofen without age, allergy, ulcer, kidney, or pregnancy precautions.",
+        "When to See a Doctor uses 'more than 6 episodes/year' for recurrent tonsillitis instead of standard Paradise frequency thresholds, and omits complications such as Lemierre syndrome (worsening neck swelling/fever) or scarlet fever.",
+        "Medical Evaluation cites Monospot (low early sensitivity and unreliable in young children) and omits warning against amoxicillin in suspected EBV mononucleosis (rash risk) or penicillin-allergy alternatives.",
+        "Unexplained jargon ('palatine tonsils', 'exudate', 'Centor criteria', 'cervical lymphadenopathy', 'halitosis', 'referred otalgia', 'rhinorrhea', 'uvular deviation', 'heterophile antibody', 'peritonsillar collection of pus').",
+        "Several older citations (2006-2016), including the 2011 pediatric tonsillectomy guideline later updated in 2019."
+      ],
+      "path": "chapters/symptom_tonsillitis.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Airway and peritonsillar abscess red flags are well covered, but Self-Care lacks an under-1-year honey botulism warning and analgesic cautions, and jargon plus older guideline references weaken the chapter."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor omits time-critical emergency guidance for a knocked-out (avulsed) permanent tooth (immediate reimplantation or storage in milk/saliva) and omits fever as an explicit bullet in When to See a Doctor despite mentioning it later.",
+        "Causes and Medical Evaluation omit non-dental mimics such as cardiac ischemia/angina and trigeminal neuralgia, as well as pediatric nuances (not reimplanting primary teeth).",
+        "Medical Evaluation states endodontist referral is needed for root canal therapy, though general dentists routinely perform uncomplicated root canals.",
+        "Inconsistent find-replace artifact: Causes/How It Develops use 'collection of pus', whereas Evaluation/Treatment revert to 'abscess'. Unexplained jargon includes 'dental caries', 'dentin', 'pulpitis', 'apical foramen', 'pericoronitis', 'avulsed', 'periapical lucency', and 'obturation'.",
+        "References use truncated single-author 'et al.' style."
+      ],
+      "path": "chapters/symptom_toothache.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good warning against placing aspirin on the gum and clear deep-space infection red flags, but omits knocked-out tooth emergency care, fever in When to See a Doctor, and plain-language glosses for dental jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends 'Prone positioning... in infants with congenital torticollis' without specifying awake, supervised tummy time only (prone sleeping poses a major SIDS risk).",
+        "Self-Care advises 'Gentle passive stretching' of the neck without explicitly warning not to stretch before trauma, spinal instability, or infection has been medically excluded.",
+        "When to See a Doctor omits airway red flags (drooling, difficulty swallowing or breathing, stridor) even though Related Symptoms highlights retropharyngeal abscess.",
+        "Causes omits ocular torticollis (strabismus/cranial nerve IV palsy) and Sandifer syndrome (GERD-related torticollis in infants).",
+        "Definition ends with vague template phrasing ('with diagnostic thresholds varying by causes'), and unexplained jargon is heavy ('sternocleidomastoid', 'contralateral rotation', 'meningismus', 'atlantoaxial rotatory subluxation', 'Grisel's syndrome', 'odynophagia', 'fibromatosis colli', 'anticholinergic')."
+      ],
+      "path": "chapters/symptom_torticollis.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Unsafe Self-Care omissions\u2014recommending infant prone positioning without an awake-only/SIDS warning and neck stretching without excluding trauma/infection\u2014plus missing airway red flags in When to See a Doctor and missing pediatric mimics."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Structural errors: When to See a Doctor lists tremor classifications (resting, action, intention, postural) as visit triggers, and Related Symptoms lists diseases ('Parkinson disease', 'Essential tremor', 'Multiple sclerosis', 'Hyperthyroidism') instead of associated symptoms.",
+        "Medical Evaluation omits medication review and Wilson disease workup (ceruloplasmin, copper, slit-lamp exam) despite listing Wilson disease and medications in Causes.",
+        "Causes duplicates alcohol withdrawal (listed once standalone and again under 'Drug-induced: alcohol, benzodiazepine withdrawal') and omits asterixis (hepatic/renal failure) and functional tremor.",
+        "Treatment Options recommends 'weighted limbs' for cerebellar tremor without noting limited evidence and potential fatigue/worsening ataxia.",
+        "Unexplained neurological jargon ('oscillatory', 'dopaminergic neurons', 'substantia nigra', 'cerebello-thalamo-cortical circuit', 'bradykinesia', 'rigidity', 'primidone', 'dopamine-transporter imaging')."
+      ],
+      "path": "chapters/symptom_tremors.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Core tremor categories and emergency stroke signs are accurate, but structural mix-ups (diseases in Related Symptoms, definitions in When to See a Doctor), missing Wilson disease/medication workup, and duplicated causes need revision."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits common facial-pain mimics in Causes/Evaluation such as dental disease, herpes zoster/postherpetic neuralgia, sinusitis, TMJ disorders, and giant cell arteritis (older adults).",
+        "Omits pregnancy/teratogenicity warnings for first-line carbamazepine/oxcarbazepine and HLA-B*15:02 screening considerations for severe cutaneous reactions in at-risk populations.",
+        "Very dense unexplained neurosurgical and medical jargon, including unexpanded acronyms ('V2', 'V3', 'SUNHA', 'REZ', 'MVD') and terms ('paroxysmal', 'lancinating', 'non-noxious', 'refractory period', 'lacrimation', 'rhinorrhea', 'tic douloureux', 'hypesthesia', 'dolichoectasia', 'glycerol rhizotomy').",
+        "References are mostly older (2001-2019), with three from 2001-2010."
+      ],
+      "path": "chapters/symptom_trigeminal_neuralgia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate first-line medications and secondary TN red flags, but omits important facial-pain differentials (dental, shingles, GCA), pregnancy/HLA safety considerations, and explanations for dense jargon and acronyms."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Highlights tetanus as a key cause and diagnostic clue, yet Medical Evaluation omits tetanus immunization status and Treatment Options omits tetanus immunoglobulin/toxoid/wound management.",
+        "Causes omits common post-dental-injection trismus (inferior alveolar nerve block trauma/hematoma), contains a typo ('Ludwigs angina'), and lists redundant terms ('scleroderma, progressive systemic sclerosis').",
+        "Unexplained jargon ('tonic contraction', 'masticatory muscles', 'interincisal distance', 'ankylosis', 'pericoronitis', 'pterygoid musculature', 'neuroleptic malignant syndrome', 'risus sardonicus', 'oropharynx', 'purulence', 'coronoidectomy') plus repeated 'collection of pus' phrasing.",
+        "Minor formatting typo in Related Symptoms (lowercase 'difficulty swallowing'); references use truncated single-author 'et al.' style."
+      ],
+      "path": "chapters/symptom_trismus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Emergency airway and deep-space infection warnings are strong, but the chapter omits tetanus vaccination evaluation/treatment, common post-dental-anesthesia trismus, and plain-language explanations for heavy jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Seriously superficial (43 lines total): Causes collapses major diagnoses into one comma-separated sentence followed by two vague template bullets ('Medication effects... may contribute', 'malignancy, vascular disease, or organ failure').",
+        "Omits pregnancy-specific emergency red flag (epigastric/RUQ pain in preeclampsia/HELLP syndrome) beyond a brief 'pregnancy possibility' note, and omits DKA and abdominal aortic aneurysm/dissection.",
+        "Treatment Options and Self-Care are single generic paragraphs lacking practical guidance (e.g., avoiding NSAIDs/aspirin in suspected ulcer disease, avoiding alcohol/fatty meals in biliary or pancreatic pain).",
+        "Non-standard structure (When to See a Doctor, Treatment Options, and Self-Care lack bulleted lists) and weak bibliography with only 3 references (2017-2022).",
+        "Uses unexplained terms such as 'peritonism', 'myocardial ischemia', and 'peptic disease'."
+      ],
+      "path": "chapters/symptom_upper_abdominal_pain.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Emergency red flags are sound, but the chapter is far too thin and generic, missing critical pregnancy (preeclampsia/HELLP) and condition-specific self-care details, lacking standard bullet formatting, and citing only 3 references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Outdated treatment for Mycoplasma genitalium: recommends 'Azithromycin (extended regimen) or moxifloxacin for resistant cases', whereas current CDC 2021 guidelines recommend sequential doxycycline followed by moxifloxacin (or resistance-guided therapy) rather than azithromycin monotherapy.",
+        "Treatment Options omits therapy for Trichomonas vaginalis and Candida despite listing them in Causes, and does not warn that doxycycline and moxifloxacin are contraindicated in pregnancy.",
+        "Definition frames urethral discharge exclusively as 'male urethritis' and omits female urethral/paraurethral presentations; When to See a Doctor omits acute urinary retention, high fever/flank pain (urosepsis), and sudden severe scrotal pain.",
+        "Minor mismatch between Important note (implies empiric chlamydia therapy for all gonorrhea) and Treatment Options (only if chlamydia is not excluded); contains typo ('scarring and scarring'), deprecated eponym ('Reiter syndrome'), and lowercase 'painful urination'.",
+        "Heavy unexplained jargon ('urethral meatus', 'Gram-negative intracellular diplococci', 'purulent', 'mucoid', 'urethral stricture', 'inguinal lymphadenopathy', 'lichen sclerosus', 'NAAT', 'serology', 'prostatitis')."
+      ],
+      "path": "chapters/symptom_urethral_discharge.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good STI evaluation and partner-notification guidance, but contains an outdated M. genitalium regimen, omits Trichomonas treatment and pregnancy drug contraindications, assumes male-only anatomy, and has editing typos."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "When to See a Doctor contains only a single non-urgent bullet and omits all critical red flags (fever, flank pain, visible blood in urine, inability to urinate, DKA/polydipsia/weight loss, neurologic/cauda equina signs, pregnancy).",
+        "Related Symptoms is an unformatted run-on line without commas or separate bullets ('Urgency waking at night to urinate painful urination blood in the urine pain burning sensation').",
+        "Internal inconsistency: Treatment Options covers kidney stones ('Nephrolithiasis') without listing stones in Causes, omits treatment for BPH and diabetes despite listing them in Causes, and omits pregnancy, prostatitis, interstitial cystitis, and diuretics/caffeine from Causes.",
+        "Self-Care advises 'urinate promptly when the urge arises'\u2014which conflicts with bladder training/delayed voiding for overactive bladder\u2014and advises a heating pad without burn precautions.",
+        "Unexplained jargon ('Benign prostatic hyperplasia', 'Nephrolithiasis', 'medical expulsive therapy', 'cystoscopy', 'urodynamic studies', 'urinary stasis', 'pharmacotherapy') and truncated single-author 'et al.' citations."
+      ],
+      "path": "chapters/symptom_urinary_frequency.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Seriously incomplete When to See a Doctor section missing all red flags, broken run-on formatting in Related Symptoms, mismatches between Causes and Treatment Options, and Self-Care advice that contradicts overactive bladder management."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Broken formatting and punctuation: four Causes bullets lack colons/commas (e.g., 'Neurogenic bladder spinal cord injury stroke Parkinson MS') and Related Symptoms is a single unpunctuated run-on line.",
+        "Causes omits common reversible/transient contributors such as UTI, diuretics/medications, constipation/stool impaction, and genitourinary syndrome of menopause/atrophic vaginitis (though touched on in Evaluation/Treatment).",
+        "Unexplained urologic terms ('detrusor overactivity', 'neurogenic bladder', 'post-void residual', 'pelvic-organ prolapse', 'urodynamic testing', 'cystoscopy').",
+        "References use truncated single-author 'et al.' citations and misspell 'Milsom' as 'Milson'."
+      ],
+      "path": "chapters/symptom_urinary_incontinence.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate with strong cauda equina/retention red flags and evidence-based conservative care, but marred by unpunctuated run-on lists in Causes and Related Symptoms and omitted reversible causes in Causes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation recommends PSA testing if prostate cancer is suspected without noting that acute urinary retention, catheterization, and DRE can falsely elevate PSA.",
+        "Treatment Options omits clean intermittent self-catheterization for chronic/neurogenic retention, reversal of offending medications/constipation/UTI, and 5-alpha-reductase inhibitors or surgery for BPH, and states 'adjust oestrogen therapy' instead of local vaginal estrogen for atrophy.",
+        "Causes omits retroverted gravid uterus (key pregnancy emergency), clot retention (mentioned in How It Develops), acute prostatitis, and conflates phimosis with paraphimosis ('Tight foreskin or paraphimosis').",
+        "Heavy unexplained urologic jargon ('detrusor underactivity/hypertrophy', 'upper tract damage', 'overflow incontinence', 'paraphimosis', 'cystocele', 'obstructive uropathy', 'eGFR', 'PSA', 'uroflowmetry', 'suprapubic', 'internal urethrotomy', 'urethroplasty', 'sacrocolpopexy', 'anterior colporrhaphy') and British spelling inconsistent with the book.",
+        "References use truncated single-author 'et al.' citations."
+      ],
+      "path": "chapters/symptom_urinary_retention.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency drainage and Self-Care warnings, but omits the PSA false-elevation caveat in acute retention, omits intermittent catheterization and medication reversal in Treatment Options, misses pregnancy/clot causes, and uses dense jargon."
+    }
+  ]
+}

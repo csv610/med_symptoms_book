@@ -1,0 +1,199 @@
+{
+  "batch_index": 32,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Text glitch on line 36: 'painful swallowing (painful swallowing) and difficulty swallowing'.",
+        "Treatment Options lists silver nitrate cautery (discouraged/outdated for aphthous ulcers as it can worsen tissue injury) and amlexanox (discontinued in the US) without caveats.",
+        "Causes and Medical Evaluation omit nutritional deficiencies (iron, folate, vitamin B12, zinc), non-chemotherapy drug causes, and basic blood work (CBC, ferritin, B12, folate) for recurrent ulcers.",
+        "Heavy unexplained medical jargon for patients (e.g., 'buccal surfaces', 'vesicle', 'bullae', 'sialorrhea', 'dysgeusia', 'KOH preparation', 'direct immunofluorescence', 'palifermin (KGF)').",
+        "References focus almost exclusively on oncology mucositis rather than general/aphthous/infectious stomatitis, and several citations (2023 NEJM, 2024 JAMA Oncol, 2023 Cochrane CD000978, Harrison's Ch 30) have questionable metadata that should be verified."
+      ],
+      "path": "chapters/symptom_stomatitis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate on emergency airway/systemic red flags and oncology mucositis warnings, but weakened by a duplicated phrase glitch, outdated/questionable aphthous treatments (silver nitrate cautery, amlexanox), missing nutritional deficiency causes/labs, heavy unexplained jargon, and mucositis-skewed/questionable references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits the critical pediatric red flag that persistent pale/clay/chalk-white stools in a newborn or infant require urgent evaluation for biliary atresia.",
+        "Medical Evaluation omits abdominal imaging (right upper quadrant ultrasound, CT, or MRCP) for suspected biliary obstruction despite pale/clay stools being a core focus.",
+        "Self-Care gives blanket advice to 'Increase fiber and water intake', which is unhelpful or inappropriate for acute diarrhea, malabsorption, or GI bleeding.",
+        "Related Symptoms mixes diagnoses/syndromes ('Gastrointestinal bleeding', 'Malabsorption') with symptoms and omits dark/tea-colored urine alongside pale stools.",
+        "Uses unexplained terms ('stercobilin', 'hematochezia', 'ERCP', 'varices') and has an unbalanced bibliography (5 of 6 references cover cholestasis/biliary imaging, with no GI bleeding/hematochezia references and older 2010-2011 citations)."
+      ],
+      "path": "chapters/symptom_stool_color_changes.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good emergency guidance on black/tarry and bloody stools, but omits the urgent neonatal biliary atresia warning for pale stools, lacks biliary imaging in Medical Evaluation, offers generic fiber/water self-care, and has a cholestasis-skewed bibliography."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation omits red-reflex testing and dilated fundus examination in children to exclude intraocular pathology such as retinoblastoma or congenital cataract.",
+        "Causes omit pseudostrabismus (common benign mimic in infants) and myasthenia gravis or giant-cell arteritis in acquired adult strabismus/diplopia.",
+        "Dense unexplained ophthalmology jargon throughout (e.g., 'comitant', 'incomitant', 'vergence', 'cortical suppression', 'amblyopia', 'hyperopia', 'esotropia', 'exotropia', 'cycloplegic refraction', 'versions, ductions', 'Park's three-step test', 'Hess chart', 'recession, resection', 'atropine penalization').",
+        "Self-Care repeats prescribed treatments (patching, prism glasses, orthoptic exercises) and should explicitly warn against unsupervised patching causing occlusion amblyopia."
+      ],
+      "path": "chapters/symptom_strabismus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Solid overview of strabismus types and acute neuro-ophthalmic red flags, but omits red-reflex/fundus screening for retinoblastoma in childhood strabismus, misses pseudostrabismus and myasthenia gravis, and is written in overly technical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Mentions suicidal thoughts as a red flag in When to See a Doctor and Self-Care without providing crisis contact instructions (such as 988 or local crisis lines).",
+        "Special populations (older adults, pregnancy/postpartum, children/adolescents) receive minimal attention beyond adverse childhood experiences and academic pressure.",
+        "Minor unexplained jargon ('anhedonia', 'emotional lability', 'diaphoresis', 'transdiagnostic risk factor', 'MBSR', 'somatic symptoms').",
+        "Citation details appear questionable/inaccurate (e.g., McEwen 2023 NEJM despite McEwen's death in 2020; Harrison's Ch 456: Stress and Health) and need verification."
+      ],
+      "path": "chapters/symptom_stress.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-balanced, clinically sound chapter that avoids overtesting and rigid lifestyle mandates; needs only minor jargon glossing, explicit crisis-line details for suicidal thoughts, and reference verification."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Structural mix-up: When to See a Doctor describes the benign appearance of stretch marks (linear streaks, red/purple to white/silver, painless) rather than indications for medical care, while the Cushing syndrome red flag is placed in Related Symptoms.",
+        "Medical Evaluation omits cortisol-excess testing (e.g., 24-hour urinary free cortisol, late-night salivary cortisol, dexamethasone suppression) and steroid-exposure review for wide, rapidly progressive purple striae.",
+        "Treatment Options warns to avoid topical retinoids in pregnancy but omits caution during breastfeeding.",
+        "Unexplained dermatologic jargon ('dermis', 'fibroblast', 'striae rubra/alba/gravidarum', 'hypopigmented', 'glucocorticoids') and questionable citation metadata (e.g., 2023 Cochrane CD014159)."
+      ],
+      "path": "chapters/symptom_stretch_marks.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurately explains striae and warns against retinoids in pregnancy and unproven topical remedies, but misplaces red flags out of When to See a Doctor, omits Cushing/cortisol workup in Medical Evaluation, and has questionable references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Treatment Options groups allergic and hereditary angioedema under epinephrine, antihistamines, and corticosteroids without noting that hereditary and ACE-inhibitor-induced angioedema (an important adult cause of stridor) do not respond reliably to those agents.",
+        "Causes omit inducible laryngeal obstruction (paradoxical vocal fold motion), a key differential in adolescents and adults with episodic stridor.",
+        "Self-Care addresses only acute stridor (appropriately advising emergency care) and repeats 'keep the child calm and upright' and 'do not delay' across bullets, while omitting follow-up red flags for chronic infant stridor (e.g., poor feeding, failure to thrive, apnea in laryngomalacia).",
+        "Unexplained ENT jargon ('monophonic', 'biphasic', 'laryngotracheobronchitis', 'granulomatosis with polyangiitis', 'cricoarytenoid', 'dysphonia', 'heliox') and questionable 2023-2024 citation details."
+      ],
+      "path": "chapters/symptom_stridor.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Strong, safe emergency airway advice (avoiding home remedies, steam, and throat inspection in suspected epiglottitis); minor improvements needed for bradykinin/ACE-inhibitor angioedema, paradoxical vocal fold motion, chronic infant stridor cues, jargon, and reference verification."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Medical Evaluation is generic neurology boilerplate ('CT, MRI is often indicated to evaluate for structural, vascular, or demyelinating causes'; 'EEG for seizures, nerve conduction studies for neuropathy, lumbar puncture for meningitis') and omits critical acute stroke steps: exact time last known well, emergent fingerstick blood glucose (to exclude hypoglycemia), NIHSS, immediate non-contrast head CT plus CT angiography, and cardiac/carotid evaluation (ECG/telemetry, echocardiogram).",
+        "Some unexplained vascular/neurologic terms ('arterial dissection', 'cerebral venous thrombosis', 'demyelinating', 'mechanical thrombectomy', 'endovascular').",
+        "References contain inaccurate/questionable details (e.g., Powers 2024 Stroke guideline; Harrison's Chapter 106 is not Ischemic Stroke)."
+      ],
+      "path": "chapters/symptom_stroke.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Emergency FAST recognition and acute stroke treatment options are accurate, but Medical Evaluation consists of generic neurology boilerplate (mentioning nerve conduction studies, lumbar puncture, and demyelination) while omitting last-known-well time, blood glucose check, emergent non-contrast CT/CTA, and cardiac workup."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options lists risperidone, olanzapine, and pagoclone as pharmacotherapy showing modest fluency improvement without stating that no medications are FDA-approved for stuttering, that pagoclone is an unapproved/discontinued investigational drug, and that antipsychotics carry significant adverse effects and are not standard therapy.",
+        "Heavy unexplained technical jargon ('GNPTAB, GNPTG, NAGPA, AP4E1', 'arcuate fasciculus', 'left middle cerebral artery territory', 'operant conditioning', 'fluency shaping', 'cancellation, pull-out, preparatory set').",
+        "Questionable citation metadata (2023-2024 NEJM, JAMA, Lancet Neurol, Cochrane CD014898) requiring verification."
+      ],
+      "path": "chapters/symptom_stuttering.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Good differentiation of developmental vs acute neurogenic stuttering and supportive parent guidance, but misleads on pharmacotherapy by citing unapproved pagoclone and antipsychotics without standard-of-care caveats, uses dense jargon, and has questionable references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "When to See a Doctor lists routine sty symptoms (red painful eyelid lump, tenderness, watering, crusting, pus) instead of medical red flags, completely omitting signs of orbital/preseptal cellulitis (spreading facial redness/swelling, pain with eye movement, proptosis, vision changes, fever), failure to resolve after 1-2 weeks, and recurrent same-site lesions in older adults (sebaceous carcinoma).",
+        "Self-Care advises gently massaging the sty (appropriate for a chalazion, but squeezing/massaging an acute infected hordeolum can spread infection) and recommends diluted baby shampoo rather than gentler commercial lid cleansers/hypochlorous acid.",
+        "Medical Evaluation omits eyelid eversion, visual acuity, and extraocular motility assessment when diffuse eyelid swelling is present.",
+        "References are dated (1995-2010, except one 2019 paper) and ref 6 (Tsai et al., congenital nasolacrimal duct obstruction probing) is unrelated to hordeolum."
+      ],
+      "path": "chapters/symptom_sty.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Accurate basic description and warm-compress/no-squeezing advice, but seriously flawed by omitting orbital cellulitis and malignancy red flags from When to See a Doctor, advising massage of an acute sty, and citing an unrelated nasolacrimal duct paper."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Duplicate bullet in Self-Care ('Artificial tears for mild irritation if needed; compresses are optional for comfort' immediately followed by 'Artificial tears for mild irritation if needed').",
+        "Omission of contact lens wear as a cause and explicit warning that post-traumatic 360-degree/bullous subconjunctival hemorrhage may indicate occult globe rupture.",
+        "Minor formatting typo ('idiopathic:' lowercase in Causes) and unexplained ocular jargon ('extravasation', 'episclera', 'photophobia', 'hemorrhagic chemosis', 'proptosis', 'coagulopathy').",
+        "Questionable citation details (AAO does not publish a dedicated Subconjunctival Hemorrhage Preferred Practice Pattern; Tarlan 2023 BMJ) requiring verification."
+      ],
+      "path": "chapters/symptom_subconjunctival_hemorrhage.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically sound chapter with clear reassurance and anticoagulation/coagulopathy red flags; needs cleanup of a duplicate Self-Care line, mention of post-traumatic occult globe rupture, jargon glosses, and citation verification."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Chapter is brief/compressed: When to See a Doctor, Treatment Options, and Self-Care use short prose paragraphs rather than the standard bulleted format, and Related Symptoms omits the 'Important:' callout.",
+        "Treatment Options should note that in suspected giant-cell arteritis, high-dose systemic corticosteroids must be started urgently without waiting for biopsy/imaging confirmation to protect the fellow eye.",
+        "Only 3 references are cited (missing references on giant-cell arteritis/ischemic optic neuropathy and general acute vision loss evaluation)."
+      ],
+      "path": "chapters/symptom_sudden_vision_loss.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and medically accurate on time-critical vision emergencies (retinal detachment, CRAO, acute glaucoma, GCA, stroke, chemical rinse); slightly thin structurally with prose paragraphs, missing immediate steroid note for GCA, and only 3 references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Causes lists speculative/oversimplified biological markers ('Epigenetic modifications at the SKA2 gene', 'Low cholesterol levels') as causes and duplicates 'TBI' in the same medical-illness bullet.",
+        "Pronoun/audience shift in Medical Evaluation ('suicidal patient' in Related Symptoms and 'patient may minimize risk' vs 'Safety planning with you').",
+        "How It Develops and Causes contain heavy academic neurobiology jargon ('5-HT1A binding', '5-HT2A receptors', 'ventromedial prefrontal cortex', 'HPA axis dysregulation', 'anhedonia', 'psychomotor retardation', 'thwarted belongingness').",
+        "Omits important clinical nuances for youth/adolescents (including monitoring after starting antidepressants), older adults, and perinatal/postpartum populations.",
+        "References rely on older papers (1996 BDI-II manual, 2005 JAMA) and lack current clinical practice guidelines (e.g., VA/DoD or APA/NICE suicide prevention guidelines)."
+      ],
+      "path": "chapters/symptom_suicidal_ideation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency, safety-planning, means-restriction, and 988 crisis guidance, but weakened by speculative biological 'causes' (SKA2, low cholesterol), duplicated 'TBI', academic jargon, pronoun shifts, missing youth/older-adult/perinatal nuances, and dated references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor includes normal, uncomplicated sunburn features ('Red, warm, tender skin in sun-exposed areas', 'Pain or burning sensation', 'Peeling skin after 3-7 days') as reasons to seek medical care.",
+        "Omits infant/young-child red flags (sunburn/blistering in infants under 1 year requires prompt medical evaluation), photokeratitis (UV eye burn), and practical UV prevention guidance (broad-spectrum SPF 30+, shade, protective clothing) in Self-Care.",
+        "Treatment Options overstates 'Tetanus preventive treatment if large area of blistering' (tetanus prophylaxis is indicated for open/contaminated wounds when immunization is out of date, not routinely for intact sunburn blisters), and Causes oddly lists 'Ozone depletion'.",
+        "Unexplained technical terms ('keratinocytes', 'pyrimidine dimers', 'prostaglandins', 'apoptosis', 'Fitzpatrick types I-III') and questionable citation metadata (e.g., 2023 NEJM, 2023 Cochrane CD015211)."
+      ],
+      "path": "chapters/symptom_sunburn.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate home cooling, blister-preservation, and pediatric aspirin warnings, but mixes routine mild symptoms into When to See a Doctor, omits infant sunburn/photokeratitis/prevention, overstates tetanus prophylaxis, and has questionable references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Very minor omissions only: hypothyroidism (non-pitting myxedema) and ACE-inhibitor angioedema in Causes, and BNP/echocardiogram or D-dimer in Medical Evaluation.",
+        "References are reliable overall, though the 2016 CHEST VTE guideline and 2000 diagnostic paper could be updated to newer editions."
+      ],
+      "path": "chapters/symptom_swelling.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Clear, accurate, and genuinely patient-oriented chapter with strong red flags (DVT/PE, anaphylaxis, preeclampsia, cellulitis) and prudent cautions against unmonitored diuretics, unassessed compression, and unsupervised salt/fluid restriction."
+    }
+  ]
+}
