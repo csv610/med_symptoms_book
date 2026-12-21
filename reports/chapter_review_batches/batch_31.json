@@ -1,0 +1,201 @@
+{
+  "batch_index": 31,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Misplaced clinical intervention: 'total contact casting for diabetic foot ulcers' is listed under Self-Care and Home Management, though it is a clinician-applied procedure.",
+        "Missing emergency red flags in When to See a Doctor: acute/critical limb ischemia signs (sudden severe resting pain, cold/pale/numb/pulseless limb) and systemic sepsis signs (chills, confusion, rapidly spreading redness).",
+        "Self-Care and Treatment Options omit explicit warnings for diabetic/neuropathic patients not to self-debride ulcers or calluses and to inspect feet daily; advanced therapies (PDGF, hyperbaric oxygen) are listed without noting selective indications.",
+        "Heavy unexplained medical jargon throughout (e.g., 'ambulatory venous hypertension', 'fibrin cuff deposition', 'leukocyte trapping', 'reperfusion injury', 'thromboangiitis obliterans', 'livedoid vasculopathy', 'pyoderma gangrenosum', 'calciphylaxis', 'Charcot foot', 'claudication', 'CAM walker').",
+        "References are dated (1999-2009), missing modern diabetic foot, venous, and pressure-injury guidelines."
+      ],
+      "path": "chapters/symptom_skin_ulcer.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically sound vascular and wound-care principles overall, but misplaces total contact casting under home self-care, omits acute limb-ischemia and sepsis red flags, relies on dated references (1999-2009), and uses dense unexplained medical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation duplicates 'Epworth Sleepiness Scale' within the first bullet ('daytime sleepiness (Epworth scale), sleep partner reports, and Epworth Sleepiness Scale').",
+        "Missing special populations: children (pediatric OSA often presents with hyperactivity, poor school performance, bedwetting, or adenotonsillar hypertrophy rather than daytime sleepiness/obesity) and pregnancy (gestational hypertension/preeclampsia risk).",
+        "Unexplained anatomical and clinical jargon ('retropalatal and retroglossal levels', 'genioglossus', 'tensor veli palatini', 'hypercapnia', 'retrognathia', 'macroglossia', 'acromegaly', 'Cheyne-Stokes respiration', 'uvulopalatopharyngoplasty', 'maxillomandibular advancement').",
+        "Minor formatting/bibliographic issues: lowercase 'waking at night to urinate' in two sections, and citation of ICSD '4th ed.' in 2023 (ICSD-3-TR was published in 2023)."
+      ],
+      "path": "chapters/symptom_sleep_apnea.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate, well-nuanced adult sleep apnea coverage (including HSAT vs PSG and ASV cautions in heart failure), but omits pediatric and pregnancy considerations, duplicates Epworth Sleepiness Scale in evaluation, and contains unexplained jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Urgent assessment warning ('injury, loss of daytime awareness, or other neurologic symptoms') is misplaced in Treatment Options instead of When to See a Doctor; When to See a Doctor lacks seizure/neurologic red flags (tongue biting, incontinence, post-event confusion).",
+        "How It Develops is very brief (two sentences) and does not describe typical onset age or common benign features (chest pressure, sensed presence) that reassure readers.",
+        "Treatment Options lists sodium oxybate without noting its CNS-depression/controlled-substance safety precautions.",
+        "Unexplained jargon ('hypnagogic or hypnopompic', 'cataplexy', 'psychogenic unresponsiveness', 'multiple sleep latency testing', 'sleep architecture'); minor bibliographic note on ICSD '4th ed.' (2023)."
+      ],
+      "path": "chapters/symptom_sleep_paralysis.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Reassuring and broadly accurate overview, but misplaces urgent neurologic warning signs in Treatment Options instead of When to See a Doctor, has a very thin pathophysiology section, omits sodium oxybate safety context, and leaves key sleep-medicine terms unexplained."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Treatment Options introduces 'waking the child 15--30 minutes before' without framing pediatric versus adult care in that section, and states 'Hypnosis has evidence for use in children' without qualifying that evidence is limited.",
+        "Unexplained medical jargon ('parasomnia', 'NREM sleep', 'stage N3 slow-wave sleep', 'state dissociation', 'subcortical motor systems', 'confusional arousals', 'bruxism', 'enuresis', 'nocturnal frontal lobe epilepsy', 'Video polysomnography', 'EEG').",
+        "Minor bibliographic note: cites ICSD '4th ed.' in 2023 (should be 3rd ed. text revision)."
+      ],
+      "path": "chapters/symptom_sleepwalking.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Accurate, practical chapter that clearly distinguishes NREM sleepwalking from REM sleep behavior disorder and seizures and prioritizes home safety; needs glosses for sleep-medicine jargon and minor qualification of pediatric hypnosis evidence."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care and Home Management mischaracterizes cotton socks as 'moisture-wicking' ('Wear moisture-wicking socks made of natural fibers (cotton, wool)'); cotton retains moisture against the skin compared with merino wool or synthetic wicking fabrics.",
+        "Self-Care and Home Management repeats drying thoroughly between the toes in two consecutive bullets.",
+        "Causes omits pitted keratolysis (a common bacterial cause of severe foot odor); Treatment Options omits systemic side effects of oral anticholinergics and compensatory sweating risk of sympathectomy.",
+        "Minor LaTeX formatting indentation typo on line 31 ('\\item Moisture, footwear...')."
+      ],
+      "path": "chapters/symptom_smelly_feet.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, empathetic, patient-friendly chapter with good diabetes foot-care warnings; minor issues include calling cotton moisture-wicking, a duplicated drying instruction, and omitting pitted keratolysis and systemic treatment side effects."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Severely underdeveloped chapter (58 lines total) with telegraphic/broken grammar in Definition and How It Develops ('Common response to allergens viral infections nasal irritation helps clear upper airways.').",
+        "Causes lists only 5 bare items without explanation and omits important causes such as medication-induced rhinitis (topical decongestant rebound/rhinitis medicamentosa, NSAIDs, ACE inhibitors), nasal polyps, pregnancy rhinitis, and pediatric nasal foreign bodies.",
+        "Treatment Options contains only a single vague bullet and fails to explain first-line allergic rhinitis management (intranasal corticosteroids, non-sedating antihistamines, saline irrigation) or caution against prolonged topical decongestant spray use.",
+        "When to See a Doctor repeats its lead-in awkwardly ('See your doctor if:' then 'Seek medical advice if...') and omits unilateral foul/bloody nasal discharge in children (foreign body) and clear watery fluid after head trauma (CSF leak).",
+        "Unexplained jargon ('Allergic rhinitis', 'Vasomotor rhinitis') and older references (2002-2015)."
+      ],
+      "path": "chapters/symptom_sneezing.tex",
+      "readability_score": 2,
+      "severity": "high",
+      "summary": "Seriously incomplete chapter with ungrammatical/telegraphic prose, a single-bullet Treatment Options section lacking core evidence-based guidance, missing medication/pediatric causes, and older references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation duplicates the home sleep apnea test recommendation across the first two bullets and mixes British ('apnoea') and American ('apnea') spelling.",
+        "Medical Evaluation overstates routine ENT nasopharyngoscopy and drug-induced sleep endoscopy relative to standard primary/sleep-medicine evaluation.",
+        "Missing special-population guidance: habitual snoring in children warrants evaluation for pediatric OSA (adenotonsillar hypertrophy, behavioral/growth effects), and new snoring in pregnancy is linked to gestational hypertension/preeclampsia.",
+        "Dense unexplained jargon ('uvula', 'oropharynx', 'Retrognathia or micrognathia', 'Macroglossia', 'acromegaly', 'myxedematous changes', 'nasopharyngoscopy', 'drug-induced sleep endoscopy', 'uvulopalatopharyngoplasty', 'lateral decubitus position', 'inspiratory resistance').",
+        "Minor bibliographic note: cites ICSD '4th ed.' in 2023."
+      ],
+      "path": "chapters/symptom_snoring.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound differentiation of primary snoring from OSA, but contains duplicated diagnostic bullets with US/UK spelling inconsistency, overemphasizes ENT endoscopy, omits pediatric/pregnancy warnings, and uses heavy unexplained jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Superficial depth (59 lines total): Causes lists only 5 bare items, How It Develops is two sentences, and Treatment Options is a single sentence that omits symptomatic options (analgesics, topical sprays, clinician-directed steroids for severe swelling).",
+        "Omits major causes and differentials: infectious mononucleosis (EBV\u2014important for amoxicillin rash and spleen precautions), peritonsillar abscess, epiglottitis, STI/acute HIV pharyngitis, and persistent unilateral pain/referred ear pain (head and neck malignancy).",
+        "When to See a Doctor includes airway/swallowing red flags and pediatric aspirin/honey (<1 year) cautions, but would be stronger by adding muffled voice, trismus (inability to open mouth), one-sided swelling, and persistence beyond 2-3 weeks."
+      ],
+      "path": "chapters/symptom_sore_throat.tex",
+      "readability_score": 5,
+      "severity": "moderate",
+      "summary": "Clear, accessible patient language and safe core red flags (including pediatric aspirin/honey warnings), but too thin across pathophysiology, causes, and treatments, omitting mononucleosis, peritonsillar abscess, epiglottitis, and malignancy warning signs."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Very thin chapter (43 lines) relying on generic template filler (e.g., 'organ failure' as a cause in Causes; vague 'Avoid known triggers, maintain reasonable hydration, record timing' in Self-Care).",
+        "Formatting inconsistency: When to See a Doctor, Treatment Options, and Self-Care use plain paragraphs rather than bulleted lists, with a capitalization typo ('for Stiff neck').",
+        "Self-Care lacks concrete, symptom-specific home care (warm fluids/saltwater gargles, lozenges, honey >1 year, age-appropriate analgesics, avoiding aspirin in children).",
+        "Omits important infectious and toxic differentials (infectious mononucleosis, acute HIV, tick-borne illness, carbon monoxide exposure) and has only 3 references (two from 2012)."
+      ],
+      "path": "chapters/symptom_sore_throat_and_headache.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Appropriate emergency red flags for meningitis and airway compromise, but very thin and template-driven with generic filler ('organ failure'), inconsistent paragraph formatting, missing concrete home care/pediatric aspirin guidance, and a weak 3-reference list."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care recommends applying honey to the sore area without noting that honey should not be given to infants under 1 year of age.",
+        "When to See a Doctor could mention urgent care for sudden tongue swelling with breathing or swallowing difficulty (angioedema/anaphylaxis).",
+        "Causes could briefly note acute viral infections such as herpes simplex or hand-foot-and-mouth disease (common in children)."
+      ],
+      "path": "chapters/symptom_sore_tongue.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Thorough, accurate, and very readable chapter covering oral cancer red flags, nutritional deficiencies, infections, and inflammatory causes; only minor additions (infant honey warning, acute swelling red flag, viral causes) are needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Severe readability barrier for patients: pervasive unexplained neurology jargon ('velocity-dependent increase in muscle tone', 'UMN'/'LMN', 'Babinski sign', 'corticospinal and reticulospinal tracts', 'alpha motor neurons', 'GABAergic and glycinergic inhibition', 'Ia afferent firing', 'Spastic paraparesis', 'Adrenoleukodystrophy', 'Clasp-knife phenomenon', 'Clonus', 'Ashworth Scale', 'Tardieu Scale', 'Selective dorsal rhizotomy', 'neurotomy').",
+        "When to See a Doctor omits the life-threatening emergency warning signs of intrathecal baclofen pump withdrawal (high fever, severe rebound spasticity, itching, confusion) for pump users, though Treatment Options notes not stopping baclofen suddenly.",
+        "Omits special-population considerations (pediatric cerebral palsy management nuances, pregnancy counseling for oral antispasmodics).",
+        "References are all dated (1990-2012)."
+      ],
+      "path": "chapters/symptom_spasticity.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically detailed and accurate\u2014including stroke/cord compression red flags and baclofen withdrawal caution\u2014but reads like a neurology textbook with dense unexplained jargon, omits intrathecal baclofen withdrawal emergencies in When to See a Doctor, and uses 1990-2012 references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor omits the 'See your doctor if:' lead-in and lists routine mild symptoms ('Pain at the entry site', 'Redness and mild swelling', 'Sensation of something stuck in the skin', 'Bleeding at the entry point') as reasons to see a doctor, contradicting Definition.",
+        "When to See a Doctor misses key red flags: eye/eyelid splinters (mentioned only in Self-Care), numbness or loss of movement (nerve/tendon injury), joint/deep hand involvement, fever, and high-risk patients (diabetes, neuropathy, poor circulation, immunocompromised\u2014who should not self-treat foot splinters).",
+        "Medical Evaluation should clarify that wood, thorns, and plastic are usually radiolucent (not visible on X-ray), unlike metal or glass.",
+        "Minor unexplained terms ('radiopaque', 'non-radiopaque', 'granuloma')."
+      ],
+      "path": "chapters/symptom_splinters.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Generally practical home-care advice, but When to See a Doctor mislabels normal mild splinter symptoms as doctor-visit indications while omitting critical red flags (eye, nerve/tendon injury, fever, and diabetic/immunocompromised foot splinters)."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 4,
+      "issues": [
+        "Corrupted disease terminology (find-and-replace artifacts): uses nonexistent term 'cystic scarring' instead of 'cystic fibrosis' in How It Develops and Treatment Options (while Causes says 'cystic fibrosis'), plus awkward terms 'Pulmonary swelling' (pulmonary edema), 'Bronchopleural abnormal connection' (bronchopleural fistula), and typo 'expectation' instead of 'expectoration'.",
+        "Misleading antibiotic claim in Treatment Options: 'Antibiotics for bacterial pneumonia/bronchitis based on culture results'\u2014acute bronchitis is predominantly viral and does not warrant antibiotics, and pneumonia is typically treated empirically without waiting for sputum cultures.",
+        "When to See a Doctor could include unintentional weight loss, night sweats, and pediatric respiratory distress signs.",
+        "Unexplained jargon ('goblet cell hyperplasia', 'submucosal gland hypertrophy', 'mucociliary clearance', 'primary ciliary dyskinesia', 'Lymphangitic carcinomatosis', 'bronchiectasis', 'pleuritic pain', 'cytology', 'spirometry'), inconsistent capitalization in Related Symptoms, and older references (1975-2016)."
+      ],
+      "path": "chapters/symptom_sputum.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Good hemoptysis and sputum-color guidance, but marred by corrupted terminology ('cystic scarring' for cystic fibrosis, 'Pulmonary swelling', 'expectation' typo), a misleading antibiotic statement for bronchitis, and unexplained pulmonary jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Corrupted disease terminology (find-and-replace artifact): Causes lists 'cystic scarring' instead of 'cystic fibrosis'.",
+        "When to See a Doctor omits key red flags: painless jaundice (obstructive/pancreatic malignancy) and poor growth or failure to thrive in children.",
+        "Heavy unexplained gastroenterology jargon ('intraluminal bile acid concentrations', 'cholestasis', 'ileal disease', 'hydrolyzed', 'Shwachman-Diamond syndrome', 'Primary biliary cholangitis, primary sclerosing cholangitis', 'Tropical sprue', 'Whipple disease', 'Abetalipoproteinemia', 'Zollinger-Ellison syndrome', 'Tissue transglutaminase IgA', 'quantitative immunoglobulins', 'MRCP').",
+        "References are mostly older (1973-2011, aside from Harrison's 2022)."
+      ],
+      "path": "chapters/symptom_steatorrhea.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate explanation of fat malabsorption, fecal elastase limitations, and enzyme/diet management, but contains a 'cystic scarring' artifact for cystic fibrosis, omits jaundice and pediatric growth-failure red flags, and uses dense unexplained jargon."
+    }
+  ]
+}

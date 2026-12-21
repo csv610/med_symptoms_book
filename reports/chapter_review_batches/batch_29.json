@@ -1,0 +1,198 @@
+{
+  "batch_index": 29,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits colorectal/anal malignancy and sexually transmitted infections explicitly from Causes and red flags (e.g., unexplained weight loss, persistent change in bowel habits, new mass).",
+        "Omits special populations: immunocompromised patients (who may develop anorectal sepsis/abscess without obvious pus or fluctuance) and pregnancy/postpartum patients.",
+        "\"Fistulotomy for anal fistula\" in Treatment Options is overly broad without noting that complex/high fistulas require sphincter-sparing procedures to avoid incontinence; misses conservative first-line care for fissures/hemorrhoids.",
+        "Related Symptoms lists diagnoses/conditions (Hemorrhoids, Anal fissure, Inflammatory bowel disease, Proctitis) instead of symptoms.",
+        "Contains unexplained medical jargon for patients (e.g., proctalgia fugax, thrombosis, internal anal sphincter, levator ani syndrome, coccydynia, pudendal neuralgia, anoscopic, endoanal ultrasound, fistulotomy)."
+      ],
+      "path": "chapters/symptom_rectal_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate core red flags and home-care guidance, but misses malignancy, STIs, and immunocompromised caveats, mixes diagnoses into Related Symptoms, and uses substantial unexplained proctologic jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Causes attributes age-related rectal prolapse to \"laxity of the uterosacral ligaments\" (which primarily support the uterus/vaginal vault rather than the rectum, though pelvic floor disorders coexist).",
+        "Misses chronic diarrhea/IBD and lead-point polyps/masses in Causes, and lacks practical guidance on managing reducible prolapse or pediatric workup details.",
+        "Heavy unexplained surgical and anatomical jargon (e.g., circumferential full-thickness protrusion, anal verge, intussusception, Valsalva, pudendal neuropathy, cauda equina syndrome, concentric mucosal rings vs radial groove pattern, defecography, Altemeier/Delorme/Thiersch procedures, cystocele/enterocele/rectocele).",
+        "Reference list is dated (1999-2016) and has an author spelling error (\"Bordcianou L\" instead of Bordeianou L)."
+      ],
+      "path": "chapters/symptom_rectal_prolapse.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound emergency red flags and surgical overview, but burdened by dense surgical jargon, a minor anatomical attribution to uterosacral ligaments, and dated references with an author typo."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits pediatric recurrent UTI considerations (such as congenital urinary anomalies or vesicoureteral reflux) and non-antibiotic preventive options like methenamine hippurate.",
+        "Several medical terms lack plain-language glosses for patients (e.g., microbiologically confirmed, rigors, pyelonephritis, dysuria, suprapubic, hematuria, neurogenic bladder, GSM, postcoital prophylaxis).",
+        "Treatment Options and Self-Care use short prose paragraphs rather than the bulleted format used in most chapters, and only 3 references are cited (omitting major urologic guidelines such as AUA/CUA/SUFU)."
+      ],
+      "path": "chapters/symptom_recurrent_urinary_tract_infections.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-reasoned, evidence-based, and appropriately cautious regarding culture confirmation and antibiotic stewardship; only minor jargon glossing, pediatric/methenamine omissions, formatting consistency, and citation depth could be improved."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Chemical exposure is listed as an emergency red flag, but Self-Care omits the critical immediate first-aid step of copious eye irrigation with clean water/saline before or while seeking emergency care.",
+        "Omits common/important causes such as blepharitis, hordeolum/chalazion, herpes simplex/zoster ophthalmicus, and pediatric emergencies (e.g., neonatal conjunctivitis).",
+        "Self-Care states contact-lens wearers should not reinsert lenses \"until symptoms fully resolve,\" which could inadvertently encourage self-treatment without the urgent ophthalmic clearance advised earlier in the chapter.",
+        "Contains dense unexplained ophthalmic jargon (e.g., conjunctiva, episclera, sclera, conjunctival injection, circumcorneal ciliary flush, keratitis, iritis, uveitis, proptosis, fluorescein staining with slit-lamp biomicroscopy, mast cell stabiliser)."
+      ],
+      "path": "chapters/symptom_red_eye.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency red flags and contact-lens caution, but misses immediate irrigation for chemical splash in Self-Care, omits herpes keratitis and neonatal causes, and uses heavy unexplained eye jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes bullets 2 and 3 contain generic boilerplate (\"Medication effects, environmental exposures...\" and \"Serious causes are less common...\") not tailored to infant reflux.",
+        "Treatment Options could briefly explain supervised cow's-milk protein elimination trials when CMPA is suspected, and Self-Care could explicitly warn against bottle-propping and overfeeding.",
+        "A few clinical terms lack simple patient/parent glosses (e.g., lower esophageal sphincter, bilious vomiting, failure to thrive, abdominal distension, pH-impedance testing, supine, prone).",
+        "Very brief chapter (43 lines) with prose paragraphs in Treatment Options and Self-Care and only 3 references (2015-2019)."
+      ],
+      "path": "chapters/symptom_reflux_in_babies.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Safe, evidence-based guidance that strongly reinforces safe supine sleep and avoids unnecessary acid suppression; minor improvements needed to remove boilerplate in Causes, gloss technical terms, and expand CMPA/feeding details."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options lists botulinum toxin injection for achalasia alongside pneumatic dilation and Heller myotomy without clarifying it is reserved for poor surgical/dilation candidates due to transient effect, and omits POEM (peroral endoscopic myotomy).",
+        "Self-Care says \"Avoid meals that clearly trigger symptoms\" (likely meant \"foods\") and omits key evidence-based measures such as avoiding eating within 2-3 hours of bedtime and left-lateral sleeping position.",
+        "Medical Evaluation is a single generic bullet; special considerations like neurologic swallowing disorders in older adults are absent.",
+        "Heavy unexplained GI jargon throughout (e.g., pharynx, retrograde flow, transient LES relaxations, hypotensive LES, achalasia, Zenker diverticulum, gastroparesis, odynophagia, halitosis, manometry, Nissen fundoplication, Heller myotomy)."
+      ],
+      "path": "chapters/symptom_regurgitation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate red flags and differentiation from vomiting, but needs clearer treatment caveats for achalasia, bedtime meal-timing advice in Self-Care, a fuller evaluation section, and plain-language explanations of GI jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Includes \"panic attack\" under Causes of respiratory distress; anxiety causes hyperventilation/dyspnea sensation rather than true physiologic respiratory distress (retractions, nasal flaring, grunting, hypoxia), risking dangerous misattribution.",
+        "Self-Care mentions using a prescribed rescue inhaler while awaiting EMS, but omits using a prescribed epinephrine auto-injector for anaphylaxis despite listing anaphylaxis as an upper-airway cause.",
+        "Self-Care repeats \"activate emergency services\" across two separate bullets (bullets 1 and 3), and Related Symptoms lists \"hypoxia\" (a sign/measurement) as a symptom.",
+        "Very technical, textbook-style phrasing with unexplained jargon (e.g., tachypnea, intercostal/subcostal retractions, paradoxical breathing, lung compliance, airway resistance, intrinsic PEEP, alveolar patency, ARDS, DKA, primary survey ABCs, endotracheal intubation).",
+        "References include a 1982 review and lack pediatric emergency/PALS citations despite discussing infant grunting, croup, and bronchiolitis."
+      ],
+      "path": "chapters/symptom_respiratory_distress.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Strong emergency emphasis and infant grunting warning, but weakened by listing panic attack as a cause of respiratory distress, omitting epinephrine auto-injector guidance for anaphylaxis, duplicate Self-Care bullets, and heavy ICU jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes omits dopamine-blocking antiemetics (e.g., metoclopramide, prochlorperazine) alongside SSRIs/antipsychotics/antihistamines, and does not mention pediatric/adolescent RLS.",
+        "Related Symptoms uses the awkward phrase \"Tingling numbness\" instead of \"Tingling or numbness\".",
+        "Several clinical/pharmacologic terms lack brief plain-language explanations (e.g., uraemia, alpha-2-delta ligands, augmentation, impulse-control problems, polysomnography, ferritin, transferrin saturation)."
+      ],
+      "path": "chapters/symptom_restless_legs_syndrome.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Up-to-date, accurate, and aligned with current RLS guidelines (iron evaluation, alpha-2-delta ligands, augmentation warning with dopamine agonists, DVT red flag); minor omissions and jargon glosses only."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options focuses exclusively on rhegmatogenous RD surgery and omits laser/cryotherapy for retinal tears prior to detachment as well as management of tractional (e.g., diabetic retinopathy care) and exudative RD (treating underlying inflammatory/neoplastic causes).",
+        "Formatting error in Treatment Options: \"\\\\textit{} Avoid air travel and high altitude until gas bubble fully resorbs\" lacks an \\\\item tag and leaves an empty \\\\textit{}.",
+        "Dense unexplained ophthalmology jargon and an unexpanded acronym (\"PVD\"), plus neurosensory retina, retinal pigment epithelium, rhegmatogenous, lattice degeneration, photopsia, metamorphopsia, macula, scleral depression, 90D/78D lens, Goldmann three-mirror, pars plana vitrectomy, tamponade.",
+        "References are somewhat dated (2008-2021)."
+      ],
+      "path": "chapters/symptom_retinal_detachment_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate emergency warnings and critical postoperative gas-bubble/altitude precautions, but needs non-rhegmatogenous/retinal-tear treatment coverage, a LaTeX item formatting fix, and major jargon simplification."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists differential diagnoses (Acne vulgaris, seborrheic dermatitis, perioral dermatitis, cutaneous lupus erythematosus) rather than symptoms such as flushing, stinging, burning, or gritty eyes.",
+        "Medical Evaluation presents subtype classification (ETR, papulopustular, phymatous, ocular) without noting the modern phenotype-based diagnostic framework; misses pregnancy/lactation caution for oral tetracyclines.",
+        "Several dermatologic terms lack patient-friendly definitions (e.g., erythema, papules/pustules, phymatous changes, rhinophyma, telangiectasias, Demodex, direct immunofluorescence)."
+      ],
+      "path": "chapters/symptom_rosacea.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-balanced chapter with strong skin-of-color inclusivity, ocular rosacea red flags, and steroid-avoidance advice; minor issues include differential diagnoses placed under Related Symptoms, subtype framing, and jargon glossing."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits pediatric red flags and considerations, notably unilateral foul-smelling nasal discharge in a child (classic sign of a nasal foreign body), breathing/feeding impact in young infants, and avoiding OTC cold/decongestant products in young children.",
+        "Lists rhinitis medicamentosa under Causes, but Treatment Options and Self-Care omit the key management step of stopping/weaning off topical nasal decongestants (e.g., oxymetazoline).",
+        "Uses unexplained medical terms (e.g., purulent, rhinitis medicamentosa, anterior rhinoscopy, serum-specific IgE, FESS, turbinate reduction, immunotherapy).",
+        "References are somewhat dated (2014-2020)."
+      ],
+      "path": "chapters/symptom_runny_nose.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good CSF-leak red flags and safe sterile-water neti pot/steam-burn advice, but misses pediatric nasal foreign body and OTC medication cautions as well as stopping topical decongestants for rhinitis medicamentosa."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Pervasively dense anatomical, orthopedic, and radiologic jargon without plain-language explanation (e.g., diarthrodial joint, synovial capsule, shear forces, dorsal rami of S1-S4, subchondral bone marrow edema, erosion, ankylosis, axial spondyloarthropathy, hematogenous spread, radiculopathy, antalgic gait, FABER/Gaenslen/thigh thrust, STIR sequences, Ferguson view, HLA-B27).",
+        "References are somewhat older (2005-2020) and cite the 2016/2017 ASAS-EULAR recommendations rather than the 2022 update."
+      ],
+      "path": "chapters/symptom_sacroiliac_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically accurate and appropriately cautious about diagnostic limits and red flags, but written at a specialist textbook level with extensive unexplained musculoskeletal and imaging jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "\"When to See a Doctor\" lists clinical diagnostic findings (burrows, papules, vesicles, nodules, infant rash distribution) instead of patient guidance on when to seek care or urgent red flags (e.g., spreading redness, warmth, pus, fever, severe crusted scabies in immunocompromised people).",
+        "Treatment Options mentions topical corticosteroids for persistent nodules without warning that steroids must NOT be applied before scabies mites are eradicated (risk of masked/crusted scabies) and omits explaining that post-treatment itching can persist for 2-4 weeks after successful cure.",
+        "Self-Care states \"Do not use OTC scabicides (permethrin is prescription),\" which is inaccurate/confusing across jurisdictions (permethrin 5% is non-prescription/pharmacist-supplied in several countries, while OTC 1% permethrin for lice is ineffective for scabies).",
+        "Several dermatologic terms lack patient-friendly glosses (e.g., stratum corneum, type IV hypersensitivity, papules, vesicles, excoriations, axillae, dermoscopy)."
+      ],
+      "path": "chapters/symptom_scabies.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Contains critical structural and clinical gaps: When to See a Doctor lacks urgent infection red flags, steroid use lacks a pre-eradication warning and post-scabetic itch explanation, and the OTC permethrin claim is misleading across regions."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Overly academic tone and extensive unexplained clinical/surgical jargon (e.g., macroscopic fibrous tissue, mammalian wound healing continuum, inflammatory/proliferative/remodeling phases, appendages, vasculitic ulcers, split-thickness skin graft donor sites, striae distensae, wound dehiscence, pruritic, pliability, Marjolin ulcer, subcision, TCA cross, Z-plasty/W-plasty, Vancouver Scar Scale, POSAS).",
+        "Related Symptoms lists scar subtypes and complications (hypertrophic scar, keloid, contracture, wound dehiscence, atrophic scar, striae distensae) rather than patient-experienced symptoms (pain, itching, tightness, limited movement).",
+        "Omits higher keloid susceptibility in darker skin tones, family predisposition, and high-risk anatomical sites (chest, shoulders, earlobes), as well as basic wound-healing prevention tips (keeping wounds clean/moist, avoiding picking).",
+        "References are very dated (1990-2014)."
+      ],
+      "path": "chapters/symptom_scar.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate Marjolin-ulcer red flags and closed-wound silicone caveats, but reads like a plastic-surgery textbook, lists scar types under Related Symptoms, omits keloid risk factors, and relies on older references."
+    }
+  ]
+}

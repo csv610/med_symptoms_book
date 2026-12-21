@@ -1,0 +1,192 @@
+{
+  "batch_index": 25,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained medical jargon for a patient-facing book: 'neural integrator', 'vestibular-ocular reflex (VOR)' (nonstandard for vestibulo-ocular reflex), 'flocculus, nodulus', 'medial vestibular nucleus, nucleus prepositus hypoglossi, interstitial nucleus of Cajal', 'corrective saccades', 'dysmetria, dysdiadochokinesia', 'ataxia', 'diplopia', 'vergence', 'Frenzel goggles', 'video-oculography', 'null zone', and 'Kestenbaum-Anderson procedure'.",
+        "Treatment Options omits explicitly stopping or adjusting offending toxic medications (such as anticonvulsants or lithium) under medical supervision despite listing them under Causes.",
+        "Groups surgical tenotomy with acetyl-leucine under 'experimental therapies' for congenital nystagmus, which is imprecise since extraocular muscle tenotomy is an established surgical option in selected cases.",
+        "Minor structural/grammar quirk under When to See a Doctor: 'See your doctor if:' is immediately followed by 'Seek emergency care for...'."
+      ],
+      "path": "chapters/symptom_nystagmus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound overview of nystagmus with appropriate stroke and pediatric red flags, but written at an overly technical neuro-ophthalmology level with dense unexplained jargon and a minor omission regarding medication withdrawal/adjustment."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Uses undefined or unexplained medical jargon for patients: 'deglutition', 'nociceptors in the submucosa', 'prostaglandins, bradykinin, substance P', 'esophageal mural tension', 'visceral afferent pain fibers', 'globus sensation', 'hematemesis', and 'EGD' (never spelled out as upper endoscopy/esophagogastroduodenoscopy).",
+        "Omits life-threatening pharyngeal/supraglottic causes such as epiglottitis, peritonsillar abscess, and retropharyngeal abscess from Causes and Treatment Options despite flagging drooling, muffled voice, and neck swelling in When to See a Doctor; also omits chemotherapy/radiation mucositis (only radiation esophagitis is listed).",
+        "Outdated citation list including 1988, 1995, and 2000 articles and the 2013 ACG GERD guideline (superseded by the 2022 update).",
+        "Structural/grammar quirk under When to See a Doctor: 'See your doctor if:' is followed by 'Seek emergency care for...' and 'Arrange prompt assessment for...'."
+      ],
+      "path": "chapters/symptom_odynophagia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate red flags and safe self-care guidance (including NSAID cautions and pill-taking technique), but lacks plain-language explanations for key terms like EGD, omits acute epiglottitis/deep neck infections in Causes, and relies on older references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Written largely in clinician-facing language rather than patient-friendly prose: 'ECG changes such as peaked T waves or a widened QRS', 'jugular venous distension', 'pruritus', 'uremic symptoms', 'muddy brown casts', 'dysmorphic RBCs', 'suprapubic', and 'fractional excretion indices'.",
+        "Omits special-population context such as pediatric signs of low output (fewer wet diapers) and pregnancy-related AKI/preeclampsia, and does not explicitly list common nephrotoxic or retention-inducing medications (e.g., NSAIDs, anticholinergics, radiocontrast) under Causes.",
+        "Awkward mechanical phrasing in Causes ('systemic widening of blood vessels' instead of explaining vasodilation clearly) and header mismatch under When to See a Doctor ('See your doctor if: Seek emergency care...')."
+      ],
+      "path": "chapters/symptom_oliguria.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate pathophysiology, evaluation, and treatment principles with strong self-care cautions, but heavily clinician-oriented in tone and omits pediatric and pregnancy considerations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Direct duplication in When to See a Doctor: bullet 2 ('non-homogeneous, speckled, nodular, verrucous, or red-and-white lesion...') and bullet 3 ('Non-homogeneous (speckled, nodular, verrucous) or erythroleukoplakia (mixed red and white)') repeat the same finding.",
+        "Omits betel quid / areca nut chewing as a major global cause of oral leukoplakia.",
+        "Contains unexplained jargon for patients ('candidiasis', 'verrucous', 'hyperkeratosis', 'acanthosis', 'p16 testing', 'idiopathic CD4 lymphocytopenia', 'vermilionectomy'), and lists 'Erythroleukoplakia' under Related Symptoms rather than symptoms.",
+        "References are dated (2002--2014), including the 2006 Cochrane review (updated in 2016) and lacking newer WHO/consensus OPMD classifications."
+      ],
+      "path": "chapters/symptom_oral_leukoplakia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Balanced, evidence-based diagnostic and management guidance that rightly stresses biopsy and avoidance of unproven chemoprevention, weakened by duplicate warning bullets, omitted betel/areca nut etiology, jargon, and older references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options specifies fixed adult drug regimens ('clotrimazole troches 10 mg five times daily or nystatin suspension 500,000 U four times daily swish and swallow') without stating they are adult doses, even though 'Infancy' is explicitly listed in Causes; troches pose a choking hazard in infants and pediatric nystatin dosing/application differs.",
+        "Omits management of breastfeeding mother-infant dyads (simultaneous treatment of maternal nipples and infant mouth) and omits angular cheilitis as a common related presentation.",
+        "Self-Care mentions cleaning dentures and rinsing after inhaled steroids (good), but omits advising use of a spacer device with metered-dose steroid inhalers.",
+        "Minor header mismatch ('See your doctor if: Seek urgent care for...') and unglossed terms ('erythematous', 'commensal', 'hyphae')."
+      ],
+      "path": "chapters/symptom_oral_thrush.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Generally clear and well-referenced chapter, but creates a pediatric safety gap by listing adult-only troche and nystatin doses without age qualification despite listing infancy as a cause, and omits breastfeeding dyad treatment."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Contains an unexplained medical jargon cluster in Definition, How It Develops, and Related Symptoms ('cerebral hypoperfusion', 'splanchnic circulation', 'chronotropic response', 'autonomic dysfunction', 'presyncope, syncope', 'supine hypertension').",
+        "Repetition and spelling inconsistency in Treatment Options: bullet 3 ('Non-pharmacologic: counterpressure maneuvers...') duplicates bullet 4 ('...physical counter-manoeuvres...'), mixing US and UK spellings.",
+        "Omits pregnancy as a common cause of positional/orthostatic hypotension and omits the >=30 mm Hg systolic criterion commonly applied in patients with supine hypertension.",
+        "Minor header/grammar issues ('See your doctor if: Seek emergency care...', 'fainting with ... exertion')."
+      ],
+      "path": "chapters/symptom_orthostatic_hypotension.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate, appropriately cautious coverage of orthostatic hypotension diagnosis, pharmacotherapy risks, and home precautions, needing plain-language simplification of hemodynamic jargon and cleanup of a duplicated treatment bullet."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Uses the undefined abbreviation 'TM' twice in Medical Evaluation without defining it as the tympanic membrane (eardrum).",
+        "Minor unglossed jargon ('ceruminous barrier', 'squamous epithelium', 'conductive hearing loss', 'aural toilet') and minor header mismatch ('See your doctor if: Seek urgent care...').",
+        "Self-Care omits practical instructions on proper ear-drop instillation (warming bottle in hand, lying with affected ear up for several minutes, gently pumping the tragus)."
+      ],
+      "path": "chapters/symptom_otitis_externa.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, guideline-concordant chapter with strong differentiation between uncomplicated otitis externa, tympanic perforation precautions, and necrotizing otitis externa; needs only minor abbreviation/jargon cleanup and ear-drop technique instructions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms mixes diagnoses/conditions ('Enlarged prostate (BPH)', 'Urinary tract infection', 'Interstitial cystitis (bladder pain syndrome)') into the symptoms list.",
+        "Treatment Options omits local vaginal estrogen as an option for postmenopausal women with genitourinary syndrome of menopause and does not note urinary retention risk with intradetrusor botulinum toxin A.",
+        "Minor unglossed medical terms ('detrusor', 'urodynamics', 'cystoscopy', 'hematuria')."
+      ],
+      "path": "chapters/symptom_overactive_bladder.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Up-to-date, patient-friendly chapter aligned with 2024 AUA/SUFU guidance, with only minor structural and completeness polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care bullets 2 and 3 are slightly repetitive/inconsistent: bullet 2 advises using ice or elevation 'only when included in the surgical instructions', while bullet 3 states 'Elevate the surgical site when possible'.",
+        "Causes focuses only on routine surgical tissue trauma/drains/positioning and omits acute postoperative complications (hematoma, surgical site infection, DVT, compartment syndrome, anastomotic leak, urinary retention) that cause new or worsening pain, even though these are addressed in Evaluation.",
+        "Related Symptoms lists complications/diagnoses ('Wound infection', 'Chronic post-surgical pain') rather than symptoms, and all references are from 2016 or earlier."
+      ],
+      "path": "chapters/symptom_pain_after_surgery.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, safe postoperative pain chapter with strong red flags and multimodal analgesia guidance; minor cleanup needed for Self-Care repetition on elevation, Causes completeness, and newer references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists diagnoses/conditions ('Vaginismus', 'Endometriosis', 'Pelvic inflammatory disease', 'Prostatitis', 'Sexually transmitted infections', 'Menopause (vaginal atrophy)', 'Chronic pelvic pain') rather than associated symptoms such as postcoital bleeding, discharge, dysuria, or itching.",
+        "Causes omits genitourinary syndrome of menopause (vaginal atrophy) and genital skin disorders like lichen sclerosus despite mentioning menopause/vaginal atrophy in Related Symptoms and genital skin disease in How It Develops.",
+        "Minor unglossed terms ('adenomyosis', 'vestibulodynia', 'phimosis'), and 4 of 6 references predate 2011."
+      ],
+      "path": "chapters/symptom_pain_during_intercourse.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Inclusive, trauma-informed, and medically thorough chapter with strong ectopic pregnancy and acute scrotal red flags; minor structural polish needed in Related Symptoms and Causes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options is overly generic (3 bullets) and omits concrete, evidence-based condition treatments such as short-course antibiotics for uncomplicated cystitis, STI partner notification/treatment, topical vaginal estrogen for atrophic vaginitis, and removing chemical irritants.",
+        "Causes duplicates 'Urethritis (gonorrhea, chlamydia, trichomonas)' and 'Sexually transmitted infections', while omitting common female causes of external dysuria such as vulvovaginal candidiasis, bacterial vaginosis, and genital herpes, as well as kidney/ureteral stones and bladder malignancy.",
+        "Minor header mismatch ('See your doctor if: Seek urgent care...') and minor jargon ('nociceptive nerve endings', 'suprapubic palpation', 'costovertebral angle tenderness')."
+      ],
+      "path": "chapters/symptom_painful_urination.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Safe evaluation and self-care guidance with appropriate cautions against leftover antibiotics and overhydration, but Treatment Options is too thin and Causes omits common vulvovaginal/HSV causes while duplicating STIs."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Broken grammar in How It Develops from mechanical text replacement: 'narrowing of blood vessels of cutaneous arterioles' and 'narrowing of blood vessels-mediated pallor'.",
+        "Noticeable repetition in Self-Care and Home Management: bullets 1 and 2 repeat dietary iron advice, and bullets 2 and 4 both warn against taking iron supplements without testing/assessment.",
+        "Causes omits chronic kidney disease and hematologic/systemic malignancies explicitly (though CKD is referenced in Treatment Options), and contains unglossed jargon ('schistocytes', 'hypo-proliferative', 'hematemesis', 'melena').",
+        "Minor header mismatch ('See your doctor if:' includes 'Seek emergency care for...')."
+      ],
+      "path": "chapters/symptom_pallor.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate diagnostic reasoning (rightly noting serum iron alone is unreliable and transfusion thresholds are individualized), marred by broken phrasing in How It Develops and redundant bullets in Self-Care."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "How It Develops is a single 15-word sentence ('Often benign but can indicate arrhythmias, structural heart disease, metabolic abnormalities, anxiety, or stimulant effects.') that fails to explain how palpitations arise physiologically.",
+        "Causes is severely incomplete with only 5 brief bullets, omitting major and dangerous etiologies including atrial fibrillation/flutter, ventricular arrhythmias, anemia, fever/infection, dehydration/hypovolemia, pregnancy, hypoglycemia, structural/valvular heart disease, POTS, alcohol, and illicit stimulants.",
+        "Treatment Options omits treating reversible non-cardiac causes (such as hyperthyroidism, anemia, fever, or medication/stimulant withdrawal) and omits physician-guided vagal maneuvers for known supraventricular tachycardia."
+      ],
+      "path": "chapters/symptom_palpitations.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Good red flags, evaluation, and self-care sections, but the chapter is seriously incomplete in How It Develops and Causes, omitting atrial fibrillation, anemia, pregnancy, fever, and structural heart disease."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unglossed jargon for patients ('interoceptive systems', 'agoraphobia', 'thyrotoxicosis', 'interoceptive exposure').",
+        "Minor grammar fragment in When to See a Doctor bullet 1 ('Seek emergency care if: Chest pressure or pain...') and older treatment guidelines in References (2006--2014 alongside 2016 BMJ and 2022 DSM-5-TR)."
+      ],
+      "path": "chapters/symptom_panic_attacks.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive, balanced, and evidence-based chapter with strong medical and psychiatric red flags and explicit warning against paper-bag rebreathing; only minor jargon and phrasing polish needed."
+    }
+  ]
+}

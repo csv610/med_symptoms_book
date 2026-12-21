@@ -1,0 +1,186 @@
+{
+  "batch_index": 26,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Under Treatment Options for Guillain-Barre syndrome, recommends monitoring 'PEF, vital capacity'; forced vital capacity (FVC) and negative inspiratory force (NIF) are standard for neuromuscular respiratory failure, whereas peak expiratory flow (PEF) is unreliable for this purpose.",
+        "Written in dense medical-textbook language with extensive unexplained jargon (e.g., 'neuraxis', 'decussates at the caudal medulla', 'hyperreflexia', 'fasciculations', 'dysarthria', 'aphasia', 'dysphagia', 'proprioception', 'clonus', 'enoxaparin').",
+        "All 6 references cover only acute ischemic stroke (including superseded 2007 and 2013 AHA/ASA stroke guidelines alongside the 2019 guideline), with no citations for GBS, myasthenia gravis, spinal cord compression, or general paralysis."
+      ],
+      "path": "chapters/symptom_paralysis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically broad overview of acute and chronic paralysis causes and emergencies, but written at a textbook reading level with heavy unexplained neurological jargon and stroke-only references including superseded guidelines."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 4,
+      "issues": [
+        "Under Medical Evaluation, recommends outdated 'Tzanck smear or viral culture' for suspected herpetic whitlow rather than modern HSV PCR testing.",
+        "Omits ingrown toenail (onychocryptosis) as a common cause of acute/chronic paronychia of the toes.",
+        "Contains unexplained clinical jargon for a patient audience ('paronychium', 'fluctuance', 'lymphangitis', 'flexor tenosynovitis', 'onycholysis', 'maceration', 'iatrogenic').",
+        "Reference list relies heavily on 4 overlapping American Family Physician review articles (2001, 2008, 2014, 2017)."
+      ],
+      "path": "chapters/symptom_paronychia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers acute vs. chronic paronychia, herpetic whitlow precautions, and targeted cancer-therapy paronychia well, but cites outdated HSV diagnostics (Tzanck smear/viral culture), misses ingrown nails, and leaves moderate jargon unexplained."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Under Treatment Options, groups staphylococcal scalded skin syndrome and SJS/TEN together under 'hospital admission for intravenous antibiotics and supportive care'; in SJS/TEN, immediate withdrawal of the culprit drug and specialized burn/ICU supportive care are primary, while routine prophylactic IV antibiotics are not recommended.",
+        "Omits important causes of acute peeling or erythroderma such as toxic shock syndrome (TSS), DRESS syndrome, and generalized exfoliative dermatitis.",
+        "Structural awkwardness in When to See a Doctor ('See your doctor if:' immediately followed by 'Seek emergency care for...' and 'Arrange assessment for...'), and several unexplained terms ('desquamation', 'keratinocyte', 'apoptosis', 'desmosomal adhesion', 'xerosis', 'Nikolsky testing', 'histopathology and direct immunofluorescence')."
+      ],
+      "path": "chapters/symptom_peeling_skin.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Good emergency warning signs and basic barrier care advice, but contains a misleading SJS/TEN treatment statement implying routine IV antibiotics without emphasizing immediate drug discontinuation, and omits TSS and DRESS."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Internal contradiction and duplication on pessary follow-up: Treatment Options states 'Cleaning and follow-up intervals vary by device, tissue health, self-care ability, and clinician advice,' while Self-Care repeats pessary use and specifies a fixed 'follow up every three to six months'.",
+        "Mild tension between How It Develops ('not caused by estrogen deficiency alone') and Causes ('Menopause (oestrogen deficiency weakening connective tissue)'), alongside mixed UK/US spelling ('oestrogen', 'high-fibre' vs. 'estrogen', 'fecal').",
+        "Includes unexplained technical terms ('macrosomic deliveries', 'POP-Q', 'levator injury', 'urodynamics', 'defecography', 'obstructed-defecation') and lacks plain patient names for prolapse types (e.g., bladder/cystocele, rectal/rectocele)."
+      ],
+      "path": "chapters/symptom_pelvic_organ_prolapse.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Well-reasoned conservative and surgical overview, weakened by conflicting pessary follow-up intervals between sections, duplicated pessary/pelvic-floor advice, mixed US/UK spelling, and some unglossed urogynecological terms."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Despite covering acute emergencies and all sexes in the definition, the Causes list omits major acute and common diagnoses including appendicitis, diverticulitis, urinary tract infection/kidney stones, and testicular torsion (though testicular pain/swelling is in red flags).",
+        "Treatment Options ends with an abrupt, partially contradictory fragment ('Referral to gynaecology for diagnostic laparoscopy...') compared with Medical Evaluation noting laparoscopy is selective.",
+        "All 6 references focus exclusively on chronic pelvic pain in women (including an older 2012 RCOG guideline and 2003 review), with no acute, urological, or male pelvic pain sources; also mixes US/UK spelling ('gynecological' vs. 'gynaecology', 'Practise')."
+      ],
+      "path": "chapters/symptom_pelvic_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Patient-friendly and includes critical ectopic pregnancy and testicular red flags, but omits major causes (appendicitis, kidney stones, UTI, diverticulitis, testicular torsion) from Causes and relies solely on female chronic-pain references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 4,
+      "issues": [
+        "Treatment Options contains awkward meta-commentary ('gonorrhea and chlamydia treatment are not a fixed ceftriaxone-plus-azithromycin regimen') rather than clearly stating current guideline-directed regimens, and References still cite the superseded 2015 CDC STD guidelines (Workowski & Bolan 2015).",
+        "Causes lists 'Neisseria gonorrhoeae/Chlamydia trachomatis (urethritis with discharge)' under penile lesions while omitting classic ulcerative STI causes such as chancroid and lymphogranuloma venereum (LGV).",
+        "High density of unexplained dermatologic and urologic jargon ('indurated', 'chancre', 'umbilicated papules', 'atrophic white plaques', 'verrucous', 'erythroplasia of Queyrat', 'inguinal lymphadenopathy', 'dysuria', 'dermoscopy', 'Mohs surgery')."
+      ],
+      "path": "chapters/symptom_penile_lesions.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers malignancy and syphilis red flags appropriately, but cites superseded 2015 CDC STI guidelines with awkward corrective phrasing, includes urethritis instead of chancroid/LGV as lesion causes, and uses heavy unexplained jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 4,
+      "issues": [
+        "Treatment Options states oral fluconazole is used 'after interaction, liver, and pregnancy review,' which appears to be a copy-paste/template error in a chapter on penis irritation.",
+        "Omits SGLT2 inhibitor diabetes medications as a well-known modern trigger for candidal balanitis.",
+        "Contains awkward nesting under 'See your doctor if:' ('Seek emergency care for...'), mixed US/UK spelling ('gonorrhea' vs. 'gonorrhoea'), and some unexplained terms ('balanoposthitis', 'urethral meatus', 'erosions', 'phimosis', 'dysuria', 'KOH preparation')."
+      ],
+      "path": "chapters/symptom_penis_irritation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Practical hygiene and steroid/antifungal caution advice, but marred by an erroneous 'pregnancy review' clause for fluconazole in penis irritation, omission of SGLT2 inhibitors, and minor structural/spelling polish issues."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits critical emergencies causing acute penile swelling or pain, notably priapism (prolonged ischemic erection) and Fournier gangrene, as well as bites or implant/injection trauma.",
+        "Mixed US/UK spelling ('edema'/'ischemia' vs. 'oedema'/'ischaemic').",
+        "Several unexplained anatomical and procedural terms for patients ('tunica albuginea', 'corpus cavernosum', 'detumescence', 'ecchymosis', 'eggplant deformity', 'retrograde urethrography', 'dorsal slit', 'angioedema')."
+      ],
+      "path": "chapters/symptom_penis_swelling_and_injury.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurately addresses penile fracture, urethral injury precautions, hair tourniquet, and paraphimosis, but omits priapism and Fournier gangrene and uses substantial unexplained anatomical/surgical jargon."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Redundant bullets in When to See a Doctor: pain radiating to the back, dysphagia, early satiety, and anemia are listed in bullet 2 and then repeated separately in bullets 3 and 4.",
+        "Treatment Options jumps directly to open surgical options for bleeding and obstruction ('over-stitch with vessel ligation', 'pyloroplasty') without mentioning endoscopic dilation/stenting for obstruction or interventional radiology embolization when endoscopic hemostasis fails; also omits special populations (pregnancy, elderly) and key mimics (GERD, biliary disease, cardiac ischemia).",
+        "All 6 references use imprecise single-author 'et al.' formatting and several citation details appear questionable/inconsistent (e.g., citing Lanas in NEJM 2023 and Longo for Harrison's Ch. 325); unexplained jargon includes 'muscularis mucosae', 'hypergastrinemia', 'melena', 'hematemesis', 'EGD', 'omentopexy/Graham patch', 'pyloroplasty'."
+      ],
+      "path": "chapters/symptom_peptic_ulcer_symptoms.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Modernizes H. pylori eradication and aspirin caution well, but has duplicated red-flag bullets, surgical-heavy management details for bleeding/obstruction, omitted mimics/special populations, and weak/inconsistently formatted references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation slightly mischaracterizes tuning fork testing by stating 'Rinne: Air-bone gap; Weber: Lateralizes to affected ear' (Rinne detects conductive loss via bone conduction exceeding air conduction, whereas air-bone gap is an audiometric measure; Weber only lateralizes to the affected ear in pure conductive loss).",
+        "Minor typo in Treatment Options ('offices procedure'), awkward nesting under 'Arrange prompt medical assessment for:', and overly technical surgical bullets ('Underlay technique', 'Overlay technique') with unexplained jargon ('otorrhea', 'cholesteatoma', 'labyrinthine fistula', 'otomicroscopy')."
+      ],
+      "path": "chapters/symptom_perforated_eardrum.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Safe, accurate core advice against home irrigation, ototoxic drops, and forced pneumatic otoscopy, with minor tuning-fork imprecision, a small typo, and some unexplained ENT terminology."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Lists hemophilia as a cause of petechiae; coagulation factor deficiencies classically cause deep tissue/joint bleeds and ecchymoses rather than capillary petechiae (which reflect platelet or vascular disorders).",
+        "Near-duplicate emergency bullets in Treatment Options for suspected invasive infection/sepsis vs. DIC/meningococcaemia, alongside mixed US/UK spelling ('meningococcemia' vs. 'meningococcaemia', 'haematology').",
+        "Omits scurvy (vitamin C deficiency) and non-accidental trauma in infants/children; all 6 references focus solely on platelets/ITP (including the superseded 2011 ASH ITP guideline) with none on meningococcemia or vasculitis; contains unexplained hematology jargon ('schistocytes', 'blasts', 'pseudothrombocytopenia', 'ecchymoses', 'uremia')."
+      ],
+      "path": "chapters/symptom_petechiae.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency red flags and sensible safety advice, but inaccurately lists hemophilia as a petechiae cause, repeats sepsis/meningococcemia bullets, uses ITP-only references with a superseded 2011 guideline, and leaves hematologic terms unglossed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "When to See a Doctor has redundant overlapping bullets (items 1-3 duplicate item 5) and places routine follow-up items before the urgent red-flag bullet.",
+        "Mirror therapy is slightly repeated across Treatment Options and Self-Care, and could briefly note pediatric/congenital limb-loss considerations or modern targeted nerve-reinnervation options.",
+        "All 6 references are dated (1996-2013), missing newer clinical reviews and trials on phantom limb pain management."
+      ],
+      "path": "chapters/symptom_phantom_pain.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Empathetic, patient-friendly, and medically sound distinction between phantom pain, phantom sensation, and residual-limb pain, with minor bullet redundancy/ordering issues and older 1996-2013 references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "When to See a Doctor repeats 'painful erections' and 'white scarred ring/appearance' across three consecutive bullets (bullets 2, 3, and 4).",
+        "Treatment Options groups 'dorsal slit' under elective foreskin-preserving 'Preputioplasty', whereas a dorsal slit is primarily an emergency/decompression procedure rather than cosmetic preputioplasty.",
+        "Several terms lack brief patient-friendly glosses ('cicatrix', 'preputial orifice', 'balanitis xerotica obliterans', 'sclerotic', 'smegma', 'dorsal slit, Z-plasty', 'sitz baths')."
+      ],
+      "path": "chapters/symptom_phimosis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate guidance distinguishing physiologic from pathological phimosis and warning against forced pediatric retraction, with minor bullet duplication, imprecision on dorsal slit vs. preputioplasty, and a few unglossed terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes lists 'oral contraceptives' broadly rather than specifying estrogen-containing hormonal contraceptives (which carry the primary thrombotic risk), and omits intravenous drug use as an important cause of septic phlebitis.",
+        "A few clinical terms would benefit from brief plain-language explanations ('erythematous', 'induration', 'palpable cord', 'saphenofemoral or saphenopopliteal junction', 'extravasation', 'thrombophilia')."
+      ],
+      "path": "chapters/symptom_phlebitis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, guideline-concordant chapter clearly differentiating catheter phlebitis, superficial venous thrombosis, septic phlebitis, and DVT/PE risk with solid modern references; only minor omissions and jargon polish needed."
+    }
+  ]
+}

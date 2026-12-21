@@ -1,0 +1,210 @@
+{
+  "batch_index": 30,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Red flags omit malignancy history, unexplained weight loss, and immunosuppression/IV drug use risk for spinal infection.",
+        "Medical Evaluation uses generic musculoskeletal boilerplate (swelling, bruising, deformity) while omitting nerve-tension maneuvers such as the straight-leg raise test.",
+        "Treatment Options omits surgical decompression (e.g., microdiscectomy) for progressive deficits or refractory pain despite citing a surgery-vs-conservative review.",
+        "Omits pregnancy-related sciatica and non-spinal mimics (e.g., hip osteoarthritis, vascular claudication).",
+        "Excessive repetition of prolonged bed rest and red-flag warnings across Treatment Options and Self-Care.",
+        "Several citation metadata details appear inconsistent with standard publication records (e.g., Kreiner NASS guideline listed as 2024 JBJS; Ropper Sciatica listed as 2023 BMJ; Pinto epidural review listed as 2023 NEJM)."
+      ],
+      "path": "chapters/symptom_sciatica.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Accurate core red flags and conservative care, but weakened by generic physical-exam boilerplate, missing cancer/infection red flags and surgical options, repetitive warnings, and questionable citation details."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Stroke treatment bullet lists only low-vision rehabilitation and omits emergency acute stroke/vascular evaluation and management.",
+        "Medical Evaluation omits dilated fundus examination, intraocular pressure measurement, and ESR/CRP testing when giant cell arteritis is suspected.",
+        "Causes omit pituitary/chiasmal lesions (referenced in Medical Evaluation), toxic/nutritional optic neuropathies, and giant cell arteritis.",
+        "Heavy unexplained clinical jargon throughout (e.g., perimetry, paracentral/arcuate/altitudinal, post-chiasmal homonymous congruous defects, metamorphopsia, photopsia, Humphrey 24-2 SITA, preferred retinal locus)."
+      ],
+      "path": "chapters/symptom_scotoma.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Solid pathway localization and safety warnings on driving and transient vision loss, but overly technical for patients and missing acute stroke care, basic eye-exam/GCA testing, and chiasmal/toxic causes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Heavy unexplained dermatology and pathology jargon (proliferating keratinocytes, verrucous/cerebriform surface, acanthosis, papillomatosis, pseudohorn cysts, comedo-like openings, FGFR3/PIK3CA/KRAS/EGFR mutations).",
+        "Causes section misplaces histologic subtypes (acanthotic, hyperkeratotic, adenoid, etc.) as causes.",
+        "Related Symptoms lists differential diagnoses (actinic keratosis, viral wart, nevus, melanoma) rather than symptoms.",
+        "Treatment Options repeats modality lists across consecutive bullets and cites topical 40% hydrogen peroxide without noting commercial availability/irritation considerations.",
+        "Weak reference list including a 1991 lichen planus article used for differential comparison."
+      ],
+      "path": "chapters/symptom_seborrheic_keratosis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate reassurance and malignancy warning signs, but marred by dense pathology jargon, histologic subtypes listed under Causes, differential diagnoses placed in Related Symptoms, and a weak 1991 citation."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Causes section is seriously incomplete: omits stroke (major cause in older adults), alcohol/drug withdrawal and medication toxicity, febrile seizures in children, eclampsia in pregnancy, and mimics like syncope or functional seizures.",
+        "Medical Evaluation contains copy-pasted generic neurology boilerplate (\"nerve conduction studies for neuropathy\") and omits essential acute tests such as fingerstick blood glucose, electrolytes, toxicology screen, and pregnancy testing.",
+        "Treatment Options omits home rescue benzodiazepines (e.g., intranasal/rectal) for seizure action plans and treatment of reversible acute causes (e.g., glucose, magnesium).",
+        "When to See a Doctor lacks non-emergency outpatient follow-up criteria for breakthrough seizures or medication side effects in known epilepsy.",
+        "Citations show suspicious recent-year metadata mismatches (e.g., Fisher ILAE classification dated 2024; NICE NG217 dated 2023)."
+      ],
+      "path": "chapters/symptom_seizures.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Good patient-friendly language and accurate seizure first-aid instructions, but seriously incomplete in Causes and Medical Evaluation, with missing acute metabolic/toxicology workup and copy-paste neuropathy boilerplate."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation omits physical assessment of injuries (wound depth, infection, tetanus status) and evaluation for occult overdose/ingestion.",
+        "Unexplained psychiatric and research jargon (alexithymia, dissociation, mentalization-based therapy, SITBI, ISAS, C-SSRS, BPD).",
+        "Related Symptoms combines psychiatric diagnoses and traits into one undifferentiated comma-separated list.",
+        "When to See a Doctor does not direct readers to crisis lifelines (e.g., 988 or local equivalents) or emergency services explicitly, and Self-Care lacks basic minor wound-care/infection precautions and lethal-means safety.",
+        "References are somewhat dated (2001 AACAP guideline and 2007-2020 papers, missing more recent 2022+ self-harm guidelines)."
+      ],
+      "path": "chapters/symptom_self_harm.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Appropriately emphasizes safety planning, DBT, and overlap between NSSI and suicide risk, but omits physical wound/ingestion assessment, uses unexplained clinical scales/jargon, and relies on older references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical terminology for a lay audience (dysregulated response, capillary permeability, hypoperfusion, crystalloid, vasopressors, hypoxemia, lactate, source control, renal replacement therapy).",
+        "Minimal detail on infant-specific warning signs (e.g., poor feeding, lethargy) despite listing infants as high-risk, and omits post-sepsis recovery/prevention.",
+        "References section is thin with only 3 citations."
+      ],
+      "path": "chapters/symptom_sepsis.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically accurate and aligned with Sepsis-3 and Surviving Sepsis Campaign guidance with clear emergency warnings; only minor issues with unglossed ICU jargon, thin references, and pediatric/recovery detail."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends taking OTC NSAIDs (ibuprofen, naproxen) without safety caveats or cautioning against masking/impairing bone healing in suspected stress injury, contradicting Treatment Options.",
+        "Medical Evaluation has only 2 bullets and omits physical exam findings (diffuse vs. focal palpation length, single-leg hop test, neurovascular exam), compartment pressure testing, and RED-S/bone-health workup.",
+        "Related Symptoms lists differential diagnoses (stress fracture, compartment syndrome, tendonitis, calf strain) rather than symptoms.",
+        "Treatment Options recommends custom orthotics without noting limited evidence or trying prefabricated/shock-absorbing insoles first."
+      ],
+      "path": "chapters/symptom_shin_splints.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Good stress-fracture and compartment-syndrome red flags, but Self-Care gives un-caveated NSAID advice conflicting with Treatment Options, Medical Evaluation is very thin, and Related Symptoms lists diagnoses."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits Ramsay Hunt syndrome symptoms (ear pain/blisters, facial weakness, hearing loss, vertigo) in red flags, symptoms, and evaluation despite mentioning \"ear\" involvement in Self-Care.",
+        "Self-Care recommends ibuprofen without medical-history/NSAID safety caveats (important in older adults at highest risk for shingles).",
+        "Omits pregnancy-specific considerations for maternal shingles and IV acyclovir for disseminated or immunocompromised disease.",
+        "Minor age inconsistency between When to See a Doctor (\"over 60\") and Causes (\"after age 50\").",
+        "References end at 2016 and miss current recombinant zoster vaccine guidance (including immunocompromised adults)."
+      ],
+      "path": "chapters/symptom_shingles.tex",
+      "readability_score": 5,
+      "severity": "moderate",
+      "summary": "Very readable, patient-centered chapter with strong ocular/contagion warnings, but omits Ramsay Hunt syndrome details, lacks NSAID safety cautions for older adults, and cites pre-2017 references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Treatment Options omits immediate epinephrine (and auto-injector use in Self-Care) for anaphylactic shock, despite listing anaphylaxis as a major cause of distributive shock.",
+        "Omits urgent needle decompression/chest tube for tension pneumothorax and oxygen/respiratory support.",
+        "Related Symptoms lists diagnoses/etiologies (hypotension, cardiac arrest, sepsis, anaphylaxis, hemorrhage, dehydration, trauma) rather than symptoms.",
+        "When to See a Doctor includes clinician-measured parameters (\"elevated lactate when measured\", \"delayed capillary refill\") and unexplained clinical jargon throughout (hemodynamic instability, intraosseous access, arterial blood gas, pericardiocentesis).",
+        "All 6 references cover sepsis/septic shock exclusively, with zero citations on hypovolemic, cardiogenic, anaphylactic, or obstructive shock."
+      ],
+      "path": "chapters/symptom_shock.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Captures shock categories and nuanced positioning advice, but has critical gaps in emergency treatment (omitting epinephrine for anaphylaxis and decompression for tension pneumothorax), mislists conditions as symptoms, and cites only sepsis references."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options contains clear template/copy-paste artifacts: recommends referral to \"pulmonology or ENT\" while omitting cardiology, and warns against \"decongestant\" use for breathlessness.",
+        "Medical Evaluation omits key cardiac and PE diagnostic tests (BNP/NT-proBNP, echocardiography, D-dimer/CT pulmonary angiography, arterial blood gas).",
+        "Causes omit pneumothorax, pleural effusion, anaphylaxis/upper airway obstruction, and neuromuscular weakness.",
+        "Omits special populations, including children (croup, bronchiolitis, foreign body, retractions) and pregnancy (physiologic dyspnea vs. PE/peripartum cardiomyopathy)."
+      ],
+      "path": "chapters/symptom_shortness_of_breath.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong emergency red flags and clear plain language, but marred by ENT/decongestant copy-paste artifacts, omitted cardiology referral and cardiac/PE tests, and missing pediatric/pregnancy guidance."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options recommends \"aggressive physiotherapy\" for frozen shoulder, which can worsen pain and inflammation in the early freezing stage.",
+        "Omits shoulder dislocation/instability, septic arthritis treatment (urgent drainage/IV antibiotics), polymyalgia rheumatica, and management of referred visceral/cardiac pain.",
+        "Full-thickness rotator cuff tear management is overly rigid (acute/active = surgery vs. chronic/sedentary = conservative).",
+        "Medical Evaluation uses unexplained orthopedic eponyms and terminology (greater tuberosity, Neer, Hawkins-Kennedy, Speed, O'Brien, apprehension/relocation, AP/lateral/axillary views).",
+        "References end in 2020 and lack recent rotator cuff/shoulder clinical practice guidelines."
+      ],
+      "path": "chapters/symptom_shoulder_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good cardiac/septic red flags and safe Self-Care caveats, but advises \"aggressive physiotherapy\" for frozen shoulder, omits dislocation/PMR/septic arthritis treatment, and relies on unexplained exam eponyms."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Contains awkward find-and-replace phrasing (\"collection of pus formation\" instead of abscess formation).",
+        "Omits juvenile recurrent parotitis in children, postoperative/elderly risk emphasis, and MMR vaccination for mumps prevention.",
+        "Autoimmune treatment bullet overstates routine use of corticosteroids/hydroxychloroquine for salivary flares without clarifying systemic vs. local indications.",
+        "Heavy unexplained ENT and medical jargon (parenchyma, neutrophilic infiltration, sialodochitis, trismus, bimanual palpation, sialendoscopy, ESWL, sialography, pilocarpine/cevimeline).",
+        "References rely heavily on textbooks and duplicate the same Cummings Otolaryngology edition across two entries."
+      ],
+      "path": "chapters/symptom_sialadenitis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Strong airway/Ludwig-angina red flags and diagnostic outline, but contains \"collection of pus formation\" phrasing artifacts, dense ENT jargon, textbook-heavy citations, and misses pediatric and postoperative contexts."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Definition inaccurately states acute rhinosinusitis lasts \"more than 10 days\" (confusing bacterial criteria with the definition of acute rhinosinusitis, which is <4 weeks including viral cases <10 days).",
+        "Medical Evaluation omits bedside history/exam criteria for acute bacterial vs. viral rhinosinusitis and cranial-nerve/extraocular exam for complications.",
+        "Omits pediatric considerations (sinus development, antibiotic/decongestant restrictions, periorbital risk) and pregnancy guidance (safe options vs. oral decongestants).",
+        "Heavy unexplained jargon including the unexpanded acronym \"CRSwNP\" (hyposmia, ostial blockage, mucociliary clearance, concha bullosa, purulent rhinorrhea, vertex/occiput, medial canthus, mucocele, antrochoanal polyp).",
+        "Contains minor phrasing artifact (\"periapical dental collection of pus\")."
+      ],
+      "path": "chapters/symptom_sinus_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Good orbital/intracranial red flags and antibiotic stewardship, but misdefines acute sinusitis duration, omits bedside bacterial criteria and pediatric/pregnancy guidance, and leaves jargon/acronyms like CRSwNP unexplained."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "When to See a Doctor contains only descriptive lesion features and zero clinical criteria or red flags (e.g., rapid growth, spontaneous bleeding, ulceration, irregular/dark pigmentation concerning for skin cancer, genital lesions/warts, or screening for diabetes/acanthosis nigricans).",
+        "Related Symptoms lists differential diagnoses (moles, warts, seborrheic keratosis, neurofibromas) rather than symptoms.",
+        "Self-Care advises against cutting/tying tags at home without explaining risks (bleeding, infection, misdiagnosing malignancy) and omits warning against OTC acid/freezing remover kits, especially near eyelids.",
+        "Cites HPV as a cause despite weak/inconsistent evidence, and lacks pediatric/genetic syndrome context when multiple lesions appear early."
+      ],
+      "path": "chapters/symptom_skin_tags.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Clear, simple description of benign skin tags, but structurally broken in When to See a Doctor (no red flags or evaluation triggers at all) and Related Symptoms (lists differential diagnoses), with missing warnings on OTC kits near eyes."
+    }
+  ]
+}

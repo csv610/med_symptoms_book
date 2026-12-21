@@ -1,0 +1,193 @@
+{
+  "batch_index": 28,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options omits specific first-line evidence-based medications (SSRIs/SNRIs) and lacks a warning against benzodiazepines, which are discouraged in PTSD due to dependence and worse outcomes.",
+        "Misses special populations, particularly children and adolescents (who may show trauma re-enactment in play or regression) and perinatal/postpartum trauma.",
+        "Contains unexplained acronyms and clinical jargon for patients (e.g., EMDR, CBT, peritraumatic dissociation, affect dysregulation, hyperarousal).",
+        "References are somewhat dated (2002--2018), missing newer clinical guidelines such as the 2023 VA/DoD PTSD guideline."
+      ],
+      "path": "chapters/symptom_post_traumatic_stress.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Covers core PTSD criteria, crisis/suicide escalation, and trauma-focused psychotherapies well, but omits first-line medication specifics, benzodiazepine cautions, pediatric presentation, and plain-language glosses for therapy acronyms and psychological terms."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation omits speculum/pelvic examination and cervical cytology/HPV testing to assess vaginal or cervical sources, and awkwardly refers to a 'menorrhagia-like pattern' (menorrhagia applies to menstrual bleeding, not PMB).",
+        "Omits non-gynecologic mimics mistaken for vaginal bleeding (hematuria or rectal bleeding) and unscheduled bleeding on menopausal hormone therapy.",
+        "When to See a Doctor has a grammatical mismatch ('See your doctor if:' followed by an imperative sentence 'Arrange prompt medical assessment...').",
+        "Heavy unexplained jargon for a patient audience (e.g., amenorrhea, peripheral aromatization of androstenedione, dyspareunia, saline infusion sonohysterography, intracavitary lesions, bilateral salpingo-oophorectomy)."
+      ],
+      "path": "chapters/symptom_postmenopausal_bleeding.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emphasis on prompt evaluation for malignancy and safe continuation of prescribed anticoagulants/tamoxifen, but misses pelvic/cervical exam steps and urinary/rectal mimics, uses awkward phrasing in places, and contains substantial unexplained medical jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits medication-induced causes and warnings, notably ACE-inhibitor cough and rebound congestion (rhinitis medicamentosa) from prolonged use of OTC topical nasal decongestants, as well as sedating antihistamine risks in older adults.",
+        "Omits special populations such as children (adenoid hypertrophy, unilateral foul-smelling discharge suggesting a nasal foreign body) and pregnancy rhinitis.",
+        "Treatment Options lists intranasal capsaicin as a standard option for non-allergic rhinitis without noting tolerability limits, while omitting intranasal corticosteroids for non-allergic rhinitis.",
+        "Contains unexplained ENT jargon (nasopharynx/oropharynx, mucociliary clearance, vasomotor or gustatory rhinitis, mucopurulent, globus sensation, profuse rhinorrhea, turbinate reduction)."
+      ],
+      "path": "chapters/symptom_postnasal_drip.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Well-structured with good red flags and safe saline-irrigation water guidance, but omits decongestant rebound warnings, medication/pediatric/pregnancy causes, and plain-language explanations of ENT terms."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Related Symptoms lists downstream complications (cellulitis, osteomyelitis, sepsis, malnutrition, dehydration) rather than actual symptoms (pain, non-blanching redness, warmth, swelling, drainage, odor).",
+        "Omits guidance on identifying early Stage 1 pressure injury in darkly pigmented skin (checking for warmth, firmness/induration, pain, or darker/purplish discoloration rather than relying on redness).",
+        "Omits practical cautions against donut-shaped cushions (which worsen surrounding ischemia) and harsh wound antiseptics that impair healing.",
+        "Unexplained jargon (eschar, bony prominences, subcutaneous fat, osteomyelitis, debridement, hydrocolloid, alginate) and minor citation inaccuracy in ref1 (2019 guideline is by EPUAP/NPIAP/PPPIA after renaming to National Pressure Injury Advisory Panel)."
+      ],
+      "path": "chapters/symptom_pressure_sores.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Includes accurate staging concepts, red flags, and nutritional lab caveats, but mislabels complications as Related Symptoms, misses dark-skin assessment for Stage 1 injury, and omits key home-care cautions and jargon explanations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Causes lists 'anticoagulants' as a pharmacologic cause despite weak evidence compared with more established triggers like testosterone or stimulant medications.",
+        "Medical Evaluation mentions 'glans findings' without explaining the key diagnostic sign (rigid corpora cavernosa with a soft glans in ischemic priapism).",
+        "Contains unexplained urologic jargon (detumescence, corpora cavernosa, compartment syndrome, hypoxia, acidosis, intracavernosal sympathomimetic, selective embolization, dysuria).",
+        "Citation priapism1 references the superseded 2003 AUA guideline rather than the updated 2021/2022 AUA/SMSNA guideline."
+      ],
+      "path": "chapters/symptom_priapism.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically sound and appropriately urgent on >4-hour ischemic priapism and avoiding home remedies, with only minor issues around an outdated AUA reference, weak inclusion of anticoagulants as a cause, and unexplained urologic terminology."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Contains unexplained medical terms for patients (hematospermia, dysuria, perineal, suprapubic, biofilm formation in prostatic calculi, pudendal neuralgia, sepsis) and unglossed Latin organism names.",
+        "Could briefly note common differential diagnoses (e.g., BPH, cystitis, urethritis, malignancy) and catheterization precautions during acute urinary retention."
+      ],
+      "path": "chapters/symptom_prostatitis_symptoms.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Clinically accurate and balanced, rightly cautioning against vigorous prostate massage in acute bacterial prostatitis, routine acute PSA testing, and unnecessary antibiotics in CP/CPPS; needs only light jargon glossing and brief differential context."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Superficial chapter (43 lines) with generic boilerplate in Causes and non-standard single-paragraph prose in When to See a Doctor, Treatment Options, and Self-Care instead of structured bullet lists.",
+        "Omits orthostatic (postural) proteinuria (a very common benign cause in children and adolescents), nephrotic syndrome, and monoclonal light-chain/overflow proteinuria (e.g., multiple myeloma, which standard dipsticks can miss).",
+        "Treatment Options is overly vague ('kidney-protective medicines') without mentioning classes such as ACE inhibitors/ARBs or SGLT2 inhibitors in patient-friendly terms.",
+        "Weak bibliography with only 3 references, citing KDIGO 2021 Glomerular Diseases rather than KDIGO 2024 CKD guidance."
+      ],
+      "path": "chapters/symptom_protein_in_urine.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Although pregnancy/preeclampsia red flags and repeat ACR/PCR testing are accurate, the chapter is markedly thin, uses non-standard paragraph formatting and generic boilerplate, has only 3 references, and omits pediatric orthostatic proteinuria, nephrotic syndrome, and myeloma/dipstick limitations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Heavy unexplained academic, immunologic, and pathology jargon (IL-23/Th17 immune axis, keratinocytes, HLA-C*06:02/IL23R/IL12B/TNIP1, dactylitis, enthesitis, onycholysis, subungual hyperkeratosis, micaceous scale, extensor surfaces, gluteal cleft, acanthosis, parakeratosis, hypogranulosis, Munro microabscesses).",
+        "Medical Evaluation presents skin biopsy histology as a routine evaluation item rather than clarifying that psoriasis is primarily a clinical diagnosis and biopsy is reserved for uncertain cases.",
+        "Omits special populations (pediatric psoriasis, pregnancy/contraception warnings for teratogenic systemic drugs like methotrexate and acitretin) and the risk of rebound pustular/erythrodermic flares after systemic corticosteroids."
+      ],
+      "path": "chapters/symptom_psoriasis_skin.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate pathophysiology and strong psoriatic arthritis and erythrodermic/pustular red flags, but weighed down by dense pathology/immunology jargon, presents biopsy histology as routine, and omits pregnancy/teratogenic drug and steroid-rebound cautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Packed with unexplained specialist jargon (MRD1, levator palpebrae superioris, orbicularis oculi, aponeurosis dehiscence, mydriasis, miosis, anhidrosis, proptosis, strabismus, diplopia, dysphagia, superior altitudinal defect, amblyopia, phenylephrine testing, pyridostigmine).",
+        "Causes places dermatochalasis (excess skin) under mechanical ptosis without noting that it is typically pseudoptosis.",
+        "Minor formatting/editorial errors: LaTeX math-mode umlaut ('M$\\\\ddot{u}$ller'), missing apostrophe ('days end'), and lowercase brand name ('upneeq')."
+      ],
+      "path": "chapters/symptom_ptosis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically thorough on critical emergencies (CN III palsy/aneurysm, Horner syndrome/carotid dissection, myasthenia gravis, childhood amblyopia), but reads like an ophthalmology textbook due to dense unexplained jargon and has minor LaTeX/typographical blemishes."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Erroneous reference: purpura:ref6 cites a 2006 JAMA CONSORT reporting guideline for noninferiority/equivalence trials while falsely labeling it '[Vasculitis biopsy criteria]'.",
+        "Omits pregnancy-specific causes of thrombocytopenia/purpura (e.g., HELLP syndrome, gestational thrombocytopenia) and non-accidental trauma in pediatric bruising/purpura.",
+        "Does not explain the practical glass/tumbler test for patients to recognize non-blanching spots, and leaves dense jargon unglossed (extravasation, thrombocytopenia, hemostatic plug, leukocytoclastic vasculitis, epistaxis, hematuria, menorrhagia, microangiopathy)."
+      ],
+      "path": "chapters/symptom_purpura.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Emergency red flags and platelet/coagulation/vasculitic distinctions are clinically sound, but the chapter contains a blatantly mismatched CONSORT citation labeled as vasculitis biopsy criteria, omits pregnancy and child-abuse considerations, and lacks plain-language explanation of the non-blanching test."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Causes (only 5 bare items) and Related Symptoms (5 bare words) are severely underdeveloped and omit major common conditions such as eczema/atopic dermatitis, urticaria (hives), psoriasis, bacterial skin infections (impetigo, cellulitis), scabies, and pregnancy rashes\u2014even though Treatment Options mentions eczema and psoriasis.",
+        "Self-Care gives potentially conflicting instructions ('Keep the affected area clean and dry' and 'Apply moisturizer regularly') without clarifying skin-fold drying versus barrier moisturizing.",
+        "Leaves dermatologic terms unexplained (macules, papules, vesicles, viral exanthems, drug eruption)."
+      ],
+      "path": "chapters/symptom_rash.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong red flags (anaphylaxis, SJS/TEN, purpura) and sensible OTC steroid cautions, but Causes and Related Symptoms are far too sparse and omit common rashes like eczema, hives, psoriasis, and bacterial/parasitic skin infections."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Very thin chapter (42 lines) with generic boilerplate in Causes and non-standard single-paragraph prose in When to See a Doctor, Treatment Options, and Self-Care instead of structured bullet lists.",
+        "Omits critical pediatric details: how parents perform the glass/tumbler blanching test for suspected meningococcemia, urgent evaluation for fever with rash in newborns/infants under 3 months, Kawasaki disease, and common named childhood rashes (e.g., roseola, varicella, hand-foot-and-mouth, scarlet fever, diaper candidiasis).",
+        "Very weak bibliography with only 2 references."
+      ],
+      "path": "chapters/symptom_rashes_in_children.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Emergency warning signs are solid, but the chapter is too brief and generic for a dedicated pediatrics topic, relies on only 2 references, uses non-standard prose formatting, and omits the glass blanching test, young-infant fever urgency, Kawasaki disease, and recognizable childhood rashes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Dense unexplained rheumatologic and vascular jargon throughout (digital, cryoglobulinemia, cryofibrinogenemia, nailfold capillaries, serology, telangiectasias, calcinosis cutis, sclerodactyly, esophageal dysmotility, dihydropyridine calcium-channel blocker, prostacyclin, endothelin-receptor, digital sympathectomy, reperfusion phase).",
+        "Causes lists 'oral contraceptives' (a weak/unestablished trigger) while omitting classic vasoconstricting triggers like stimulants (amphetamines, cocaine) and sympathomimetic decongestants (decongestants appear only later in Self-Care).",
+        "Related Symptoms includes an awkward/redundant bullet ('Raynaud plus esophageal dysmotility'), and Treatment Options overgeneralizes 'avoid amputation until maximal medical therapy' (wet gangrene/infection can require urgent surgery)."
+      ],
+      "path": "chapters/symptom_raynaud_phenomenon.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurately distinguishes primary from secondary Raynaud and highlights digital ulcer emergencies, but is overly academic for patients, lists oral contraceptives ahead of stimulants/decongestants in Causes, and contains an awkward self-referential bullet."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Medical Evaluation inaccurately claims digital rectal examination palpates 'internal haemorrhoids' (uncomplicated internal hemorrhoids are soft and typically non-palpable on DRE; anoscopy is needed to visualize them).",
+        "Causes omits brisk upper GI bleeding presenting as hematochezia, medication contributors (NSAIDs, anticoagulants, antiplatelets), and pediatric/young-adult causes (Meckel diverticulum, juvenile polyps), and Self-Care/Treatment omits guidance for patients on anticoagulants.",
+        "Inconsistent US vs. UK spelling within the same chapter ('hemorrhoids'/'anemia' in early sections vs. 'haemorrhoids'/'anaemia'/'visualisation'/'embolisation'/'haemorrhage'/'fibre' in later sections).",
+        "Leaves medical jargon unexplained (hematochezia, angiodysplasia, proctitis, anoscopy, coagulopathy, mesalamine derivatives)."
+      ],
+      "path": "chapters/symptom_rectal_bleeding.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good emergency red flags and key warning that hemorrhoids do not exclude cancer, but inaccurately states DRE palpates internal hemorrhoids, omits upper-GI/medication/pediatric causes and anticoagulant cautions, and mixes US and UK spellings."
+    }
+  ]
+}

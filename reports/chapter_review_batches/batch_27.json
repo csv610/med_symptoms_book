@@ -1,0 +1,200 @@
+{
+  "batch_index": 27,
+  "reviews": [
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends 'diaphragmatic breathing and applied relaxation for blood-injection-injury phobia'; for blood-injection-injury phobia, applied tension (muscle tensing to prevent vasovagal fainting/syncope) is the key evidence-based technique, whereas relaxation alone can worsen fainting.",
+        "Medical Evaluation recommends 'SPIN (Social Phobia Inventory)' for general phobia assessment, even though SPIN is specific to social anxiety disorder rather than specific phobia.",
+        "Omits blood-injection-injury syncope risk, pediatric/developmental fear distinctions, and medical rule-outs (e.g., hyperthyroidism, arrhythmias, vestibular disorders).",
+        "Uses unexplained terms such as 'in vivo exposure', 'vicarious learning', 'salience networks', and 'safety behaviors'; references are somewhat dated (1989--2017) and refer only to DSM-5 rather than DSM-5-TR."
+      ],
+      "path": "chapters/symptom_phobia.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Mostly solid structure and safety language for crisis/self-harm, but contains an inaccurate recommendation (applied relaxation instead of applied tension for blood-injection-injury phobia), misapplies SPIN broadly, and omits pediatric context and medical mimics."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Causes list omits dry eye disease (a very common cause) and acute angle-closure glaucoma (despite listing halos, nausea/vomiting, and sudden vision loss in When to See a Doctor), and lists 'Uveitis' followed immediately by 'Iritis or iridocyclitis' without clarifying overlap.",
+        "Omits pediatric red flags such as congenital glaucoma (tearing, photophobia, enlarged cornea in infants) and lists vague 'Medication effects' without common examples (e.g., anticholinergics/mydriatics).",
+        "Mild tension between advising gradual light modification / avoiding prolonged total darkness in Treatment Options and 'Rest in a dark, quiet room during acute episodes' in Self-Care without specifying short-term migraine relief.",
+        "Unexplained jargon ('uveal tract', 'iridocyclitis', 'blepharospasm', 'lumbar puncture', 'trigeminal nerve', 'photochromic lenses'); includes a 1951 reference (photophobia3)."
+      ],
+      "path": "chapters/symptom_photophobia.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong emergency red flags for meningitis and acute ocular emergencies, but misses dry eye and acute angle-closure glaucoma in Causes, omits pediatric congenital glaucoma, and includes unexplained ophthalmic jargon and a 1951 citation."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "When to See a Doctor has duplicated risk factors across bullets 2 and 4 (high myopia, prior eye/cataract surgery, ocular trauma).",
+        "Causes use the older term 'Vertebrobasilar insufficiency' instead of posterior circulation TIA/stroke, and omit important causes/red flags such as giant cell arteritis in older adults and preeclampsia/eclampsia in pregnancy.",
+        "Medical Evaluation lists only ophthalmic tests (fundus exam, B-scan ultrasound, OCT) with no mention of neuroimaging, vascular evaluation, or inflammatory markers when optic neuritis or posterior circulation ischemia is suspected.",
+        "Dense unexplained ophthalmic jargon ('vitreoretinal traction', 'cortical spreading depression', 'phosphenes', 'commotio retinae', 'scotoma', 'scleral depression', 'laser retinopexy', 'pneumatic retinopexy', 'pars plana vitrectomy')."
+      ],
+      "path": "chapters/symptom_photopsia.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clear urgent triage for retinal tear/detachment, but duplicates risk-factor bullets, omits neurologic/vascular workup despite listing neurologic causes, misses preeclampsia and giant cell arteritis, and relies heavily on unexplained ophthalmic jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits pregnancy entirely from the chapter body (despite citing a pregnancy review in Ref 2); pregnancy-related pica carries distinct risks including maternal/fetal lead toxicity and anemia.",
+        "Omits pagophagia (ice craving/chewing), one of the most common clinical presentations of iron-deficiency pica, as well as zinc deficiency.",
+        "Slight tension between Treatment Options ('supplements should not be taken in high doses without evaluation') and Self-Care ('consideration of supplementation' without specifying clinician guidance).",
+        "Unexplained jargon ('geophagy', 'amylophagy', 'glossitis', 'bezoars', 'parasitosis', 'habit reversal training', 'differential reinforcement', 'trichotillomania')."
+      ],
+      "path": "chapters/symptom_pica.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good emergency toxicology and GI obstruction warnings, but omits pregnancy and fetal lead risk, omits ice craving (pagophagia), and leaves several behavioral and medical terms unexplained."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Places a diagnostic exam caveat ('A positive Tinel sign can support some entrapment diagnoses...') awkwardly inside When to See a Doctor without defining what a Tinel sign is.",
+        "Related Symptoms lists diagnoses/conditions ('Carpal tunnel syndrome', 'Radiculopathy', 'Peripheral neuropathy') rather than symptoms.",
+        "Treatment Options and Self-Care repeat 'activity modification' and omit wrist splinting (e.g., nighttime splinting for carpal tunnel syndrome) and medical options such as neuropathic pain agents or short-term oral corticosteroids when indicated.",
+        "Unexplained jargon ('radiculopathy', 'stenosis', 'meralgia paresthetica', 'osteophytes', 'electrodiagnostic studies', 'microdiscectomy') and omits underlying systemic contributors like diabetes and hypothyroidism."
+      ],
+      "path": "chapters/symptom_pinched_nerve.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Solid cauda equina and stroke/myelopathy red flags, but includes an unexplained exam note inside When to See a Doctor, lists diagnoses as Related Symptoms, omits wrist splinting and neuropathic medications, and leaves substantial jargon unglossed."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 2,
+      "issues": [
+        "Medical Evaluation contains an apparent editorial/template artifact ('routine cultures or fetal assessment are not part of a typical adult paresthesia workup') that is confusing and out of place in patient-facing text.",
+        "Extremely thin and superficial chapter (42 lines total): Causes are compressed into one ungrouped run-on sentence, and Treatment Options and Self-Care are single 2--3 line paragraphs lacking structured bullets.",
+        "Omits key causes (carpal tunnel/specific entrapment neuropathies, Guillain-Barre syndrome by name, hypothyroidism, hypocalcemia, alcohol/chemotherapy) and special populations (pregnancy, elderly, diabetes).",
+        "Self-Care gives vague/non-specific advice ('maintain appropriate hydration'); only 3 references (one from 2005 on research definitions), and medical terms ('paresthesia', 'radiculopathy', 'HbA1c') are unexplained."
+      ],
+      "path": "chapters/symptom_pins_and_needles.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Urgent red flags are well covered, but the chapter is severely under-developed (42 lines), lacks structured treatment/self-care detail and major causes, relies on only 3 references, and contains a stray 'fetal assessment' artifact in Medical Evaluation."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Causes includes a redundant summary bullet ('Other factors: Foot structure, footwear, activity changes, body weight...') that repeats the five bullets immediately above it, and Self-Care phrases footwear advice awkwardly ('supportive shoes are not required at every moment').",
+        "Omits important differential diagnoses/mimics (calcaneal stress fracture, Achilles tendinopathy, tarsal tunnel syndrome, heel pad atrophy, and Sever's disease in growing children/adolescents).",
+        "Does not discuss expected recovery timeline (often months of conservative care) or specific risks of corticosteroid injections (plantar fascia rupture, fat pad atrophy).",
+        "Heavy unexplained anatomical and clinical jargon ('plantar aspect', 'calcaneal attachment', 'pes planus', 'pes cavus', 'overpronation', 'gastrocnemius complex', 'medial calcaneal tubercle', 'dorsiflexion of the toes (windlass test)', 'extracorporeal shock-wave therapy'); citations end in 2014."
+      ],
+      "path": "chapters/symptom_plantar_fasciitis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate conservative management and inflammatory red flags, but hampered by repetitive text, missing key mimics (stress fracture, Sever's disease), omitted steroid-injection risks, and heavy unexplained anatomy jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care advises 'Avoid heavy lifting or Valsalva maneuvers that may increase pleural pressure', which is non-standard/questionable advice for pleural effusion (more relevant to pneumothorax or post-surgical precautions).",
+        "Overly academic, clinician-facing language throughout with extensive unexplained jargon ('Light's criteria', 'hydrostatic pressure', 'oncotic pressure', 'hypoalbuminemia', 'parapneumonic empyema', 'post-CABG', 'dyspnea', 'orthopnea', 'dullness to percussion', 'loculation', 'thoracentesis', 'LDH', 'tPA/DNase', 'pleurodesis', 'diaphragmatic excursion').",
+        "Omits drug-induced pleural effusion and pediatric considerations (e.g., parapneumonic effusion/empyema in children), and does not briefly explain why drainage rate is monitored (re-expansion pulmonary edema).",
+        "References are somewhat dated (2002--2013), citing the 2010 BTS guideline rather than the 2023 BTS Pleural Disease Guideline."
+      ],
+      "path": "chapters/symptom_pleural_effusion_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate pathophysiology and diagnostic/therapeutic overview, but written in dense medical-textbook prose unsuitable for patients, includes questionable 'avoid Valsalva' self-care advice, and cites superseded 2010 pleural guidelines."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Related Symptoms lists underlying conditions ('Pleural effusion', 'Pneumonia', 'Pulmonary embolism') rather than symptoms.",
+        "Causes omit major differentials of pleuritic chest pain including acute pericarditis, pneumothorax, and musculoskeletal chest wall pain (e.g., costochondritis).",
+        "Omits special-population considerations (children, older adults, immunocompromised) and does not clarify when gentle breathing exercises may help once serious causes are excluded/treated.",
+        "Unexplained medical terms ('fibrinous', 'exudative', 'parapneumonic effusion', 'uremia', 'post-cardiac injury syndrome', 'CT pulmonary angiography', 'pretest-probability pathway', 'thoracentesis', 'empyema', 'pleurodesis')."
+      ],
+      "path": "chapters/symptom_pleurisy.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good emergency triage for cardiac and thromboembolic pain, but omits acute pericarditis, pneumothorax, and chest wall pain from Causes, lists diagnoses as Related Symptoms, and leaves diagnostic/procedural jargon unexplained."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care lists OTC NSAIDs 'for pain and bloating' (NSAIDs target pain/cramps rather than bloating) without the medication-safety caveat (GI, kidney, bleeding risks) included in other chapters.",
+        "Advises avoiding high-dose vitamin B6 without explaining why (risk of peripheral neuropathy/nerve damage), and mentions low calcium intake in Causes without addressing calcium supplementation or herbal supplement interactions (e.g., chasteberry, St. John's wort) in Treatment Options.",
+        "Minor unexplained terms ('luteal-phase', 'affective lability', 'neurosteroid', 'drospirenone-containing regimens', 'GnRH agonists or antagonists with specialist-supervised add-back therapy')."
+      ],
+      "path": "chapters/symptom_pms_pmdd.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Evidence-based, balanced, and clinically accurate review of PMS and PMDD with appropriate mental-health crisis guidance; minor improvements needed for NSAID safety/indication accuracy, explaining vitamin B6 toxicity, and glossing hormonal terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits atypical pneumonia presentation in older adults (confusion, delirium, falls, or functional decline without fever or cough) in Related Symptoms/When to See a Doctor, as well as pediatric warning signs (rapid breathing, chest wall indrawing, nasal flaring, poor feeding).",
+        "Omits preventive measures (pneumococcal, influenza, COVID-19, and RSV vaccination; smoking cessation).",
+        "Dense unexplained pathophysiology and microbiology jargon ('microaspiration of oropharyngeal flora', 'hematogenous spread', 'alveolar-capillary inflammation with neutrophil recruitment', 'fibrinosuppurative consolidation', 'Enterobacteriaceae', 'procalcitonin', 'hypoxemia', 'parapneumonic effusion', 'loculated collections').",
+        "Citations include the superseded 2007 IDSA/ATS CAP guideline (pneumonia1) alongside the 2019 ATS/IDSA update (pneumonia6)."
+      ],
+      "path": "chapters/symptom_pneumonia_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically up-to-date on modern pneumonia management (e.g., selective anaerobic coverage and CURB-65 nuance), but omits atypical elderly and pediatric presentations, omits vaccination/smoking cessation, cites a superseded 2007 guideline, and uses overly technical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation could state explicitly that imaging must not delay immediate needle/finger decompression in suspected unstable tension pneumothorax (though this is stated earlier in When to See a Doctor and Treatment Options).",
+        "Omits specific heritable/cystic lung conditions in Causes (e.g., Marfan syndrome, Ehlers-Danlos syndrome, Birt-Hogg-Dube syndrome, LAM) and does not explain briefly why air travel and diving are dangerous (gas expansion with pressure changes).",
+        "Unexplained medical jargon ('subpleural bleb', 'alveolar-pleural fistula', 'negative pleural pressure gradient', 'mediastinal shift with impaired venous return', 'catamenial pneumothorax', 'iatrogenic', 'thoracentesis', 'hyperresonance to percussion', 'pleurodesis').",
+        "References are dated (1993--2010), missing the 2023 BTS Pleural Disease Guideline and contemporary conservative-management evidence."
+      ],
+      "path": "chapters/symptom_pneumothorax_symptoms.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically sound emergency triage, aviation/diving precautions, and conservative-vs-interventional framing; minor gaps include unexplained thoracic jargon, brief omission of named genetic causes, and 1993--2010 references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Related Symptoms lists 'hypernatremia', which is a laboratory abnormality rather than a symptom.",
+        "Causes omit normal physiologic drivers of thirst (dehydration, exercise, heat, fever), SGLT2 inhibitors, and pregnancy-related causes (gestational diabetes, gestational diabetes insipidus).",
+        "Omits pediatric red flags such as new-onset or returning bedwetting (nocturnal enuresis) and rapid progression to diabetic ketoacidosis in children with type 1 diabetes.",
+        "Unexplained medical terms ('osmolality', 'osmotic', 'central or nephrogenic diabetes insipidus', 'hypernatremia', 'hypercalcemia', 'hypokalemia', 'post-obstructive diuresis', 'anticholinergic', 'copeptin-based testing', 'water-deprivation test')."
+      ],
+      "path": "chapters/symptom_polydipsia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good safety warnings against unsupervised water deprivation or fluid restriction and strong DKA red flags, but lists hypernatremia as a symptom, omits physiologic thirst/SGLT2 inhibitors/pregnancy/pediatric bedwetting, and leaves endocrine terms unglossed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Important box under Related Symptoms states a 24-hour urine collection followed by water-deprivation/desmopressin challenge distinguishes DI subtypes from primary polydipsia, repeating Medical Evaluation while omitting there that copeptin testing is an alternative and specialist supervision is required.",
+        "Omits pediatric warning signs (e.g., new-onset nocturnal enuresis in a previously dry child and rapid progression to DKA) and pregnancy considerations (distinguishing normal urinary frequency from gestational diabetes or gestational DI).",
+        "Dense unexplained renal/endocrine physiology jargon ('water diuresis', 'osmotic diuresis', 'collecting duct water reabsorption', 'osmotically active solutes', 'tubular fluid', 'post-obstructive diuresis', 'dipsogenic', 'mannitol', 'amyloidosis', 'hyponatremia', 'thiazide or amiloride', 'copeptin-based').",
+        "Citations include StatPearls (polyuria5), a weaker tertiary reference compared with peer-reviewed guidelines/journals, and an older 2022 ADA standard."
+      ],
+      "path": "chapters/symptom_polyuria.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clear distinction between polyuria and urinary frequency with thorough causes and strong safety guidance, but lacks pediatric/pregnancy context, has minor repetition/inconsistency around water-deprivation vs copeptin testing, and uses heavy unexplained renal jargon."
+    }
+  ]
+}

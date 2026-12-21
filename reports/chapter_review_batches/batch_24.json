@@ -1,0 +1,198 @@
+{
+  "batch_index": 24,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained medical jargon for patients: \"edematous, grape-like projections of inflamed sinonasal mucosa\", \"ethmoid sinuses\", \"TH2 immune signaling proteins polarization (IL-4, IL-5, IL-13)\", \"stromal hyperplasia\", \"Anosmia or hyposmia\", \"Rhinorrhea (anterior and postnasal)\", \"serial endoscopic debridement\".",
+        "Awkward grammar in How It Develops: \"TH2 immune signaling proteins polarization... leads to\".",
+        "When to See a Doctor omits urgent orbital/intracranial red flags (vision changes, double vision, eye swelling, severe headache), even though MRI for orbital/intracranial extension is mentioned under Medical Evaluation.",
+        "Self-Care and Home Management duplicates \"intranasal corticosteroids\" and lists \"Aspirin desensitization (under specialist care) for AERD\", which is already in Treatment Options and is not home self-care.",
+        "No guidance on medication safety during pregnancy (e.g., intranasal vs oral corticosteroids).",
+        "Uses older eponym \"Churg-Strauss syndrome\" before the current standard name (EGPA)."
+      ],
+      "path": "chapters/symptom_nasal_polyps.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically sound overview of nasal polyps with appropriate red flags for unilateral masses and pediatric CF/PCD evaluation, but weakened by dense immunology jargon, awkward phrasing, missing vision/eye red flags, and listing specialist aspirin desensitization under home self-care."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Causes omits gastroparesis, cardiac ischemia (e.g., myocardial infarction presenting with nausea), and common offending medications such as NSAIDs and iron supplements.",
+        "Self-Care recommends peppermint tea without noting that peppermint can relax the lower esophageal sphincter and worsen GERD-related nausea.",
+        "Minor unexplained jargon (\"vestibular system\", \"labyrinthitis\", \"Meniere's disease\").",
+        "A few references are quite dated (Quigley 2001, Flake 2004)."
+      ],
+      "path": "chapters/symptom_nausea.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and medically accurate chapter with strong emergency, diabetes, and medication-safety guidance; minor omissions include gastroparesis, cardiac causes, and a caution on peppermint tea in reflux."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Grammatical mismatch in When to See a Doctor (\"See your doctor if: Seek urgent care for...\").",
+        "Dense unexplained jargon: \"reactive lymphoid hyperplasia\", \"neoplastic proliferation\", \"tissue hypertrophy within cervical anatomic compartments\", \"suppurative lymphadenitis\", \"odynophagia\", \"otalgia\", \"Sistrunk procedure\", and unexpanded \"FNA\" in the last bullet of Medical Evaluation.",
+        "Causes and Medical Evaluation omit pulsatile neck masses (e.g., carotid body tumor or aneurysm, where biopsy must be avoided) and supraclavicular lymphadenopathy (Virchow node) as a high-risk finding; pediatric causes and framing are also thin.",
+        "Related Symptoms is condensed into a single comma-separated line of mostly medical terms."
+      ],
+      "path": "chapters/symptom_neck_lump.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate on adult persistent neck mass malignancy workup and avoiding unplanned open biopsy, but hindered by unexplained ENT jargon, a broken bullet lead-in, and omission of pulsatile masses and supraclavicular nodes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Grammatical mismatch in When to See a Doctor (\"See your doctor if: Seek emergency care for...\").",
+        "Causes omits referred cardiac ischemia (angina/myocardial infarction) and aortic dissection, as well as polymyalgia rheumatica/giant cell arteritis in older adults and spinal epidural abscess/osteomyelitis explicitly.",
+        "Unexplained medical jargon in How It Develops, Causes, and Medical Evaluation: \"disc desiccation, osteophyte formation, and facet hypertrophy\", \"foraminal stenosis\", \"atlantoaxial instability\", \"Spurling test\", and \"Hoffman sign\"."
+      ],
+      "path": "chapters/symptom_neck_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Evidence-based evaluation and treatment guidance (including collar avoidance and myelopathy urgency), but needs plain-language explanations for spinal/exam jargon, referred cardiac/vascular causes in Causes, and a clean bullet lead-in."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Does not note that infants, older adults, and immunocompromised patients with meningitis may lack classic neck stiffness.",
+        "Treatment Options recommends NSAIDs for benign muscle strain without noting contraindications/risks inline (though Self-Care adds \"unless you cannot take NSAIDs\").",
+        "References section is slightly sparse with 4 citations."
+      ],
+      "path": "chapters/symptom_neck_stiffness.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Well-written, patient-accessible, and clinically accurate chapter that clearly explains meningeal irritation, emergency signs, and LP/imaging sequencing; minor gap in noting atypical presentations in infants, elderly, and immunocompromised patients."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor grammatical error in Definition: \"Pain is caused by damage or dysfunction...\" (reads as a sentence instead of a definition).",
+        "Heavy unexplained neurobiology and diagnostic jargon: \"somatosensory nervous system\", \"abnormal ectopic discharge from damaged axons, altered ion channel expression, central sensitization in the spinal cord dorsal horn, and reduced descending inhibitory control\", \"Neuroplastic changes\", \"Allodynia\", \"Tinel sign\", \"serum protein electrophoresis\", \"anticholinergic side effects\", and \"microdiscectomy\".",
+        "Omits special-population considerations (older-adult fall/anticholinergic risks, renal dosing, pregnancy safety) and non-pharmacologic therapies such as physical therapy or CBT under Treatment Options.",
+        "Minor duplication: both Treatment Options and Self-Care warn that high-concentration capsaicin patches require clinician application."
+      ],
+      "path": "chapters/symptom_nerve_pain.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically accurate red flags and first-line medication risks, but needs plain-language translation of dense pathophysiology/testing jargon, a fix for the Definition typo, and special-population precautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Chapter is quite thin/superficial (43 lines), with Treatment Options and Self-Care each written as a single short paragraph rather than structured bullets.",
+        "Omits ANC severity categories (mild, moderate, severe) and benign ethnic/Duffy-null-associated neutropenia, which is a common normal variant.",
+        "Missing practical precautions on avoiding live vaccines without specialist advice and not masking fever with acetaminophen/NSAIDs before checking temperature.",
+        "Moderate unexplained jargon (\"multilineage cytopenia\", \"hypersplenism\", \"granulocyte colony-stimulating factor\", \"myelodysplastic disease\").",
+        "References section is very weak with only 2 citations."
+      ],
+      "path": "chapters/symptom_neutropenia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate on the 38 C / 100.4 F febrile neutropenia emergency and avoiding rectal thermometers, but too brief overall, missing benign Duffy-null neutropenia, severity ranges, vaccine/antipyretic cautions, and adequate references."
+    },
+    {
+      "accuracy_score": 2,
+      "completeness_score": 2,
+      "issues": [
+        "Major content mismatch: Medical Evaluation focuses on \"fever duration, pattern (intermittent, remittent, continuous)\" and \"fever severity\", and Treatment Options covers only fever/infection management (antipyretics, empiric antibiotics, antimalarials, abscess/device source control), leaving out treatments for menopause, hyperthyroidism, medication-induced sweating, OSA, or GERD.",
+        "Causes lists only 6 items and omits major common causes of night sweats such as nocturnal hypoglycemia in diabetes, obstructive sleep apnea, GERD, anxiety/panic, alcohol/substance withdrawal, and chronic infections like endocarditis.",
+        "Minor jargon in Causes/Related Symptoms (\"Malaise\", \"Lymphadenopathy\", \"vasomotor symptoms\")."
+      ],
+      "path": "chapters/symptom_night_sweats.tex",
+      "readability_score": 3,
+      "severity": "high",
+      "summary": "Seriously flawed by copy-pasted Fever content in Medical Evaluation and Treatment Options (discussing antipyretics, antimalarials, and abscess drainage while omitting actual night-sweat treatments) and missing major causes such as nocturnal hypoglycemia, OSA, and GERD."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical terms that benefit from plain glosses: \"non-REM parasomnia\", \"autonomic activation\", \"Confusional arousals\", and \"Polysomnography\".",
+        "Related Symptoms mixes separate sleep disorders (\"Nightmare disorder\", \"Sleep apnea\", \"Restless legs syndrome\") with symptoms.",
+        "Could briefly explain how scheduled awakening is carried out and note common adult triggers (alcohol, medications, stress/trauma)."
+      ],
+      "path": "chapters/symptom_night_terrors.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, safe guidance distinguishing NREM sleep terrors from nightmares and seizures while advising against forceful waking; only minor jargon glosses and section cleanup needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care recommends practicing imagery rehearsal therapy by rewriting the nightmare without cautioning that self-directed trauma rewriting in PTSD can trigger distress and may need clinician support.",
+        "Unexplained jargon and acronyms: \"REM-rich periods\", \"PCL-5\", \"PHQ-9\", \"EMDR\", \"Polysomnography\", \"NREM sleep\".",
+        "Related Symptoms is a single comma-separated list mixing symptoms with diagnoses; pediatric nightmares are not addressed."
+      ],
+      "path": "chapters/symptom_nightmares.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically sound and well-referenced chapter distinguishing nightmares from sleep terrors and REM sleep behavior disorder; needs minor jargon/acronym explanations and a safety caveat for trauma-related self-directed rehearsal."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Grammatical mismatch in When to See a Doctor (\"See your doctor if: Arrange prompt assessment...\").",
+        "Medical Evaluation and Treatment Options focus almost exclusively on breast imaging and duct lesions/cancer, omitting endocrine/lab evaluation for galactorrhea (prolactin, TSH, pregnancy testing, medication review) and medical treatment for hyperprolactinemia or hypothyroidism.",
+        "Substantial unexplained breast-pathology jargon: \"serous, purulent\", \"duct ectasia\", \"intraductal papilloma\", \"DCIS\", \"Galactorrhea\", \"tomosynthesis\", \"Ductography\", \"fluctuant breast swelling\", \"nonpuerperal inflammation\", \"wide local excision\", \"adjuvant therapy\"."
+      ],
+      "path": "chapters/symptom_nipple_discharge.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate breast-imaging and surgical-triage guidance, but omits endocrine/medication workup and treatment for galactorrhea/hyperprolactinemia, uses substantial unexplained pathology jargon, and has a broken bullet lead-in."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 4,
+      "issues": [
+        "Inaccurate treatment statement: \"treat diabetes insipidus with desmopressin\" does not distinguish central (AVP-deficiency) from nephrogenic diabetes insipidus (AVP resistance), in which desmopressin is ineffective.",
+        "Treatment Options lists anticholinergics (oxybutynin, tolterodine) without mentioning urinary retention, constipation, or cognitive/delirium risks in older adults.",
+        "Omits pregnancy as a common cause of nocturia and pelvic floor prolapse/dysfunction in Causes.",
+        "Substantial unexplained jargon: \"orthopnea\", \"paroxysmal nocturnal dyspnea\", \"detrusor overactivity\", \"osmotic diuresis\", \"primary polydipsia\", \"ANP/BNP release from atrial stretch\", \"dysuria, hematuria, glucosuria\", \"Uroflowmetry\".",
+        "Related Symptoms is a single comma-separated line of unglossed terms."
+      ],
+      "path": "chapters/symptom_nocturia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Comprehensive evaluation and good desmopressin hyponatremia warnings, but inaccurately states diabetes insipidus is treated with desmopressin without distinguishing central vs nephrogenic forms, omits anticholinergic risks in older adults, and contains dense unexplained jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Noticeable repetition in When to See a Doctor: bleeding past 15-20 minutes is listed in bullets 1 and 3, recurrent episodes in bullets 2 and 6, and easy bruising/bleeding elsewhere in bullets 5 and 6.",
+        "Causes omits intranasal drug use (e.g., cocaine), blunt nasal/facial trauma/septal perforation, and pregnancy; red flags/causes also omit unilateral foul-smelling bloody discharge in children (foreign body) and unilateral nasal obstruction/bleeding in adolescent males (juvenile nasopharyngeal angiofibroma) or adults (tumor).",
+        "Minor unexplained jargon (\"Kiesselbach plexus (Little area)... anastomose\", \"Anterior rhinoscopy\", \"Coagulopathy\", \"Hereditary hemorrhagic telangiectasia\", \"sphenopalatine artery\")."
+      ],
+      "path": "chapters/symptom_nosebleeds.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Accurate first-aid instructions and guideline-aligned blood-pressure/testing advice, but contains obvious duplicate bullets in When to See a Doctor and omits intranasal drug use, pregnancy, and pediatric foreign-body cues."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 2,
+      "issues": [
+        "Chapter is very thin/superficial (46 lines), with Treatment Options condensed into a single 3-line paragraph lacking specific treatments (e.g., splinting/surgery for entrapment, B12/glycemic management, IVIG/plasmapheresis for Guillain-Barre, neuropathic pain meds).",
+        "Omits Guillain-Barr\u00e9 syndrome (ascending numbness/weakness emergency), common entrapment neuropathies (carpal tunnel, ulnar neuropathy, meralgia paresthetica), hyperventilation/panic, and pregnancy-related compression.",
+        "Lacks specific diabetic foot-care and fall-prevention advice for older adults or patients with lost foot sensation.",
+        "References section is weak with only 3 citations."
+      ],
+      "path": "chapters/symptom_numbness.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear, readable, and accurate on stroke, cauda equina, and acute limb ischemia red flags, but too thin overall with a 3-line Treatment Options section, missing Guillain-Barr\u00e9 syndrome and common entrapment/pregnancy neuropathies, and only 3 references."
+    }
+  ]
+}
