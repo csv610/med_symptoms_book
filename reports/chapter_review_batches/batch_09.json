@@ -1,0 +1,187 @@
+{
+  "batch_index": 9,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Uses non-standard section headings ('When to Seek Medical Help', 'Signs and Symptoms', 'Delirium and Dementia', 'Causes and Risk Factors', 'What Family Members and Caregivers Can Do', 'Recovery') compared with the rest of the book.",
+        "Unexplained medical term 'anticholinergic effects' under Causes and Risk Factors; listing common examples (e.g., older allergy, bladder, or sleep medicines) would help caregivers.",
+        "References delirium:ref5 and delirium:ref6 are listed in the bibliography but never cited in the body text."
+      ],
+      "path": "chapters/symptom_delirium.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate, practical, and caregiver-friendly chapter covering hyperactive/hypoactive/mixed delirium, dementia distinction, and antipsychotic/sedative cautions, with only minor section-naming, jargon, and uncited-reference issues."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained jargon cluster for patients/families: 'thought, salience, and reality testing', the seven delusion subtypes ('persecutory, grandiose, referential, somatic, erotomanic, nihilistic'), 'dopaminergic drugs', 'autoimmune encephalitis', and 'unopposed antidepressants'.",
+        "Under 'When to See a Doctor', the single bullet item ('New-onset delusions, especially with agitation, confusion, self-harm risk, or inability to care for oneself') redundantly repeats the preceding paragraph.",
+        "Could briefly note pregnancy/postpartum medication considerations in Treatment Options and adolescent/early-onset presentation nuances.",
+        "References delusions:ref2, delusions:ref4, delusions:ref5, and delusions:ref6 are not cited in the body text."
+      ],
+      "path": "chapters/symptom_delusions.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound and thorough coverage of psychosis red flags and antipsychotic safety (dementia black-box risk, Lewy body sensitivity, withdrawal caution), but weakened by an unexplained psychiatric jargon cluster, a redundant single-bullet list, and uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several technical terms lack plain-language explanations for patients and caregivers, including 'executive function', 'visuospatial skills', 'REM sleep behavior disorder', 'parkinsonism', 'normal pressure hydrocephalus', 'subdural hematoma', 'cholinesterase inhibitors', and 'amyloid-related imaging abnormalities'.",
+        "References dementia:ref1, dementia:ref3, and dementia:ref4 are uncited in the text, and ref1/ref3 use 'et al.' after only one author instead of standard formatting."
+      ],
+      "path": "chapters/symptom_dementia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-structured, and up-to-date chapter (including 2024 Lancet Commission and 2025 FDA lecanemab MRI monitoring guidance), with minor unexplained neurology/medication jargon and uncited bibliography entries."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained terms for lay readers, including 'multisensory self-processing', 'jamais vu', 'hypoglycemia', and 'comorbid'.",
+        "References depersonalization:ref2, depersonalization:ref4, and depersonalization:ref6 are listed but not cited in the body text."
+      ],
+      "path": "chapters/symptom_depersonalization.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and reassuring chapter that distinguishes depersonalization/derealization from psychosis, advises adapting mindfulness if it worsens dissociation, and omits no major causes; only minor jargon and uncited references need polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Repetition between 'How It Develops' and 'Causes' regarding the 'chemical imbalance' statement, and near-verbatim repetition of emergency suicide/crisis instructions in 'When to See a Doctor' and 'Self-Care and Home Management'.",
+        "Special-population depth is light: misses how depression commonly presents in children/adolescents (irritability, somatic complaints, school decline) and older adults (cognitive slowing/apathy), and lacks pregnancy/postpartum treatment risk-benefit nuance beyond flagging it for evaluation.",
+        "Minor unexplained clinical terms ('psychomotor slowing', 'hypomania', 'antidepressant monotherapy').",
+        "References depression:ref2 through depression:ref6 are uncited in the body text, and depression:ref3 (APA 2010 guideline) is dated."
+      ],
+      "path": "chapters/symptom_depression.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Safe, accurate, and accessible chapter with strong bipolar-screening, black-box monitoring, abrupt-cessation, and St. John's wort warnings; minor repetition, light pediatric/geriatric/perinatal treatment detail, and uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Dense cluster of unexplained dermatology jargon in a parent-facing pediatric chapter: 'perianal erythema, papules, pustules, scaling, erosions, intertrigo', 'convex, exposed surfaces', 'morphology', 'KOH preparation', and 'skin atrophy'.",
+        "Five of six references (diaper_rash:ref1 through ref5) are uncited in the text, and three (ref1, ref3 from 2005; ref5 from 2007) are dated.",
+        "Brief mention of adult incontinence-associated dermatitis or when persistent atypical rashes warrant evaluation for rare systemic/nutritional or safeguarding concerns would improve completeness."
+      ],
+      "path": "chapters/symptom_diaper_rash.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate with essential infant fever red flags and topical safety warnings (avoiding combination potent steroids, talc/cornstarch, and benzocaine/camphor/boric acid), but uses an unexplained dermatology jargon cluster and has dated/uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options is thin (only two bullets), omitting bismuth subsalicylate (with pediatric Reye-syndrome and black-stool cautions), pediatric zinc supplementation where indicated, and temporary post-infectious lactose intolerance/dietary guidance.",
+        "Causes omits overflow diarrhea from fecal impaction in older adults and specific common non-antibiotic medication culprits (e.g., metformin, magnesium-containing products, laxative overuse).",
+        "The final bullet of 'Self-Care and Home Management' repeats the red-flag timelines and symptoms already listed in 'When to See a Doctor'.",
+        "Unexplained terms such as 'osmotic load' and 'malabsorption' for lay readers.",
+        "Six of seven references (diarrhea:ref1 through ref6) are uncited in the body text, and ref3 (2004) and ref5 (2001) are dated."
+      ],
+      "path": "chapters/symptom_diarrhea.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Safe ORS and loperamide guidance with solid red flags, but hampered by a thin 2-bullet Treatment section, omitted elderly overflow diarrhea and non-antibiotic drug causes, repeated red flags in Self-Care, and uncited/dated references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms for lay readers, including 'focal neurologic signs', 'post-ictal state', 'hepatic encephalopathy', 'uremia', and 'anticholinergics' (though diphenhydramine is given later).",
+        "References disorientation:ref2 through disorientation:ref6 are uncited in the body text, and disorientation:ref3 (2009) is dated."
+      ],
+      "path": "chapters/symptom_disorientation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, safety-focused chapter distinguishing acute delirium from chronic dementia and warning against OTC sleep aids/diphenhydramine and premature sedatives; minor jargon and uncited bibliography entries."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Two adjacent bullets in 'When to See a Doctor' overlap heavily on memory gaps/lost time.",
+        "Uses 'conversion symptoms' in 'Related Symptoms' without linking or explaining it alongside 'functional neurological symptoms' mentioned in 'Causes'; 'EMDR' and 'cognitive processing therapy' are also unexplained.",
+        "References dissociation:ref2, dissociation:ref4, dissociation:ref5, and dissociation:ref6 are not cited in the body text."
+      ],
+      "path": "chapters/symptom_dissociation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically sound and trauma-informed chapter that appropriately avoids assuming trauma or DID from memory gaps alone; minor bullet overlap, unexplained therapy/symptom terms, and uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms: 'presyncope', 'nystagmus', 'canalith-repositioning maneuvers', 'vestibular suppressants', and 'central compensation'.",
+        "Minor repetition in 'Self-Care and Home Management' (two separate bullets advising avoidance of driving/hazardous tasks).",
+        "Six of seven references (dizziness:ref1 through ref6) are uncited in the body text, and ref1 (2010) and ref4 (2008) are older."
+      ],
+      "path": "chapters/symptom_dizziness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very accurate chapter separating vertigo, presyncope, and imbalance with strong stroke red flags and appropriate BPPV/vestibular suppressant guidance; minor jargon, slight Self-Care repetition, and uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several unexplained ophthalmology/neurology terms for general readers: 'restrictive orbitopathy', 'restrictive myopathy', 'fatigable diplopia', 'keratoconus', 'pinhole testing', 'microvascular cranial nerve palsy', and 'Miller Fisher variant'.",
+        "Does not explicitly list elevated intracranial pressure / idiopathic intracranial hypertension (a key cause of sixth-nerve palsy, particularly in younger adults/pregnancy) among Causes.",
+        "Six of seven references (double_vision:ref1 through ref6) are uncited in the body text, and ref1 (2004) and ref3 (2007) are older."
+      ],
+      "path": "chapters/symptom_double_vision.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate chapter clearly distinguishing monocular vs binocular diplopia and highlighting aneurysm, stroke, myasthenia gravis, and giant cell arteritis emergencies plus pediatric patching caution; minor jargon, IIH omission, and uncited references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained terms: 'videofluoroscopic or fiberoptic endoscopic testing', 'duct ligation', and 'cholinesterase inhibitors'.",
+        "Six of seven references (drooling:ref1 through ref6) are uncited in the text, ref5 (1992) and ref1 (2004) are dated, and drooling:ref7 lacks an access date."
+      ],
+      "path": "chapters/symptom_drooling.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive and safety-conscious chapter covering stroke, epiglottitis/airway precautions, button battery/caustic ingestion, pregnancy, pediatric/geriatric causes, anticholinergic contraindications, and SLP guidance; only minor jargon and uncited/dated references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Chapter is noticeably compressed (43 lines), with single-paragraph narrative blocks for 'Treatment Options' and 'Self-Care and Home Management' and only three lumped bullets in 'Causes', differing from the structured bulleted format of peer chapters.",
+        "Omits several notable causes/details: occupational/environmental dusts and hypersensitivity pneumonitis, non-ACE-inhibitor drug-induced cough/ILD (e.g., beta-blockers, amiodarone, methotrexate), habit/somatic cough in children, and pregnancy-specific medication cautions.",
+        "Zero references are cited anywhere in the body text, only three references are listed (including a 2006 ACCP guideline with no patient-facing NHS/MedlinePlus/NIH source), and bibitem keys use non-standard naming ('accp', 'ers', 'harrison')."
+      ],
+      "path": "chapters/symptom_dry_cough.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Covers essential red flags (hemoptysis, infants, immunocompromised) and key pediatric safety rules (no honey under 1 year, avoid OTC cough meds in young children), but is overly compressed with weak/uncited references and notable cause omissions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Contains unexplained ophthalmology terminology for lay readers, including 'loses homeostasis', 'aqueous-deficient', 'hyperosmolarity', 'epithelium', 'blepharitis', 'lagophthalmos', 'photophobia', 'slit-lamp examination', 'fluorescein or lissamine green', and 'punctal plugs'.",
+        "Could briefly mention vitamin A deficiency (malabsorption/bariatric surgery) and severe immune-mediated ocular surface disease (such as graft-versus-host disease) for completeness.",
+        "Five of seven references (dry_eye_disease:ref2 through ref6) are uncited in the body text."
+      ],
+      "path": "chapters/symptom_dry_eye_disease.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, modern chapter reflecting TFOS DEWS II concepts with critical contact-lens keratitis warnings, steroid/vasoconstrictor cautions, and balanced omega-3 guidance; minor unexplained jargon and uncited references."
+    }
+  ]
+}

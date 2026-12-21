@@ -1,0 +1,192 @@
+{
+  "batch_index": 15,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Wording ambiguity in Related Symptoms: 'Fissured tongue (scrotal tongue) in up to 50% of people' could be misread by patients as 50% of the general population rather than up to 50% of people with geographic tongue.",
+        "Unexplained medical jargon for a patient audience: 'erythematous, depapillated patches', 'filiform papillae', 'tongue dorsum and lateral borders', 'scrotal tongue', 'ectopic geographic tongue', 'oral mucosa', and differentials ('lichen planus, leukoplakia') lack plain-language glosses.",
+        "'Other prescription treatments may be considered' in Treatment Options is vague without briefly naming typical examples (e.g., topical calcineurin inhibitors or antihistamine rinses).",
+        "Citation weakness: only reference 6 (MedlinePlus) is cited inline; references 1-5 (2002-2016) are uncited in the text."
+      ],
+      "path": "chapters/symptom_geographic_tongue.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically accurate and safe guidance on benign migratory glossitis with clear 2-week red flags and appropriate caution against empirical zinc or unsupervised topical steroids, tempered by unexplained oral-pathology jargon and a minor wording ambiguity."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Severe unexplained medical jargon cluster throughout Pathophysiology, Medical Evaluation, and Treatment Options (e.g., 'lamina cribrosa', 'axonal transport', 'apoptotic retinal ganglion cell death', 'pupillary block', 'plateau iris', 'trabecular meshwork', 'conjunctival injection and corneal edema', 'Goldmann applanation tonometry', 'gonioscopy', 'pachymetry', 'hyperosmotic agents', 'punctal occlusion'), making the chapter read like a specialist textbook rather than a patient guide.",
+        "Important risk factors and special-population details are incomplete: hyperopia (farsightedness) and East Asian ancestry are omitted for primary angle-closure glaucoma, and congenital glaucoma is listed in Causes without describing infant red-flag symptoms (tearing, light sensitivity, cloudy or enlarged corneas).",
+        "Decompensated heart failure is omitted from timolol contraindications, and systemic triggers such as topiramate (which can cause acute bilateral angle closure) are not noted under Causes.",
+        "Citation weakness: only reference 7 (NEI) is cited inline; references 1-6 (spanning 1999-2020) are uncited."
+      ],
+      "path": "chapters/symptom_glaucoma_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically thorough and accurate on glaucoma subtypes, acute angle-closure emergency management, and medication contraindications, but heavily burdened by unexplained ophthalmic jargon and missing key PACG/congenital glaucoma details."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Substantial unexplained medical jargon for patients: 'thyroid cartilage and sternum', 'cricopharyngeal or thyrohyoid muscles', 'visceral hypervigilance and central sensitization', 'dysphagia', 'odynophagia', 'hemoptysis', 'lymphadenopathy', 'tonsilloliths', 'cervical osteophytes', 'xerostomia', 'nasolaryngoscopy', 'videofluoroscopic swallow study', and 'esophageal manometry'.",
+        "Minor completeness gaps: iron-deficiency anemia / esophageal web is omitted from the broader differential context, and older-adult risk stratification for malignancy (beyond tobacco/alcohol history) could be clearer.",
+        "Citation weakness: only reference 6 is cited inline; references 1-5 are uncited and quite dated (1989, 1996, 2005, 2010, 2012)."
+      ],
+      "path": "chapters/symptom_globus_sensation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound chapter that cleanly separates globus from true dysphagia, outlines airway and malignancy red flags, and avoids over-prescribing acid suppression, though clinical jargon and dated uncited references weaken patient accessibility."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Notable omissions in differential and special populations: misses burning mouth syndrome (key differential for tongue burning without visible lesions), angular cheilitis (common co-symptom in nutritional/fungal glossitis), median rhomboid glossitis, and pediatric acute causes of a red swollen tongue such as Kawasaki disease ('strawberry tongue') or scarlet fever.",
+        "Lists rare causes like 'Plummer-Vinson syndrome' and 'syphilis (luetic glossitis)' while giving little plain-language explanation; iron deficiency commonly causes atrophic glossitis without the full Plummer-Vinson syndrome.",
+        "Unexplained jargon: 'depapillated', 'filiform papillae', 'dysphagia', 'odynophagia', 'paresthesias', 'indurated', 'atrophic', 'erythema and edema', and 'luetic glossitis'.",
+        "Citation weakness: only reference 6 is cited inline; references 1-5 (2003-2014) are uncited."
+      ],
+      "path": "chapters/symptom_glossitis.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate evaluation and safe self-care guidance (warning against empirical iron/vitamins or eating while numb), but omits burning mouth syndrome and pediatric red-tongue causes while relying on unexplained clinical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy academic/medical jargon in How It Develops, Related Symptoms, and Medical Evaluation: 'NLRP3 inflammasome activation', 'IL-1beta, IL-6, and TNF-alpha', 'granulomatous deposits... surrounded by foreign-body giant cells', 'first metatarsophalangeal joint', 'podagra', 'desquamation', 'negatively birefringent', 'rat-bite lesions', 'double-contour sign', and 'uricosuric'.",
+        "Notable differential/population gaps: calcium pyrophosphate deposition disease (pseudogout) is not explicitly mentioned as a crystal-arthritis mimic of acute gout, and sex/age context (rare in premenopausal women, increasing after menopause) is omitted.",
+        "Citation weakness: only reference 7 is cited inline; references 1-6 (2004-2016) are uncited."
+      ],
+      "path": "chapters/symptom_gout.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically strong chapter covering septic arthritis overlap, treat-to-target urate therapy, HLA-B*5801/allopurinol hypersensitivity warnings, and drug interactions, but needs plain-language translation of immunologic/imaging jargon and mention of pseudogout."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Missing key special-population context: does not address infants/breastfed babies (where green stool is often benign, while pale/acholic neonatal stools require urgent evaluation for biliary atresia) or pregnancy (where prenatal iron supplements commonly darken/green stool).",
+        "Thin Causes/Differential detail: celiac disease is mentioned in Medical Evaluation but omitted from Causes, and specific infectious examples (e.g., Clostridioides difficile after antibiotics or Giardia) are not noted.",
+        "Minor structural and readability issues: Related Symptoms is a bare 5-item list without an 'Important' callout; uses unexplained terms like 'IBS-D', 'bilirubin', 'heme', 'conjugated', 'stercobilin', and 'bile acid sequestrants'.",
+        "Citation weakness: only 1 of 6 references is cited inline."
+      ],
+      "path": "chapters/symptom_green_stool.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Safe, practical adult guidance with appropriate red flags for bleeding, pale stools/jaundice, and loperamide avoidance, but misses pediatric/neonatal and pregnancy contexts and has a thin Related Symptoms section."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: beyond noting the 6-month DSM-5-TR timeframe for Prolonged Grief Disorder in children, the chapter does not explain how grief often presents differently in children/adolescents (behavioral changes, regression, somatic complaints) or older adults.",
+        "Minor unexplained jargon: 'anhedonia', 'hyperarousal', 'stress-induced cardiomyopathy', 'PG-13', 'PHQ-9', 'GAD-7', and 'benzodiazepines or sedative-hypnotics' lack brief plain-language explanations.",
+        "Citation weakness: only reference 7 is cited inline; references 1-6 are uncited."
+      ],
+      "path": "chapters/symptom_grief.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Empathetic, clinically sound chapter with accurate DSM-5-TR prolonged grief criteria, clear suicide/cardiac red flags, and appropriate restraint on routine antidepressants or sedatives; only minor pediatric/elderly detail and jargon glosses needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Notable sex-specific and special-population omissions: Causes and Evaluation focus heavily on male anatomy (testicular torsion, epididymitis, scrotal exam) while omitting female/gynecologic and pregnancy-related causes (Bartholin cyst/abscess, round ligament pain/varicosities in pregnancy, ovarian torsion/cyst, and higher strangulation risk of femoral hernias in women) as well as pediatric causes (hydrocele, undescended testis, slipped capital femoral epiphysis/septic hip) and saphena varix.",
+        "Unexplained medical jargon for lay readers: 'inguinal or femoral hernia', 'athletic pubalgia', 'osteitis pubis', 'epididymitis or orchitis', 'ilioinguinal or genitofemoral', 'femoral artery pseudoaneurysm', and 'non-reducible'.",
+        "Minor structural/citation gaps: Related Symptoms lacks an 'Important' callout, and only reference 7 is cited inline."
+      ],
+      "path": "chapters/symptom_groin_pain_or_swelling.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong emergency guidance on incarcerated/strangulated hernia, testicular torsion, and post-catheterization pseudoaneurysm, but significantly omits female/gynecologic, pregnancy, and pediatric groin differentials."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness polish: could briefly mention restless legs syndrome (a common pediatric nocturnal mimic) and focal overuse osteochondroses (Osgood-Schlatter or Sever disease) that families frequently mistake for growing pains.",
+        "Minor unexplained jargon: 'popliteal fossa' (preceded by 'behind the knees'), 'juvenile idiopathic arthritis', 'ESR or CRP', and 'Reye syndrome' could use brief plain-language glosses.",
+        "Citation weakness: only reference 6 is cited inline; references 1-5 are uncited."
+      ],
+      "path": "chapters/symptom_growing_pains.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very clear, reassuring, and medically accurate pediatric chapter with sound red flags and safe weight-based analgesic guidance (aspirin/Reye syndrome and infant ibuprofen cautions); needs only minor mimic and jargon polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor special-population omissions: does not mention teething/eruption cysts or primary herpetic gingivostomatitis in young children, or pregnancy epulis (pyogenic granuloma) specifically in pregnancy.",
+        "Minor unexplained jargon: 'gingiva', 'calculus', 'pericoronitis', 'caries', 'panoramic, periapical', and 'alveolar bone loss' lack plain-language glosses.",
+        "Minor structural/citation gaps: Related Symptoms lacks an 'Important' callout, and only references 7 and 8 are cited inline while references 1-6 are uncited."
+      ],
+      "path": "chapters/symptom_gum_swelling.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "High-quality, practical chapter with excellent safety warnings (airway/Ludwig angina red flags, never placing aspirin on gums or lancing an abscess at home); minor polish needed for pediatric/pregnancy examples and dental jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Moderate unexplained jargon cluster in How It Develops, Causes, Evaluation, and Treatment: 'pseudogynecomastia', 'aromatase enzyme', 'ductal and stromal hyperplasia', 'Leydig cell, Sertoli cell, germ cell', 'primary or secondary hypogonadism', 'LH, hCG, or prolactin', 'AFP and LDH', 'eccentric', and 'subcutaneous mastectomy'.",
+        "Notable differential omissions: does not explicitly mention Klinefelter syndrome (classic genetic cause of primary hypogonadism and gynecomastia), 5-alpha-reductase inhibitors (finasteride/dutasteride), opioids, or HIV antiretroviral therapy among common causes, and gives little context on neonatal physiologic gynecomastia.",
+        "Minor structural/citation gaps: Related Symptoms lacks an 'Important' callout, and only reference 7 is cited inline."
+      ],
+      "path": "chapters/symptom_gynecomastia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate clinical framework distinguishing true gynecomastia from fat and highlighting male breast cancer and testicular tumor red flags, but uses unexplained endocrine/histologic jargon and omits Klinefelter syndrome and several common drug culprits."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Notable special-population and differential omissions: misses cystic fibrosis (major cause of bronchiectasis/haemoptysis in children and young adults), smoking/age >40 risk context for urgent lung cancer evaluation, pregnancy-specific PE/imaging considerations, immunocompromised opportunistic fungal infections (invasive aspergillosis/mucormycosis), and upper-airway/dental/gingival bleeding as pseudo-haemoptysis mimics.",
+        "Unexplained medical jargon: 'hematemesis', 'epistaxis', 'bronchiectasis', 'aspergilloma', 'pulmonary arteriovenous malformation', 'granulomatosis with polyangiitis', 'Goodpasture syndrome', 'lung parenchyma', 'bronchial artery embolization', 'lobectomy, segmentectomy', and 'plasmapheresis'.",
+        "Minor structural, spelling, and citation issues: Related Symptoms is a bare 5-item list lacking an 'Important' callout (and omits DVT/leg swelling or night sweats); mixes British 'Haemoptysis' in chapter title/text with American 'hemoptysis' in references; only reference 7 is cited inline."
+      ],
+      "path": "chapters/symptom_haemoptysis.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate and safe emergency guidance (warning against cough suppressants or stopping anticoagulants without advice), but omits cystic fibrosis, immunocompromised/pregnancy nuances, and smoker lung-cancer emphasis while using substantial unexplained pulmonary jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Medical Evaluation and Treatment Options are compressed into 3 long, multi-topic bullets each rather than crisp, patient-scannable bullets, and Related Symptoms lacks an 'Important' callout.",
+        "Minor differential gaps: does not name specific scarring alopecias (e.g., lichen planopilaris, frontal fibrosing alopecia, CCCA) or classic systemic causes like lupus and secondary syphilis.",
+        "Minor unexplained jargon: 'telogen effluvium', 'anagen effluvium', 'kerion', 'trichoscopy', and 'KOH preparation' could be briefly glossed in simpler terms.",
+        "Citation weakness: only reference 7 is cited inline; references 1-6 are uncited."
+      ],
+      "path": "chapters/symptom_hair_loss.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Concise, medically rigorous chapter with standout safety warnings (scarring alopecia urgency, kerion, oral therapy for pediatric tinea capitis, finasteride pregnancy contraindication, minoxidil pet toxicity, biotin lab interference); needs only minor bullet formatting and jargon polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for lay readers: 'lingua villosa', 'filiform papillae', 'keratinized', 'dorsal tongue' / 'dorsum', 'chromogenic organism', 'desquamation', 'halitosis', 'EBV', and 'topical keratolytics'.",
+        "Minor depth polish: briefly naming examples of specialist topical keratolytics (e.g., topical retinoids) or noting mild white tongue coating in infants (milk residue vs thrush) could round out the chapter.",
+        "Citation weakness: only reference 6 is cited inline; references 1-5 (2003-2016) are uncited."
+      ],
+      "path": "chapters/symptom_hairy_tongue.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, practical guidance that cleanly distinguishes benign hairy tongue from oral hairy leukoplakia and malignancy red flags while warning against aggressive scraping or unprescribed hydrogen peroxide; minor jargon glossing and citation updates needed."
+    }
+  ]
+}

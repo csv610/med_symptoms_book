@@ -1,0 +1,200 @@
+{
+  "batch_index": 12,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Too brief/superficial overall (63 lines): Causes has only 4 bullets and Medical Evaluation has 3 high-level bullets without specifying key tests for generalized/night sweats (e.g., ESR/CRP, chest imaging for B-symptoms, or starch-iodine/gravimetric testing for focal disease).",
+        "Missing special populations: no mention of infants/children (e.g., diaphoresis during feeding as a sign of congenital heart disease/heart failure, or childhood onset of palmar-plantar hyperhidrosis) or pregnancy/postpartum hormonal sweating.",
+        "Missing notable treatments/details: omits prescription topical anticholinergic wipes/gels (e.g., glycopyrronium cloth, sofpironium), microwave thermolysis, and surgical endoscopic thoracic sympathectomy (including its key risk of compensatory sweating), lumping them vaguely as \"specialist procedures.\"",
+        "Unexplained medical jargon for patients: \"thermoregulatory needs,\" \"primary focal hyperhidrosis,\" \"secondary generalized,\" \"orthostatic intolerance,\" \"anticholinergics,\" \"iontophoresis,\" \"endocrine,\" and \"malignancy.\"",
+        "Zero inline \\\\cite{} references in the body text; 4 of 5 journal references are from 2004\u20132011."
+      ],
+      "path": "chapters/symptom_excessive_sweating.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically safe and covers core red flags (cardiac, hypoglycemia, heat stroke), but the chapter is very thin, misses pediatric/pregnancy contexts and key treatment options/risks, uses unexplained jargon, and lacks inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Heavy unexplained textbook jargon throughout How It Develops, Causes, and Evaluation: \"osmoreceptors,\" \"plasma osmolality,\" \"baroreceptors,\" \"antidiuretic hormone,\" \"posterior pituitary,\" \"osmotic diuresis,\" \"hyperosmolar hyperglycemic state,\" \"post-obstructive diuresis,\" \"renal medullary damage,\" \"copeptin-based test,\" \"hypernatremia,\" and \"hyponatremia.\"",
+        "Missing special populations: omits pregnancy (gestational diabetes and transient diabetes insipidus of pregnancy) and pediatric Type 1 diabetes cues (e.g., new-onset bedwetting/secondary nocturnal enuresis in a child).",
+        "Related Symptoms is an uninformative bare list of 8 single words/short phrases without patient-oriented context.",
+        "Only 1 inline citation (ref7); references are outdated (e.g., 1998 Harrison's 14th ed., 1988, 2001, and 2010 ADA guidelines) and 6 of 7 bibliography keys have year mismatches against their listed publication years (e.g., robertson1998 -> 2001, american2005 -> 2010)."
+      ],
+      "path": "chapters/symptom_excessive_thirst.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically sound and includes critical safety guidance on DKA and desmopressin/fluid-restriction risks, but reads like a medical textbook in places, omits pregnancy and pediatric diabetes cues, and relies on outdated/mismatched citations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Under Causes, mentioning \"yawning alone is not a reliable sign of a heart attack or aortic dissection\" introduces \"aortic dissection\" abruptly without context, which may confuse lay readers, and listing \"Boredom or fatigue (normal, not excessive)\" under Causes of excessive yawning is slightly contradictory.",
+        "Medical Evaluation omits simple screening/lab context for coexisting fatigue or daytime sleepiness (e.g., sleepiness questionnaires, bed-partner history for snoring/apneas, or checking anemia/thyroid labs when fatigue is present) and does not explain \"EEG.\"",
+        "Minor special-population gap: omits age-specific context such as pediatric sleep deprivation/seizures or polypharmacy/neurodegenerative disease in older adults.",
+        "Minor unexplained terms: \"vasovagal reactions,\" \"dopaminergic agents,\" \"SSRIs,\" and \"CPAP.\"",
+        "Only 1 inline citation (ref7); bibliography has key/year mismatches (walusinski2016 -> 2010, daquin2014 -> 2001) and older references (1995\u20132014)."
+      ],
+      "path": "chapters/symptom_excessive_yawning.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Patient-friendly, balanced, and appropriately debunks myths about yawning and low oxygen/heart attacks, with minor issues in phrasing, evaluation depth, jargon glosses, and citation formatting."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Missing pediatric considerations: acute or progressive proptosis in children requires urgent evaluation for orbital cellulitis (often from ethmoid sinusitis) and pediatric orbital tumors (such as rhabdomyosarcoma, neuroblastoma metastasis, or optic nerve glioma).",
+        "Missing pseudoproptosis (e.g., high myopia, contralateral enophthalmos, or eyelid retraction without true globe protrusion) in Causes/Evaluation, and omits pregnancy considerations in Graves' disease.",
+        "Systemic inflammatory causes beyond idiopathic orbital pseudotumor (e.g., granulomatosis with polyangiitis, IgG4-related disease) are not mentioned.",
+        "A few terms need brief plain-language glosses for patients: \"exophthalmometer,\" \"immunomodulatory therapy,\" \"orbital decompression,\" \"arteriovenous fistulas,\" and \"endovascular procedures.\"",
+        "Zero inline \\\\cite{} tags in the body text, despite strong, current references (NEJM 2020, EUGOGO 2021, Lancet Diabetes Endocrinol 2022)."
+      ],
+      "path": "chapters/symptom_exophthalmos.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "High clinical accuracy for adult thyroid eye disease and orbital emergencies, but omits critical pediatric orbital tumor/infection differentials and pseudoproptosis, and has no inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits severe/chronic vision-threatening forms of ocular allergy\u2014specifically vernal keratoconjunctivitis (VKC), atopic keratoconjunctivitis (AKC), and giant papillary conjunctivitis (GPC) in contact lens wearers\u2014as well as pediatric risk (VKC in children and keratoconus from chronic eye rubbing).",
+        "Related Symptoms lists other diagnoses (\"Conjunctivitis (infectious)\" and \"Contact dermatitis of the eyelids\") rather than symptoms.",
+        "Unexplained medical jargon: \"conjunctiva,\" \"cross-links IgE antibodies on the surface of mast cells, triggering degranulation,\" \"purulent discharge,\" \"fluorescein staining,\" \"slit-lamp examination,\" \"eosinophils,\" and \"narrow-angle glaucoma.\"",
+        "Only 1 inline citation (ref6); journal references are all from 2005\u20132012."
+      ],
+      "path": "chapters/symptom_eye_allergies.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate and safe for routine seasonal/perennial allergic conjunctivitis (including contact-lens and steroid-drop warnings), but omits severe phenotypes (VKC/AKC/GPC) and pediatric risks, has unexplained jargon, and lacks recent/inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor pediatric gap: mentions urgent newborn eye discharge, but Causes/Treatment do not explain congenital blocked tear duct (nasolacrimal duct obstruction) in infants and conservative lacrimal sac massage before considering probing; could also note immunocompromised risk for severe keratitis.",
+        "Unexplained terms for patients: \"mucoid,\" \"purulent,\" \"hyperacute,\" \"conjunctival injection,\" \"eyelid eversion,\" \"dendritic lesions,\" \"dacryocystitis,\" \"dacryocystorhinostomy,\" and \"preseptal cellulitis.\"",
+        "Only 1 inline citation (medlineplus1); bibliography has key/year mismatches (sheikh2012 -> 2006, american2014 -> 2013)."
+      ],
+      "path": "chapters/symptom_eye_discharge.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive and clinically strong with excellent emergency red flags (chemical splash, hyperacute pus, newborn discharge, contact lenses), needing only minor jargon glossing, infant tear-duct detail, and citation cleanup."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Could note additional high-risk groups/factors for retinal tears or vitreous hemorrhage, such as diabetic retinopathy, prior retinal detachment in the fellow eye, family history, prior cataract surgery, and connective-tissue disorders (e.g., Marfan/Stickler).",
+        "Several ophthalmic/surgical terms could use brief patient-friendly glosses: \"vitreous humor,\" \"posterior vitreous detachment,\" \"vitreous hemorrhage,\" \"uveitis,\" \"endophthalmitis,\" \"scleral depression,\" \"retinopexy,\" \"pneumatic retinopexy,\" \"scleral buckle,\" and \"vitrectomy.\"",
+        "Only 2 inline citations (both ref6); references 1\u20135 are not cited in the text."
+      ],
+      "path": "chapters/symptom_eye_floaters.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Highly accurate, clear, and emphasizes the critical message that painless sudden floaters/flashes require same-day evaluation; minor gaps in risk-group details, surgical term glosses, and inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gaps: omits giant cell (temporal) arteritis in older adults, explicit distinction of preseptal vs. orbital cellulitis, immunocompromised risk for fungal/Acanthamoeba keratitis, and pediatric cues (e.g., irritability/tearing/photophobia in young children).",
+        "How It Develops is dense with unglossed medical jargon (\"aqueous outflow,\" \"corneal epithelial disruption,\" \"uvea,\" \"sclera,\" \"trigeminal nerve branches,\" \"paranasal sinuses,\" \"orbital pathology\"); Treatment Options leaves \"laser peripheral iridotomy,\" \"punctal plugs,\" and \"abortive therapy\" unexplained.",
+        "Only 2 inline citations (both medlineplus1); bibliography has key/year mismatches (guluma2012 -> 2014, kanski2015 -> 2016, gerstenblith2012 -> 2016) and cites AAO's Primary Open-Angle Glaucoma guideline (2015) rather than angle-closure/ocular pain guidance."
+      ],
+      "path": "chapters/symptom_eye_pain.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Excellent emergency safety guidance (open-globe IOP avoidance, chemical irrigation, no home topical anesthetics, Hutchinson sign), with minor gaps in older-adult/pediatric nuances, jargon density, and citation hygiene."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor population/differential gaps: omits school-age children (uncorrected hyperopia or convergence insufficiency presenting as reading avoidance/squinting), progressive/multifocal lens positioning issues in presbyopia, and medication-related accommodative/dry-eye effects (e.g., anticholinergics).",
+        "Unexplained medical/optometric jargon: \"asthenopia,\" \"accommodation,\" \"convergence,\" \"accommodative spasm,\" \"myopia, hyperopia, astigmatism, presbyopia,\" \"photophobia,\" \"slit-lamp examination,\" \"anterior segment,\" and \"dilated fundus examination.\"",
+        "Only 1 inline citation (ref7); journal references are from 2003\u20132012 and miss newer evidence (e.g., recent systematic reviews on blue-light lenses despite citing that conclusion in the text)."
+      ],
+      "path": "chapters/symptom_eye_strain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and appropriately evidence-based (including debunking routine blue-light filter claims), needing only brief glosses for optometric terms, pediatric/presbyopia context, and more current inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists \"Blepharospasm\" (a condition already in the chapter title) as a symptom rather than patient-experienced features like eye irritation or light sensitivity.",
+        "Minor clinical nuance: noting that benign eyelid myokymia can occasionally persist for weeks without serious pathology would reassure readers, and mentioning pediatric tics vs. elderly blepharospasm/drug-induced dyskinesias would broaden population coverage.",
+        "Unexplained terms: \"myokymia,\" \"focal dystonia,\" \"orbicularis oculi,\" \"cranial nerve [CN VII],\" \"MR angiography,\" and \"microvascular decompression.\"",
+        "Only 1 inline citation (ref7); minor key/year mismatches in bibliography (hallett2010 -> 2008, simpson2015 -> 2016)."
+      ],
+      "path": "chapters/symptom_eye_twitching.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, accurate differentiation of myokymia, blepharospasm, and hemifacial spasm with appropriate red flags and driving safety advice; minor polish needed for jargon, related symptoms, and citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "How It Develops uses overly technical pathology jargon for a patient audience (\"glands of Zeis or Moll,\" \"acute suppurative inflammation,\" \"lipogranulomatous inflammation with lipid-laden macrophages, giant cells, and a firm, nontender nodule\"); other terms like \"erythematous,\" \"preseptal or orbital cellulitis,\" \"intralesional corticosteroid injection,\" and \"incision and curettage\" also lack brief glosses.",
+        "Minor completeness/update notes: could mention checking for uncontrolled diabetes in recurrent/multiple styes, pediatric prevalence, and that commercial lid cleansers are generally preferred over baby shampoo due to potential tear-film irritation.",
+        "Only 1 inline citation (ref7); references are older (1998\u20132016) with key/year mismatches (kanski2015ref -> 2016, american2017ref -> 2013)."
+      ],
+      "path": "chapters/symptom_eyelid_bump.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically sound with vital red flags (orbital cellulitis and biopsy for recurrent lesions to exclude sebaceous carcinoma), but How It Develops reads like a pathology textbook and citations need updating/linking."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists related diagnoses (\"Dry eyes,\" \"Conjunctivitis,\" \"Stye,\" \"Chalazion,\" \"Ocular rosacea\") rather than hallmark symptoms patients actually experience (itchy, burning, gritty eyelids; morning crusting/flaking; red, swollen lid margins).",
+        "Minor completeness gap: omits pediatric blepharokeratoconjunctivitis risk (corneal inflammation/scarring in children with chronic lid inflammation).",
+        "Unexplained terms: \"meibomian gland dysfunction,\" \"tear film instability,\" \"madarosis,\" \"tear film break-up time,\" \"sebaceous gland carcinoma,\" \"lotilaner ophthalmic solution,\" and \"topical cyclosporine.\"",
+        "Only 2 inline citations (both ref6); bibliography entries are from 2008\u20132014 and omit any reference supporting newer treatments mentioned in the text (such as lotilaner for Demodex)."
+      ],
+      "path": "chapters/symptom_eyelid_inflammation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and up to date (including Demodex/lotilaner and pregnancy/pediatric doxycycline contraindications), needing better symptom framing in Related Symptoms, brief jargon glosses, and updated citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Missing special populations: omits pregnancy/postpartum (where Bell palsy incidence is roughly tripled and stroke/preeclampsia risks require tailored management) and children (otitis media/mastoiditis, Lyme disease, congenital/birth trauma).",
+        "Minor clinical detail: could briefly name synkinesis (involuntary paired movements during nerve recovery) when explaining why forceful early facial exercises are discouraged.",
+        "Unexplained terms: \"nasolabial fold,\" \"lower motor neuron\"/\"upper motor neuron,\" \"thrombolysis, thrombectomy,\" \"vesicles,\" \"lagophthalmos,\" and \"biofeedback.\"",
+        "Only 1 inline citation (ref7); bibliography has key/year mismatches (jauch2008 -> 2013, holland2008 -> 2004, gilden2001 -> 2004) and cites outdated 2013 stroke guidelines."
+      ],
+      "path": "chapters/symptom_facial_droop.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Excellent emergency guidance\u2014especially warning against relying on forehead sparing at home to rule out stroke\u2014with minor gaps in pregnancy/pediatric context, jargon glosses, and outdated/mismatched citations."
+    },
+    {
+      "accuracy_score": 3,
+      "completeness_score": 3,
+      "issues": [
+        "Misleading medical claim: lists Bell's palsy (a cranial nerve VII motor palsy) as the very first cause of facial numbness (\"often with altered facial sensation or taste\") and devotes multiple treatment lines to Bell's palsy without clarifying that true loss of facial touch sensation (CN V) is NOT a feature of uncomplicated Bell's palsy\u2014and that facial weakness combined with true sensory numbness points instead to brainstem stroke, MS, skull-base/CPA tumor, or zoster.",
+        "Understates first-line Bell's palsy therapy in Treatment Options (\"often improves on its own... Corticosteroids may be prescribed\") despite early steroids within 72 hours being standard to improve recovery, if Bell's palsy is discussed at all.",
+        "Missing major causes/evaluation details: omits facial/skull-base fractures (e.g., infraorbital nerve injury) in Causes, cavernous sinus syndrome/carotid dissection (numbness with diplopia/ophthalmoplegia), and testing other cranial nerves/corneal reflex in Medical Evaluation.",
+        "Missing special-population framing (older adults/immunocompromised at higher risk for zoster, stroke, and numb-chin malignancy).",
+        "Only 1 inline citation (ref6); includes a 2005 historical perspectives paper (ref5) instead of stronger clinical/diagnostic guidance."
+      ],
+      "path": "chapters/symptom_facial_numbness.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Good stroke, ophthalmic shingles, and numb-chin red flags, but misleadingly frames Bell's palsy (a motor CN VII disorder) as the top cause of facial numbness without distinguishing subjective stiffness from true CN V sensory loss, and omits facial trauma/cavernous sinus causes."
+    }
+  ]
+}

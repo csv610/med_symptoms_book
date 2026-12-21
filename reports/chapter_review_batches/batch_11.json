@@ -1,0 +1,186 @@
+{
+  "batch_index": 11,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for lay readers: 'anorgasmia', 'failure of emission', 'sympathomimetic therapy', and 'hematospermia' (glossed once in 'When to See a Doctor', unglossed in 'Related Symptoms').",
+        "Selective alpha-1A blockers (e.g., tamsulosin) are listed under retrograde ejaculation causes; while clinically grouped with dry orgasm, they primarily cause failure of emission/anejaculation (already noted under DE/anejaculation) rather than true retrograde flow.",
+        "Could briefly mention structural/obstructive causes of low ejaculate volume or anejaculation (such as ejaculatory duct obstruction) and older-adult considerations.",
+        "References rely partly on older 2001\u20132008 reviews (ref2, ref4, ref5) alongside the 2021 AUA/SMSNA guideline (ref6)."
+      ],
+      "path": "chapters/symptom_ejaculation_problems.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate, well-structured chapter aligned with the 2021 AUA/SMSNA guideline, including cauda equina red flags and medication safety advice. Needs minor plain-language glossing for a few urologic terms and updated supporting references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Omits key pediatric and adolescent causes of elbow pain, notably nursemaid's elbow (radial head subluxation), supracondylar humeral fracture, and Little League elbow (medial epicondylar apophysitis).",
+        "Heavy unexplained anatomical and clinical jargon in 'How It Develops' and 'Causes' for a patient audience (e.g., 'extensor carpi radialis brevis origin', 'common flexor origin', 'olecranon process', 'articular pain', 'intra-articular loose bodies', 'osteochondritis dissecans', 'crystal arthropathy', 'effusion').",
+        "Reference list is dated (five of six references are from 2003\u20132008) and has mismatched BibTeX keys vs publication years (e.g., 'nirschl2011' cites 2003, 'shiri2015' cites 2006, 'calmbach2007' cites Calfee 2008, 'buchbinder2011' cites 2008)."
+      ],
+      "path": "chapters/symptom_elbow_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound adult elbow pain overview with strong red flags (neurovascular compromise, referred cardiac pain, septic arthritis) and good cautions against home bursal aspiration or repeated tendon steroid injections. Weakened by missing pediatric causes, dense unexplained anatomical jargon, and dated/mismatched references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Definition introduces 'formication' (a crawling sensation), which is tangential to electric-shock sensations and may confuse readers.",
+        "Unexplained neurological and metabolic jargon in 'Causes' and 'Related Symptoms' (e.g., 'radiculopathy', 'myelopathy', 'demyelinating', 'postherpetic neuralgia', 'cranial neuralgias', 'hypocalcemia', 'hypomagnesemia').",
+        "In 'Treatment Options', trigeminal neuralgia is listed in 'Causes' without noting that first-line treatment differs (carbamazepine/oxcarbazepine rather than gabapentinoids/SNRIs).",
+        "Citations include an older textbook edition (Harrison's 19th ed, 2015), 2015/2020 UpToDate entries, and a mismatched citation key ('thompson2010' for a 2018 Lancet paper)."
+      ],
+      "path": "chapters/symptom_electric_shock_sensation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and safe chapter covering stroke/myelopathy red flags, Lhermitte's sign, and SSRI/SNRI discontinuation shocks with appropriate tapering warnings. Needs minor jargon glossing, removal of the tangential formication note, and fresher citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "'When to See a Doctor', 'Treatment Options', and 'Self-Care and Home Management' are written as single dense prose paragraphs rather than bulleted lists, making emergency red flags (e.g., confusion, GI bleeding, acetaminophen overdose, pregnancy warning signs) harder to scan quickly.",
+        "Unexplained medical jargon and abbreviations for patients: 'INR', 'cholestasis', 'steatosis', 'FIB-4', 'elastography', 'ischemic or congestive injury', and 'biliary decompression'.",
+        "Very brief chapter (44 lines); pregnancy red flags are appropriately noted, but specific pregnancy-related syndromes (e.g., preeclampsia/HELLP, intrahepatic cholestasis of pregnancy) and pediatric etiologies are not explicitly named.",
+        "Only 3 references (ACG 2017, EASL 2021, MedlinePlus), with ACG 2017 predating newer MASLD terminology used in the text."
+      ],
+      "path": "chapters/symptom_elevated_liver_enzymes.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically crisp and accurate summary that rightly separates liver enzymes from synthetic function and flags acetaminophen toxicity and pregnancy warning signs. However, its compressed 44-line prose format reduces red-flag scannability, leaves several lab/imaging terms unexplained, and relies on only 3 references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits delirium and dementia/older-adult cognitive decline explicitly as common causes of acute or subacute emotional lability in elderly patients, and omits pediatric/developmental contexts (e.g., ADHD, developmental emotion dysregulation).",
+        "Under 'Infectious' causes, lists 'Syphilis (general paresis)'\u2014an archaic/rare presentation\u2014without mentioning more common systemic/CNS infections or delirium-inducing infections (e.g., sepsis, UTI in older adults, HIV).",
+        "Unexplained clinical terms for lay readers such as 'bulbar', 'disinhibition', and 'QT prolongation'.",
+        "References are mostly older (1986\u20132011), including a 40-year-old 1986 citation ('Organic Psychosis') alongside the DailyMed drug label."
+      ],
+      "path": "chapters/symptom_emotional_lability.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Solid differentiation of pseudobulbar affect from mood disorders, with strong emergency red flags (stroke, suicide/self-harm, mania) and dextromethorphan/quinidine interaction warnings. Needs explicit coverage of older-adult delirium/dementia and pediatric causes, plus updated citations and minor jargon glossing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms for parents/caregivers: 'enuresis', 'hypotonia', 'enterocolitis', 'anterior displaced anus', and 'anorectal manometry'."
+      ],
+      "path": "chapters/symptom_encopresis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Exceptionally accurate, compassionate, and guideline-concordant pediatric chapter (NASPGHAN/ESPGHAN), including Hirschsprung red flags, caution against laxatives in suspected obstruction, safeguarding awareness, and practical toileting advice. Only minor parent-facing jargon glosses are needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "'How It Develops' uses dense anatomic/urodynamic jargon without plain-language explanation ('hyperplasia of stromal and glandular elements in the transition zone', 'detrusor muscle hypertrophies', 'detrusor overactivity', 'reduced bladder compliance').",
+        "Could briefly clarify that 5-alpha reductase inhibitors roughly halve PSA after about 6 months when interpreting screening results.",
+        "Several references are outdated (AUA 2011, EAU 2004, Lancet 2003) despite newer AUA/EAU BPH guidelines, though the 2020 AUA surgical guideline is included."
+      ],
+      "path": "chapters/symptom_enlarged_prostate.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and thorough BPH chapter with appropriate red flags (acute retention, urosepsis, gross hematuria) and high-value medication counseling (IFIS risk before cataract surgery, PDE5i-nitrate contraindication, avoiding anticholinergics/decongestants). Minor polish needed for mechanism jargon and updated medical-management guidelines."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for patients: 'early satiety' (glossed once in 'When to See a Doctor', unglossed in 'Related Symptoms'), 'extramedullary hematopoiesis', 'hypersplenism', 'lymphadenopathy', 'ascites', 'splenic sequestration', and 'encapsulated bacteria'.",
+        "Mentions vaccination before elective splenectomy, but could briefly note post-operative vaccination timing after urgent/emergent splenectomy and clear post-splenectomy fever/medical-alert precautions."
+      ],
+      "path": "chapters/symptom_enlarged_spleen.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically strong chapter covering splenic rupture red flags, sickle cell sequestration in children, pre-splenectomy vaccinations, and bleeding-safe analgesic guidance. Minor improvements would be glossing hematology/exam jargon and clarifying urgent splenectomy vaccination/fever precautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Pervasive unexplained ophthalmology and surgical jargon throughout 'How It Develops', 'Causes', 'Related Symptoms', 'Medical Evaluation', and 'Treatment Options' (e.g., 'preseptal orbicularis over the pretarsal orbicularis', 'canthal tendon attenuation', 'posterior/anterior lamellar', 'epiphora', 'conjunctival injection', 'trichiasis', 'conjunctival keratinization', 'exposure keratopathy', 'fornices', 'snap-back test', 'Quickert', 'Wies', 'lateral tarsal strip', 'canthopexy', 'tarsorrhaphy').",
+        "Pediatric context is minimal: mentions congenital causes as rare, without distinguishing benign infantile epiblepharon from true congenital entropion or guiding urgent eye-protection in acute facial palsy (Bell's palsy)."
+      ],
+      "path": "chapters/symptom_entropion_ectropion.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically accurate chapter with valuable emergency corneal-ulcer red flags and practical warnings against self-taping inward lids or plucking lashes. However, the heavy concentration of unexplained oculoplastic terminology makes large portions difficult for patients to understand."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Very compressed format (44 lines) with prose-only paragraphs in 'When to See a Doctor', 'Treatment Options', and 'Self-Care and Home Management', reducing scannability of anaphylaxis/DRESS and organ-injury red flags.",
+        "Unexplained clinical jargon for patients: 'hypereosinophilic syndromes', 'atopic disease', 'eosinophilic granulomatosis with polyangiitis', 'clonal', 'hyperinfection', 'peripheral blood smear', and 'empiric antiparasitic treatment'.",
+        "Mentions cardiac evaluation broadly without naming specific tests/complications patients might expect (e.g., ECG, troponin, echocardiogram for eosinophil-related heart injury) and lacks pediatric/traveler/pregnancy nuances.",
+        "Only 3 references, one of which is a nearly 30-year-old review (Rothenberg 1998)."
+      ],
+      "path": "chapters/symptom_eosinophilia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically sound and includes crucial safety points (DRESS/anaphylaxis red flags, ruling out Strongyloides before systemic steroids, avoiding empiric antiparasitics or leftover steroids). Needs bulleted formatting, plain-language glosses, broader organ/special-population detail, and more current references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained terms such as 'hypogonadism' and 'intraurethral therapy' could be briefly glossed in plain language.",
+        "Patient counseling on PDE5 inhibitors could briefly note that sexual stimulation is still required and that heavy/high-fat meals can delay onset for some agents.",
+        "Reference list relies mostly on 2000\u20132015 sources (missing newer 2018+ AUA/EAU ED guidelines) and has mismatched BibTeX keys vs publication years ('nehra2015' for 2012, 'hiatz2014' for 2004, 'mcintosh2000' for 2000, 'akerlof2001' for 2015)."
+      ],
+      "path": "chapters/symptom_erectile_dysfunction.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-written, patient-friendly, and medically accurate chapter highlighting ED as a potential cardiovascular marker, priapism red flags, PDE5i-nitrate/riociguat contraindications, fertility risks of testosterone, and dangers of unregulated OTC supplements. Only minor citation and counseling polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Multiple unexplained clinical terms for patients without plain-language glosses: 'dysphagia', 'odynophagia', 'globus sensation', 'retrosternal', 'myenteric plexus', 'peristaltic coordination', 'cholinergic excitation', 'paraneoplastic syndrome', 'EGD', and 'POEM'.",
+        "Omits type III (spastic) achalasia as an explicit key differential diagnosis during manometric evaluation.",
+        "References are dated (2001\u20132015) and cite Chicago Classification v3.0 (2015) despite referring to 'current classification criteria' (Chicago v4.0 was published in 2021)."
+      ],
+      "path": "chapters/symptom_esophageal_spasm.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate clinical guidance that appropriately prioritizes ruling out acute coronary syndrome and mechanical obstruction before diagnosing esophageal spasm, and warns against nitrate-PDE5i co-use. Weakened by substantial unexplained GI/motility jargon, omission of spastic (type III) achalasia as a differential, and pre-2016 citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained psychiatric/neurologic jargon for lay readers: 'pressured speech', 'flight of ideas', 'cyclothymia', 'schizoaffective disorder', 'psychomotor agitation', and 'orbitofrontal'.",
+        "Could explicitly mention the postpartum period as a high-risk window for acute mania/euphoria and psychosis."
+      ],
+      "path": "chapters/symptom_euphoria.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very strong, safety-focused chapter with comprehensive emergency psychiatric/medical red flags, explicit valproate pregnancy warnings, lithium monitoring guidance, and appropriate cautions against antidepressant monotherapy or abrupt steroid withdrawal. Needs only minor jargon glossing and an explicit note on postpartum mania."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms for lay readers: 'thyrotoxicosis', 'T3 thyrotoxicosis', 'hypercortisolism', 'pancreatic insufficiency', and 'leptin and ghrelin'.",
+        "In 'Treatment Options' / 'When to See a Doctor', could briefly note emergency glucagon for severe hypoglycemia when a person cannot swallow safely."
+      ],
+      "path": "chapters/symptom_excessive_hunger.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Thorough, accurate, and thoughtfully written chapter covering DKA, severe hypoglycemia, thyroid storm, eating disorders (with sensitive non-restrictive self-care advice), and pediatric/pregnancy physiological states. Only minor jargon glossing and a brief note on glucagon are needed."
+    }
+  ]
+}

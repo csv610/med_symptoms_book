@@ -1,0 +1,184 @@
+{
+  "batch_index": 8,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Missing pediatric coverage (e.g., functional constipation in children, toilet-training withholding, and newborn/infant red flags such as delayed meconium or Hirschsprung disease) and thin pregnancy guidance beyond a brief bullet and caution.",
+        "Missing cauda equina / spinal cord compression red flag (new constipation with saddle numbness, leg weakness, or urinary retention).",
+        "Unexplained medical jargon for patients: \"dyssynergic defecation\", \"rectocele\", \"hypercalcaemia\", \"secretagogues\", \"prokinetics\", \"peripherally acting mu-opioid receptor antagonists\", \"manometry and balloon expulsion\".",
+        "Inconsistent UK/US spelling within the chapter (\"manoeuvres\", \"fibre\", \"anaemia\", \"hypercalcaemia\", \"diarrhoea\" alongside \"fecal\" and \"rectocele\").",
+        "Minor repetition between Treatment Options and Self-Care (obstruction/impaction contraindication and taking fibre with water appear in both)."
+      ],
+      "path": "chapters/symptom_constipation.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically sound adult constipation overview with strong obstruction, kidney-disease, and opioid-constipation precautions, but lacks pediatric context and cauda equina red flags and contains unexplained specialist jargon and mixed UK/US spelling."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy cluster of unexplained ophthalmologic jargon in How It Develops, Medical Evaluation, and Treatment Options: \"reflex blepharospasm\", \"epithelial sloughing\", \"trichiasis\", \"lagophthalmos\", \"basement membrane dystrophy\", \"ciliary flush (circumcorneal injection)\", \"relative afferent pupillary defect\", \"cobalt blue light\", \"Seidel test\", \"tonometry\", \"subtarsal foreign body\", \"hypopyon\", \"topical cycloplegic\", \"ciliary spasm\", \"amniotic membrane graft\", \"tarsorrhaphy\", and \"cyanoacrylate tissue adhesive\".",
+        "Missing pediatric considerations (e.g., inconsolable crying, eye rubbing, or guarding in preverbal children) and brief prevention advice (protective eyewear for high-risk tasks).",
+        "Citations rely partly on older sources (AFP 2004, textbooks from 2008 and 2011)."
+      ],
+      "path": "chapters/symptom_corneal_abrasion.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically exemplary and thorough on emergency triage (chemical irrigation, penetrating-injury shielding, contact-lens keratitis risk, no home topical anesthetics or steroids, avoiding patching), but heavily loaded with unexplained specialist ophthalmology terminology for a patient audience."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Structural mismatch in Related Symptoms: lists underlying structural causes and differential diagnoses (\"Bunions\", \"Hammer toe deformity\", \"Flat feet\", \"Plantar warts\", \"Athlete's foot\") rather than symptoms associated with corns and calluses (e.g., localized pain with direct pressure vs. squeezing, thickened skin, tenderness).",
+        "Unexplained clinical terms for patients, including \"keratolytic treatment\", \"debridement\", \"thrombosed capillaries\", \"metatarsalgia\", and \"stratum corneum (hyperkeratosis)\".",
+        "Minor repetition between Treatment Options and Self-Care (pumice stone, footwear modification, and salicylic-acid contraindications).",
+        "Weak/outdated references: includes 1996 (BMJ) and 2002/2005 (AFP) papers plus a questionable textbook citation (\"Scholls WH. The Foot: Anatomy, Biomechanics, and Practical Management. Springer; 2012\") and an unusual AAD URL path containing \"/burns/\"."
+      ],
+      "path": "chapters/symptom_corns_and_calluses.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate and appropriately cautious for high-risk feet (diabetes, neuropathy, poor circulation, and salicylic-acid contraindications), but misplaces causes/differentials into Related Symptoms, leaves several clinical terms unglossed, and has citation weaknesses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained jargon for patients: \"nociceptor sensitization\", \"edema\", \"septic arthritis\", \"coagulopathy\", \"cardiac biomarkers\", \"chest radiography\", \"pneumothorax\", \"pectoralis major\", \"intercostal muscles\", \"splinting\", and \"expectant management\".",
+        "Missing brief discussion of pediatric/adolescent context (a common benign cause of chest pain in youth, despite citing a pediatric reference) and specific non-cardiac mimics patients should recognize (e.g., tearing back pain or unilateral blistering rash of shingles)."
+      ],
+      "path": "chapters/symptom_costochondritis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, safe chapter that clearly emphasizes that chest-wall tenderness does not exclude acute coronary syndrome and details NSAID/acetaminophen precautions; needs minor plain-language glossing of medical terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Very minor unexplained terms (\"auscultation\", \"oropharyngeal examination\", \"spirometry\", \"bronchiectasis\") that could be briefly glossed for lay readers."
+      ],
+      "path": "chapters/symptom_cough.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Well-structured, accurate, and patient-friendly chapter with clear red flags, strong pediatric safety guidance (infant fever, apnea, honey <1 year, OTC cough medicine <4 years), and solid evidence-based references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 2,
+      "issues": [
+        "Chapter is too thin (44 lines) and superficial compared with peer chapters: How It Develops is two sentences, and Causes compresses major conditions into a single comma-separated list without explaining clinical patterns.",
+        "Missing depth on key causes and special populations, including bronchiectasis airway clearance, cystic fibrosis/pediatric causes, aspiration in older or dysphagic adults, opportunistic infections in immunocompromised hosts, and specific tests (e.g., sputum culture/acid-fast testing, bronchoscopy, or BNP/echocardiography for heart failure).",
+        "Non-standard formatting in Treatment Options and Self-Care and Home Management, which are written as single dense paragraphs rather than scannable bullet lists.",
+        "Weak reference list (only 4 citations, reusing general cough/bronchitis sources and Harrison's without citations specific to bronchiectasis, pneumonia, or sputum evaluation)."
+      ],
+      "path": "chapters/symptom_coughing_up_phlegm.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Core safety messages are accurate (sputum color does not prove bacterial infection, avoid routine suppressants in productive cough), but the chapter is overly brief, lacks bulleted structure in management sections, omits key depth and populations, and has minimal citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Unexplained medical terms for parents: \"supraclavicular, intercostal, or substernal retractions\", \"laryngeal and tracheal mucosa\", \"subglottic region\", \"coryza\", \"epiglottitis\", \"bacterial tracheitis\", \"heliox\", and \"blow-by\" oxygen.",
+        "Missing brief note on typical age range (6 months to 3 years) and that croup-like stridor in infants under 6 months or frequent recurrences warrant evaluation for underlying airway anomalies.",
+        "Characterization of spasmodic croup as \"possibly allergic or reflux-mediated\" is somewhat speculative without noting it is unproven."
+      ],
+      "path": "chapters/symptom_croup.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Highly accurate and clinically safe pediatric chapter with critical airway precautions (avoiding agitation, lying flat, or tongue-depressor throat exams when epiglottitis is possible) and up-to-date dexamethasone/epinephrine guidance; only minor parent-facing jargon and age-range polish needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Lacks clarification on age scope: omits infants and young children, where prolonged or inconsolable crying spells can indicate colic or acute medical/surgical emergencies (e.g., infection, injury, hair tourniquet, intussusception).",
+        "Reference 7 attributes a National Library of Medicine MeSH term page (https://www.ncbi.nlm.nih.gov/mesh/2109019) to the National Institute of Neurological Disorders and Stroke (\"Pseudobulbar Affect\"), which is not a clinical/patient guidance source.",
+        "Unexplained clinical terms for patients: \"vasomotor symptoms\", \"pseudobulbar affect\" (briefly described in Definition, less clear later), \"mood lability\", \"neuroimaging\", \"focal deficits\", \"QT prolongation\", and \"MAOIs\"."
+      ],
+      "path": "chapters/symptom_crying_spells.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Well-balanced adult psychiatric and neurologic coverage (including self-harm red flags, postpartum/perimenopause, SSRI/bipolar precautions, and PBA), but lacks pediatric/infant framing for inconsolable crying, has minor unexplained medical terms, and includes a mismatched MeSH URL citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Unexplained medical terminology for patients: \"right-to-left shunting\", \"hypoxemia\", \"methemoglobinemia\", \"co-oximetry\", \"polycythemia\", \"vasoconstrictive\", \"hemolysis\", and \"G6PD deficiency\".",
+        "Listing \"Polycythemia vera\" under Mixed causes could briefly note that secondary polycythemia from chronic low oxygen is more typical than polycythemia vera itself."
+      ],
+      "path": "chapters/symptom_cyanosis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Excellent emergency coverage distinguishing central vs. peripheral cyanosis, skin-tone and pulse-oximeter limitations, neonatal red flags, frostbite handling, and G6PD contraindication for methylene blue; minor plain-language glossing would improve patient readability."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Related Symptoms lists differential diagnoses (\"Abscess\", \"Lipoma\", \"Tumor\", \"Boil\", \"Lymphedema\", \"Hematoma\") instead of symptoms experienced with a cyst (e.g., localized lump, swelling, tenderness, pressure pain, or discharge).",
+        "Reference list covers only skin cysts (6 dermatology/primary-care skin references) despite substantial chapter content on ovarian, testicular, congenital neck, kidney, and joint cysts.",
+        "Minor unexplained terms: \"transillumination\", \"pilar cysts\", \"endometrioma\", \"cystic degeneration of neoplasms\", \"seeding risk\", and \"caustic agents\"."
+      ],
+      "path": "chapters/symptom_cyst.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound multi-organ overview with strong emergency red flags (torsion/rupture, airway compression) and safe home-care advice, but Related Symptoms lists differential diagnoses rather than symptoms and references cover only skin cysts."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Structural error in When to See a Doctor: the first five bullets (\"White or yellowish flakes on the scalp, hair, and shoulders\", \"Itchy scalp\", \"Dry or greasy scales on the scalp\", \"Red patches on the scalp\", \"Flaking on other sebaceous areas\") describe routine features of dandruff/seborrheic dermatitis rather than indications to seek medical care.",
+        "Related Symptoms mixes actual symptoms (\"Scalp itching\", \"Scalp redness\", \"Dry skin\") with differential diagnoses (\"Psoriasis of the scalp\", \"Contact dermatitis\", \"Eczema\", \"Seborrheic dermatitis\").",
+        "Minor unexplained terms (\"sebaceous areas\", \"calcineurin inhibitors\", \"KOH preparation\") and older journal references (2004\u20132010)."
+      ],
+      "path": "chapters/symptom_dandruff.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate treatment and safety guidance (including infantile cradle-cap cautions and coal-tar/steroid precautions), but compromised by a structural mix-up placing routine dandruff symptoms inside When to See a Doctor and mixing differentials into Related Symptoms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical/cosmetic jargon: \"vascular stasis\", \"allergic rhinitis (venous congestion)\", \"constitutional periorbital hyperpigmentation\", \"fat herniation\", \"tear trough hollowing\", \"periorbital edema\", \"allergic shiners\", and \"vascular occlusion\".",
+        "Minor vague or non-evidence-based self-care/treatment phrasing (\"chilled cucumber slices\", \"targeted serums\") and could note that unexplained periorbital bruising without head trauma (especially in children) also warrants prompt medical evaluation."
+      ],
+      "path": "chapters/symptom_dark_circles_under_eyes.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, reassuring, and nuanced on skin-of-color pigmentation risks, pregnancy contraindications for hydroquinone/retinoids, filler complications, and orbital/head-injury red flags; needs minor plain-language polish and removal of vague cosmetic phrasing."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 5,
+      "issues": [
+        "Citation mismatch: four of eight references (pe1, pe3, pe5, pe6) are for pulmonary embolism rather than DVT, notably citing the 2000 Wells PE derivation paper (pe5) while the Medical Evaluation section presents the Wells DVT score; CHEST guideline citation (pe4) is from 2016 rather than the 2021 update.",
+        "Heavy unexplained clinical jargon and unexpanded acronyms for patients: \"Virchow's triad (venous stasis, endothelial injury, hypercoagulability)\", \"thrombus\", \"embolization\", \"paresis\", \"pitting edema\", \"collateral superficial veins\", \"iliofemoral\", \"post-thrombotic syndrome\", \"antiphospholipid syndrome\", \"Factor V Leiden\", \"prothrombin G20210A\", \"DOACs\" (acronym used without prior definition), and \"VTE\" (used without expansion)."
+      ],
+      "path": "chapters/symptom_deep_vein_thrombosis_symptoms.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically rigorous and accurate (including exact Wells DVT criteria, pregnancy/APS/renal anticoagulation selection, and PE/limb-ischemia red flags), but relies heavily on PE citations\u2014including the wrong Wells derivation paper\u2014and uses dense, unglossed medical jargon and unexpanded acronyms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "How It Develops and Medical Evaluation read like a physiology textbook with unexplained jargon for patients: \"plasma osmolality\", \"osmoreceptors in the hypothalamus\", \"baroreceptors\", \"antidiuretic hormone (ADH)\", \"renal collecting ducts\", \"hypovolemia\", \"compensatory tachycardia\", \"hemodynamic instability\", \"insensible water loss\", \"orthostatic measurements\", \"serum electrolytes, glucose, creatinine, blood urea nitrogen (BUN), and osmolality\", and \"specific gravity\".",
+        "Ref 4 (Cochrane review on fluid intake for acute respiratory infections) is somewhat tangential to general dehydration."
+      ],
+      "path": "chapters/symptom_dehydration.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Medically accurate and thorough across age groups, including critical precautions against plain water in infants under 6 months and guidance for fluid-restricted chronic illnesses; main weakness is textbook-style physiological and laboratory jargon in two sections."
+    }
+  ]
+}

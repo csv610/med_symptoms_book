@@ -1,0 +1,190 @@
+{
+  "batch_index": 14,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Only 1 of 7 references (ref7) is cited inline; refs 1--6 are uncited in the text.",
+        "Organism names are formatted inconsistently (unitalicized in Causes, italicized elsewhere).",
+        "Self-Care/prevention should explicitly warn against giving honey to infants under 12 months (currently only implied under botulism in Causes).",
+        "Includes one older 1990 reference (ref6) alongside newer guidelines."
+      ],
+      "path": "chapters/symptom_food_poisoning.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clinically accurate, thorough, and written in clear patient-oriented language, including critical botulism, pregnancy (Listeria), HUS/STEC antibiotic, and loperamide warnings. Only minor citation, formatting, and infant-honey prevention polish is needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Dense unexplained medical jargon in How It Develops, Causes, and Related Symptoms (e.g., dorsiflexion, tibialis anterior, deep fibular nerve, LMN/UMN, flaccid weakness, fasciculations, hyperreflexia, extensor plantar response, paresthesias, eversion/inversion, unopposed tibialis posterior, myelopathy, arthroplasty, orthosis).",
+        "Only 1 of 6 references (ref6) is cited inline."
+      ],
+      "path": "chapters/symptom_foot_drop.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically accurate with strong emergency red flags (cauda equina syndrome, stroke, limb ischemia) and appropriate evaluation and treatment options, but relies heavily on unexplained neuroanatomical and clinical jargon that will confuse lay readers."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several condition and anatomy terms lack brief plain-language explanations (e.g., metatarsalgia, Morton neuroma, Freiberg disease, hallux rigidus, posterior tibial tendinopathy, pes planus, cavus foot deformity, osteomyelitis).",
+        "Pediatric causes of foot pain (e.g., Sever disease, tarsal coalition) are omitted.",
+        "Only 1 of 7 references (ref7) is cited inline, and two BibTeX keys mismatch their publication years (buchbinder2002 is 2004; cole2010 is 2005)."
+      ],
+      "path": "chapters/symptom_foot_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-structured, accurate, and practical chapter with important safety caveats for diabetes, neuropathy, vascular disease, gout, and steroid injections. Minor jargon glossing, pediatric mention, and reference cleanup would improve it."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Several clinical terms are used without plain-language explanations (e.g., sarcopenia, osteopenia, immunosenescence, polypharmacy, anticholinergics, sarcopenic obesity, Fried phenotype, comprehensive geriatric assessment).",
+        "Only 1 of 7 references (ref7) is cited inline."
+      ],
+      "path": "chapters/symptom_frailty.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Highly accurate and nuanced overview of frailty, appropriately distinguishing it from normal aging and warning against abrupt medication changes, restrictive diets, and missed acute illness. Needs minor plain-language glosses for geriatric terms and inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "How It Develops relies on unexplained GI physiology jargon (rapid colonic transit, osmotic water retention, enterotoxins, bile acid malabsorption).",
+        "Acronym IBD is used in How It Develops before being expanded in Causes; FODMAPs and neuroendocrine (carcinoid) tumors are listed without brief explanation.",
+        "Only 1 of 7 references (ref7) is cited inline, several journal refs are older (1999--2007), and two BibTeX keys mismatch publication years (thompson2014 is 1999; schiller2011 is 2012)."
+      ],
+      "path": "chapters/symptom_frequent_bowel_movements.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and practical chapter that clearly distinguishes stool frequency from diarrhea and includes strong guidance on loperamide contraindications, C. difficile, overflow diarrhea, and soap-and-water handwashing. Minor jargon glossing and reference cleanup needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "The Related Symptoms section lists differential diagnoses and complications (chilblains, trench foot, Raynaud phenomenon, gangrene, peripheral neuropathy) rather than actual symptoms such as numbness, throbbing pain, or blistering.",
+        "Unexplained medical jargon in How It Develops and Treatment Options (extracellular/intracellular, osmotic shifts, microvascular thrombosis, edema, tissue necrosis, debridement, demarcation, prostacyclin analogs, thrombolytic therapy).",
+        "Only 1 of 6 references (ref6) is cited inline."
+      ],
+      "path": "chapters/symptom_frostbite.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound first-aid and hospital management guidance (correct 37--39 C rewarming, avoiding refreezing/rubbing/dry heat, stabilizing hypothermia first, ibuprofen/aloe/thrombolytics), but the Related Symptoms section mislists conditions instead of symptoms and includes unexplained clinical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "How It Develops contains dense neuroanatomy jargon (glossopharyngeal and vagus nerve afferents, nucleus tractus solitarii, medulla, efferent motor pathways, central sensitization).",
+        "Unexplained clinical terms in other sections (odynophagia, mucositis, bulbar dysfunction, emesis, esophagitis, FEES).",
+        "Omits pregnancy-related triggers (nausea/vomiting of pregnancy, hyperemesis gravidarum) and pediatric considerations (e.g., foreign body, enlarged tonsils, feeding issues).",
+        "References are skewed toward older dental gagging reviews (1987--2010), ref6 covers dysphagia tests rather than gagging, and refs 1--5 are uncited inline."
+      ],
+      "path": "chapters/symptom_gagging.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically safe with strong airway/choking red flags and an important warning against self-applying topical numbing sprays, but weakened by dense neuroanatomical jargon, missing pregnancy/pediatric context, and dated dental-heavy references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Extensive unexplained neurologic jargon across Definition, How It Develops, Causes, and Related Symptoms (e.g., hemiparetic, ataxic, parkinsonian, bradykinesia, proprioceptive, neurogenic claudication, descending inhibition, Trendelenburg gait, MSA, PSP, tabes dorsalis, circumduction, festinating, spondylotic myelopathy, ventriculoperitoneal shunt).",
+        "Pediatric gait causes (e.g., transient synovitis, SCFE, developmental hip dysplasia) are not addressed.",
+        "Only 1 of 7 references (ref7) is cited inline."
+      ],
+      "path": "chapters/symptom_gait_disorder.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Comprehensive and medically accurate coverage of gait patterns, emergency red flags (stroke, cauda equina, meningitis), medication review, and fall prevention, but written at a specialist neurology reading level with pervasive unexplained jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Contains several unexplained endocrine and surgical terms (pituitary lactotrophs, tuberoinfundibular pathway, tonic inhibition, TRH-mediated stimulation, macroadenoma, craniopharyngioma, amenorrhea, oligomenorrhea, hypogonadism, gynecomastia, transsphenoidal).",
+        "Only 1 of 7 references (ref7) is cited inline."
+      ],
+      "path": "chapters/symptom_galactorrhea.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically excellent chapter that properly differentiates milky multi-duct galactorrhea from pathologic unilateral/bloody discharge, includes pituitary apoplexy red flags, and gives accurate cabergoline/bromocriptine and medication cautions. Needs minor jargon glossing and inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Noticeably thin and compressed (48 lines), with Treatment Options and Self-Care formatted as short paragraphs rather than structured bullet lists.",
+        "Omits key risk factors and causes such as rapid weight loss, obesity, pregnancy/estrogen exposure in Causes, and hemolytic disorders.",
+        "Several tests and conditions lack plain-language explanations (HIDA scan, MRCP, endoscopic ultrasound, acalculous cholecystitis, biliary dyskinesia, cholangitis).",
+        "Does not note long-term dietary fat moderation while awaiting surgery or that cholecystectomy may not relieve functional/biliary dyskinesia pain.",
+        "References 1--3 are uncited inline."
+      ],
+      "path": "chapters/symptom_gallbladder_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Medically accurate with good cardiac/pulmonary mimic warnings and advice against gallbladder cleanses and leftover antibiotics, but overly brief with inconsistent paragraph formatting, missing risk factors, and unexplained imaging/disease terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural placement issue: 'Typical features include:' is embedded inside the When to See a Doctor section instead of Definition or Related Symptoms.",
+        "Minor unexplained terminology (fluctuant, transilluminate, myxoid degeneration, synovial fluid, dorsum, palmar).",
+        "Could briefly note key differential diagnoses (e.g., giant cell tumor of the tendon sheath, lipoma) and occurrence in children/adolescents.",
+        "Only 1 of 6 references (ref6) is cited inline."
+      ],
+      "path": "chapters/symptom_ganglion_cyst.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, practical, and medically sound guidance including warnings against home crushing/popping and prolonged splinting. Needs minor structural cleanup of the 'Typical features' list, light jargon glossing, and inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Heavy unexplained pathology and clinical jargon throughout How It Develops, Causes, Related Symptoms, and Medical Evaluation (e.g., back-diffusion, glandular atrophy, intestinal metaplasia, H+/K+-ATPase, incompetent pylorus, Curling's ulcer, portal hypertensive gastropathy, epigastric, early satiety, anorexia, hematemesis, melena, EGD, neutrophil/mononuclear infiltration, macrocytic, dyspepsia, parenteral).",
+        "Only 1 of 6 references (ref6) is cited inline."
+      ],
+      "path": "chapters/symptom_gastritis_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Exceptionally accurate and up-to-date clinically (including 2024 ACG H. pylori bismuth quadruple therapy guidance, PPI/antibiotic test-hold intervals, and NSAID/antacid/acetaminophen cautions), but reads like a pathology textbook for patients due to dense unexplained medical jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Only 4 references are listed, 3 of which (acg-lgib, consensus, bmj) are uncited inline, and none are patient-oriented resources.",
+        "Pediatric causes of GI bleeding (e.g., Meckel diverticulum, juvenile polyps, intussusception) are not mentioned if intended for a general all-ages audience.",
+        "Minor terms (EGD, embolization, octreotide, terlipressin) could use brief parenthetical explanation."
+      ],
+      "path": "chapters/symptom_gastrointestinal_bleeding.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Benchmark chapter in medical accuracy, safety, and patient-oriented readability; clearly explains melena vs hematochezia, shock red flags, resuscitation, medication safety, and iron/bismuth/beet stool discoloration. Needs only minor reference expansion and inline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Quite brief/compressed (45 lines), with Treatment Options and Self-Care formatted as dense paragraphs rather than bulleted lists.",
+        "Only 3 references are included and zero inline citations appear anywhere in the text.",
+        "Several clinical terms lack lay explanations (dysuria, nocturia, pelvic organ prolapse, progestogen, aromatase inhibitors, lichen sclerosus, endometrial assessment, venous thromboembolism).",
+        "Omits that vaginal estrogen can reduce recurrent UTIs and that energy-based/laser devices lack strong evidence for routine GSM treatment.",
+        "Uses British spelling (individualised, colour, moisturisers, vulval) inconsistent with the American English used in the rest of the batch."
+      ],
+      "path": "chapters/symptom_genitourinary_syndrome_of_menopause.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clinically accurate and up-to-date (covering postmenopausal bleeding red flags, ospemifene contraindications, breast cancer oncology coordination, and oil-lubricant latex risks), but overly compressed with paragraph-only sections, no inline citations, sparse refs, unexplained jargon, and UK spelling inconsistency."
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "batch_index": 13,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for lay readers in 'How It Develops', 'Causes', and 'Medical Evaluation' (e.g., 'anabolic pathways', 'IGF-1 signaling', 'catabolism of lean body mass', 'oral-motor dysfunction', 'renal tubular acidosis', 'celiac serologies', 'sweat chloride testing', 'refeeding syndrome').",
+        "Brief omission of corrected gestational age for preterm infants when plotting early growth charts.",
+        "'Related Symptoms' condenses all symptoms into a single comma-separated bullet line rather than distinct items.",
+        "Several journal references are dated (2000-2011: Wright 2000, Perrin 2003, Gahagan 2006, Cole & Lanham 2011)."
+      ],
+      "path": "chapters/symptom_failure_to_thrive.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate and well-rounded chapter covering WHO/CDC growth charts, safeguarding, feeding observation, refeeding risk, and appropriate home-care warnings. Main weaknesses are unglossed technical terms for parents, single-bullet formatting in Related Symptoms, and older review citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several clinical terms lack plain-language glosses for patients (e.g., 'global cerebral hypoperfusion', 'systemic vascular resistance', 'cerebral perfusion pressure', 'bradycardia', 'orthostatic hypotension', 'autonomic neuropathy', 'micturition', 'carotid sinus syndrome', 'presyncope', 'prodromal', 'echocardiography', 'refractory').",
+        "Could briefly clarify non-syncope mimics (such as hypoglycemia, stroke/TIA, and psychogenic pseudosyncope) alongside seizures, and note special considerations in pregnancy (e.g., supine caval compression) and older adults (polypharmacy)."
+      ],
+      "path": "chapters/symptom_fainting.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, guideline-aligned chapter with strong red flags, driving restrictions, orthostatic/ECG workup, and practical counter-pressure and recovery-position advice. Primarily needs plain-language glosses for cardiology and physiologic terminology."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several references are outdated (2002-2012), particularly the 2002-2006 chronic fatigue syndrome reviews that predate current ME/CFS guidance (even though the chapter text appropriately recommends pacing).",
+        "Minor citation hygiene issues: bibitem keys 'fatigue:sharpe1998' and 'fatigue:craig2003' mismatch their printed publication years (2002), and 'Harrisons' is missing an apostrophe in 'fatigue:papadopoulos2012'.",
+        "Minor unglossed jargon ('Malaise' in Related Symptoms) and brief omissions in Causes (e.g., celiac disease, perimenopause)."
+      ],
+      "path": "chapters/symptom_fatigue.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and medically sound chapter with strong red flags (including self-harm triage), thoughtful workup, and safe advice against routine stimulants or abrupt medication changes. Weaknesses are confined to older ME/CFS citations and minor bibliography mismatches."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Some oncology terms could use brief plain-language definitions for patients ('nadir', 'hematologic cancers', 'empiric broad-spectrum antibiotics', 'prophylaxis', 'sepsis').",
+        "Reference list is thin (4 citations): 'febrile_neutropenia:idsa' is from 2011, and 'febrile_neutropenia:nccn' lacks version/year and URL ('accessed 2025').",
+        "Could briefly clarify that the same urgent emergency protocol applies to pediatric oncology patients receiving chemotherapy."
+      ],
+      "path": "chapters/symptom_febrile_neutropenia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very safe, accurate, and actionable emergency guidance covering temperature thresholds, hypothermia, avoiding rectal thermometers/exams, cautious antipyretic warning, and prompt empiric antibiotics. Only minor jargon polish and stronger NCCN/reference formatting are needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few clinical terms lack patient-friendly glosses ('bulging fontanelle', 'non-blanching rash', 'focal features', 'occult bacteremia', 'lumbar puncture', 'EEG').",
+        "Does not state typical recurrence risk (~30%) for parental counseling, and stating simple febrile seizures 'do not cause... epilepsy' could more clearly note the small baseline association with later epilepsy in a subset of children.",
+        "Minor citation mismatch: 'febrile_seizure:millar2003' prints publication year 2006; most peer-reviewed citations span 2002-2015."
+      ],
+      "path": "chapters/symptom_febrile_seizure.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and reassuring chapter aligned with AAP guidance, covering seizure-duration emergency thresholds, safe first-aid positioning, aspirin avoidance, and clear guidance that antipyretics do not prevent recurrence. Needs minor jargon glosses and recurrence-risk counseling."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Special-population omission: does not mention that older or frail adults with serious infection may have a blunted or absent fever response (presenting instead with confusion, weakness, or falls), nor pregnancy-specific fever precautions beyond general NSAID caution.",
+        "Minor citation key/year mismatches ('fever:ouch2005' prints 2019; 'fever:wright2017' prints 2015) and mostly older references (1998-2019)."
+      ],
+      "path": "chapters/symptom_fever.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Accessible and clinically sound overview distinguishing true fever from hyperthermia/heatstroke, with appropriate infant red flags and NSAID/aspirin precautions. Would benefit from noting blunted fever in older adults and cleaning up citation keys."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Chapter is unusually thin (44 lines total) and superficial compared to companion chapters.",
+        "'Causes' section relies on three generic bullets without naming common specific pediatric causes (e.g., otitis media, bronchiolitis, strep throat, urinary tract infection, pneumonia, meningitis, or Kawasaki disease for fever >5 days).",
+        "Structural inconsistency: 'Treatment Options' and 'Self-Care and Home Management' are written as single prose paragraphs instead of bulleted lists used throughout the book.",
+        "Weak/redundant references: only 4 citations total, and 'fever_in_children:nice' and 'fever_in_children:ref4' cite the exact same NICE NG143 guideline twice.",
+        "Minor unglossed terms for parents ('bulging fontanelle', 'non-blanching purple rash', 'lumbar puncture')."
+      ],
+      "path": "chapters/symptom_fever_in_children.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Medically accurate and safe pediatric guidance aligned with NICE NG143 and AAP infant thresholds, including weight-based dosing and avoiding simultaneous antipyretics. Rated moderate due to thinness (44 lines), generic Causes, non-standard prose formatting in Treatment/Self-Care, and duplicate NICE citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Dense cluster of unexplained orthopedic, infectious, and rheumatologic jargon for lay readers ('periosteum', 'digital neuroma', 'phalangeal, metacarpal', 'Heberden nodes in DIP, Bouchard nodes in PIP', 'gamekeeper's/skier's thumb', 'mallet finger, jersey finger', 'felon', 'paronychia', 'herpetic whitlow', 'flexor tenosynovitis', 'erythema', 'ulnar deviation, boutonniere, swan-neck', 'crepitus', 'fusiform swelling', 'Kanavel signs', 'Allen test', 'arthrocentesis', 'fluctuant abscess').",
+        "Reference quality weaknesses: 'finger_pain:shiel2012' cites a non-peer-reviewed consumer site (MedicineNet, 2012) without URL, and 'finger_pain:osterman2017' ('In: Graz Med J') appears anomalous/questionable.",
+        "Minor special-population omission of pediatric growth-plate injuries around finger joints."
+      ],
+      "path": "chapters/symptom_finger_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically thorough and accurate chapter highlighting critical surgical emergencies (high-pressure injection, Kanavel signs/flexor tenosynovitis, digital ischemia) and the contraindication to incising herpetic whitlow. Rated moderate for heavy unexplained specialist jargon and weak/questionable references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained anatomical and orthopedic jargon in 'How It Develops', 'Causes', 'Related Symptoms', and 'Treatment Options' ('calcaneus, talus, navicular, cuneiforms', 'spring (calcaneonavicular) ligament', 'equinus', 'tarsal coalition', 'accessory navicular', 'congenital vertical talus', 'seronegative spondyloarthropathy', 'sinus tarsi syndrome', 'Arizona brace', 'calcaneal osteotomy, arthrodesis').",
+        "Pediatric literature citations are somewhat dated (1999-2012), though clinical content reflects modern terminology ('progressive collapsing foot deformity')."
+      ],
+      "path": "chapters/symptom_flat_feet.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound coverage distinguishing pediatric flexible flatfoot from adult posterior tibial tendon dysfunction, with important safety advice on diabetic/Charcot feet and avoiding intratendinous steroid injections. Rated moderate due to a substantial cluster of unglossed orthopedic jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "A few clinical terms lack patient-friendly glosses ('steatorrhea', 'intraluminal pressure exceeds sphincter tone', 'exocrine pancreatic insufficiency', 'galactosemia', 'cruciferous vegetables').",
+        "Reference weaknesses: 'flatulence:levitt1980' key mismatches the 1971 publication year, 'flatulence:winchell1995' ('In: Misoprostol in Gastroenterology. 1995') is dated and obscure, and peer-reviewed refs stop at 2014 (no recent low-FODMAP/IBS guidelines)."
+      ],
+      "path": "chapters/symptom_flatulence.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Practical, accurate chapter explaining normal gas physiology, key alarm features, testing celiac disease before gluten elimination, galactosemia caution for alpha-galactosidase, and dietitian-guided low-FODMAP trials. Minor issues are a few unglossed terms and dated citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Several technical ENT terms lack lay explanations ('keratinizing squamous epithelial cyst' for cholesteatoma, 'conductive or sensorineural loss', 'furuncle', 'mastoidectomy or tympanoplasty', 'beta-2 transferrin').",
+        "References are somewhat dated (1995-2014, including a 1995 citation) and 'fluid_from_the_ear:rosenfeld2013' key mismatches the 2014 publication year."
+      ],
+      "path": "chapters/symptom_fluid_from_the_ear.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very thorough and safe chapter covering malignant otitis externa in high-risk adults, mastoiditis, cholesteatoma, CSF leak evaluation (correctly noting bedside glucose is non-definitive), avoiding ototoxic drops with perforation/tubes, and dry-ear precautions. Only minor jargon and older citations need polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "'Medical Evaluation' section is very thin (only two brief bullets), omitting physical exam details (skin/rosacea inspection, thyroid exam, cardiac exam, blood pressure) and step-wise diagnostic workup.",
+        "Cluster of unexplained medical and biochemical jargon ('cutaneous blood flow', 'vasoactive substances', 'ALDH2 deficiency', 'carcinoid syndrome', 'pheochromocytoma', 'VIPoma', 'systemic mastocytosis', 'telangiectasias', 'diaphoresis', '5-HIAA', 'metanephrines', 'tryptase', 'dyslipidemia', 'vasomotor symptoms').",
+        "Notable differential omissions: mimics of facial redness such as lupus malar rash, polycythemia vera, or neurologic causes (e.g., autonomic dysreflexia, auriculotemporal/Frey syndrome) are not mentioned.",
+        "All peer-reviewed references are outdated (1981-2011)."
+      ],
+      "path": "chapters/symptom_flushing.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate on key emergencies (anaphylaxis, pheochromocytoma alpha-before-beta blockade) and OTC niacin/niacinamide cautions, but rated moderate due to a very thin Medical Evaluation section, heavy unglossed biochemical/endocrine jargon, and 1981-2011 citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural/content mismatch in 'Related Symptoms': contains a single bullet listing related diagnoses ('Furuncles, carbuncles, impetigo, pseudofolliculitis barbae, hidradenitis suppurativa') rather than symptoms (e.g., itching, tenderness, pustules, crusting).",
+        "Several dermatologic and diagnostic terms are unglossed for patients ('neutrophil-mediated inflammation', 'dermis', 'fluctuance', 'Gram-negative bacteria', 'EGFR inhibitors', 'eosinophilic folliculitis', 'KOH preparation', 'PCR swab', 'cellulitis', plus the five unglossed conditions in Related Symptoms)."
+      ],
+      "path": "chapters/symptom_folliculitis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-rounded chapter covering infectious (bacterial, Pseudomonas hot-tub, Malassezia/dermatophyte, HSV/VZV) and non-infectious causes, facial danger-triangle caution, antimicrobial stewardship, and safe hygiene practices. Needs symptom-focused Related Symptoms and jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Notable practical omission: does not warn patients against unproven commercial IgG food-sensitivity blood tests, which frequently cause unnecessary dietary restriction.",
+        "Some unglossed diagnostic and medical jargon ('IgE-mediated', 'vasoactive amines', 'pancreatic exocrine insufficiency', 'tTG-IgA, total IgA', 'fecal elastase', 'fecal calprotectin', 'antispasmodics').",
+        "'Related Symptoms' compresses all symptoms into a single comma-separated bullet; 'food_intolerance:ref6' cites MedlinePlus 'Food Allergy' rather than a food-intolerance resource, and peer-reviewed refs are from 2006-2015."
+      ],
+      "path": "chapters/symptom_food_intolerance.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear and safe chapter distinguishing food intolerance from IgE-mediated allergy/anaphylaxis, emphasizing celiac testing before gluten removal, dietitian guidance for vulnerable groups, and nutritional adequacy. Minor gaps include warning against unproven IgG testing and minor jargon/citation polish."
+    }
+  ]
+}

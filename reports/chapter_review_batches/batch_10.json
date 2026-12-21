@@ -1,0 +1,186 @@
+{
+  "batch_index": 10,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained pharmacology jargon: \"sialagogues\" and \"anticholinergics\" are used without plain-language explanations for patients.",
+        "Minor omission in contraindications and causes: acute iritis is omitted alongside uncontrolled asthma and narrow-angle glaucoma for pilocarpine/cevimeline, and older adults/polypharmacy or tobacco/cannabis/vaping are not noted under Causes.",
+        "Citation hygiene: 6 references are listed (two older: 2004, 2014), but none are cited with \\cite{} in the body text; \"Sjogren\" lacks an umlaut consistently."
+      ],
+      "path": "chapters/symptom_dry_mouth.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically sound and practical chapter covering xerostomia red flags, causes, evaluation, and home care, with only minor jargon glossing, population detail, and citation-linking polish needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Off-topic reference: dry_orgasm:ref4 cites the 2004 AUA guideline on premature ejaculation rather than retrograde ejaculation, anejaculation, or male infertility; no \\cite{} tags appear in the body text.",
+        "Heavy unexplained jargon for a patient audience: \"aspermia\", \"internal urethral sphincter\", \"transurethral resection of the prostate (TURP)\", \"retroperitoneal lymph node dissection\", \"hypogonadism\", \"transrectal ultrasound\", \"sympathomimetic or anticholinergic\", \"alkalinized post-ejaculate urine\", \"IUI or IVF/ICSI\", and \"autonomic dysreflexia\".",
+        "Definition clarity: defining the symptom solely via semen without specifying male/prostate-bearing anatomy may confuse general readers."
+      ],
+      "path": "chapters/symptom_dry_orgasm.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and thorough (including cauda equina red flags and T6 autonomic dysreflexia cautions), but uses dense unexplained urological jargon and includes an off-topic 2004 premature ejaculation reference."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained dermatology jargon in \"How It Develops\" and \"Causes\": \"stratum corneum lipid matrix\", \"natural moisturizing factors\", \"impaired desquamation\", \"corneocytes\", \"transepidermal water loss\", \"sebaceous\", \"cholestatic liver disease\", and \"topical calcineurin inhibitors\".",
+        "Minor omissions: does not briefly address pediatric/infant dry skin considerations or refractory systemic itch differentials.",
+        "Citation hygiene: no \\cite{} markers in the body text, and two references are dated (2003, 2011)."
+      ],
+      "path": "chapters/symptom_dry_skin.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Safe, accurate clinical guidance (including diabetic foot moisturizer cautions and urea/lactic acid stinging), but reads too much like a dermatology textbook in pathophysiology/causes and lacks in-text citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Dense unexplained neuroanatomy and neurology jargon: \"upper motor neuron (corticobulbar tract)\", \"lower motor neuron (cranial nerves V, VII, IX, X, XII)\", \"spastic\", \"flaccid\", \"ataxic\", \"hypokinetic\", \"hyperkinetic\", \"basal ganglia\", \"neuromuscular junction\", \"paraneoplastic\", \"sialorrhea\", and \"pseudobulbar affect\".",
+        "Citation gaps: no \\cite{} tags in the body text; includes a 1975 reference (ref2) and lacks a current stroke/neurorehabilitation guideline or patient-facing resource."
+      ],
+      "path": "chapters/symptom_dysarthria.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically strong and safe (clear FAST/stroke, GBS, myasthenia gravis, and aspiration precautions), but heavy unexplained neurological terminology limits patient readability and references lack in-text citations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 4,
+      "issues": [
+        "Outdated reference list and missing in-text citations: newest reference is 2013 (ref2) with a 1976 zinc trial (ref5) and no recent reference covering post-viral/COVID-19 dysgeusia despite listing SARS-CoV-2 in Causes; zero \\cite{} tags in body text.",
+        "Formatting inconsistency: Related Symptoms collapses all symptoms into a single comma-separated bullet instead of a standard bulleted list.",
+        "Unexplained jargon: \"retronasal olfaction\", \"anosmia or hyposmia\", \"iatrogenic cranial nerve injury\", \"chorda tympani or lingual nerve\", \"thalamic or insular\", \"Cushing syndrome\", \"laryngopharyngeal reflux\", \"presbygeusia\", \"clotrimazole troches\", and \"mucositis\".",
+        "Minor cause omissions: head-and-neck/oral malignancy is not explicitly listed under Causes (only radiation and red-flag lesions), and heavy-metal exposure is omitted."
+      ],
+      "path": "chapters/symptom_dysgeusia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Sound clinical advice (including avoiding empiric high-dose zinc and sodium-seasoning cautions), but weakened by pre-2014 references, single-bullet Related Symptoms formatting, and unexplained ENT/neurology jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Grammatical fragments: three bullets in Self-Care and Home Management (\"Audiobooks and text-to-speech software...\", \"Consistent homework routines...\", \"Positive reinforcement...\") lack verbs.",
+        "Minor jargon glossing: \"phonological processing\", \"phoneme awareness\", \"rapid automatized naming\", \"dysgraphia\", and \"dyscalculia\" would benefit from brief plain-language definitions.",
+        "References: peer-reviewed citations stop at 2012 (plus an undated NICHD webpage); newer post-2012 reading/dyslexia updates could be added."
+      ],
+      "path": "chapters/symptom_dyslexia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, empathetic, and evidence-based chapter (appropriately debunking vision therapy, highlighting sudden reading-loss red flags, and avoiding branded program bias), needing only minor phrasing and reference-currency polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural flaw in When to See a Doctor: mixes one emergency bullet with non-emergent symptom bullets in a single list, followed by an unbulleted prompt-assessment sentence outside the list.",
+        "Unexplained clinical/procedural jargon: \"bolus\", \"odynophagia\", \"Zenker diverticulum\", \"cricopharyngeal muscle dysfunction\", \"eosinophilic esophagitis\", \"achalasia\", \"esophagogastroduodenoscopy (EGD)\", \"esophageal manometry\", \"myotomy\", and \"enteral feeding\".",
+        "Completeness gaps: omits acute food bolus impaction in Causes as well as pediatric considerations (e.g., foreign body/button battery ingestion, congenital causes) and older-adult frailty/presbyphagia.",
+        "Citation weaknesses: only ref7 is cited in text; includes 1998/1999/2002 sources, mismatched bibkey years, and a misspelled author (\"Bajjens\" for Baijens)."
+      ],
+      "path": "chapters/symptom_dysphagia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically careful (notably warning against unassessed thickened liquids or crushing pills), but needs clearer emergency-vs-routine separation in When to See a Doctor, plain-language glosses for procedures/diagnoses, and pediatric/bolus-impaction coverage."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Dense unexplained neurological jargon: \"focal, segmental, multifocal, generalized, or hemidystonic\", \"phenomenology\", \"sensorimotor integration\", \"spasmodic torticollis\", \"blepharospasm\", \"oromandibular dystonia\", \"laryngeal dystonia (spasmodic dysphonia)\", \"hypoxic-ischemic insult\", \"neurodegeneration with brain iron accumulation\", \"myoclonus\", \"spasticity\", \"chorea\", \"parkinsonism\", \"geste antagoniste\", and \"parenteral\".",
+        "Citation polish: only ref3 and ref7 are cited in text, and several references date from 2006-2011."
+      ],
+      "path": "chapters/symptom_dystonia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically thorough and accurate (covering status dystonicus, Wilson disease workup, DRD levodopa trial, FND, and anticholinergic/botulinum cautions), but heavy movement-disorder jargon makes it difficult for lay readers."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor completeness gap: omits practical infant/young-child airplane descent advice (feeding, sucking, or pacifier use to aid equalization).",
+        "Unexplained jargon: \"hemotympanum\", \"perilymph fistula\", \"tympanometry demonstrating a flat curve (type B)\", \"aminoglycosides\", \"tympanoplasty\", \"myringotomy\", and \"reverse block\".",
+        "Citations: only ref6 is cited in text; includes older 1995/2001/2005 articles and the superseded 2013 Tympanostomy Tubes guideline (updated in 2022)."
+      ],
+      "path": "chapters/symptom_ear_barotrauma.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "High clinical accuracy on middle- vs inner-ear barotrauma, diving precautions, and contraindications to pneumatic otoscopy/hyperbaric therapy, with minor gaps in pediatric travel advice, jargon glossing, and reference currency."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Citation mismatch and gaps: cites MedlinePlus \"Ear Barotrauma\" (ref6) for the general definition of Ear Fullness and a 2014 Tinnitus guideline (ref5), while omitting dedicated AAO-HNS Sudden Hearing Loss or Meniere disease guidelines.",
+        "Technical ENT/surgical jargon: \"endolymphatic hydrops\", \"retrocochlear lesions\", \"vestibular schwannoma\", \"superior semicircular canal dehiscence\", \"third-window syndrome\", \"patulous Eustachian tube\", \"videonystagmography\", \"vestibular evoked myogenic potentials\", \"electrocochleography\", and \"middle fossa or transmastoid surgical plugging\".",
+        "Minor population gap: could briefly mention children (Eustachian tube anatomy/OME) and pregnancy (hormonal congestion or patulous Eustachian tube)."
+      ],
+      "path": "chapters/symptom_ear_fullness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and safety-conscious (properly treating sudden sensorineural hearing loss as an emergency and noting adult unilateral effusion endoscopy), needing light jargon glossing, population notes, and better-matched ENT guidelines."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Citation error: earache:kujawski2015 misattributes the 2017 AAO-HNS Cerumen Impaction guideline (Otolaryngol Head Neck Surg. 2017;156(1 suppl):S1--S29) to \"Kujawski O, Poe D\" instead of Schwartz SR et al.; earache:neff2012 (2004) duplicates the older AOM guideline summary alongside lieberthal2013, and only ref7 is cited in text.",
+        "Completeness gaps in Causes: does not explicitly list malignant/necrotizing otitis externa (despite flagging diabetes/immunocompromised patients in When to See a Doctor), herpes zoster oticus (Ramsay Hunt syndrome), or pharyngeal/head-and-neck malignancy as referred otalgia.",
+        "Structure/repetition in When to See a Doctor: same-day/prompt criteria appear as a dense unbulleted paragraph that repeats the emergency advice on clear drainage and sudden hearing loss."
+      ],
+      "path": "chapters/symptom_earache.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Safe, patient-friendly guidance (including pediatric aspirin/ibuprofen age cautions and perforated-eardrum drop warnings), but contains a misattributed AAO-HNS guideline citation, minor omissions in Causes, and an unbulleted/repetitive prompt-care paragraph."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Safety/completeness nuance: Self-Care advises against home irrigation for \"an increased risk of complications\" without explicitly naming high-risk groups (diabetes, immunocompromised state, anticoagulation/bleeding disorders, or an only-hearing ear); Treatment Options is also brief.",
+        "Minor jargon: \"cerumenolytic agents\", \"tympanometry\", and \"auricular branch of the vagus nerve\" could use brief plain-language glosses.",
+        "Citation redundancy: cites only ref6 in text, and lists both the 2017 Cerumen Impaction guideline (ref1) and the superseded 2008 version (ref3)."
+      ],
+      "path": "chapters/symptom_earwax.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, clear, and concise chapter appropriately discouraging cotton swabs and ear candling, with minor room to name high-risk irrigation groups explicitly and drop the superseded 2008 guideline."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Unexplained dermatology jargon: \"erythroderma\", \"punched-out erosions\", \"excoriations\", \"antecubital and popliteal fossae\" (elbow/knee creases), \"cutaneous T-cell lymphoma\", \"topical calcineurin inhibitors\", \"narrowband UVB\", and \"oral JAK inhibitors\".",
+        "Minor completeness and citation polish: could briefly mention wet-wrap therapy or pregnancy cautions for systemic/JAK treatments; only ref4 and ref7 are cited in text, and ref1 is the 2014 JAAD guideline rather than recent 2023/2024 updates."
+      ],
+      "path": "chapters/symptom_eczema_dermatitis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Exemplary medical accuracy and clinical nuance (covering eczema herpeticum, TCI age/infection precautions, avoiding routine oral steroid bursts, and food-elimination caution), needing only light glossing of anatomical/dermatologic jargon and updated guideline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Off-topic and outdated references: edema:gorski2015 cites \"Infusion therapy standards of practice\" (J Infus Nurs. 2016), which is unrelated to general edema; braunwald2008 (2008) and ellison2000 (2000) are outdated textbook editions; cho2016 bibkey mismatches its 2002 year; only ref7 is cited in text.",
+        "Unexplained physiology and diagnostic jargon: \"Starling forces\", \"capillary hydrostatic pressure\", \"plasma oncotic pressure\", \"hypoalbuminemia\", \"capillary permeability\", \"venous stasis\", \"ankle-brachial index\", \"brain natriuretic peptide (BNP)\", and \"venous duplex ultrasound\".",
+        "Minor cause omissions: omits hypothyroidism/myxedema (non-pitting edema), severe malnutrition/protein-losing enteropathy, and pelvic mass/IVC obstruction."
+      ],
+      "path": "chapters/symptom_edema.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically safe and accurate (strong warnings on DVT, preeclampsia, arterial assessment before compression, and avoiding unguided fluid/salt restriction), but weakened by an off-topic infusion-nursing reference, outdated textbook editions, and physiology-textbook jargon."
+    }
+  ]
+}
