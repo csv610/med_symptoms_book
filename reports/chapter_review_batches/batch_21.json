@@ -1,0 +1,193 @@
+{
+  "batch_index": 21,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Depth is thin (44 lines) and lacks concrete absolute neutrophil count (ANC) severity thresholds to help patients interpret lab results when told to 'ask for the ANC'.",
+        "Missing special population considerations, such as transient post-viral or autoimmune neutropenia in children, cyclic neutropenia, and pregnancy-related mild count changes.",
+        "Multiple unexplained technical terms for lay readers, including 'innate and adaptive immune defense', 'myeloid growth-factor therapy', 'hypersplenism', 'multilineage abnormalities', 'Duffy-null--associated', 'rigors', and 'perianal pain'.",
+        "Only 3 references (2012--2014), which are somewhat dated and thinner than other chapters."
+      ],
+      "path": "chapters/symptom_leukopenia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate with strong neutropenic fever emergency guidance, but brief in depth, heavy in unexplained hematology jargon, and supported by only 3 older references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "High density of unexplained orthopedic and neurologic jargon, including 'nociceptive signals', 'single-limb stance time', 'contralateral pelvic drop', 'Trendelenburg gait', 'steppage gait', 'vaulting on the opposite foot to assist swing clearance', 'FABER and FADIR tests', 'log roll test', 'cross-table lateral', 'NCS/EMG', 'AFO', and 'claudication'.",
+        "'Related Symptoms' compresses gait signs and diagnostic terms into a single dense bullet rather than plain patient-facing symptoms.",
+        "References (all 6 from 1999--2020) focus exclusively on pediatric limping despite the chapter covering adult traumatic, arthritic, vascular, and neuromuscular causes."
+      ],
+      "path": "chapters/symptom_limping.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically sound across adult and pediatric red flags and workup, but overly technical for patients and backed exclusively by pediatric references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Chapter is very brief (43 lines) and superficial for a dedicated pediatric topic, lacking age-stratified guidance (infants/toddlers vs. school-age vs. adolescents).",
+        "Omits key pediatric considerations such as toddler's fracture, non-accidental trauma in pre-verbal children, and clear distinction from benign growing pains.",
+        "Mentions Legg-Calve-Perthes disease and SCFE without plain-language explanations of what they are, and condenses diagnostic tests into one general sentence.",
+        "Only 3 references (1999--2015), leaving the evidence base thin and somewhat dated."
+      ],
+      "path": "chapters/symptom_limping_in_children.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Accurate and appropriately highlights SCFE, septic arthritis, and aspirin avoidance, but too brief and lacks age-stratified pediatric depth and recent references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "'Related Symptoms' erroneously lists differential diagnoses (liposarcoma, angiolipoma, neurofibroma, epidermal inclusion cyst, sebaceous cyst, hibernoma) instead of patient symptoms or exam features.",
+        "Contains unexplained medical jargon including 'mesenchymal tumor composed of mature adipocytes', 'subcutaneous nodule', 'adiposis dolorosa', 'radiologically indeterminate', and 'metabolically responsive'.",
+        "Does not briefly address special populations (such as pediatric fatty tumors like lipoblastoma) or typical locations/palpation feel for patients in Related Symptoms.",
+        "All 6 references are dated (1983--2014)."
+      ],
+      "path": "chapters/symptom_lipoma.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound on sarcoma red flags and preoperative biopsy principles, but misuses the Related Symptoms section for differential diagnoses and uses unexplained pathology jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor unexplained clinical/psychological terms such as 'negative attribution bias', 'maladaptive social cognitions', 'UCLA Loneliness Scale', 'PHQ-9', 'GAD-7', and 'SSRIs or SNRIs'.",
+        "Could briefly highlight high-risk or special populations beyond older adults, such as adolescents/young adults, postpartum parents, and marginalized groups.",
+        "References (2006--2015) are solid academic sources but omit more recent major clinical guidelines and intervention meta-analyses."
+      ],
+      "path": "chapters/symptom_loneliness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, empathetic, and well-balanced chapter that avoids oversimplified health claims; only minor jargon glossing, population breadth, and reference updates needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "References follow a templated, unverified 2022--2025 pattern with single-author 'et al.' truncation (e.g., Harrison's Chapter 46, UpToDate 2025, Nature 2023, JAMA 2024, Lancet Healthy Longev 2023, Springer 2024) that warrants bibliographic verification.",
+        "Omits pediatric-specific appetite loss and faster dehydration risks in infants and young children.",
+        "'Related Symptoms' omits key associated alarm features discussed earlier (such as early fullness, swallowing difficulty, yellowing of skin/eyes, and bowel changes).",
+        "Uses 'early satiety' and 'gastroparesis' in How It Develops/Causes without brief plain-language definitions."
+      ],
+      "path": "chapters/symptom_loss_of_appetite.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear, patient-friendly, and medically accurate including refeeding and appetite-stimulant cautions, but needs pediatric context, fuller Related Symptoms, and verified references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "References (2013--2017) are older than some therapies discussed in the text, notably romosozumab (approved 2019), and predate newer AACE/Endocrine Society/ACP updates.",
+        "Contains a few unexplained technical terms such as 'osteoclasts and osteoblasts', 'trabecular bone', 'cortical bone', 'kyphosis', 'sclerostin inhibitor', 'PTH analogue', and 'hypercalcemia'.",
+        "Could briefly mention common dietary calcium sources to make the food-first recommendation more actionable."
+      ],
+      "path": "chapters/symptom_loss_of_bone_density.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Thorough, accurate, and up-to-date clinical guidance on DXA, FRAX, medication safety transitions, and spine-safe exercise; references need updating to match newer therapies covered."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "References use a suspiciously uniform single-author 'et al.' 2022--2025 template (Harrison's Ch 35, UpToDate 2025, JAMA 2023, BMJ 2024, Rhinology 2023, Cambridge University Press 2024) with unverified bibliographic details.",
+        "Includes unexplained ENT and neuroanatomy jargon such as 'olfactory epithelium', 'sustentacular cells', 'cribriform plate fracture', 'parosmia', 'phantosmia', 'olfactory cleft', 'presbyosmia', 'Kallmann syndrome', and 'olfactory groove meningioma'.",
+        "Does not briefly note pediatric considerations (e.g., congenital anosmia recognition, nasal foreign body, or enlarged adenoids causing conductive loss)."
+      ],
+      "path": "chapters/symptom_loss_of_smell.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and practical (CSF leak red flag, olfactory training, sterile water irrigation warning), but needs plain-language glosses and verified references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "References follow the same suspicious single-author 'et al.' 2022--2025 template (Harrison's Ch 34, UpToDate 2025, NEJM 2023, J Neurol 2024, Chem Senses 2023, CRC Press 2024) and require bibliographic verification.",
+        "Minor unexplained neuroanatomy and oral pathology terms ('nucleus tractus solitarius', 'gustatory cortex', 'xerostomia', 'lichen planus', 'glossitis', 'psychophysical taste testing').",
+        "Could briefly mention pregnancy-related metallic taste (dysgeusia) as a common benign cause."
+      ],
+      "path": "chapters/symptom_loss_of_taste.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Comprehensive and medically accurate with strong guidance on stroke red flags, smell-flavor distinction, and zinc safety; main weakness is the unverified reference list."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "References (1995--2013) are dated and omit modern diabetes guidelines, level 2 (<54 mg/dL) and level 3 hypoglycemia classifications, and newer non-injectable glucagon formulations.",
+        "Omits pediatric specifics (weight-based carbohydrate dosing rather than a flat 15 g rule, ketotic hypoglycemia) and pregnancy-specific glycemic targets/risks.",
+        "Contains several unexplained physiologic and testing terms ('neuroglycopenic', 'autonomic (neurogenic)', 'adrenergic and cholinergic', 'gluconeogenesis', 'C-peptide, proinsulin, beta-hydroxybutyrate', 'endogenous hyperinsulinism', 'factitious')."
+      ],
+      "path": "chapters/symptom_low_blood_sugar.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically strong and practical (Whipple's triad, 15-15 rule, acarbose pure-glucose exception, unconscious safety), needing minor updates for pediatric dosing, jargon, and newer references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 2,
+      "issues": [
+        "Major scope omission: titled 'Low Libido', the chapter exclusively covers Female Hypoactive Sexual Desire Disorder and omits causes, evaluation, and treatment in men/people assigned male at birth (e.g., hypogonadism, androgen deprivation, hyperprolactinemia in men, medication/psychological factors).",
+        "References appear partially fabricated/inaccurate: cites 'Menopause: The Journal of the North American Menopause Society. 30th Anniversary Issue. 2024; Chapter 12: Sexual Function' (journals do not have chapters) alongside the unverified 'et al.' 2022--2025 template.",
+        "Unexplained medical terms ('genitourinary syndrome of menopause', 'dyspareunia', 'bilateral oophorectomy', 'hyperprolactinaemia', 'supraphysiologic', 'androgenic', 'sensate focus').",
+        "Uses British spelling ('oestrogen', 'moisturisers', 'gynaecologist', 'counselling'), inconsistent with US spelling in most other chapters."
+      ],
+      "path": "chapters/symptom_low_libido.tex",
+      "readability_score": 4,
+      "severity": "high",
+      "summary": "Clinically nuanced on female HSDD, but seriously incomplete because a general 'Low Libido' chapter omits men entirely, and includes dubious/non-standard citations."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Contains clearly inaccurate/fabricated references: cites 'Harrison's 21st ed. Chapter 462: Personality and Self-Concept' (not a Harrison's chapter) and 'Rosenberg M. Society and the Adolescent Self-Image. 2nd ed. Princeton University Press; 2023' (Morris Rosenberg died in 1992; original editions were 1965/1989), plus unverified 2023--2025 'et al.' citations.",
+        "Content is disproportionately skewed toward perimenopause/menopause (listed as the #1 cause and emphasized in Medical Evaluation and Treatment Options) while omitting major populations and drivers such as adolescents, bullying, neurodivergence (e.g., ADHD), and socioeconomic hardship.",
+        "Unexplained clinical terms ('vasomotor or genitourinary symptoms', 'EMDR', 'rumination') and inconsistent British spelling ('generalised', 'normalising', 'practise')."
+      ],
+      "path": "chapters/symptom_low_self_esteem.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Supportive and safe on crisis care and avoiding hormone reductionism, but overly skewed toward menopause, missing youth/neurodivergent drivers, and marred by clearly inaccurate citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "References follow the suspicious single-author 'et al.' 2022--2025 template (Harrison's Ch 65, UpToDate 2025, AFP 2023, Manual of Hematology 2024, Radiographics 2023, Br J Dermatol 2024) and require verification.",
+        "'Related Symptoms' omits key local features such as tenderness/pain, skin redness/warmth, skin dimpling, nipple changes, and draining pus or sinus tracts.",
+        "Minor unexplained terms ('epidermoid cyst', 'apocrine-bearing skin', 'folliculitis, furuncle/boil', 'cellulitis', 'biologic therapy')."
+      ],
+      "path": "chapters/symptom_lump_under_armpit.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong clinical guidance on axillary masses, breast evaluation, post-vaccine nodes, and abscess care, but needs fuller Related Symptoms and verified references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural misplacement: the last two bullets of 'When to See a Doctor' describe diagnostic physical exam findings (distal-to-proximal progression, non-pitting fibrosis, Stemmer sign) rather than care-seeking triggers.",
+        "'Related Symptoms' lists diagnoses and complications (edema, venous insufficiency, cellulitis, lymphangitis, elephantiasis) instead of patient-experienced symptoms (heaviness, tightness, aching, skin thickening, fluid weeping).",
+        "Dense unexplained medical jargon ('primary or secondary', 'thrombosis', 'hyperkeratosis', 'papillomatosis', 'tissue fibrosis', 'interstitial space', 'adipose deposition', 'Stemmer sign', 'lymphoscintigraphy', 'ICG lymphography', 'bioimpedance spectroscopy', 'lymphovenous anastomosis', 'vascularized lymph node transfer', 'suction-assisted lipectomy').",
+        "References (1998--2019) are solid but miss the 2020/2023 International Society of Lymphology consensus updates, and pediatric/non-limb lymphedema receive minimal mention."
+      ],
+      "path": "chapters/symptom_lymphedema.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate and up to date on DVT exclusion, Stemmer sign limits, diuretic avoidance, and venipuncture/BP guidance, but suffers from structural misplacements and heavy medical jargon."
+    }
+  ]
+}

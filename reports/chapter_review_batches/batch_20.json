@@ -1,0 +1,195 @@
+{
+  "batch_index": 20,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient readability: multiple unexplained clinical terms including 'sclerae', 'mucous membranes', 'ineffective erythropoiesis', 'hepatocyte uptake, conjugation, or excretion', 'unconjugated (indirect) vs conjugated (direct) hyperbilirubinemia', 'pruritus', 'ERCP', 'percutaneous drainage', 'splenectomy', and 'hereditary spherocytosis'.",
+        "Completeness: lacks mention of key pediatric/neonatal causes (e.g., physiologic neonatal jaundice, biliary atresia with pale stools in an infant) and intrahepatic cholestasis of pregnancy in Causes, as well as harmless mimics like carotenemia (yellow skin sparing the sclerae).",
+        "Structure: 'When to See a Doctor' opens with 'See your doctor if:' before bullets that include immediate emergency care instructions.",
+        "References: several citations appear inaccurate or mismatched (e.g., Harrison's 21st ed Chapter 341 is not Jaundice; Beckingham et al. BMJ 2023 cites volume 386, which corresponds to 2024; EASL cholestatic guideline cited as J Hepatol 2024;80(2):303-326 requires verification)."
+      ],
+      "path": "chapters/symptom_jaundice.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and covers critical red flags (cholangitis, acute liver failure, pregnancy, newborn assessment) well, but contains heavy unexplained medical jargon, omits pediatric causes/carotenemia mimic, and includes questionable bibliographic details."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Structure: 'Related Symptoms' lists differential diagnoses and related conditions (athlete's foot, ringworm, intertrigo, candidal intertrigo, contact dermatitis, psoriasis) rather than actual symptoms (e.g., groin itching, burning, chafing, scaly border).",
+        "Accuracy: 'Medical Evaluation' states Wood's lamp is used 'to confirm dermatophytes or exclude mimics such as erythrasma'; typical Trichophyton species causing tinea cruris do not fluoresce under Wood's lamp (it primarily identifies erythrasma or certain Microsporum infections).",
+        "Readability: terms such as 'dermatophytes', 'keratin layer', 'KOH preparation', 'intertrigo', and 'erythrasma' are not briefly explained for patients.",
+        "References: all six citations are dated (1996-2014) and lack recent dermatology guidelines or clinical reviews."
+      ],
+      "path": "chapters/symptom_jock_itch.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Practical and generally safe self-care and treatment guidance (including steroid avoidance and treating coexisting tinea pedis), but 'Related Symptoms' lists diagnoses instead of symptoms, Wood's lamp utility is overstated for dermatophytes, and references are dated."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness/structure: 'How It Develops' is only a single sentence and lacks basic explanation of inflammatory vs mechanical/degenerative joint pain.",
+        "Completeness: omits pediatric causes and red flags (e.g., juvenile idiopathic arthritis, transient synovitis, SCFE/Legg-Calve-Perthes in a limping child) and common systemic causes such as polymyalgia rheumatica or fibromyalgia.",
+        "Readability: unexplained medical terms including 'monoarticular', 'crystal arthropathies', 'hemarthrosis', 'periarticular', 'effusion', 'arthrocentesis', 'DMARDs', and 'uveitis'.",
+        "References: all six references are over a decade old (2005-2015) and omit contemporary rheumatology or osteoarthritis guidelines."
+      ],
+      "path": "chapters/symptom_joint_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong red flags (septic arthritis, prosthetic joints, neurovascular trauma) and thorough NSAID/acetaminophen safety guidance, weakened by a one-sentence pathophysiology section, missing pediatric coverage, unglossed jargon, and dated references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: dense unexplained medical jargon, particularly in 'How It Develops' and 'Causes' ('osteophyte formation', 'capsular fibrosis', 'pannus formation', 'TNF-alpha and IL-6', 'inflammatory exudate', 'synovial fluid viscosity', 'myofascial restriction', 'cheiroarthropathy', 'chondrocalcinosis', 'arthrocentesis', 'erythema').",
+        "Completeness: lacks pediatric considerations (e.g., morning stiffness or limping in juvenile idiopathic arthritis).",
+        "References: multiple citations appear inaccurate or mismatched (e.g., '2023 ACR guideline for the treatment of rheumatoid arthritis'\u2014the ACR RA guideline was published in 2021; Harrison's Chapter 382 and Firestein 12th ed Chapter 4 titles/numbers and Ostor EULAR 2024 citation require verification)."
+      ],
+      "path": "chapters/symptom_joint_stiffness.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically comprehensive with excellent red flags (including giant cell arteritis and cauda equina) and treatment caveats, but overly technical for patients and contains inaccurate/unverified references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Readability: heavy unexplained jargon throughout ('ultrafiltrate of plasma', 'hyaluronic acid and lubricin', 'synovial capillary permeability', 'transudative', 'hemarthrosis', 'bleeding diathesis', 'erythematous, monoarticular', 'synovial hypertrophy', 'chondrocalcinosis', 'synovectomy', 'PVNS').",
+        "Structure: 'Related Symptoms' includes physical examination signs ('Ballottable patella sign or bulge sign') rather than patient-experienced symptoms.",
+        "Completeness: omits pediatric causes of joint swelling (e.g., juvenile idiopathic arthritis, transient synovitis, IgA vasculitis) and immunocompromised/gonococcal risk context.",
+        "References: all six citations are dated (1994-2013) without recent clinical guidelines or reviews."
+      ],
+      "path": "chapters/symptom_joint_swelling.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Sound clinical advice on septic arthritis, prosthetic joints, anticoagulants, and joint aspiration, but hampered by heavy unglossed medical terminology, physical exam signs in Related Symptoms, missing pediatric context, and dated references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Structure: 'Related Symptoms' contains a single bullet listing differential diagnoses ('Hypertrophic scar, dermatofibroma, dermatofibrosarcoma protuberans, scleroderma') instead of related symptoms (itching, pain, tenderness, tightness).",
+        "Completeness: 'How It Develops' is very brief (two sentences), and 'Causes' mixes risk factors and anatomic sites without noting triggers such as folliculitis/pseudofolliculitis barbae or insect bites.",
+        "Readability: unexplained medical terms including 'extracellular matrix deposition', 'Fitzpatrick IV-VI', 'dermatofibroma, dermatofibrosarcoma protuberans, scleroderma', 'pruritus, or paresthesia', 'intralesional', 'atrophy, telangiectasias', 'hypopigmentation', and 'imiquimod'.",
+        "References: references are relatively old (1997-2017) and miss newer scar-management consensus updates."
+      ],
+      "path": "chapters/symptom_keloid.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate clinical guidance (including pregnancy/pediatric cautions for 5-FU and radiation, biopsy avoidance for classic keloids, and darker-skin cryotherapy risk), but Related Symptoms lists differential diagnoses, jargon is unglossed, and references are dated."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness: omits life-threatening and common non-renal mimics of acute flank pain (such as abdominal aortic aneurysm, herpes zoster, or musculoskeletal back strain) and gives limited attention to pediatric presentations.",
+        "Readability: substantial unexplained urological/medical jargon ('costovertebral angle', 'renal capsule', 'ureteral colic', 'renal parenchyma', 'pyelonephritis', 'nephrolithiasis', 'hydronephrosis', 'papillary necrosis', 'perinephric abscess', 'hematuria', 'pyuria', 'dysuria', 'percutaneous nephrolithotomy').",
+        "Structure: 'When to See a Doctor' starts with 'See your doctor if:' before bullets directing emergency care.",
+        "References: citations appear suspect or inaccurate (e.g., Harrison's 21st ed Chapter 330 is not Nephrolithiasis; Sharif et al. JAMA 2023, Scales et al. NEJM 2023, and Turk et al. Eur Urol 2024 volumes/pages appear mismatched and require verification)."
+      ],
+      "path": "chapters/symptom_kidney_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Very good triage and renal colic/pyelonephritis management (including urgent decompression for infected obstruction and fluid/NSAID cautions), but misses key flank-pain mimics like AAA, uses excessive jargon, and has unverified citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness: lacks pediatric and adolescent knee pain causes and red flags (e.g., Osgood-Schlatter disease, osteochondritis dissecans, juvenile idiopathic arthritis, and hip pathology like SCFE presenting as knee pain).",
+        "Readability: includes unexplained clinical exam and anatomic jargon ('patellofemoral pathology', 'popliteal cyst', 'crepitus', 'Lachman, drawer, varus/valgus stress', 'McMurray, Apley', 'Ottawa Knee Rules', 'distal neurovascular status', 'osteomyelitis').",
+        "References: multiple citations appear inaccurate (e.g., Harrison's 21st ed does not have Chapter 383: Knee Pain; AAOS knee OA guideline was 2021 rather than 2023; OARSI guideline cited as McAlindon 2024 and Skou Lancet 2023 volume/pages appear mismatched)."
+      ],
+      "path": "chapters/symptom_knee_pain.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Evidence-based adult knee evaluation and treatment (Ottawa Knee Rules, weight-bearing X-rays, avoiding routine arthroscopy for degenerative tears, DVT/septic arthritis red flags), but omits pediatric causes, leaves exam jargon unexplained, and contains inaccurate citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Completeness: briefly omits prepubertal/pediatric presentations (such as prepubertal lichen sclerosus or labial adhesions).",
+        "Readability: contains unexplained medical terminology ('fissures', 'pallor', 'genitourinary syndrome of menopause', 'lactational hypoestrogenism', 'aromatase inhibitors', 'GnRH agonists', 'bilateral oophorectomy', 'autoimmune oophoritis', 'dermatosis', 'labial fusion', 'dyspareunia', 'speculum', 'vulvar intraepithelial neoplasia', 'squamous cell carcinoma').",
+        "References: citations appear suspect or inaccurate (e.g., 'NAMS' listed as an UpToDate author; Harrison's Chapter 405: Menopause, Edwards JAMA 2024, and Krapf Obstet Gynecol 2023 citations require verification)."
+      ],
+      "path": "chapters/symptom_labia_changes.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Thoughtful, accurate, and nuanced coverage of vulvar atrophy, lichen sclerosus (including malignancy surveillance), biopsy indications, and estrogen/product safety, needing jargon glossing, brief pediatric mention, and citation verification."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness: 'Causes' is thin (four bullets) and lists 'Preterm labor occurs before 37 weeks' rather than triggers/risk factors (e.g., infection, multiple gestation, polyhydramnios, prior preterm birth); hypertensive/preeclampsia emergency symptoms (severe headache, vision changes, right-upper abdominal pain) and placental abruption could also be named explicitly.",
+        "Readability: obstetric terms such as 'effacement', 'effaces', 'dilates', 'presenting fetal part', 'placenta previa', 'tocolytic medications', 'Group B Streptococcus', and 'augmentation' lack plain-language glosses.",
+        "References: all six references focus specifically on preterm labor and five are from 1996-2016, lacking current guidelines on normal/term labor assessment and rupture of membranes."
+      ],
+      "path": "chapters/symptom_labor_signs.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Safe and practical obstetric guidance (including avoiding digital exams with bleeding/suspected ROM, cord prolapse emergency, and abandoning a rigid 5-1-1 rule), weakened by a thin Causes section, unexplained obstetric terms, and preterm-only older references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Completeness: lacks specific crisis-line guidance (e.g., 988 or local crisis services) for suicidal thoughts without immediate danger, and omits age-specific context for adolescents and older adults (e.g., apathy as a feature of late-life depression or early dementia).",
+        "Readability/style: unexplained terms ('avolition', 'anhedonia', 'executive function', 'negative symptoms', 'frontal-subcortical', 'polysomnography', 'vasomotor or genitourinary symptoms') and inconsistent UK spelling ('behaviour', 'sleep apnoea', 'stabilisers', 'minimise') relative to the rest of the book.",
+        "References: citations appear inaccurate or fabricated (e.g., Harrison's 21st ed does not have Chapter 460: Apathy and Avolition; Mulin et al. diagnostic criteria for apathy were published in 2011 rather than Am J Psychiatry 2023; Bortolon et al. 2024 requires verification)."
+      ],
+      "path": "chapters/symptom_lack_of_motivation.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clinically sound psychiatric and medical framing (including suicide/mania red flags, antidepressant mania screening, SSRI emotional blunting, and targeted workup), needing crisis-line details, age-specific context, jargon glosses, and verified references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Structure: the first bullet under 'When to See a Doctor' describes typical viral laryngitis symptoms rather than criteria for seeing a doctor.",
+        "Completeness: fails to explicitly name croup (laryngotracheobronchitis) and acute epiglottitis in 'Causes' despite addressing pediatric airway red flags (barking cough, stridor, drooling) and infant/child safety (no honey under age 1, no aspirin).",
+        "Readability: several terms ('aphonia', 'hemoptysis', 'laryngoscopy', 'laryngeal stroboscopy', 'laryngopharyngeal reflux', 'microlaryngeal surgery') are not briefly glossed for patients.",
+        "References: citations appear inaccurate or mismatched (e.g., Harrison's 21st ed Chapter 42 is not Laryngitis; Reiter 2023 and Koufman 2022 citations require verification)."
+      ],
+      "path": "chapters/symptom_laryngitis.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Strong airway red flags, malignancy screening criteria (>=4 weeks hoarseness), and practical home-care cautions (no whispering, no honey <1 year, no steam burns, no routine antibiotics/PPIs), with a misplaced symptom bullet, missing croup/epiglottitis names, and suspect citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability/style: minor unexplained terms ('idiopathic', 'fasciculations', 'lumbar spinal stenosis'); 'Medical Evaluation' shifts to second-person prose ('Your doctor will ask...', 'They will check...') unlike the rest of the chapter and book.",
+        "Completeness: could briefly mention exertional heat cramps and pregnancy-specific stretching/DVT awareness.",
+        "References: multiple citations appear inaccurate or mismatched (e.g., Allen RE et al. 'Treatment of nocturnal leg cramps' was published in Am Fam Physician 2012, not BMJ 2024; Monderer RS et al. Sleep Med Rev paper was 2010, not 2023; Haldeman JAMA 2023 requires verification)."
+      ],
+      "path": "chapters/symptom_leg_cramps.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clear, patient-friendly, and medically accurate (covers DVT, acute limb ischemia, rhabdomyolysis, quinine toxicity, magnesium limits, and heating-pad burn caution), with minor tone inconsistency and clearly mismatched references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Completeness: omits pediatric and adolescent causes/red flags (such as growing pains, osteomyelitis, SCFE, or nocturnal bone pain) and only mentions pregnancy indirectly under DVT treatment.",
+        "Readability: several technical terms lack plain-language explanations ('nociceptive', 'neuropathic', 'arterial ischemia', 'claudication' / 'neurogenic claudication', 'lumbar radiculopathy', 'duplex ultrasound', 'fasciotomy', 'revascularization', 'chronic limb-threatening ischemia', 'offloading').",
+        "Structure: 'When to See a Doctor' begins with 'See your doctor if:' followed by emergency-care bullets.",
+        "References: citations contain clear errors (e.g., '2016 AHA/ACC guideline on PAD' is cited as Circulation 2022;145(10):e654-e700; 'TASC II update' Norgren et al. is cited as J Vasc Surg 2023; Harrison's Chapter 271 number does not match)."
+      ],
+      "path": "chapters/symptom_leg_pain.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Very solid vascular, neurologic, and musculoskeletal coverage with crucial safety warnings (don't massage suspected DVT, assess arterial flow before compression, foot care in neuropathy/PAD), weakened by unglossed jargon, missing pediatric causes, and inaccurate citations."
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "batch_index": 18,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained patient-facing medical jargon: 'eccrine sweat glands', 'palmoplantar', 'axillae', 'bromhidrosis', 'maceration', 'antipyretics', 'pheochromocytoma', 'starch-iodine test', and 'endoscopic thoracic sympathectomy' would benefit from brief plain-language glosses.",
+        "Special populations: omits pregnancy/breastfeeding considerations for hyperhidrosis treatments (e.g., safety of oral/topical anticholinergics and botulinum toxin, or physiologic sweating in pregnancy) and pediatric treatment cautions (such as heat intolerance risk with anticholinergics in children)."
+      ],
+      "path": "chapters/symptom_hyperhidrosis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate, well-structured chapter covering primary vs. secondary hyperhidrosis, red flags, appropriate testing, and contraindications to anticholinergics, with minor jargon and pregnancy/pediatric treatment gaps."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Very thin chapter (43 lines total) with single-paragraph prose instead of bulleted lists in When to See a Doctor, How It Develops, Treatment Options, and Self-Care and Home Management.",
+        "Weak references: only 2 references are cited, lacking broader guideline or primary review coverage.",
+        "Notable omissions: omits missed dialysis in end-stage kidney disease as a major real-world cause, succinylcholine/massive burns/trauma in Causes, numeric potassium threshold context (recognizing lab variation), and discussion of dietary potassium sources or special populations (elderly, pregnancy).",
+        "Dense unexplained jargon for patients: 'partially depolarizes', 'conduction block', 'ventricular arrhythmia', 'peaked T waves, PR prolongation, QRS widening, or a sine-wave pattern', 'pseudohyperkalemia', 'hemolysis', 'rhabdomyolysis', 'tumor lysis', 'paresthesias', 'calcineurin inhibitors', and 'stabilize the myocardium'."
+      ],
+      "path": "chapters/symptom_hyperkalemia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound core emergency and chronic management concepts, but overly brief (43 lines), sparsely referenced (2 citations), non-uniformly formatted, missing key causes like missed dialysis, and heavy on unexplained pathophysiology/ECG jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained jargon in How It Develops and Causes: 'hemosiderin', 'tyrosinase', 'alpha-MSH', 'melanocytes', 'keratinocytes', 'melanophages', 'lentigines', 'ephelides', 'POEMS syndrome', 'acanthosis nigricans', 'exogenous ochronosis', and 'dermoscopy'.",
+        "Related Symptoms consists of a single one-line bullet listing conditions already covered under Causes, adding little distinct symptom context.",
+        "Minor omission of pediatric/congenital hyperpigmentation contexts (e.g., congenital dermal melanocytosis or neurofibromatosis-associated cafe-au-lait macules)."
+      ],
+      "path": "chapters/symptom_hyperpigmentation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and thorough chapter with strong warnings on melanoma screening, adrenal crisis, pregnancy contraindications (retinoids/hydroquinone), and unregulated bleaching creams; needs minor jargon glossing and cleanup of Related Symptoms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor special-population gaps: omits pediatric/adolescent nuances (e.g., adenotonsillar hypertrophy causing OSA, delayed sleep phase in teens, or atypical presentation of pediatric narcolepsy) and pregnancy/lactation counseling regarding wake-promoting medications and oxybates beyond contraceptive interactions.",
+        "Some unexplained sleep-medicine terms for lay readers: 'hypnagogic/hypnopompic hallucinations', 'orexin-producing neurons', 'polysomnography', 'actigraphy', and 'sleep inertia'."
+      ],
+      "path": "chapters/symptom_hypersomnia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive, accurate, and safety-conscious chapter covering driving precautions, PSG/MSLT preparation, CSF orexin testing, and critical drug interactions (oxybates with CNS depressants, hormonal contraceptive interference, QT/MAOI risks)."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Unexplained clinical jargon for a general audience: 'ataxia', 'obtundation', 'tachypnea', 'anhidrosis', 'rhabdomyolysis', 'disseminated intravascular coagulation (DIC)', 'myoglobinuria', 'liver transaminases', 'dysrhythmias', 'vasopressors', and 'sympathomimetics'.",
+        "Minor omission: does not explicitly mention pediatric hot-car exposure as a preventable high-risk environmental cause in Causes or Self-Care."
+      ],
+      "path": "chapters/symptom_hyperthermia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Excellent, clinically accurate emergency guidance distinguishing hyperthermia from fever, emphasizing CNS dysfunction over rigid temperature cutoffs, warning against antipyretics, and detailing safe cooling targets and toxidromes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained physiological and clinical jargon: 'hypocapnia', 'respiratory alkalosis', 'cerebral vasoconstriction', 'neuronal excitability', 'paresthesias', 'Chvostek and Trousseau signs', 'tetany', 'presyncope', 'thyrotoxicosis', and 'spirometry'.",
+        "Minor omission of pediatric presentations/causes (e.g., DKA, asthma, accidental salicylate ingestion vs. adolescent dysfunctional breathing).",
+        "Minor redundancy between Treatment Options and Self-Care on the paper-bag warning (though clinically reasonable for safety emphasis)."
+      ],
+      "path": "chapters/symptom_hyperventilation.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and well-balanced chapter that cautions against assuming anxiety before ruling out life-threatening cardiopulmonary/metabolic causes and clearly warns against paper-bag rebreathing."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Outdated references: all 5 citations are from 2001 to 2011 (15-25 years old), lacking recent ophthalmology guidelines or up-to-date reviews.",
+        "When to See a Doctor advises seeking immediate care for 'loss of red reflex', which is a clinician exam finding rather than a symptom a patient or caregiver can reliably identify at home.",
+        "Unexplained ophthalmology jargon: 'anterior chamber', 'trabecular meshwork', 'aqueous humor', 'synechiae', 'traumatic iritis', 'tonometry', and 'grade 0 to grade 4' without explaining what the grades represent.",
+        "Treatment/Self-Care advises avoiding aspirin and NSAIDs without noting safe analgesia options (such as acetaminophen, when not contraindicated) for eye pain while awaiting specialist evaluation."
+      ],
+      "path": "chapters/symptom_hyphema.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Core emergency ophthalmology advice is sound (globe-rupture exclusion, rigid shield, sickle cell precautions, child abuse awareness), but references are outdated (2001-2011), a clinician-only sign appears in patient red flags, and jargon/pain-control guidance need work."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Special populations: lacks discussion of pregnancy (tighter glycemic targets and first-trimester hypoglycemia risk in preexisting diabetes) and older adults (higher risk of severe neuroglycopenic/cardiac harm and sulfonylurea-induced prolonged lows).",
+        "Unexplained medical/biochemical jargon: 'neuroglycopenic', 'hypoglycemia-associated autonomic failure (HAAF)', 'gluconeogenesis', 'insulin secretagogues', 'endogenous hyperinsulinism', 'C-peptide, proinsulin, beta-hydroxybutyrate', 'diazoxide, octreotide, everolimus', 'enucleation', and 'diaphoresis'."
+      ],
+      "path": "chapters/symptom_hypoglycemia_symptoms.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Highly accurate chapter covering ADA glycemic thresholds, Whipple's triad, the 15-15 rule, glucagon for severe episodes, infant honey avoidance, and sulfonylurea monitoring, with minor jargon and pregnancy/geriatric gaps."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Very thin chapter (43 lines total) using single-paragraph prose instead of bulleted lists in When to See a Doctor, How It Develops, Treatment Options, and Self-Care and Home Management.",
+        "Weak references: only 2 references are cited (from 2016 and 2022).",
+        "Notable omissions: omits classic patient-relevant causes such as black licorice (glycyrrhizin), eating disorders/purging, and hyperemesis gravidarum in pregnancy; lacks numeric potassium context and practical guidance on dietary potassium sources when mild/preventive.",
+        "Dense unexplained jargon: 'hyperpolarizes cell membranes', 'mineralocorticoid excess', 'renal tubular disorders', 'transcellular shifts', 'ileus', 'polyuria', 'rhabdomyolysis', and 'flattened T waves, ST depression, prominent U waves, apparent QT/QU prolongation'."
+      ],
+      "path": "chapters/symptom_hypokalemia.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate key warnings (digoxin toxicity, magnesium co-correction, avoiding rapid IV potassium bolus), but the chapter is too thin (43 lines), under-referenced (2 citations), misses common causes like black licorice and pregnancy hyperemesis, and contains dense unexplained jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Pediatric gap: omits that blood pressure norms vary by age in children and that hypotension is a late, ominous sign of decompensated shock in pediatric patients.",
+        "Pregnancy and self-care omissions: mentions pregnancy-related IVC compression in Causes, but omits practical left-lateral positioning advice in late pregnancy and omits ectopic pregnancy in acute hemorrhagic hypotension; also omits physical counterpressure maneuvers (e.g., leg crossing, muscle tensing) for vasovagal/orthostatic presyncope.",
+        "Weak/dated reference mix: 5 of the 6 references are 2006-2015 articles focused solely on orthostatic hypotension, lacking modern acute shock or syncope guidelines.",
+        "Unexplained hemodynamic and critical-care jargon: 'mean arterial pressure', 'baroreceptor reflex', 'systemic vascular resistance', 'cardiac tamponade', 'oliguria', 'supine', 'presyncope', 'postprandial', 'vasopressors', 'inotropic', and 'pericardiocentesis'."
+      ],
+      "path": "chapters/symptom_hypotension.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate overview of shock categories, orthostatic criteria, and emergency interventions, but weakened by outdated orthostatic-heavy citations (2006-2015), missing pediatric shock and late-pregnancy positioning guidance, and unexplained hemodynamic jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained jargon for lay readers: 'Osborn waves', 'afterdrop', 'invasive cavity lavage', 'extracorporeal life support / ECMO', 'vasodilation', and 'coagulation profile'."
+      ],
+      "path": "chapters/symptom_hypothermia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very strong, detailed, and safe emergency chapter covering gentle handling, horizontal positioning, avoiding extremity-only rewarming or hot water on numb skin, arrest pulse-check duration, and recent citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Special populations: omits pediatric red flags of respiratory distress (grunting, nasal flaring, chest retractions, poor feeding) and pregnancy oxygenation considerations (higher maternal SpO2 target needs and pregnancy-specific pulmonary risks).",
+        "Minor unexplained terms: 'hypercapnic respiratory failure', 'co-oximetry', 'methemoglobinemia', 'carboxyhemoglobinemia', 'atelectasis', and 'thoracentesis'.",
+        "Journal/textbook references (refs 1-4) are from 2015-2017; updating to newer oxygen/pulse-oximetry guidelines would strengthen currency."
+      ],
+      "path": "chapters/symptom_hypoxemia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Patient-friendly and accurate chapter with clear physiologic explanations, pulse-oximetry limitation caveats, individualized oxygen targets, and home oxygen fire-safety guidance; minor pediatric/pregnancy and citation-currency gaps."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained microbiology/dermatology jargon in How It Develops and Related Symptoms: 'exfoliative toxins A and B', 'desmoglein-1 in the granular layer', 'intraepidermal cleavage', 'bullae', 'fomites', 'autoinoculation', 'nephritogenic M types 49 and 55', 'ecthyma', 'lymphangitis', 'purpuric', and 'neutrophils'.",
+        "Minor omissions: does not mention nasal S. aureus colonization/decolonization in recurrent disease or higher complication risk in immunocompromised patients."
+      ],
+      "path": "chapters/symptom_impetigo.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate and up-to-date chapter covering bullous vs. non-bullous disease, SSSS and post-streptococcal glomerulonephritis warnings, antibiotic stewardship, and school exclusion guidance, needing plain-language glosses for pathology terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor unexplained clinical terms: 'orbitofrontal injury', 'fronto-striatal brain networks', 'trichotillomania', 'excoriation', 'delirium or encephalopathy', 'dopamine partial agonists', 'dopamine agonist withdrawal syndrome', 'precipitated withdrawal', and 'habit-reversal training'.",
+        "Minor special-population gap: limited coverage of pediatric/adolescent behavioral and family/school-based approaches and caregiver safety strategies in elderly patients with neurodegenerative causes."
+      ],
+      "path": "chapters/symptom_impulse_control.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Nuanced, accurate, and comprehensive chapter with crucial safety guidance on dopamine agonist withdrawal syndrome, naltrexone contraindications, bipolar screening before SSRIs, and valproate reproductive risks."
+    }
+  ]
+}

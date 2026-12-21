@@ -1,0 +1,198 @@
+{
+  "batch_index": 23,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Treatment Options uses 'rhabdomyolysis', 'giant cell arteritis', and 'compartment syndrome' without plain-language glosses linking them to the earlier symptom descriptions.",
+        "Deep vein thrombosis (DVT) is implied by unilateral limb swelling/redness and 'blood vessel' source, but not named explicitly in Causes.",
+        "Minimal mention of pediatric or older-adult-specific considerations beyond polymyalgia rheumatica."
+      ],
+      "path": "chapters/symptom_muscle_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically sound, well-structured chapter with strong red flags, appropriate medication and NSAID/acetaminophen cautions, and up-to-date references; only minor jargon glossing and differential additions needed."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits major non-parkinsonian causes of rigidity such as serotonin syndrome, catatonia, tetanus, malignant hyperthermia, and stiff-person syndrome (only neuroleptic malignant syndrome is named).",
+        "Self-Care and Home Management and References focus almost exclusively on Parkinson disease, neglecting non-parkinsonian causes.",
+        "Dense unexplained medical jargon for patients, including lead-pipe, cogwheel, velocity-dependent, festinating gait, hypomimia, micrographia, hypophonia, hyperthermia, UPDRS, dopamine-transporter imaging, and ceruloplasmin.",
+        "Broken grammar in When to See a Doctor: 'See your doctor if:' is followed by imperative sentences ('Seek emergency care...', 'Arrange prompt assessment...') mixed with sentence fragments ('Rapid progression...', 'Onset after...').",
+        "References are somewhat dated (2004--2017) and limited to Parkinson disease."
+      ],
+      "path": "chapters/symptom_muscle_rigidity.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurately distinguishes rigidity from spasticity and flags neuroleptic malignant syndrome, but suffers from Parkinson disease tunnel vision, omits key causes like serotonin syndrome and catatonia, uses heavy unexplained jargon, and has broken list grammar."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Broken grammar in When to See a Doctor: 'See your doctor if:' precedes a mix of full imperative bullets and noun-phrase fragments.",
+        "Unexplained medical jargon including dystonia, myoclonus, spasticity, tetany, hyponatremia/hypokalemia/hypocalcemia/hypomagnesemia, radiculopathy, fasciculations, claudication, ankle-brachial index, iatrogenic, and thrombocytopenia.",
+        "Listing deep vein thrombosis under Causes of muscle spasm could be clarified as a pain/tightness mimic rather than a true muscular spasm."
+      ],
+      "path": "chapters/symptom_muscle_spasm.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Solid, safe guidance with clear emergency red flags and appropriate warnings against quinine and routine magnesium/tonic water; needs plain-language glosses for technical terms and a grammar fix in When to See a Doctor."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained jargon for a patient audience, including myokymia, myoclonus, denervation, atrophy, myalgia, spasticity, paresthesias, motor unit, uremia, neuroborreliosis, and motor neuronopathy.",
+        "Omits localized facial twitching mimics such as hemifacial spasm or blepharospasm beyond eyelid myokymia.",
+        "Includes a 1997 reference alongside more recent sources."
+      ],
+      "path": "chapters/symptom_muscle_twitching.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Reassuring and clinically accurate overview of benign vs. neurogenic twitching with clean structure and good emergency flags; mainly needs simpler patient language for neurological terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Only 4 references are provided, two of which are from 2005 and 2009, with no dedicated guidelines on myasthenia gravis, Guillain-Barre syndrome, or general weakness evaluation.",
+        "Limited coverage of pediatric causes (e.g., infant botulism, congenital myopathies) and older-adult mimics such as polymyalgia rheumatica (pain-limited pseudo-weakness).",
+        "Minor unexplained terms such as 'reperfusion treatment' and 'noninvasive or mechanical ventilation'."
+      ],
+      "path": "chapters/symptom_muscle_weakness.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Well-written, patient-friendly, and medically accurate chapter that clearly explains localization and correctly notes steroids are ineffective for Guillain-Barre syndrome; weakened mainly by a thin, partially dated reference list."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits common and clinically important causes of drug-induced/hospital myoclonus, notably serotonin syndrome and antibiotic neurotoxicity (e.g., cefepime in renal impairment).",
+        "Disproportionately emphasizes rare neurodegenerative and storage disorders while omitting common benign pediatric entities (e.g., benign neonatal sleep myoclonus).",
+        "Heavy, overly academic jargon throughout without patient-friendly explanations (e.g., asterixis, ataxia, chorea, dystonia, dysarthria, hyperosmolar state, back-averaging, evoked potentials, uremia, lactulose, prion biomarkers).",
+        "Awkward phrasing ('clinician-guidedly') in Treatment Options and broken 'See your doctor if:' list mixing imperatives and fragments.",
+        "References are all from 1985--2016 and reflect an academic rather than current practice focus."
+      ],
+      "path": "chapters/symptom_myoclonus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Covers neuroanatomic classification and includes a useful valproate pregnancy warning, but misses serotonin syndrome and antibiotic neurotoxicity, overweights rare syndromes, uses dense academic jargon, and has dated references."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Treatment Options lists methotrexate and mycophenolate mofetil without noting their major teratogenicity/pregnancy risks, an important gap for patients of childbearing potential.",
+        "Omits juvenile dermatomyositis (which differs in calcinosis risk and lack of malignancy association) and does not explicitly name antisynthetase syndrome in Causes.",
+        "Dense unexplained medical jargon including heliotrope rash, Gottron papules, periorbital edema, metacarpophalangeal/interphalangeal joints, myoglobinuria, dysphagia, dysphonia, hyperkeratotic, and steroid-sparing immunosuppressants.",
+        "Broken 'See your doctor if:' list mixing full imperative bullets with sentence fragments.",
+        "References span 1991--2017 and miss recent inflammatory myopathy management guidelines."
+      ],
+      "path": "chapters/symptom_myositis.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically nuanced on subtypes, cancer screening risk stratification, and dysphagia care, but omits pregnancy/teratogenicity warnings for key immunosuppressants and pediatric differences, relies on unexplained jargon, and has dated citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Broken 'See your doctor if:' lead-in precedes full imperative sentences in When to See a Doctor.",
+        "Related Symptoms consists of a single bullet listing five unexplained technical terms (hypertrophic pulmonary osteoarthropathy, cyanosis, arthralgia, digital edema, periostitis).",
+        "Other unexplained terms include empyema, biliary atresia, thyroid acropachy, Pancoast tumor, and Schamroth sign (without explaining how the bedside test works)."
+      ],
+      "path": "chapters/symptom_nail_clubbing.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Accurate differential and diagnostic framing that appropriately contextualizes cancer risk; needs plain-English explanations for technical signs and a fix to the broken list lead-in."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Omits blue/purple nail discoloration (cyanosis from hypoxia, poor circulation, or methemoglobinemia), an important urgent/emergency finding.",
+        "Related Symptoms is a single bullet mixing diagnoses and unexplained eponymous signs (onychomycosis, melanonychia striata, Muehrcke lines, Terry nails, Lindsay nails) without naming their systemic causes (liver, kidney, hypoalbuminemia) in Causes.",
+        "Heavy unexplained dermatologic jargon including chromonychia, leukonychia, melanonychia, erythronychia, chloronychia, xanthonychia, onycholysis, paronychia, glomus tumor, dermoscopy, and nail dystrophy.",
+        "Broken 'See your doctor if:' lead-in before imperative bullets in When to See a Doctor."
+      ],
+      "path": "chapters/symptom_nail_discoloration.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Strong coverage of subungual melanoma warning signs and antifungal/biopsy cautions, but misses blue/cyanotic nails, leaves eponymous signs and color terminology unexplained, and has structural issues in Related Symptoms and When to See a Doctor."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Self-Care omits two practical emergency first-aid points: removing rings promptly before finger swelling develops, and how to preserve an amputated fingertip while seeking urgent care.",
+        "Does not mention pediatric fingertip crush risk (Seymour/growth-plate fractures presenting like simple nail injuries that carry high infection risk if missed).",
+        "Uses 'trephination' and 'debridement' in Treatment Options without plain-language explanation.",
+        "References are relatively old (1984--2014)."
+      ],
+      "path": "chapters/symptom_nail_injuries.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Practical, safe advice (appropriately warning against home hematoma drainage and routine antibiotics); could be strengthened with ring-removal/amputation first-aid tips, pediatric physeal-injury awareness, and newer references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Some unexplained terms for patients, including oil-drop discoloration (not visually described), subungual hyperkeratosis, leukonychia, cutaneous psoriasis, and intralesional.",
+        "Related Symptoms lists differential/coexisting diagnoses ('Fungal nail infection', 'Eczema of the hands') rather than patient symptoms.",
+        "Treatment Options mentions methotrexate without noting pregnancy/teratogenicity precautions, and omits pediatric considerations."
+      ],
+      "path": "chapters/symptom_nail_psoriasis.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Well-referenced and clinically sound chapter emphasizing psoriatic arthritis screening, fungal testing before therapy, and gentle nail care; only minor jargon glossing and medication-safety/structure polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Acronym 'MSLT' is used without expansion, and terms such as hypocretin, REM sleep, actigraphy, polysomnography, sleep latency, and hypnagogic lack brief plain-English definitions.",
+        "Related Symptoms omits hallmark symptoms (cataplexy, sleep paralysis) while listing comorbidities (sleep apnea, depression, obesity).",
+        "Could briefly note pediatric/adolescent presentation and explicitly highlight reduced hormonal contraception effectiveness with modafinil/pitolisant.",
+        "References end in 2020 and miss the 2021 AASM hypersomnolence clinical practice guideline."
+      ],
+      "path": "chapters/symptom_narcolepsy.tex",
+      "readability_score": 3,
+      "severity": "low",
+      "summary": "Accurate, balanced coverage of type 1/type 2 narcolepsy, diagnostic prerequisites, oxybate/medication safety, and driving precautions; needs minor jargon/acronym expansion, pediatric and contraception details, and updated guidelines."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Broken 'See your doctor if:' lead-in before imperative bullets in When to See a Doctor.",
+        "Omits two important pediatric red flags: unilateral foul/purulent discharge indicating a nasal foreign body, and respiratory distress in newborns (obligate nasal breathers).",
+        "Minor unexplained jargon in How It Develops and Evaluation ('engorgement of venous sinusoids', 'turbinates', 'autonomic dysregulation', 'mucosal edema', 'anterior rhinoscopy')."
+      ],
+      "path": "chapters/symptom_nasal_congestion.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, practical chapter with strong orbital/intracranial red flags, scald-safe steam advice, and oxymetazoline rebound warnings; needs a list-grammar fix and pediatric foreign-body/newborn flags."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Self-Care recommends Neti pot/squeeze-bottle nasal irrigation without specifying distilled, sterile, or previously boiled and cooled water to prevent rare fatal tap-water amebic infection.",
+        "When to See a Doctor omits orbital and intracranial red flags (periorbital swelling, vision changes, severe headache, stiff neck).",
+        "Dense unexplained ENT jargon (turbinate hypertrophy, nasal valve collapse, vasomotor rhinitis, vestibulitis, inverted papilloma, synechiae, hyponasal speech, rhinorrhea, anterior rhinoscopy, rhinomanometry, spreader grafts, coblation).",
+        "Broken 'See your doctor if:' lead-in before imperative bullets, minor LaTeX typo ('allergic\\\\/inflammatory'), and substantial content overlap with the Nasal Congestion chapter.",
+        "Includes an older 1989 reference."
+      ],
+      "path": "chapters/symptom_nasal_obstruction.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Good structural vs. inflammatory framing and pediatric foreign-body/infant warnings, but omits the critical sterile-water safety instruction for nasal irrigation and orbital/intracranial red flags, uses heavy ENT jargon, and overlaps closely with Nasal Congestion."
+    }
+  ]
+}

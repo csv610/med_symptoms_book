@@ -1,0 +1,183 @@
+{
+  "batch_index": 17,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Related Symptoms lists unexplained medical terms (e.g., \"Epigastric tenderness\", \"Syncope or presyncope\", \"Pallor\", \"Tachycardia\", \"Hypotension\", \"Dyspnea\") and \"hemoptysis\" in Causes without plain-language glosses.",
+        "Readability: Treatment terms such as \"embolization\" and \"prothrombin complex concentrate\" are not explained in patient-friendly language.",
+        "Completeness: Primarily adult-focused; lacks brief mention of pediatric causes (e.g., swallowed maternal blood in newborns, caustic/foreign-body injury) or pregnancy-specific upper GI bleeding context (e.g., severe hyperemesis-associated Mallory-Weiss tear)."
+      ],
+      "path": "chapters/symptom_hematemesis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate, well-structured chapter with strong emergency guidance, appropriate endoscopic/pharmacologic management, and solid self-care warnings. Main weaknesses are unglossed medical jargon in Related Symptoms/Treatment and minimal pediatric/pregnancy context."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "References: Ref 4 (Powers et al., 2019) is an acute ischemic stroke guideline\u2014off-topic for hematoma\u2014and the remaining citations are dated (2005\u20132019).",
+        "Structure/Accuracy: Related Symptoms lists hematoma subtypes and complications (\"Subdural hematoma\", \"Epidural hematoma\", \"Subungual hematoma\", \"Retroperitoneal hematoma\", \"Hypovolemic shock\") rather than actual symptoms patients experience (pain, swelling, firmness, tenderness, skin discoloration, focal neurological deficits).",
+        "Completeness: Omits important special-population considerations, including minor head trauma causing delayed subdural hematoma in older adults, non-accidental trauma in children with unexplained/patterned hematomas, and obstetric/postpartum hematomas (e.g., vulvar/vaginal or rectus sheath).",
+        "Readability & Formatting: Unexplained jargon (\"ecchymosis\", \"hypovolemia\", \"trephination\", \"fasciotomy\", \"mass effect\"; \"subungual\" is used in When to See a Doctor before being glossed); missing blank line before \\section*{Self-Care and Home Management}."
+      ],
+      "path": "chapters/symptom_hematoma.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Clinically sound red flags (compartment syndrome, intracranial signs, anticoagulation) and safe home-care advice, but weakened by an off-topic ischemic stroke reference, Related Symptoms listing diagnoses instead of symptoms, missing elderly/pediatric/obstetric context, and unexplained jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Multiple unexplained technical terms in Causes, How It Develops, and Evaluation (\"calculi\", \"glomerular basement membrane\", \"podocyte injury\", \"dysmorphic RBCs\", \"eumorphic RBCs\", \"urothelial carcinoma\", \"renal papillary necrosis\", \"hemorrhagic cystitis\", \"pyuria\", \"ESWL\", \"5-alpha reductase inhibitors\").",
+        "Completeness: Adult-oriented; could briefly note pediatric causes (e.g., post-streptococcal glomerulonephritis, IgA vasculitis, hypercalciuria, Wilms tumor) and pregnancy-specific considerations (physiologic hydronephrosis/stones, avoiding radiation-based CT urography)."
+      ],
+      "path": "chapters/symptom_hematuria.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, thorough, and well-structured chapter covering dipstick false positives, glomerular vs. nonglomerular bleeding, malignancy red flags, and appropriate imaging/cystoscopy indications. Main improvements needed are plain-language glosses for nephrologic/urologic jargon and brief pediatric/pregnancy notes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Unexplained anatomical and procedural terms for lay readers (\"dentate line\", \"Valsalva\", \"insensate\", \"somatically innervated\", \"anorectal varices\", \"sclerotherapy\", \"infrared coagulation\", \"stapled hemorrhoidopexy\").",
+        "Completeness: Causes and Related Symptoms could more explicitly list key anorectal differentials (anal fissure, perianal abscess/fistula, rectal prolapse, colorectal neoplasia), though fissures, abscesses, and rectal masses are mentioned in Evaluation."
+      ],
+      "path": "chapters/symptom_hemorrhoids.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, concise, and practical chapter with appropriate cautions against assuming all rectal bleeding is hemorrhoidal, clear differentiation of internal vs. external hemorrhoids and portal varices, and sound evidence-based self-care. Minor jargon glossing would improve patient readability."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Heavy unexplained medical jargon throughout (\"hepatocellular hypertrophy or hyperplasia\", \"cholestasis\", \"asterixis\", \"rigors\", \"spider angiomas\", \"palmar erythema\", \"echotexture\", \"transient elastography\", \"fulminant\", \"locoregional\", \"BCLC staging\"), giving an overly academic tone for patients.",
+        "Completeness: Omits pediatric context (a palpable liver edge 1\u20132 cm below the costal margin can be normal in infants/young children, and biliary atresia or metabolic/storage diseases are key pediatric causes) and pregnancy-related liver emergencies (acute fatty liver of pregnancy, HELLP syndrome/subcapsular hematoma)."
+      ],
+      "path": "chapters/symptom_hepatomegaly.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and comprehensive adult hepatology review (including MASLD terminology, acetaminophen dosing limits, NSAID avoidance in cirrhosis, and statin safety), but too jargon-heavy for lay readers and missing pediatric and pregnancy-specific considerations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: A few neuroanatomical and adverse-effect terms lack plain-language glosses (\"glottic closure\"/\"glottis\", \"afferent\"/\"efferent fibers\", \"medulla and reticular formation\", \"uremia\", \"subphrenic abscess\", \"extrapyramidal symptoms\", \"QT prolongation\").",
+        "Completeness: Briefly noting benign infant hiccups and palliative/oncology-related hiccups would add useful context across populations."
+      ],
+      "path": "chapters/symptom_hiccups.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-written, and safety-conscious chapter that covers acute vs. persistent/intractable workup, key medication contraindications, and explicit warnings against dangerous home remedies (paper-bag breathing, carotid/eye pressure). Minor jargon glossing is all that is needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Phrasing: The Definition begins mid-sentence (\"Discomfort is localized to the hip joint...\") without stating the subject (\"Hip pain is...\").",
+        "Readability: Some unexplained medical jargon (\"intra-articular\", \"periarticular\", \"avascular necrosis\", \"femoroacetabular impingement\", \"osteitis pubis\", \"radiculopathy\", \"MR arthrography\").",
+        "Completeness: Should cross-reference the dedicated \"Hip Pain in Children\" chapter and briefly note pregnancy-related hip/pelvic pain (e.g., symphysis pubis dysfunction, transient osteoporosis of pregnancy)."
+      ],
+      "path": "chapters/symptom_hip_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Solid, accurate chapter covering anatomical localization, red flags (fracture, septic arthritis, malignancy), judicious imaging/injection guidance, and practical self-care. Needs minor Definition phrasing fix, jargon glosses, and a cross-reference to pediatric hip pain plus pregnancy context."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Completeness & Depth: Very thin chapter (43 lines) that lacks age-stratified guidance (e.g., developmental dysplasia of the hip in infants/toddlers, transient synovitis vs. Perthes in younger children, SCFE in adolescents) and omits key differentials such as toddler's fracture, osteoid osteoma, leukemia/malignancy, and non-accidental trauma.",
+        "Completeness: Cites the Kocher (1999) septic arthritis vs. transient synovitis algorithm in References without explaining the key clinical predictors (fever, inability to bear weight, elevated inflammatory markers/WBC) in Medical Evaluation.",
+        "Readability & Consistency: Core pediatric diagnoses (\"transient synovitis\", \"Perthes disease\", \"slipped capital femoral epiphysis\", \"juvenile idiopathic arthritis\", \"effusion\") are not explained in simple parent-friendly language; uses \"paracetamol\" instead of \"acetaminophen\" used elsewhere in the book.",
+        "Structure & References: \"When to See a Doctor\", \"Treatment Options\", and \"Self-Care and Home Management\" are dense single paragraphs rather than bulleted lists; only 3 references (1999, 2015, and an NHS webpage), weaker and older than other chapters."
+      ],
+      "path": "chapters/symptom_hip_pain_in_children.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Captures critical emergencies (septic arthritis, SCFE non-weight-bearing, avoiding aspirin due to Reye syndrome), but is overly superficial compared with the rest of the book, lacks age-stratified differentials and parent-friendly explanations, breaks bulleted structure, and relies on 3 dated/thin references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Several unexplained medical terms for patients (\"pilosebaceous unit\", \"anagen\", \"clitoromegaly\", \"galactorrhea\", \"oligomenorrhea or amenorrhea\", \"acanthosis nigricans\", \"androgenetic alopecia\", \"ovarian hyperthecosis\", \"follicular phase\").",
+        "Completeness: Could briefly note adolescent diagnostic nuances (distinguishing premature adrenarche or physiologic post-menarcheal irregularity/multifollicular ovaries from adult PCOS criteria)."
+      ],
+      "path": "chapters/symptom_hirsutism.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, nuanced, and up-to-date chapter properly distinguishing hirsutism from hypertrichosis, highlighting virilization red flags, explaining the 6-month hair-cycle lag, and detailing teratogenic precautions for anti-androgens. Main issue is unglossed endocrine/dermatologic jargon."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structure/Accuracy: Related Symptoms lists comorbid atopic conditions (\"Allergic rhinitis\", \"Asthma\", \"Atopic dermatitis\", \"Contact dermatitis\") rather than actual symptoms (e.g., itching, burning/stinging, facial/lip/eyelid swelling, flushing, wheezing, abdominal cramping).",
+        "Completeness: Could note pregnancy/lactation considerations for antihistamine choice, clarify emergency HAE-targeted therapies (e.g., C1-inhibitor concentrate or bradykinin pathway antagonists), and mention repeat epinephrine/positioning during anaphylaxis.",
+        "Readability: Minor unexplained jargon (\"mast cell degranulation\", \"wheals\", \"subcutaneous and submucosal\", \"bradykinin\", \"complement testing\").",
+        "References: Citations span 2002\u20132018 and omit the 2022 international urticaria guideline update."
+      ],
+      "path": "chapters/symptom_hives_and_angioedema.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, safety-focused chapter that clearly separates histamine-mediated from bradykinin-mediated angioedema (ACE inhibitors, HAE) and gives sound antihistamine/epinephrine advice. Needs Related Symptoms updated to list symptoms rather than comorbidities, newer guidelines, and minor jargon/completeness polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness: Slightly thin (61 lines); omits notable systemic, neuromuscular, acute, and pediatric causes such as hypothyroidism, acute vocal-fold hemorrhage, spasmodic dysphonia, myasthenia gravis, autoimmune/granulomatous laryngeal disease, and pediatric croup or recurrent respiratory papillomatosis.",
+        "Completeness: Medical Evaluation does not explicitly mention neck palpation (for thyroid/lymph nodes/masses) or cranial nerve examination.",
+        "Readability: Minor unexplained terms (\"phonotrauma\", \"laryngoscopy\", \"videostroboscopy\", \"laryngeal carcinoma\")."
+      ],
+      "path": "chapters/symptom_hoarseness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, patient-friendly, and guideline-concordant chapter (4-week laryngoscopy threshold, avoidance of empiric antibiotics/steroids/antireflux therapy without indication, and airway red flags). Slightly brief on systemic, neuromuscular, and pediatric differentials and physical exam details."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Consistency & Readability: Uses British spelling (\"gynaecologist\", \"galactorrhoea\", \"behavioural\", \"tumours\") inconsistently with the US subtitle (\"Hot Flashes\") and other chapters; minor unexplained jargon (\"thermoneutral zone\", \"vasomotor\", \"orchidectomy\", \"5-HIAA\", \"metanephrines\", \"anticholinergic\").",
+        "Completeness: Could briefly note postpartum vasomotor flushes and hot flushes related to changes or interruptions in gender-affirming hormone therapy."
+      ],
+      "path": "chapters/symptom_hot_flushes.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very strong, up-to-date chapter covering clinical menopause diagnosis (>=45 years), MHT contraindications, nonhormonal therapies including fezolinetant (with liver monitoring/CYP1A2 cautions) and CYP2D6 SSRI-tamoxifen interactions, and herbal/bioidentical warnings. Needs minor spelling consistency and jargon glossing."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: A few psychiatric/medical terms could use plain-language glosses (\"hypomania\", \"pressured speech\", \"delirium\", \"neuropsychological testing\"; \"akathisia\" is only partly glossed).",
+        "Completeness: Could briefly mention iron deficiency/restless legs syndrome and pediatric lead exposure as reversible contributors to motor restlessness/hyperactivity.",
+        "References: Includes an older 2007 AACAP practice parameter alongside 2015\u20132024 references."
+      ],
+      "path": "chapters/symptom_hyperactivity.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Balanced, non-judgmental, and clinically accurate chapter distinguishing symptom from diagnosis, covering psychiatric, sleep (pediatric OSA), endocrine, and medication-induced (akathisia) causes, preschool behavioral first-line care, and stimulant safety monitoring. Minor jargon and completeness polish only."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Readability: Several audiology and neuro-otology terms are not explained in simple language (\"stapedius muscle\", \"superior semicircular canal dehiscence\", \"perilymph fistula\", \"third-window effect\", \"central sensitization\", \"tympanometry\", \"otoacoustic emissions\").",
+        "Completeness: Causes could explicitly mention vestibular schwannoma (implied in MRI evaluation), temporomandibular joint disorders, Lyme-associated facial palsy, medication/withdrawal effects (e.g., benzodiazepine withdrawal), and pediatric causes (e.g., Williams syndrome, middle-ear effusion)."
+      ],
+      "path": "chapters/symptom_hyperacusis.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, thoughtful chapter distinguishing hyperacusis from phonophobia/misophonia, warning against loud-sound testing in severe sensitivity and continuous earplug overuse in quiet environments, and outlining appropriate red flags. Main improvements are plain-language explanations of inner-ear terms and a few added differentials."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "batch_index": 19,
+  "reviews": [
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Special populations: omits acute urinary retention from a retroverted gravid uterus in early-to-mid pregnancy and pediatric causes (e.g., severe constipation, phimosis/balanoposthitis, posterior urethral valves, hematocolpos).",
+        "Patient language: substantial unglossed urological jargon including detrusor, afferent nerve signals, overflow incontinence, phimosis, paraphimosis, hydronephrosis, post-obstructive diuresis, TURP, urethrotomy, neuromodulation, uroflowmetry, cystoscopy, urodynamic studies, and rigors.",
+        "Structure: 'How It Develops' contains telegraphic sentence fragments ('Bladder outlet obstruction: ...'); 'Related Symptoms' lists diagnoses (BPH, overactive bladder, UTI) rather than symptoms.",
+        "References: several citations are outdated (2003, 2008, 2011 AUA guideline, 2013 EAU guideline)."
+      ],
+      "path": "chapters/symptom_inability_to_urinate.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically sound emergency red flags (including cauda equina syndrome) and safe catheterization/home-care warnings, but needs plain-language glosses, pregnancy/pediatric coverage, prose cleanup, and updated guideline citations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Special populations: omits pregnancy-related dyspepsia/reflux (and pregnancy medication cautions such as avoiding bismuth subsalicylate or NSAIDs), immunocompromised opportunistic infections, and family history of upper GI malignancy as an evaluation factor.",
+        "Patient language: minor unglossed jargon (visceral hypersensitivity, gastric accommodation, biliary colic, gastroparesis, cardiac ischemia, ambulatory pH monitoring, alginates, prokinetic) and 'H. pylori eradication therapy' is not briefly explained as multi-drug antibiotic plus acid-suppression treatment.",
+        "Structure: 'Related Symptoms' lists 'Heartburn (GERD)' (GERD is a diagnosis)."
+      ],
+      "path": "chapters/symptom_indigestion.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-structured chapter with strong cardiac-mimic red flags and H. pylori testing/PPI-washout guidance; needs minor pregnancy/risk-factor additions and brief jargon explanations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: overly academic/specialist tone with heavy unglossed jargon throughout, especially 'Related Symptoms' (oligomenorrhea, amenorrhea, dysmenorrhea, dyspareunia, hirsutism, galactorrhea, ejaculatory dysfunction) and 'Medical Evaluation'/'Treatment Options' (cryptorchidism, oligozoospermia, azoospermia, hysterosalpingography, saline infusion sonohysterography, TESA/TESE/MESA, vasovasostomy/vasoepididymostomy, hypogonadism, teratogenicity, autologous gametes).",
+        "Structure: 'Causes' lumps female and male-factor causes into one dense block instead of distinct bullets; the 'Important:' note on parallel partner evaluation and ovarian-reserve testing sits awkwardly under 'Related Symptoms' rather than 'Medical Evaluation'.",
+        "Completeness: could explicitly note that same-sex couples and single parents seeking donor gametes do not wait for 12 months of intercourse before evaluation."
+      ],
+      "path": "chapters/symptom_infertility.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically thorough and accurate (including age thresholds, letrozole for PCOS, avoiding exogenous testosterone, and OHSS/ectopic warnings), but hampered by dense specialist jargon and minor structural crowding."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: several unexplained dermatologic terms (transfollicular/extrafollicular penetration, post-inflammatory hyperpigmentation, papules, pustules, keloid/hypertrophic scarring, dermoscopy, keratolytic, tinea barbae, hidradenitis suppurativa).",
+        "Structure: 'Related Symptoms' lists diagnoses (folliculitis, acne vulgaris, pseudofolliculitis) rather than patient-experienced symptoms.",
+        "Completeness: could note higher secondary-infection risk in diabetes or immunosuppression and mention infectious mimics (e.g., herpes, molluscum) when lesions occur in the pubic/groin area."
+      ],
+      "path": "chapters/symptom_ingrown_hair.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, practical, and culturally attentive (pregnancy retinoid caution, steroid caution, laser wavelength safety for darker skin tones); minor jargon glossing and symptom-list cleanup needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Brevity & structure: minor repetition in 'Self-Care and Home Management' (advising against cutting/digging under the nail edge in bullet 2 and repeating 'Do NOT cut the nail at the corner or dig into the nail fold' in bullet 5).",
+        "Patient language: unglossed terms including lateral nail fold, granulation tissue, edema, paronychia, osteomyelitis, subungual hematoma, purulence, erythema, pedal pulses, partial nail avulsion, digital nerve block, matrixectomy, phenol, and skin maceration.",
+        "Structure: 'Related Symptoms' lists diagnoses/complications (paronychia, cellulitis, osteomyelitis, fungal nail infection, subungual hematoma) rather than symptoms.",
+        "Completeness: omits pediatric/infantile ingrown toenails and medication-induced periungual granulation/paronychia (e.g., EGFR inhibitors, oral retinoids)."
+      ],
+      "path": "chapters/symptom_ingrown_toenails.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically solid with clear high-risk foot warnings for diabetes, PAD, and neuropathy and accurate procedural guidance; needs minor deduplication, plain-language glossing, and symptom-list revision."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness: omits eligibility for single-dose doxycycline post-exposure prophylaxis after high-risk blacklegged tick bites, omits bite/tick prevention measures (e.g., DEET/picaridin, permethrin-treated clothing, tick checks) in 'Self-Care and Home Management', does not note that many suspected spider bites are actually bacterial skin infections (such as MRSA), and lacks explicit pediatric/pregnancy cautions for OTC topicals/analgesics.",
+        "Patient language: minor unglossed terms (Hymenoptera, systemic envenomation, venom immunotherapy).",
+        "Structure: 'Related Symptoms' lists diseases/conditions (anaphylaxis, cellulitis, Lyme disease, West Nile virus, scabies) instead of symptoms."
+      ],
+      "path": "chapters/symptom_insect_bites.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong emergency anaphylaxis/epinephrine advice and accurate tick-removal and erythema migrans guidance, with modest omissions around tick-bite prophylaxis, bite prevention, and spider-bite mimics."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Completeness: omits pregnancy-related insomnia (and medication safety in pregnancy) as well as pediatric/adolescent considerations (behavioral insomnia, adolescent delayed sleep phase); does not discuss over-the-counter melatonin (limited efficacy for chronic insomnia, dosing/timing) or explicitly highlight risks of benzodiazepines/Z-drugs in older adults or untreated sleep apnea.",
+        "Patient language: minor unglossed terms (conditioned arousal, nocturia, anticholinergic, narcolepsy)."
+      ],
+      "path": "chapters/symptom_insomnia.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Well-structured, readable, and clinically sound (prioritizing CBT-I, crisis/suicide red flags, and older-adult OTC antihistamine risks); would benefit from pregnancy/pediatric context and brief discussion of melatonin and prescription sedative classes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: heavy unexplained vascular jargon throughout (hemodynamically significant stenoses, anaerobic metabolism, lactate accumulation, thromboangiitis obliterans, popliteal artery entrapment syndrome, cystic adventitial disease, dependent rubor, elevation pallor, shiny atrophic skin, femoral bruit, pedal pulses, segmental limb pressures, pulse volume recordings, CTA/MRA, chronic limb-threatening ischemia, revascularization).",
+        "Completeness: lists non-arterial mimics (lumbar spinal stenosis, venous claudication) in 'Causes' without briefly explaining distinguishing features (e.g., relief with sitting/leaning forward vs standing still).",
+        "Structure & style: 'Important:' note on ABI calcified-artery pitfalls is placed under 'Related Symptoms' rather than 'Medical Evaluation'; uses British spelling ('programme') inconsistent with US spelling elsewhere."
+      ],
+      "path": "chapters/symptom_intermittent_claudication.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Accurate vascular thresholds, CLI/ALI red flags, and evidence-based PAD management (SET, statins, antiplatelets, cilostazol heart-failure contraindication), but reads like a clinical summary with extensive unglossed jargon."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Medical accuracy/clarity: 'How It Develops' refers broadly to 'organ compression (tamponade)' without specifying pericardial tamponade versus intracranial/compartment compression; 'Medical Evaluation' includes outdated or out-of-scope procedures (diagnostic peritoneal lavage, thoracentesis) even though framed as rarely used.",
+        "Completeness: omits delayed intracranial bleeding after minor head trauma in older adults or patients taking anticoagulants/antiplatelets, postpartum hemorrhage, and pediatric causes (e.g., intussusception, Meckel diverticulum, non-accidental trauma).",
+        "Patient language: unglossed clinical terms (hypovolemic shock, varices, coagulopathy, angiodysplasia, thrombocytopenia, crossmatching, PT/PTT/INR, serum lactate, perfusion, FAST, angiographic embolization, vasoactive medications, hematuria, hemoptysis).",
+        "Structure & references: 'Related Symptoms' mixes diagnoses (shock, anemia, GI bleeding) with symptoms; all 6 references are dated (2006--2019)."
+      ],
+      "path": "chapters/symptom_internal_bleeding.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Good emergency red flags, pre-hospital first aid, and key diagnostic note that initial hemoglobin can be normal in acute hemorrhage; needs updated references, removal of DPL/thoracentesis bloat, minor head-trauma/anticoagulant warning, and jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Patient language: reads like a surgical textbook summary with dense unglossed medical/surgical terminology (colicky, bilious, feculent, guarding, rebound tenderness, irreducible hernia, intraluminal pressure, venous drainage, arterial perfusion, necrosis, bacterial translocation, closed-loop obstruction, strangulation, paralytic ileus, pseudo-obstruction, incarcerated hernia, neoplasm, volvulus, intussusception, gallstone ileus, obstipation, tympany, peritonitis, prerenal azotemia, lactate, NPO, nasogastric decompression, endoscopic detorsion, sigmoidectomy, neostigmine).",
+        "Completeness: mentions ultrasound for intussusception in children, but omits other pediatric causes (malrotation/volvulus, pyloric stenosis, Hirschsprung disease) and pregnancy-specific obstruction considerations.",
+        "Structure: 'Related Symptoms' is a single crammed bullet mixing patient symptoms with physical exam signs (tympany, bowel sounds), and the 'Important:' red-flag note sits under 'Related Symptoms' rather than 'When to See a Doctor'."
+      ],
+      "path": "chapters/symptom_intestinal_obstruction_symptoms.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Clinically rigorous and safe (including clear warnings against home laxatives, enemas, opioids, or clear-liquid trials), but heavily packed with unexplained surgical jargon and minor structural crowding."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Completeness: could explicitly explain physiologic cycle irregularity in the first 1--2 years after menarche alongside when adolescent heavy/irregular bleeding still needs evaluation (e.g., bleeding disorders).",
+        "Patient language: minor unglossed medical terms (hypothalamic-pituitary-ovarian axis, lactational amenorrhea, hyperprolactinemia, adenomyosis, endometrial hyperplasia, speculum/bimanual exam, progestogen/progestin, levonorgestrel intrauterine system, tranexamic acid, hysteroscopic polypectomy/myomectomy).",
+        "Style: mixes British ('gynaecological', 'gynaecologist') and US ('estrogen', 'counseling'/'counselling') spellings."
+      ],
+      "path": "chapters/symptom_irregular_periods.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Comprehensive, nuanced, and clinically accurate (including ectopic/hemorrhage red flags, estrogen contraindications, and reliable-contraception guidance); needs only minor adolescent context, light jargon glossing, and spelling consistency."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 3,
+      "issues": [
+        "Completeness & balance: heavily skewed toward perimenopause/menopause across 'How It Develops', 'Medical Evaluation', 'Treatment Options', and the bibliography (5 of 6 references focus exclusively on perimenopause/female mood), while under-covering pediatric/adolescent irritability (depression, anxiety, ADHD, sensory/sleep issues), men (e.g., depression presenting as anger/irritability), and older adults (delirium, infection, dementia).",
+        "Patient language & style: minor unglossed terms (vasomotor symptoms, thyrotoxicosis, hypoglycaemia, endometrial protection, progestogen, mania/hypomania, SSRI monotherapy, mood stabiliser, atypical antipsychotic); uses British spelling throughout."
+      ],
+      "path": "chapters/symptom_irritability.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Accurate safety/crisis red flags and important bipolar-screening warning before starting SSRIs, but the chapter and reference list are disproportionately narrow/skewed toward perimenopause rather than covering irritability across all ages and sexes."
+    },
+    {
+      "accuracy_score": 4,
+      "completeness_score": 2,
+      "issues": [
+        "Medical accuracy: 'Treatment Options' recommends 'aqueous cream with menthol' as a soothing leave-on preparation; standard aqueous cream (historically containing sodium lauryl sulfate) is discouraged as a leave-on emollient due to skin barrier irritation\u2014a bland, non-SLS emollient with menthol should be specified instead.",
+        "Completeness & depth: very thin (43 lines); omits typical trimester timing of intrahepatic cholestasis of pregnancy (late 2nd/3rd trimester), specific fetal risks (stillbirth, preterm birth, meconium-stained fluid) that explain why monitoring/delivery timing matters, clinical differences among pregnancy dermatoses (PUPPP vs pemphigoid gestationis vs atopic eruption), high recurrence risk in future pregnancies, and estrogen-contraception cautions afterward.",
+        "Structure & references: 'When to See a Doctor', 'Treatment Options', and 'Self-Care and Home Management' are written as dense prose paragraphs instead of bulleted lists; contains only 2 references (2011/2022 RCOG and 2014 BMJ), omitting current SMFM/ACOG guidance.",
+        "Patient language: unglossed terms (excoriations, polymorphic eruption of pregnancy/PUPPP, pemphigoid gestationis, intrahepatic cholestasis, ursodeoxycholic acid, emollients)."
+      ],
+      "path": "chapters/symptom_itching_in_pregnancy.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Captures critical red flags (palms/soles itch, fetal movement changes, repeating bile acids/LFTs), but is unusually brief, non-standard in layout, relies on only 2 older references, omits key ICP risk/counseling details, and cites aqueous cream as a leave-on topical."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Formatting & LaTeX bugs: in 'References', ref2 and ref3 use reversed LaTeX quote marks (''...``) and ref2/ref4 use malformed umlaut syntax (St\\\\``ander and St\\\\''ander instead of St\\\\\"ander).",
+        "References: all 6 citations are older (1973, 2006, 2007, 2009, 2013, 2019) and include niche/weak selections (1973 'Scratching during sleep', 2009 'Noise and itch') rather than current dermatology guidelines or recent clinical reviews.",
+        "Patient language: substantial unglossed terminology (xerosis, urticaria, angioedema, viral exanthems, varicella, Stevens--Johnson syndrome, DRESS, bullous pemphigoid, vasculitis, cholestasis, polycythemia vera, postherpetic neuralgia, macules, papules, vesicles, wheals, burrows, excoriations, calcineurin inhibitors, uremic itch, phototherapy, biologic agents).",
+        "Completeness: could briefly mention diabetes, HIV/immunocompromise, and soothing colloidal oatmeal baths or wet wraps in self-care."
+      ],
+      "path": "chapters/symptom_itching_pruritus.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate with strong red flags (anaphylaxis, SJS/TEN/DRESS, ICP in pregnancy) and good OTC topical safety warnings, but marred by weak/dated references, LaTeX bibliography syntax errors, and unglossed dermatologic jargon."
+    }
+  ]
+}

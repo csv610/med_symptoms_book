@@ -1,0 +1,173 @@
+{
+  "batch_index": 16,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained medical jargon for lay readers: 'olfactory, or gustatory' (Definition), 'scintillating scotomas, fortification spectra' (Causes), 'hepatic encephalopathy' (Causes), and 'lumbar puncture' (Medical Evaluation) lack plain-English glosses.",
+        "Special populations omission: does not mention postpartum psychosis (an urgent emergency presenting with hallucinations) or brief context on hallucinations in children/adolescents (e.g., high fever or sleep transitions vs. early-onset psychosis).",
+        "Charles Bonnet syndrome covers visual impairment, while auditory hallucinations from severe hearing loss (musical ear syndrome) are not mentioned under Causes."
+      ],
+      "path": "chapters/symptom_hallucinations.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate and cautious chapter with appropriate emergency red flags, delirium/neurodegenerative warnings (including antipsychotic risks in Lewy body dementia), and balanced treatment guidance, but needs plain-English glosses for several clinical terms and coverage of postpartum psychosis and pediatric considerations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor optional addition: pregnancy-associated carpal tunnel syndrome and scaphoid fracture after a fall onto an outstretched hand could be noted briefly alongside existing trauma and nerve compression causes."
+      ],
+      "path": "chapters/symptom_hand_pain.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Well-structured, patient-friendly, and clinically sound chapter with clear emergency red flags (vascular compromise, puncture/bite infection, cardiac warning), thorough differential diagnoses, and safe self-care cautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Dense unexplained jargon cluster across How It Develops, Causes, Medical Evaluation, and Treatment Options: '4 to 12 Hz', 'cerebello-thalamo-cortical oscillations', 'substantia nigra pars compacta', 'paraproteinemic neuropathy', 'entrainment', 'surface electromyography/accelerometry', 'MRI-guided focused ultrasound thalamotomy', 'ataxia', and 'porphyria'.",
+        "'Bradykinesia' is used in When to See a Doctor before being defined later in Related Symptoms, and 'micrographia' is only partially explained by context.",
+        "Special populations omission: lacks pregnancy/teratogenicity cautions when discussing valproate and primidone as tremor-related or causative medications."
+      ],
+      "path": "chapters/symptom_hand_tremor.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate and nuanced\u2014correctly covering functional tremor diagnosis, propranolol/primidone contraindications, Wilson disease testing under age 50, and warnings against alcohol self-treatment\u2014but written in overly technical neurological prose that needs plain-language translation for patients."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained medical and entomological jargon: 'ectoparasitic infestation', 'obligate', 'excoriated scalp', 'cervical lymphadenopathy' (used twice without glossing as swollen neck glands), 'pruritus', 'excoriations', 'pyoderma', 'pediculicide', and 'knockdown resistance mutation kdr'.",
+        "Thin structure in Related Symptoms (compressed into a single bullet) and Medical Evaluation (only two bullets).",
+        "Treatment/guidance omissions and aging citation: omits non-pesticidal silicone/dimethicone options where pyrethroid resistance is common and omits reassurance that 'no-nit' school exclusion policies are generally discouraged; reference 3 cites the 2010 AAP clinical report rather than the 2022 update."
+      ],
+      "path": "chapters/symptom_head_lice.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Accurate on lice biology, nit distance criteria, age/pregnancy/flammability contraindications, and avoiding toxic home remedies, but reads too technically for parents/patients, has sparse Related Symptoms and Medical Evaluation sections, and relies on a 2010 AAP guideline citation."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor polish: 'gepants' (Treatment Options) and 'acute angle-closure glaucoma' (Causes) could be briefly glossed at first mention in plain terms, and pediatric headache nuances beyond the Reye syndrome aspirin warning are minimal."
+      ],
+      "path": "chapters/symptom_headache.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Highly accurate, clear, and well-proportioned chapter with strong red flags (thunderclap headache, pregnancy/postpartum, age over 50/GCA), accurate medication-overuse thresholds, triptan contraindications, and Reye syndrome cautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Unexplained otologic jargon in How It Develops, Causes, Medical Evaluation, and Treatment Options: 'ossicular chain', 'stria vascularis atrophy', 'cholesteatoma', 'otosclerosis', 'tympanoplasty', 'stapedectomy', 'otoacoustic emissions (OAEs)', and 'auditory brainstem response (ABR)'.",
+        "Completeness gap: misses the impact of unrecognized childhood hearing loss on speech and language development and the importance of pediatric/newborn screening.",
+        "Reference skew: 6 of the 8 references focus exclusively on presbycusis (2005\u20132021) rather than general hearing loss or clinical practice guidelines for sudden sensorineural hearing loss."
+      ],
+      "path": "chapters/symptom_hearing_loss.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Strong emergency guidance on time-sensitive sudden sensorineural hearing loss and safe earwax/listening care, but includes substantial unexplained ENT jargon, omits childhood speech-development context, and relies heavily on presbycusis-specific references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavy unexplained cardiology jargon, especially in How It Develops and Treatment Options: 'auscultation', 'stenotic valves', 'regurgitant valves', grading ('I--VI for systolic murmurs; I--IV for diastolic murmurs'), 'crescendo, decrescendo, crescendo-decrescendo, holosystolic', 'haemodynamic compromise', 'afterload-reducing agents', 'valvuloplasty', 'commissurotomy', and 'valve vegetation'.",
+        "Special populations gap: although congenital defects (VSD, ASD, PDA) are listed, there are no infant or pediatric red flags (such as poor feeding, sweating during feeds, or poor weight gain) and no mention that most childhood murmurs are innocent.",
+        "Minor style inconsistency: uses British spelling ('anaemia', 'manoeuvres', 'characterise', 'haemodynamically') unlike most other chapters in the book."
+      ],
+      "path": "chapters/symptom_heart_murmur.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically thorough and accurate\u2014including vasodilator cautions in severe aortic stenosis/HOCM, warfarin vs. DOAC rules for mechanical valves and rheumatic mitral stenosis, and endocarditis prophylaxis limits\u2014but reads like a clinical manual in its pathophysiology and misses pediatric/infant presentation details."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor jargon glossing needed for lay readers: 'retrosternal', 'epigastrium', 'distal esophagus', 'Barrett esophagus', 'laryngopharyngeal reflux', 'bronchospasm', and 'transoral incisionless fundoplication'."
+      ],
+      "path": "chapters/symptom_heartburn.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically excellent and well-organized chapter covering cardiac exclusion, alarm signs, PPI timing, 2-week OTC limits, kidney cautions with antacids, and pregnancy/pill esophagitis, needing only minor plain-language glosses for a few anatomic and GI terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural issue: Related Symptoms lists conditions and diagnoses ('Heat exhaustion', 'Heat stroke', 'Dehydration', 'Muscle cramps (from other causes)', 'Exercise-associated muscle cramping') rather than accompanying symptoms such as heavy sweating, thirst, muscle tightness, or fatigue.",
+        "Minor repetition in Causes ('Heavy sweating with inadequate salt replacement' and 'Replacing prolonged heavy sweat losses inadequately or with excessive free water') and unglossed lab terms ('hyponatremia', 'hypokalemia', 'rhabdomyolysis') in Medical Evaluation."
+      ],
+      "path": "chapters/symptom_heat_cramps.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Safe, practical, and accurate chapter that properly warns against salt tablets, forced drinking, and unsupervised extra salt in heart/kidney disease, with minor issues in Related Symptoms listing conditions instead of symptoms and light repetition in Causes."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Structural issue: Related Symptoms lists complications and related conditions ('Heat stroke', 'Heat cramps', 'Heat syncope', 'Dehydration', 'Hyponatremia', 'Hypovolemia') instead of actual symptoms (heavy sweating, clammy skin, fast weak pulse, thirst, muscle weakness).",
+        "Minor redundancy between Treatment Options and Self-Care and Home Management (both repeat cooling measures, fluids, and avoiding antipyretics), plus unglossed terms ('Hypovolemia', 'BUN-to-creatinine ratio', 'specific gravity') and missing explicit mention of infants/young children in Causes."
+      ],
+      "path": "chapters/symptom_heat_exhaustion.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate and clear on cooling, oral hydration limits, and avoiding antipyretics, needing only a proper symptom list in Related Symptoms, less duplication between Treatment and Self-Care, and brief glosses for lab terms."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained dermatologic jargon: 'eccrine sweat ducts', 'keratin plugs', 'stratum corneum', 'epidermal', 'periductal inflammation', 'dermal', 'intertriginous areas' (glossed as skin folds, though term itself is technical), and 'keratolytic'."
+      ],
+      "path": "chapters/symptom_heat_rash.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Accurate, well-structured chapter with appropriate precautions for infants, extensive anhidrosis/heat-exhaustion risk, topical steroid limits, and avoiding occlusive ointments or talcum powder; only minor dermatologic jargon needs simplifying."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Structural issue: Related Symptoms lists precursor conditions and complications ('Heat exhaustion', 'Heat cramps', 'Heat syncope', 'Dehydration', 'Rhabdomyolysis', 'Acute kidney injury') instead of clinical symptoms such as confusion, slurred speech, rapid heartbeat/breathing, headache, vomiting, or seizures.",
+        "Minor jargon without plain-English glosses ('denaturation of proteins', 'encephalopathy', 'disseminated intravascular coagulation', 'myoglobinuria', 'axillae') and slight overlap between Treatment Options and Self-Care.",
+        "Helpful clinical nuance to consider adding: sweating may still be present in exertional heat stroke and does not rule it out."
+      ],
+      "path": "chapters/symptom_heat_stroke.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, life-saving emergency guidance\u2014correctly advising not to wait for a 40\u00b0C temperature reading, prioritizing rapid cooling, forbidding antipyretics and oral fluids in altered patients, and advising recovery position\u2014with minor structural and jargon polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "No major issues; minor note that references use 6 academic/guideline sources without a patient-facing URL (such as NHS or ACOG patient page), and uses British spelling ('anaemia', 'embolisation') intermittently compared with US-spelled chapters."
+      ],
+      "path": "chapters/symptom_heavy_periods.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Exemplary, patient-centered, and evidence-based chapter aligned with NICE NG88, clearly separating pregnancy/postpartum/postmenopausal bleeding, detailing urgent volume and hemodynamic red flags, and explaining fertility and medication contraindications clearly."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical jargon: 'retrocalcaneal bursitis', 'Haglund deformity', 'osteomyelitis', 'spondyloarthritis', and 'orthoses' could be briefly glossed in plain English for patients."
+      ],
+      "path": "chapters/symptom_heel_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Very thorough and clinically accurate chapter covering pediatric Sever disease, diabetic foot/infection emergencies, Achilles rupture red flags, steroid-injection rupture risks, and plain-film limits in early stress fractures, needing only minor glossing of a few specialist terms."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "batch_index": 22,
+  "reviews": [
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Does not explicitly highlight high-risk populations (older adults, young children, pregnant or immunocompromised individuals) in whom nonspecific malaise can be the primary early presentation of serious infection or sepsis."
+      ],
+      "path": "chapters/symptom_malaise.tex",
+      "readability_score": 5,
+      "severity": "low",
+      "summary": "Medically accurate, well-structured, and written in clear patient-oriented language with appropriate emergency red flags and safe self-care guidance; only a minor omission regarding high-risk populations."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Contains a cluster of unexplained psychiatric and medical jargon for patients (e.g., 'ego-syntonic', 'pressured speech', 'flight of ideas', 'grandiosity', 'psychomotor agitation', 'catatonia', 'mood-congruent delusions', 'right orbitofrontal or basotemporal regions', 'diencephalic', 'autoimmune encephalitis', 'teratogenicity', 'TSH').",
+        "References are relatively dated (2004--2018) with no recent guidelines cited.",
+        "Could briefly note new-onset mania in older adults (warranting medical/neurologic workup) and adolescent presentations."
+      ],
+      "path": "chapters/symptom_mania.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Clinically accurate with strong safety guidance on emergency care, valproate teratogenicity, lithium monitoring, and avoiding antidepressant monotherapy, but uses substantial unexplained clinical jargon and older references."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 3,
+      "issues": [
+        "Very thin chapter (46 lines) with dense single-paragraph blocks instead of bulleted lists in 'When to See a Doctor', 'Treatment Options', and 'Self-Care and Home Management'.",
+        "Only 3 references, which is weak relative to other chapters.",
+        "Lacks detail on distinguishing food/iron/bismuth pseudo-melena from true tarry melena and omits age-specific risks (e.g., older adults on anticoagulants/NSAIDs or with GI malignancy; pediatric considerations).",
+        "Several medical terms are left unglossed ('endoscopic hemostasis', 'Mallory-Weiss tear', 'duodenitis', 'vasoactive medications', 'coagulation studies', 'crossmatching')."
+      ],
+      "path": "chapters/symptom_melena.tex",
+      "readability_score": 4,
+      "severity": "moderate",
+      "summary": "Emergency triage and core clinical advice are sound, but the chapter is too brief and superficial, uses dense paragraph formatting in key sections, has only 3 references, and leaves several procedural terms unexplained."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Heavily academic, textbook-style jargon throughout for a patient audience ('pia mater and arachnoid mater', 'nociceptive nerve endings', 'supratentorial/infratentorial', 'nuchal rigidity', 'paraspinal extensor muscles', 'CSF resorption', 'uncorrected coagulopathy', 'thrombocytopenia', 'xanthochromia', 'procalcitonin', 'papilledema', 'leptomeningeal metastasis', 'parameningeal', 'intrathecal chemotherapy').",
+        "Mentions 'petechiae or purpura' without explaining in plain words what to look for (tiny red or purple spots that do not fade when pressed).",
+        "'Related Symptoms' lists physical examination signs ('Kernig sign', 'Brudzinski sign', 'Tripod sign') rather than patient-experienced symptoms.",
+        "Includes older references (2004, 2012) alongside newer texts."
+      ],
+      "path": "chapters/symptom_meningismus.tex",
+      "readability_score": 2,
+      "severity": "moderate",
+      "summary": "Medically accurate and strong on emergency priorities (not delaying antibiotics for CT/LP, atypical presentations in infants/elderly/immunocompromised), but written in overly technical clinical language for patients."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "All 6 references are outdated (2005--2015), missing recent clinical guidelines.",
+        "'When to See a Doctor' combines routine and emergency warning signs into two long bullets rather than separating emergency care clearly.",
+        "Minor unexplained medical terms remain ('prostaglandin', 'cervical stenosis', 'GnRH medicines', 'myomectomy', 'hysterectomy')."
+      ],
+      "path": "chapters/symptom_menstrual_pain.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate and practical with appropriate ectopic pregnancy red flags and NSAID guidance; needs updated references, clearer emergency bullet separation, and minor jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Omits pediatric/adolescent migraine features (attacks may be shorter at 2--72 hours, often bilateral, or accompanied by prominent abdominal symptoms).",
+        "'When to See a Doctor' opens with 'See your doctor if:' followed immediately by a bullet starting with 'Seek emergency care...'.",
+        "Minor unexplained jargon ('trigeminovascular', 'cortical spreading depression', 'CGRP', 'papilloedema', 'meningismus', 'hemiplegic or brainstem aura', 'onabotulinumtoxinA').",
+        "'Related Symptoms' omits prodrome/postdrome features and uses awkward phrasing ('Vision blurred'); mixes British spelling ('oestrogen', 'paracetamol', 'ischaemic') with US conventions used elsewhere in the book."
+      ],
+      "path": "chapters/symptom_migraine.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Up-to-date and clinically thorough for adults (including triptan contraindications, MOH thresholds, and contraception/pregnancy safety), with minor pediatric, structural, and jargon-gloss polish needed."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "References are very outdated (1967, 1995, 2000, 2011, 2018, 2019).",
+        "Structural issues: 'When to See a Doctor' includes a descriptive bullet about typical episodes; 'Related Symptoms' mixes differential diagnoses ('conditions to distinguish') with associated symptoms; 'Treatment Options' ends with a fragment ('Heating pad and rest').",
+        "Contains unexplained term 'peritonism'."
+      ],
+      "path": "chapters/symptom_mittelschmerz.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Medically accurate and careful on ruling out ectopic pregnancy, torsion, and appendicitis as well as NSAID caveats when trying to conceive; main gaps are dated citations and minor structural/jargon polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Cluster of unexplained dermatology and pathology jargon ('dermoepidermal junction', 'intradermal', 'compound', 'melanocytes', 'germline CDKN2A mutations', 'somatic BRAF and NRAS mutations', 'reticular, globular, starburst, or homogeneous patterns', 'blue-white veil', 'mucosae', 'histopathology').",
+        "'Related Symptoms' is a single bullet listing lesion names ('Melanoma, atypical (dysplastic) nevus, Spitz nevus, blue nevus, halo nevus, lentigo') without definitions or patient-facing symptoms.",
+        "Could explicitly note that checking palms, soles, and nails is important across all skin tones because acral melanoma is relatively more common in darker skin.",
+        "Several references are dated (1996, 2003, 2005)."
+      ],
+      "path": "chapters/symptom_moles_nevi.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate on melanoma warning signs, biopsy principles, and avoiding destructive or OTC mole removal, but weakened by dense unexplained pathology/dermoscopy jargon and an uninformative 'Related Symptoms' section."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "'When to See a Doctor' opens with 'See your doctor if:' followed by a bullet starting with 'Seek immediate emergency help...'.",
+        "Minor unexplained terms/abbreviations ('DBT-informed skills', 'FSH, oestradiol, and progesterone', 'antidepressant monotherapy', 'emotional lability').",
+        "Could briefly address adolescent and older-adult considerations; mixes British ('oestradiol', 'stabilisers', 'practise') and US ('individualized') spelling."
+      ],
+      "path": "chapters/symptom_mood_swings.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Strong, patient-friendly coverage with crucial safety warnings on postpartum mood emergencies, suicidality, valproate teratogenicity, and antidepressant monotherapy in bipolar illness; needs only minor formatting and jargon polish."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [
+        "Minor unexplained medical terms ('ptyalism', 'molar pregnancy', 'PUQE score', 'extrapyramidal symptoms', 'Wernicke encephalopathy').",
+        "Citation metadata should be verified (e.g., ACOG Practice Bulletin No. 189 is dated 2023 instead of its 2018 publication year, and the BMJ 2023 citation lists volume 386)."
+      ],
+      "path": "chapters/symptom_morning_sickness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically thorough and up to date\u2014including GDF15, thiamine before dextrose to prevent Wernicke encephalopathy, enamel protection, and vitamin B6 safety\u2014requiring only minor jargon glosses and citation year verification."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Minor unexplained terms ('vestibular', 'proprioceptive', 'autonomic', 'Dix--Hallpike manoeuvre').",
+        "Could briefly note that sudden severe dizziness or neurologic deficits without motion can reflect central causes such as posterior-circulation stroke."
+      ],
+      "path": "chapters/symptom_motion_sickness.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clear, practical, and accurate, with strong medication safety advice on scopolamine handwashing/contraindications and child car-seat safety; needs only minor jargon glosses."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "'When to See a Doctor' opens with 'See your doctor if:' followed by a bullet starting with 'Seek emergency care...'.",
+        "Minor unexplained medical terms ('induration'/'indurated', 'minor, major, and herpetiform patterns', 'direct immunofluorescence', 'mucocutaneous disorders', 'G6PD screening', 'teratogenicity').",
+        "Self-care mentions OTC oral pain-relief products without cautioning against topical benzocaine use in infants and young children."
+      ],
+      "path": "chapters/symptom_mouth_ulcers.tex",
+      "readability_score": 4,
+      "severity": "low",
+      "summary": "Clinically accurate and comprehensive, appropriately highlighting non-healing ulcer cancer red flags, systemic associations, steroid-infection caveats, and thalidomide/dapsone safety; minor polish needed on lead-in phrasing, jargon glosses, and pediatric OTC topical cautions."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 4,
+      "issues": [
+        "Moderate cluster of unexplained neurologic and medical jargon ('denervation', 'neurogenic', 'myopathic', 'radiculopathy', 'fasciculations', 'deep tendon reflexes', 'upper motor neuron signs', 'myalgias', 'bulbar', 'cachexia', 'hypogonadism', 'aldolase', 'ANA', 'contractures', 'orthotic devices').",
+        "Pediatric presentations of inherited neuromuscular conditions (e.g., motor delay) are only implied through disease names rather than described."
+      ],
+      "path": "chapters/symptom_muscle_atrophy.tex",
+      "readability_score": 3,
+      "severity": "moderate",
+      "summary": "Medically accurate and nuanced (appropriately contextualizing fasciculations, rhabdomyolysis exercise warning signs, and protein targets), but contains substantial unexplained neurologic jargon for a patient audience."
+    },
+    {
+      "accuracy_score": 5,
+      "completeness_score": 5,
+      "issues": [],
+      "path": "chapters/symptom_muscle_cramps.tex",
+      "readability_score": 5,
+      "severity": "ok",
+      "summary": "Accurate, practical, and clearly written for patients, covering vascular/neurologic/rhabdomyolysis red flags, evidence-based stretching advice, and clear warnings against routine quinine or unsupervised electrolyte supplementation."
+    }
+  ]
+}
